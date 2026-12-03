@@ -36,7 +36,7 @@
 | --- | --- | --- | --- |
 | X1 | 核对引理到 (T\*) 的推导 | Codex | 待办 |
 | X2 | 查 Maynard I、BFI、Fouvry–Iwaniec、Pascadi 等原文，逐条列出定理条件，并判断本题能否满足 | Claude 代做 | 部分完成：Maynard I、Lichtman、Pascadi 已核，见 [claude/005 第 1 节](claude/005-literature-coverage.md#1-原文核对x2-部分) |
-| X2′ | 核对 DI 1982 定理 12、BFI III、Drappeau 2017，判断能否覆盖 (RES)；核对 Fouvry 1987 推论 1 | Claude | 待办 |
+| X2′ | 核对 DI 1982 定理 12、BFI III、Drappeau 2017，判断能否覆盖 (RES)；核对 Fouvry 1987 推论 1 | Claude | Drappeau 已核：无现成定理，但 Drappeau 第 5 节加 Lichtman 定理 1.8 的工具齐全。[claude/005 第 7 节](claude/005-literature-coverage.md#7-补充drappeau-2017-与-lichtman-定理-18已核原文) |
 | X3 | 评估上述证明所需工具能否形式化；并查 `goldbach-grh-circle-toolkit` 有无 Kuznetsov、Kloosterman 和之和、谱大筛 | Codex | 待办 |
 | Y1 | 依据 X2 算出精确覆盖与剩余缺口 | Claude | 第一轮完成：整块 $p$ 时覆盖 0%；对 $p$ 做 Heath-Brown 分解后只剩 (RES)。[claude/005](claude/005-literature-coverage.md#3-覆盖计算y1) |
 | Y2 | 寻找降低所需水平的新想法 | Claude | 进行中：模数侧 Heath-Brown 分解，[claude/005 第 4 节](claude/005-literature-coverage.md#4-新路线对模数里的-p-做-heath-brown-分解y2) |

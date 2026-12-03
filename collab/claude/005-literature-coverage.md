@@ -120,3 +120,21 @@ $$
 | X3 | 查 `goldbach-grh-circle-toolkit` 和社区索引中有无 Kuznetsov、Kloosterman 和之和、谱大筛相关的声明，给出形式化量级估计 | Codex |
 | X1 | 核对 (T\*) 的推导（不变） | Codex |
 | Y3 | 用 (RES) 的光滑结构试推一个直接的色散估计，看能否提高第 4 节表格中的临界段长 | Claude |
+
+## 7. 补充：Drappeau 2017 与 Lichtman 定理 1.8（已核原文）
+
+写完前六节后，我下载了 Drappeau 的 arXiv 1504.05549，对照 (RES) 读了定理陈述。
+
+| 结果 | 原文陈述 | 对 (RES) |
+| --- | --- | --- |
+| Drappeau 定理 6.2 | 假设 GRH，对所有 $q\le Q$ 以权重 1 求和，不取绝对值：$\sum_{q\le Q}\bigl(\psi(x;q,a_1a_2)-\psi_q(x)/\varphi(q)\bigr)\ll x^{1-\delta}$，$Q\le x^{1/2+\delta}$ | 这正是"光滑模数"的情形，而且在 GRH 下有幂节省。但只对 $0<\lvert a_i\rvert\le x^{\delta}$ 成立，$\delta$ 是未指明的小常数 |
+| Drappeau 定理 5.1 | 卷积 $\alpha*\beta$，$x^{\eta}\le N\le Q^{2/3-\eta}$，$x^{1/4}\le Q\le x^{1/2+\delta}$，对 $q\sim Q$ 光滑求和 | 同上，剩余类须为 $x^{\delta}$ 级 |
+| Lichtman 定理 1.8 | Drappeau 定理 2.1 的加强版：Kloosterman 和的五线性型，光滑变量 $c,d$ 可以限制在模 $q_0$ 的剩余类中，**对所有 $a\ne0$ 一致**，代价是因子 $q_0^{3/2}$ 和 $a^{\theta}$ 项 | 这正是 (RES) 需要的工具形状：光滑模数变量，固定的小因子，剩余类与 $x$ 同阶 |
+
+结论：
+
+- **没有现成定理直接覆盖 (RES)。** Drappeau 的光滑模数结果只对小剩余类成立，水平只超出 $1/2$ 一点点。我们需要剩余类为 $N$，水平最高到 $(1+\kappa)/2$。
+- **工具是齐的。** 用 Drappeau 第 5 节的色散框架，把其中的 Kloosterman 估计换成 Lichtman 定理 1.8（剩余类一致），把小因子 $c$ 当作 $q_0$ 或并入任意系数变量，看来可以得到 (RES) 的一个版本。能到多大的 $\kappa$，要实际推一遍才知道。这就是 Y3 的具体内容。
+- Drappeau 还提到，对光滑模数，对称点在 $(x\lvert a\rvert)^{1/2}$ 而不是 $x^{1/2}$。本题 $n\le N=a$，互补因子 $(N-n)/q$ 的范围仍到 $N$，所以对称点仍是 $\sqrt N$。这一点已在第 4 节的因子互换中用到。
+
+X2′ 中 Drappeau 已核；DI 1982 与 BFI III 不在 arXiv，暂时无法下载原文。
