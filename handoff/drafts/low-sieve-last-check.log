@@ -1,0 +1,37 @@
+E:\Study\其它\哥德巴赫猜想\goldbach-local\tmp\Task2BDLowSieveSliceChecked-mf27isup\Task2BDMidLowSieveSlice.lean:162:15: error(lean.unknownIdentifier): Unknown identifier `mul_lt_mul_right₀`
+E:\Study\其它\哥德巴赫猜想\goldbach-local\tmp\Task2BDLowSieveSliceChecked-mf27isup\Task2BDMidLowSieveSlice.lean:224:2: error: Type mismatch
+  longPrimeShift_weighted_inner_eq_of_product_region i (longPrimeShiftSieveProductWindow n)
+    (fun w hw => LE.le.trans_lt (Nat.zero_le (floorPow n (145 / 256))) (mem_Ioc.mp hw).left)
+    (fun w hw => longPrimeShiftSieve_cutoff_lt hn hi hw) fun w =>
+    ∑ j ∈ Ioc 0 (longPrimeShiftFrozenIndex n w), primeDivisorReciprocalKernel i.1 i.2 (n - w * j)
+has type
+  ∑ a ∈ leftDivisors n with i.2.gcd n ∣ a,
+      leftDivisorWeight n a *
+        ∑ c ∈ {c ∈ longPrimeShiftCompatibleCofactors n i a | a * c ∈ longPrimeShiftSieveProductWindow n},
+          ↑((typeIIFixedConvolutionCoefficient n) c) *
+            ∑ j ∈ Ioc 0 (longPrimeShiftFrozenIndex n (a * c)), primeDivisorReciprocalKernel i.1 i.2 (n - a * c * j) =
+    ∑ w ∈ longPrimeShiftSieveProductWindow n,
+      longPrimeShiftRemoteWeight n (i.2.gcd n) w *
+        if i.1 ∣ w then 0
+        else ∑ j ∈ Ioc 0 (longPrimeShiftFrozenIndex n w), primeDivisorReciprocalKernel i.1 i.2 (n - w * j)
+but is expected to have type
+  ∑ a ∈ leftDivisors n with i.2.gcd n ∣ a,
+      leftDivisorWeight n a *
+        ∑ c ∈ {c ∈ longPrimeShiftCompatibleCofactors n i a | a * c ∈ longPrimeShiftSieveProductWindow n},
+          ↑((typeIIFixedConvolutionCoefficient n) c) *
+            ∑ j ∈ Ioc 0 (longPrimeShiftFrozenIndex n (a * c)), primeDivisorReciprocalKernel i.1 i.2 (n - a * c * j) =
+    ∑ w ∈ longPrimeShiftSieveProductWindow n,
+      longPrimeShiftRemoteWeight n (i.2.gcd n) w *
+        if i.1 ∣ w then 0
+        else ∑ j ∈ Ioc 0 (longPrimeShiftFrozenIndex n w), primeDivisorReciprocalKernel i.1 i.2 (n - w * j)
+'GoldbachB13Mid.longPrimeShift_weighted_inner_eq_of_product_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachB13Mid.longPrimeShiftSieve_cutoff_lt' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'GoldbachB13Mid.longPrimeShiftSieve_product_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.longPrimeShiftSieveFrozenRows_eq_weighted' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'GoldbachB13Mid.sum_roundedPrefixMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.norm_sum_roundedPrefixWindows_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]

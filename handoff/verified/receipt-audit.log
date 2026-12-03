@@ -1,0 +1,6 @@
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.longPrimeShiftRemoteRows_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.longPrimeShift_rounded_prefix_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.norm_weighted_reducedFractionExpansion_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.sum_reducedFractionModes_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'goldbachCut2BDFromWideRemainingLargeRows' depends on axioms: [propext, Classical.choice, Quot.sound]

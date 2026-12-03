@@ -1,0 +1,19 @@
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'GoldbachB13Mid.sum_trimmedDivisorWaveCoefficient_eq_divisorSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachB13Mid.sum_centeredPrimeModes_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.primeProductFrequency_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.primeProductFrequency_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.reducedFractionExponential_primeProductFrequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachB13Mid.sum_norm_primeShiftSpectralCoefficient_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.primeShiftSpectralCoefficient_wave_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.norm_primeShiftLargeSieve_sum_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachB13Mid.norm_longPrimeShiftPrefixDispersion_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
