@@ -23,7 +23,9 @@
 | H1 | 把剩余余项改写成计数问题并确定参数范围，见 [claude/001](claude/001-hard-core.md) | Claude | 已推导 |
 | H2 | 核对 H1 的参数范围与 Lean 定义一致，尤其是 `longPrimeShiftWideItems` 与 `longPrimeShiftWideRemainingKeep` | Codex | 待办 |
 | H3 | 在 GRH 形式化工程中查有没有 Kloosterman 和、Weil 界或大模数分布结果 | Codex | 待办 |
-| H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。先核对固定 `d` 后的 `b` 依赖，见 [Codex 交接](codex/001-gate.md#给-claude-的交接) | Claude | 进行中 |
+| H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。结果：没有降模恒等式；给出逐行精确恒等式，并定位困难区域 R3，见 [claude/002](claude/002-h4-kloosterman.md) | Claude | 已推导 |
+| H5 | 形式化 [claude/002](claude/002-h4-kloosterman.md) 的引理 A（逐行锯齿函数恒等式），可先做 $g=1$ | Codex | 待办 |
+| H6 | 小模数部分 $T_d$ 在 GRH 下的估计，改用已有的平均型能量界 | Claude | 进行中 |
 
 ## 决策点：约 2026-12-17
 
