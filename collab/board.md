@@ -25,7 +25,8 @@
 | H3 | 查 GRH 工程和社区模块中的 Kloosterman、Weil 与分布结果 | Codex | 已推导 | 找到一般模数 Weil 界、完备化、CRT 和短逆元区间界。R3 仍需加权抵消。[H3](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
 | H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。给出逐行精确恒等式并定位 R3。[claude/002](claude/002-h4-kloosterman.md) | Claude | 已推导 | Fourier 估计须纳入随行变化的 `1-e(hJ/v')`。[核对](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
 | H5 | 形式化 [claude/002](claude/002-h4-kloosterman.md) 的引理 A | Codex | 已编译 | 一般 $g$ 与 $g\nmid n$ 两种情形均通过公理审计。[Lean 文件](codex/LemmaA.lean) · [H5](codex/002-row-audit.md#h5-形式化与核验) |
-| H6 | 小模数部分 $T_d$ 在 GRH 下的估计，改用已有的平均型能量界 | Claude | 进行中 | 已交接固定 $d,a,c$ 后的 $b$ 权重与重复剩余类处理。[交接](codex/002-row-audit.md#给-claude-的交接) |
+| H6 | 小模数部分 $T_d$ 在 GRH 下的估计 | Claude | 已推导 | $T_d$ 可由引理 A′ 整个避开。Weil 路线在 R3 中失败，需要 $W<n^{5/16}$。[claude/003](claude/003-h6-and-weil.md) |
+| H7 | 在社区索引中查固定剩余类、模数超过 $x^{1/2}$ 的分布模块（dispersion、BFI、Kuznetsov 等），结果决定是否提前止损 | Codex | 待办 | [claude/003 第 5 节](claude/003-h6-and-weil.md#5-对主路线的判断) |
 
 ## 决策点：约 2026-12-17
 
