@@ -21,11 +21,11 @@
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
 | H1 | 把剩余余项改写成计数问题并确定参数范围，见 [claude/001](claude/001-hard-core.md) | Claude | 已推导 |
-| H2 | 核对 H1 的参数范围与 Lean 定义一致，尤其是 `longPrimeShiftWideItems` 与 `longPrimeShiftWideRemainingKeep` | Codex | 待办 |
-| H3 | 在 GRH 形式化工程中查有没有 Kloosterman 和、Weil 界或大模数分布结果 | Codex | 待办 |
-| H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。结果：没有降模恒等式；给出逐行精确恒等式，并定位困难区域 R3，见 [claude/002](claude/002-h4-kloosterman.md) | Claude | 已推导 |
-| H5 | 形式化 [claude/002](claude/002-h4-kloosterman.md) 的引理 A（逐行锯齿函数恒等式），可先做 $g=1$ | Codex | 待办 |
-| H6 | 小模数部分 $T_d$ 在 GRH 下的估计，改用已有的平均型能量界 | Claude | 进行中 |
+| H2 | 核对归档参数、取整、互素条件及 R3 非空性 | Codex | 已推导 | 已核对筛选和约化周期，并给出一条非零 R3 行。[H2](codex/002-row-audit.md#h2-归档参数与-r3) |
+| H3 | 查 GRH 工程和社区模块中的 Kloosterman、Weil 与分布结果 | Codex | 已推导 | 找到一般模数 Weil 界、完备化、CRT 和短逆元区间界。R3 仍需加权抵消。[H3](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
+| H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。给出逐行精确恒等式并定位 R3。[claude/002](claude/002-h4-kloosterman.md) | Claude | 已推导 | Fourier 估计须纳入随行变化的 `1-e(hJ/v')`。[核对](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
+| H5 | 形式化 [claude/002](claude/002-h4-kloosterman.md) 的引理 A | Codex | 已编译 | 一般 $g$ 与 $g\nmid n$ 两种情形均通过公理审计。[Lean 文件](codex/LemmaA.lean) · [H5](codex/002-row-audit.md#h5-形式化与核验) |
+| H6 | 小模数部分 $T_d$ 在 GRH 下的估计，改用已有的平均型能量界 | Claude | 进行中 | 已交接固定 $d,a,c$ 后的 $b$ 权重与重复剩余类处理。[交接](codex/002-row-audit.md#给-claude-的交接) |
 
 ## 决策点：约 2026-12-17
 
