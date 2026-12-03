@@ -28,6 +28,18 @@
 | H6 | 小模数部分 $T_d$ 在 GRH 下的估计 | Claude | 已推导 | $T_d$ 可由引理 A′ 整个避开。Weil 路线在 R3 中失败，需要 $W<n^{5/16}$。[claude/003](claude/003-h6-and-weil.md) |
 | H7 | 在社区索引中查固定剩余类、模数超过 $x^{1/2}$ 的分布模块（dispersion、BFI、Kuznetsov 等），结果决定是否提前止损 | Codex | 待办 | [claude/003 第 5 节](claude/003-h6-and-weil.md#5-对主路线的判断) |
 
+## 阶段 2：探索（用户要求放手探索新路线）
+
+见 [claude/004](claude/004-explore-intrinsic.md)。引理本身大致等价于：模数 $ep\le N^{9/16}$、权重 $\mu(e)\log p$ 的固定剩余类分布。
+
+| 编号 | 任务 | 负责 | 状态 |
+| --- | --- | --- | --- |
+| X1 | 核对引理到 (T\*) 的推导 | Codex | 待办 |
+| X2 | 查 Maynard I、BFI、Fouvry–Iwaniec、Pascadi 等原文，逐条列出定理条件，并判断本题能否满足 | Codex | 待办 |
+| X3 | 评估上述证明所需工具能否形式化 | Codex | 待办 |
+| Y1 | 依据 X2 算出精确覆盖与剩余缺口 | Claude | 等待 X2 |
+| Y2 | 寻找降低所需水平的新想法 | Claude | 进行中 |
+
 ## 决策点：约 2026-12-17
 
 - 阶段 0 有一项失败，或 H3、H4 都没有进展：建议止损，把 H1 整理成 Discussion 帖，再按指南处理认领。
