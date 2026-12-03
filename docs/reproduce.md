@@ -1,6 +1,6 @@
 # Lean 复验
 
-协作检出的 `lean/` 带有 Lean `4.36.0` 的工具链、Mathlib 和传递依赖的锁文件，以及综合规约直接用到的九个上游 Lean 模块。Mathlib 锁定在 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`。九个模块来自上游固定提交 `c352f8c25f14d49dd54fbc718ddd5100f18e44b9`，许可证随源码保存。[上游提交](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/c352f8c25f14d49dd54fbc718ddd5100f18e44b9) · [上游许可证](../lean/UPSTREAM-LICENSE.txt)
+协作检出的 `lean/` 带有 Lean `4.36.0` 的版本文件、Mathlib 及其传递依赖的锁文件，以及综合规约直接用到的九个上游 Lean 模块。Mathlib 锁定在 `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`。九个模块来自上游固定提交 `c352f8c25f14d49dd54fbc718ddd5100f18e44b9`，许可证随源码保存。[上游提交](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/c352f8c25f14d49dd54fbc718ddd5100f18e44b9) · [上游许可证](../lean/UPSTREAM-LICENSE.txt)
 
 ## 核对归档与声明
 

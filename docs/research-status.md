@@ -9,7 +9,9 @@ GoldbachB13Mid.eventually_small_real_part_on_even
   GoldbachB13Mid.longPrimeShiftWideRemainingRows
 ```
 
-`eventually_small_real_part_on_even f` 表示对每个实数 $\varepsilon>0$，存在自然数阈值 $N$，使每个偶数 $n\ge N$ 都满足 $|\Re f(n)|\le\varepsilon n$。原始草稿用额外的 `Main` 模块实例化 GRH。协作环境保留该假设为显式参数。Jenkins 还没有验收完整命题。[归档公理记录](../handoff/verified/receipt-audit.log) · [复验说明](reproduce.md)
+`eventually_small_real_part_on_even f` 表示对每个实数 $\varepsilon>0$，存在自然数阈值 $N$，使每个偶数 $n\ge N$ 都满足 $|\Re f(n)|\le\varepsilon n$。
+
+这里的 `Goldbach.GRH` 要求对每个 $q\ge1$、模 $q$ 的 Dirichlet 特征 $\chi$ 和复数 $s$，若 $0<\Re s<1$ 且 $L(s,\chi)=0$，则 $\Re s=1/2$。原始草稿用额外的 `Main` 模块实例化这项假设，协作复验将它保留为显式参数。归档时尚未向 Jenkins 提交完整命题。[GRH 定义](../lean/Conjectures/Goldbach/FrontierGrhMediumZones.lean#L2759) · [归档公理记录](../handoff/verified/receipt-audit.log) · [复验说明](reproduce.md)
 
 ## 余项的具体形状
 
