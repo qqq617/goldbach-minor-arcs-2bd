@@ -57,6 +57,18 @@ def flexset(L,h,Ls,f):
 def tools(L,h,Ls,f,S,R,s):
     # modulus level L = h+sum(Ls)+f ; sequence smooth S, rigid R, dust s
     if L<=0.5+E: return 'BV'
+    # NB: near-balanced convolution (Fouvry-Radziwill Thm 1.1, residue up to X; codex/021), absolute values over
+    # moduli, so the modulus needs no structure.  Need a sequence subproduct T (containing a smooth piece, so
+    # Siegel-Walfisz) of length nu with  L < nu < (23L+17)/56  [FR]  or  L < nu < (17+L)/34  [Wright II, conditional].
+    if NB:
+        hi=(17+L)/34 if NB=='wright' else (23*L+17)/56
+        if hi>L+NBM:
+            pcs=[(x,True) for x in S]+[(x,False) for x in R]
+            for msk in range(1,1<<len(pcs)):
+                sub=[pcs[i] for i in range(len(pcs)) if msk>>i&1]
+                if not any(f for _,f in sub): continue
+                x=sum(v for v,_ in sub)
+                if x+s>L+NBM and x<hi-NBM: return 'NB'
     S=sorted(S,reverse=True); allp=S+R; ss=subsums(allp)
     if Ls:
         L1=max(Ls); kap=L-L1; D=min(L1,1-L)
@@ -89,6 +101,8 @@ def comps(total,step,maxk=3):
         for pr in parts(n-d,n,maxk): out.append(([x*step for x in pr],d*step))
     return out
 DET2=True
+NB='fr'
+NBM=0.0005
 T3HB=True
 TH3=0.5+1/82
 T2NEW=True

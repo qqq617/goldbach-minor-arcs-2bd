@@ -98,7 +98,9 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 与 D17 的已证区间，再按实际盒定义 $\mathcal G_{\eta_0}$。中心由原条件中心给定，Y20 给出带原权重的二阶矩作为充分输入。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) · [写法](codex/022-prime-dispersion-target.md#写进纸面证明的位置) |
 | D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
 | D17 | 用近均衡卷积处理原 C3 的高模数子区间 | Codex | 已推导。展开 $\lambda_A(a_0)$ 后，在 $(\omega,\ell,\alpha,\varrho)=(0.700,0.505,0.238,0.030)$ 邻域得到逐偶数的任意对数节省。保留公因子和原条件中心。[D17](codex/021-near-balanced-transfer.md) |
-| Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。待估固定 $A$ 的非对角式 (3)，先试两个互素的短因子。[Y20](codex/022-prime-dispersion-target.md) |
+| Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。Claude 检查：非对角项按素数 $b$ 求和时，无论按 $w$ 还是按 $j$ 展开都回到原问题，不建议主攻。[Y20](codex/022-prime-dispersion-target.md) · [claude/022 第 2 节](claude/022-reply-018-022.md#2-y20-为什么回到原问题) |
+| D18 | NB（近均衡卷积）的原行转移：推广 D17 到整个可行多面体，含模数为 $ac$ 的一侧 | Codex | 待推导。NB 窗口宽仅千分之几，网格上无新增覆盖，只覆盖薄片。[claude/022](claude/022-reply-018-022.md) |
+| D19 | Wright II 的大剩余类放宽 | Codex | 待推导，低 |
 | Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
