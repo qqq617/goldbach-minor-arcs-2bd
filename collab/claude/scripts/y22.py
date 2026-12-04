@@ -7,6 +7,7 @@
 # {h/y} (size z+D), z>D.  Saving (codex/024 (2)): G = (min(k r,Q)+min(b,Q)-Q)/(2k), (r,b) either order.
 # Covered iff G > D for some k>=2 (or D<0: only the zero frequency survives).
 # DM (codex/025, D21): Cauchy-Schwarz over (q,x), Poisson in q, Kuznetsov on Gamma_0([y1,y2]);
+# DM2 (codex/026, D24, sparse differences): D<z, 2D<u<Q, (3z+D)/2<c and (3/2+theta)z+theta D<c, c=1/2-theta.
 # covered iff D < z < 25/128 and 2D < u < Q for the group y of length z (y coprime to A) and x of length u.
 import sys, itertools
 sys.path.insert(0,'.')
@@ -26,7 +27,9 @@ def en_side(Psm,Prig,Osm):
                 if z<=D+M: continue
                 if DM:
                     for zz,uu in ((z,u),(u,z)):
-                        if D+M<zz<TH-M and 2*D+M<uu<Q-M: return 'DM'
+                        if D+M<zz and 2*D+M<uu<Q-M:
+                            if zz<TH-M: return 'DM'
+                            if SPARSE and (3*zz+D)/2<CC-M and (1.5+THETA)*zz+THETA*D<CC-M: return 'DM2'
                 for k in (2,3,4):
                     for r,b in ((z+D,u),(u,z+D)):
                         G=(min(k*r,Q)+min(b,Q)-Q)/(2*k)
@@ -41,6 +44,9 @@ def energy(om,l,eta,al,r,cs,cd,bs,bd):
 USE_EN=True
 DM=True
 TH=25/128
+SPARSE=True
+THETA=7/64
+CC=0.5-THETA
 _old=y15.covered
 def covered(*a):
     if USE_EN:
