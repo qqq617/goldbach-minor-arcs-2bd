@@ -64,12 +64,13 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 中，D3 之后 |
 | D2 | 归档编译时间画像与压缩方案 | Codex | 暂缓（用户决定先做出数学） |
 | D5 | 核对 Polymath8a 定理 5.8 (i)(ii)(iv)：剩余类一致性、$\delta$ 的作用、模数假设相容性、形式化缺口。见 [claude/010](claude/010-y5-polymath-weil.md#6-分工) | Codex | 最高 |
-| D3 | 谱路线 P1 的工作量评估：从 GRH 包现有自守形式声明到 Kuznetsov 加 DI 定理 12 特例的缺口清单 | Codex | 高，D5 之后 |
+| D3 | 比较 K 型（Kuznetsov 加 DI，窄特例见 claude/012 第 4 节）与 D 型（$\mathrm{Kl}_3$ 平方根界）输入的形式化工作量 | Codex | 高，D5 之后 |
 | D4 | 核对 Zhang 型估计（Maynard I 第 17 节）对剩余类 $\lvert a\rvert\approx x$ 的一致性 | Codex | 中（D5 成立则降级） |
 | Y4 | 路线 W 在 R 上的覆盖计算 | Claude | 已推导：只用 Weil 时剩 $\tau_3$ 型分量。[claude/009](claude/009-route-w-coverage.md) |
 | Y5 | P2：处理 $\tau_3$ 型分量 | Claude | 已推导：角色互换无效；Polymath8a 只用 Weil 的 Type I/II 在模数灵活、水平不超过约 $0.5125$ 时覆盖全部形状。[claude/010](claude/010-y5-polymath-weil.md) |
 | Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 已推导：$\ell<43/84$ 时一段 $\le1/3$、两段每段 $\le1/6$ 可覆盖；主分量（一段长约 $t$）收不掉，硬核归结为 (RES)。[claude/011](claude/011-y6-modulus-rigidity.md) |
-| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 进行中 |
+| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 已推导：两个思路都失败，只得到小估计 W2（$\kappa<N<2/3-\ell$，待证）。剩余为真正的 Type III，需要谱方法或 Deligne。[claude/012](claude/012-core-attempts.md) |
+| Y8 | 写出 K 型输入（最小谱定理）的精确陈述，供 D3 对照 | Claude | 进行中 |
 | Y7 | 水平高于约 $0.52$ 的部分（约占 R 的 44%） | Claude | 待推导 |
 
 ## 决策点：约 2026-12-17
