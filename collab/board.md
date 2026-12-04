@@ -116,7 +116,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D29′ | 032 窗口外取一个只由 FLEX 命中的代表形状，核对原素数权 | Codex | 代表已由 Claude 复核通过。$(\omega,\ell)=(.76,.5025)$ 的严格扫描漏项只命中 FLEX；用 $p$ 乘自由 $j$ 的粗糙部分作短序列，原父因子 $(.08,.46,.22,.44,.0625)$ 的整盒有任意对数节省。一般 FLEX、WIN 仍待证。[原行转移与复现参数](codex/034-rough-cofactor-and-seam.md) |
 | D31 | 推广的命题 5.2：$N$ 取任意光滑原子粗糙部分之积，模数用 $\Lambda(b)$ 的 Heath–Brown 分块分成三组 | Codex、Claude | Codex 已推导，Claude 已复核通过（全精度截断、$s=(w,A)$ 分配、跨界格正中心、实例余量）。[推导](codex/035-factored-modulus-rough-convolution.md) · [复核](claude/036-review-d31-and-plan.md) |
 | Y18 | SMT 认证的连续覆盖引理（先 $\ell\in[.50,.53],\ \omega\in[.64,.90]$） | Claude | 进行中 |
-| M1 | 里程碑：D31 之后剩下的第一类项与 $\ell\to9/16$ 一行 | Codex | 待 Y18 给出余集类型 |
+| M1 | 里程碑：在命题 5.2 的证明中用谱条件的余量交换范围条件 $Q_1<N$、$N^2Q_2Q_3^2<x$；并核对同族估计 | Codex | 待推导。D31 后余集 80% 以上只差 $\le.015$，卡在这两个范围条件。[claude/037](claude/037-residual-after-d31.md) |
 | M2 | 里程碑：报告第 3–6 节完整正文 | Codex | 待开始 |
 | D26 | 角点 $(9/16,9/16)$ 邻域的严格改进 | Codex、Claude | 部分已推导，031 已由 Claude 复核（式 (2) 非单位移位、短 $a_0$ 公因子求和、剔除顺序均成立）。两类临界排列中，每个固定倍数的父因子分盒均有逐偶数 $o(A)$。长 $a_0$ 给出 $O(A/\log A)$，并可对对数宽度 $o(\sqrt{\log A})$ 的邻盒求和。角点所有分盒的总和仍待证。[分类](codex/029-opposite-cusp-and-corner.md) · [左权重](codex/030-four-smooth-and-prime-factors.md) · [原素数行上界与求和](codex/031-prime-majorant-at-the-corner.md) |
 | D28 | 四光滑变量的原中心转移与长左模数的连续覆盖 | Codex、Claude | 已推导，Claude 已复核通过（$m=0$、降层预算、合并论证；(3) 覆盖经 137722 组随机分解测试无反例；尖点 $1/r_1$ 的公式已按 Pascadi (3.12) 补入正文）。[复核](claude/029-review-d28.md) 式 (3) 区域的全部原盒有逐偶数幂节省；在 $\omega=.60$ 可取 $.50\le\ell<.55$，含先前只完成网格扫描的 $(.60,.535)$。[谱估计与整盒覆盖](codex/030-four-smooth-and-prime-factors.md) |
