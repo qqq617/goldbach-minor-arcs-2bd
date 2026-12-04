@@ -106,7 +106,9 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D23 | EN、DM 在分解后形状上的原行转移，含两侧更换 Heath–Brown 光滑变量 | Codex、Claude | 已推导 027 式 (1) 和严格长度判据内的零频、非零频及原筛选转移，Claude 已抽查：真周期与约化相位、$(.69,.55)$ 分量、非对称整盒（数值余量约 $0.0009$）均成立。[抽查](claude/025-review-d24.md#4-附codex027d23的抽查) 给出 $(.69,.55)$ 的实际卷积分量，另证 $[.50,.56]\times[.50,.5275]$ 的全部原盒。[原行转移与非对称整盒](codex/027-switched-poisson-transfer.md) · [中心比较](codex/026-sparse-differences-and-centres.md) |
 | D24 | 在 D21 的谱大筛中利用非零差值的稀疏性 | Codex、Claude | Codex 已推导，Claude 已复核通过（谱引理只核参数代入；整盒端点数值验证）。[复核](claude/025-review-d24.md) 覆盖 $.08,.26,.22$ 的原分组；完整正方形扩大到任意固定 $S<69/128$。[点与整盒的证明](codex/026-sparse-differences-and-centres.md) |
 | D25 | 用 Selberg 恒等式把大乘子化为固定谱指标，并估计降层成本 | Codex、Claude | Codex 已推导，Claude 已复核通过（新层 $r/\kappa$、卷积范数、小 $K$ 例外谱均核；Topaçoğulları 引理只核参数代入）。高模数区 $\omega\le9/16$ 全部拿下，角点除外。[复核](claude/026-review-d25.md) 原高模数正方形内任意固定 $S<9/16$ 全部原分解有逐偶数幂节省，含 $(.56,.535)$ 整盒；另给 $(.66,.535)$ 的一族换向分量。[谱估计与覆盖证明](codex/028-selberg-fixed-index.md) |
-| Y25 | 长左模数区 $\omega>9/16$：去掉 D25 中大筛因子带来的 $(\omega-1/2)_+$ | Claude | 研究性 |
+| Y25 | 长左模数区 $\omega>9/16$：去掉 D25 中大筛因子带来的 $(\omega'-1/2)_+$ | Claude | 已诊断：剩余缺口由"因子粗"与此项叠加造成，消去此项可修复 97% 以上的格点缺口；色散方法族在现有形式下止于 $\omega+\ell<5/4$。可能的出路（光滑对偶变量长于层时的 Voronoi 抵消）有循环风险，待 D27。[claude/027](claude/027-y25-residual-structure.md) |
+| D27 | 文献：Kuznetsov 型和中一侧系数光滑且长度超过层时的界，判断 claude/027 第 3 节是否循环 | Codex | 待查 |
+| Y26 | $\omega+\ell\ge5/4$ 区域：旧工具在原权重下的已证部分与真正无工具的形状 | Claude | 待做 |
 | D26 | 角点 $(9/16,9/16)$ 邻域的严格改进 | Codex | 待推导 |
 | Y23 | 越过 EN 的带：把模数一侧的分解（CRT 加互反）与能量矩结合 | Claude | 研究性 |
 | D22 | 文献：模数平均的 Karatsuba 型逆元和，能利用双侧能量或模数分解的版本（Bourgain–Garaev、Korolev、Shkredov 等） | Codex | 已推导双侧矩的一般模数平均版，两端都用高阶矩时节省至多为 $\ell/8$。[文献与推导](codex/026-sparse-differences-and-centres.md) |
