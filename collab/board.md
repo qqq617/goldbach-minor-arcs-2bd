@@ -99,8 +99,8 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
 | D17 | 用近均衡卷积处理原 C3 的高模数子区间 | Codex | 已推导。展开 $\lambda_A(a_0)$ 后，在 $(\omega,\ell,\alpha,\varrho)=(0.700,0.505,0.238,0.030)$ 邻域得到逐偶数的任意对数节省。保留公因子和原条件中心。[D17](codex/021-near-balanced-transfer.md) |
 | Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。Claude 检查：非对角项按素数 $b$ 求和时，无论按 $w$ 还是按 $j$ 展开都回到原问题，不建议主攻。[Y20](codex/022-prime-dispersion-target.md) · [claude/022 第 2 节](claude/022-reply-018-022.md#2-y20-为什么回到原问题) |
-| D18 | NB（近均衡卷积）的原行转移：推广 D17 到整个可行多面体，含模数为 $ac$ 的一侧 | Codex | 待推导。NB 窗口宽仅千分之几，网格上无新增覆盖，只覆盖薄片。[claude/022](claude/022-reply-018-022.md) |
-| D19 | Wright II 的大剩余类放宽 | Codex | 待推导，低 |
+| D18 | 将近均衡估计推广到原行，含模数为 $ac$ 的一侧 | Codex | 部分已推导。换向后可把整个素数 $b$ 放一侧。在 $(39-56t)/23<\omega<1-t$ 的固定余量区，整盒有任意对数节省。其余 Heath–Brown 子积仍须逐项认证。[换向证明](codex/023-switched-prime-window.md) |
+| D19 | Wright II 的大剩余类放宽 | Codex | 已推导近均衡严格内点的纸面版本。对 $|a|\le X(\log X)^D$ 核算了短区间、互反相位和三线性界。换向左端可用 $17-34t$。[D19 核算](codex/023-switched-prime-window.md#d19-的剩余类检查) |
 | Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
