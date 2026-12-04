@@ -9,6 +9,7 @@
 # DM (codex/025, D21): Cauchy-Schwarz over (q,x), Poisson in q, Kuznetsov on Gamma_0([y1,y2]);
 # DM2 (codex/026, D24, sparse differences): D<z, 2D<u<Q, (3z+D)/2<c and (3/2+theta)z+theta D<c, c=1/2-theta.
 # DM3 (codex/028, D25, Selberg fixed index): D<z and E<0, E=-1/2+3z/2+max(D/2,theta z)+(1/4-z)_+ +(omega'-1/2)_+.
+# DM4 (codex/029, D27, opposite cusp): as DM3 with (L-1/2)_+ in place of (omega'-1/2)_+, and 2D<L.
 # covered iff D < z < 25/128 and 2D < u < Q for the group y of length z (y coprime to A) and x of length u.
 import sys, itertools
 sys.path.insert(0,'.')
@@ -31,6 +32,9 @@ def en_side(Psm,Prig,Osm):
                         if SEL and D+M<zz and Q<1:
                             Ex=-0.5+1.5*zz+max(D/2,THETA*zz)+max(0.25-zz,0)+max(sum(rest)-0.5,0)
                             if Ex< -M: return 'DM3'
+                            if CUSP and 2*D+M<Q:
+                                Ex2=Ex-max(sum(rest)-0.5,0)+max(Q-0.5,0)
+                                if Ex2< -M: return 'DM4'
                         if D+M<zz and 2*D+M<uu<Q-M:
                             if zz<TH-M: return 'DM'
                             if SPARSE and (3*zz+D)/2<CC-M and (1.5+THETA)*zz+THETA*D<CC-M: return 'DM2'
@@ -50,6 +54,7 @@ DM=True
 TH=25/128
 SPARSE=True
 SEL=True
+CUSP=True
 THETA=7/64
 CC=0.5-THETA
 _old=y15.covered
