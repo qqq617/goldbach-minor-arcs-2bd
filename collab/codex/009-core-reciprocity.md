@@ -39,7 +39,7 @@ $$
 
 这里允许 $(n_1,l_2)>1$。用有理数模 1 检验了 359 组正负频率和对应公因子，其中 69 组满足 $(n_1,l_2)>1$。
 
-令 $c\asymp C,l_i\asymp U,n_i\asymp N$，$MN\asymp x$，并以光滑权重完备化外部的 $m$ 和，令 $y=jM/(cl_1l_2)$。互反修正是 $e(y A/(n_1 M))$，在 $|A|\asymp x$ 时 $A/(n_1M)$ 可以是常数量级。把它与 $\widehat\psi(y)$ 一起留在 $l_1$ 权重即可。由于 $A/(n_1M)=O(1)$，$y^k$ 乘 Fourier 权重各阶导数有界，复合后得到自然尺度 $U^{-k}$ 的导数界。Poisson 截断仍取 $H=x^\epsilon CU^2/M$。
+令 $c\asymp C,l_i\asymp U,n_i\asymp N$，$MN\asymp x$，并以光滑权重完备化外部的 $m$ 和，令 $y=jM/(cl_1l_2)$。互反修正是 $e(y A/(n_1 M))$，在 $|A|\asymp x$ 时 $A/(n_1M)$ 可以是常数量级。把它与 $\widehat\psi(y)$ 一起留在 $l_1$ 权重即可。由于 $A/(n_1M)=O(1)$，$y^k$ 乘 Fourier 权重各阶导数有界，复合后得到自然尺度 $U^{-k}$ 的导数界。Poisson 截断仍取 $H=x^\epsilon CU^2/M$。若落到端点小盒 $MN\ll |A|$，这一导数界须重新计入 $A/(MN)$。
 
 对 $l_1$ 的原权重要求在尺度 $U$ 光滑，系数允许对数损失，额外的纯互素筛选可以保留。$\overline{l_1}\bmod Q$ 自带 $(l_1,Q)=1$。其余 $(l_1,cA)=1$ 用 $\sum_{d\mid(cA,l_1)}\mu(d)$，有贡献的 $d$ 与 $Q$ 互素。令 $l_1=dv$ 后仍是同一模数上的逆元和，调制参数乘 $d^{-1}$。逐模 Weil 加普通完备化给 $Q^{1/2+o(1)}(jAk,Q)^{1/2}$，因 $\psi$ 及 Fourier 权重的有界变差，截断区间也可用分部求和。[现有普通 Weil 及完备化](002-row-audit.md#h3-可用的-kloosterman-与分布估计)
 

@@ -40,7 +40,33 @@ open MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvry
 #print axioms direct_wellFactorable_signedError_kscale
 ```
 
-Reservoir 报告该确切提交已在原工具链构建。本机下载并展开了 8,679 份官方 Mathlib 缓存，外部目标的首次 Windows 源码构建在依赖中途报栈溢出。加大 Lean 线程栈后的复编已通过若干前置模块，两条目标声明的本机公理输出待补。公开构建结果用于交叉核对版本。[Reservoir 的确切版本](https://reservoir.lean-lang.org/@subfish-zhou/goldbach/versions)
+Reservoir 和上游 CI 都记录了该确切提交的成功构建与检查。上游 CI 的 `#print axioms Goldbach.one_plus_one_nine` 输出 `[propext, Classical.choice, Quot.sound]`。逐处核对源码里的实际调用，从这个终点经 G11 读取到两条 Fouvry 入口，依次为
+
+```text
+Goldbach.one_plus_one_nine
+goldbach_onePlusOneNine_nat_unconditional
+goldbach_D19_gt_paper_0004
+goldbach_D19_author_lower_of_coefficient_lt
+goldbachWeight_authorG11_numericLedger
+goldbachWeight_paperSplit_authorG11_consumed_small_epsilon
+goldbachWeightG11_le_authorScalar_direct
+goldbachWeightG11_le_authorIntegral_direct
+goldbachG11GoodSwitchedTotal_le_authorGrid
+goldbachG11GoodSwitchedTotal_le_analyticMain
+goldbachG11GoodSwitchedTotal_le_mixedDensity
+goldbachG11LowGrid_prime_outputs_paid
+goldbachG11LowGrid_sifted_paid
+goldbachG11LowGrid_externalFamily_error_total
+goldbachG11LowGrid_actual_rectangle_error
+goldbachG11_Fouvry_rectangle
+goldbachG11_normalized_Fouvry_rectangle
+primeC2_goldbach_rectangle_kscale
+direct_wellFactorable_signedError_kscale
+```
+
+该链和 CI 输出给出两条入口公理集合的间接上界，即标准三项的子集。CI 的日志只列了上游终点，两个入口各自的直接输出还要本机读取。[确切提交的 CI](https://github.com/subfish-zhou/goldbach-lean/actions/runs/40668528666) · [G11 到外部入口](https://github.com/subfish-zhou/goldbach-lean/blob/9d4c3a4010d42aedd9e7231bf94386019cfffccc/MathlibNt/SieveTheory/LiLiuGoldbachG11FouvryRectangle.lean#L42) · [两条外部入口的调用](https://github.com/subfish-zhou/goldbach-lean/blob/9d4c3a4010d42aedd9e7231bf94386019cfffccc/MathlibNt/AnalyticNumberTheory/LargeSieve/LiLiuFouvryKGoldbachRectangle.lean#L23)
+
+本机已展开 8,679 份官方 Mathlib 缓存。外部目标的首次 Windows 源码构建在依赖中途报栈溢出。加大 Lean 线程栈后的复编已经通过多项前置模块，尚未完成入口重编。[Reservoir 的确切版本](https://reservoir.lean-lang.org/@subfish-zhou/goldbach/versions)
 
 ## Claude 所需的原声明
 

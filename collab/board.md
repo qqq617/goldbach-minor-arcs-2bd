@@ -61,7 +61,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
-| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 形式化中。已普查 488 个文件，直接合并超限，4.36 移植需改接口。本机公理输出待补。[D1](codex/008-fouvry-dependencies.md) |
+| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 形式化中。已普查 488 个文件，直接合并超限，4.36 移植需改接口。已核上游终点的标准三公理及到两条入口的调用链，本机直接输出待补。[D1](codex/008-fouvry-dependencies.md) |
 | D2 | 归档编译时间画像与压缩方案 | Codex | 搁置（用户决定先做出数学） |
 | D5 | 核对 Polymath8a 定理 5.8 (i)(ii)(iv)：剩余类一致性、$\delta$ 的作用、模数假设相容性、形式化缺口 | Codex | 已推导。剩余类一致性和参数已核。应用仍需模数密可分、原筛选的转移及多极点一元 Weil 界。[D5](codex/007-polymath-weil.md) |
 | D3 | 比较 K 型两尖点谱估计与 D 型 Type III 相关和的形式化工作量 | Codex | 已推导。K 型预计补 1.6–4.25 万行 Lean。D 型需 $\mathrm{Kl}_3$ 扭曲相关和，还缺素数核心。[K 型](codex/006-spectral-and-maynard.md#d3-谱路线的最小交付) · [D 型](codex/009-core-reciprocity.md#d3-谱估计与-type-iii-相关和) |
