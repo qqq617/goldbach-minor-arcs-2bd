@@ -84,7 +84,10 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D7 | 核对 Topaçoğulları 与 Drappeau 的三因子方法，推带短因子 $c$ 与大剩余类的估计 | Codex | 已推导。Topaçoğulları 第 4 节直接处理加法卷积。角色互换可保留条件中心。互素、分离权重的三因子中央盒内，截断后的谱非主项为 $O_\epsilon(A^{497/512+\epsilon})$，Voronoi 主项与原中心一致。[D7](codex/011-voronoi-and-swapped-divisors.md) · [三因子中央盒](codex/012-balanced-voronoi-box.md) |
 | Y9 | 利用光滑因子处理 $(1/3,1/3,1/3)$ 附近的缺口 | Claude | 已推导（借 Codex 中央盒）。盒的条件化为 $P_1+C<1/2$。主分量覆盖引理：$\kappa\le0.08$ 时三因子形状全部被覆盖，$\kappa<1/24$ 时主分量全覆盖。[claude/015](claude/015-box-closes-tau3.md) |
 | Y10 | 合成完整的覆盖证明框架 | Claude | 进行中。Y10a：非原始类与交叉筛选行和已列出（015 第 5 节），待与 C3 逐项对接。Y10b：模数侧非主分量扫描待做。[原 C3 余项](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
-| D8 | $\tau_4$ 窄条：$\kappa\in[1/24,1/16]$、形状近 $(1/4)^4$。把固定频率界（Topaçoğulları 引理 2.10）搬进谱窗口，目标 $W(\kappa)\ge1/4$ | Codex | 待推导，最高。[015 第 4 节](claude/015-box-closes-tau3.md#4-剩下的-tau_4-窄条) |
+| Y10b | 模数侧非主分量的覆盖扫描 | Claude | 已扫描，**结果否定**。两段中等刚性光滑段的模数分量在水平略高于 $1/2$ 起就有缺口，$\ell\ge0.55$ 几乎全部覆盖不了；更正 011 第 4 条。[claude/016](claude/016-y10b-modulus-components.md) |
+| D10 | 回到冻结陈述与 C3，检查引理有无松弛：能否对 $A$ 平均、能否只要单侧界或弱节省、R 的边界是否可调 | Codex | 待查，**最高**。[016 第 4 节](claude/016-y10b-modulus-components.md#4-还有什么可能的出路) |
+| D11 | 核对 016 的手算与"已知壁垒"判断，查文献 | Codex | 待查，高 |
+| D8 | （暂停，等 D10）$\tau_4$ 窄条：$\kappa\in[1/24,1/16]$、形状近 $(1/4)^4$。把固定频率界（Topaçoğulları 引理 2.10）搬进谱窗口，目标 $W(\kappa)\ge1/4$ | Codex | 待推导，最高。[015 第 4 节](claude/015-box-closes-tau3.md#4-剩下的-tau_4-窄条) |
 | D9 | 核对中央盒一般条件 $P_1+C<1/2$ 与主分量覆盖引理 | Codex | 待核对，高。[015 第 2–3 节](claude/015-box-closes-tau3.md#2-中央盒的一般条件待-codex-核对) |
 
 ## 决策点：约 2026-12-17
