@@ -12,7 +12,7 @@ $$
 \mathbf1_{eb\mid A-u}-\frac1b\mathbf1_{e\mid A-u}.
 $$
 
-权重为原 $\lambda_A(a_0)\gamma_A(c)\mu(e)\Lambda(b)$，其中 $w=a_0c$，$U<a_0\le P_{1/4}$，$\gamma_A=\mu_{>U}*\Lambda_{>P_{15/128}}$。以下将固定幂的除数包络及对数损失吸收到 $A^\epsilon$，估计对每个充分大的偶数 $A$ 成立。[原筛选](002-row-audit.md#h2-归档参数与-r3) · [归档的 Vaughan 卷积](../../handoff/verified/Task2BDMidIntegratedReceipt.lean#L17274) · [Wide 余项](../../handoff/verified/Task2BDMidIntegratedReceipt.lean#L25362)
+归档行系数为 $-\lambda_A(a_0)\gamma_A(c)\mu(e)\Lambda(b)$，其中 $w=a_0c$，$U<a_0\le P_{1/4}$，$\gamma_A=\mu_{>U}*\Lambda_{>P_{15/128}}$，负号来自右侧的 $\mathrm{itemCoefficient}$。以下将固定幂的除数包络及对数损失吸收到 $A^\epsilon$，估计对每个充分大的偶数 $A$ 成立。[原筛选](002-row-audit.md#h2-归档参数与-r3) · [归档符号](../../handoff/verified/Task2BDMidIntegratedReceipt.lean#L3155) · [归档的 Vaughan 卷积](../../handoff/verified/Task2BDMidIntegratedReceipt.lean#L17274) · [Wide 余项](../../handoff/verified/Task2BDMidIntegratedReceipt.lean#L25362)
 
 确认两个有限误差后可取 $b$ 为素数，并删掉旧中心里的 $(b,w)=1$ 条件。固定 $b$ 后，真计数至多有 $A/b$ 个 $u$，每个 $u$ 的分解权重由除数包络控制。旧中心按 $e\mid A-u$ 求和，再乘 $1/b$，同样为 $O_\epsilon(A^{1+\epsilon}/b)$，外部 $\Lambda(b)$ 可吸收。对于 Wide 中的高次素数幂，这给出
 

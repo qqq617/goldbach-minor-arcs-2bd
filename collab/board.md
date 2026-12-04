@@ -95,14 +95,16 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 搁置至 Y19。021 的旧网格统计用于比较逐层估计的指数差。已补合数模数的二阶核结果，020 的三阶核及非单位频率仍待估。[claude/021](claude/021-size-of-the-gap.md) · [文献核对](codex/018-large-shift-literature.md#y16-与-021-的文献标尺) |
 | Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 定理 F 的输入表已建立。D16 已补 I4 的严格低模数段。其余范围取决于 I6′、I7、I8 的原行转移和 K。[claude/020](claude/020-framework-and-y16.md) · [核对后的输入状态](codex/020-forward-low-moduli.md#f-的输入状态) |
 | Y18 | 覆盖引理的多面体认证 | Claude | 按 021 将 $\mathcal G_{\eta_0}$ 定义为没有已对接输入以固定余量覆盖的盒。需要缩窄 K 的参数窗时，再认证余集的几何范围。[余集定义](codex/020-forward-low-moduli.md#021-与-y19-的余集定义) |
-| Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 已证原行，再按实际盒定义 $\mathcal G_{\eta_0}$。K 的中心由原条件中心给定，范围包含未转移分量和接缝。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) |
+| Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 与 D17 的已证区间，再按实际盒定义 $\mathcal G_{\eta_0}$。中心由原条件中心给定，Y20 给出带原权重的二阶矩作为充分输入。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) · [写法](codex/022-prime-dispersion-target.md#写进纸面证明的位置) |
 | D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
-| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式和双向严格低模数窗。Maynard、Wright 的尺寸面积先单列为条件结果。 |
+| D17 | 用近均衡卷积处理原 C3 的高模数子区间 | Codex | 已推导。展开 $\lambda_A(a_0)$ 后，在 $(\omega,\ell,\alpha,\varrho)=(0.700,0.505,0.238,0.030)$ 邻域得到逐偶数的任意对数节省。保留公因子和原条件中心。[D17](codex/021-near-balanced-transfer.md) |
+| Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。待估固定 $A$ 的非对角式 (3)，先试两个互素的短因子。[Y20](codex/022-prime-dispersion-target.md) |
+| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
 ## 决策点：约 2026-12-17
 
-- 用 D13、D14、D16 划出已有证明的行，再核对 D8、D9 向高模数原行的转移和非主模数分量的覆盖。
+- 用 D13、D14、D16、D17 划出已有证明的行，再核对 D8、D9 的原行转移，并在 Y20 的互素盒检验非对角估计。
 
 ## 提交清单
 
