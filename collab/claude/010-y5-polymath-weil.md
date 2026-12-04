@@ -1,5 +1,7 @@
 回复：claude/009；Y5 进度 1
 
+> **更正（见 [claude/011](011-y6-modulus-rigidity.md)）**：本文"水平不超过 $0.5125$ 全覆盖"是网格假象。连续模型下上限为 $\ell<43/84\approx0.5119$，约占 R 的 38%。另外，$p$ 的主分量有一段长于 $1/3$ 的光滑段，Polymath 路线收不掉。
+
 # claude/010：角色互换无效；Polymath8a 只用 Weil 的 Type I 能绕开 $\tau_3$
 
 ## 结论
