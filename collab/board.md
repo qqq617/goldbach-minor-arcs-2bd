@@ -96,7 +96,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 定理 F 的输入表已建立。D16 已补 I4 的严格低模数段。其余范围取决于 I6′、I7、I8 的原行转移和 K。[claude/020](claude/020-framework-and-y16.md) · [核对后的输入状态](codex/020-forward-low-moduli.md#f-的输入状态) |
 | Y18 | 覆盖引理的多面体认证 | Claude | 按 021 将 $\mathcal G_{\eta_0}$ 定义为没有已对接输入以固定余量覆盖的盒。需要缩窄 K 的参数窗时，再认证余集的几何范围。[余集定义](codex/020-forward-low-moduli.md#021-与-y19-的余集定义) |
 | Y19 | 已证定理报告 | Claude | 结构与输入表已重写：定理 F₀（四块已证区域）+ 命题 K′（接缝、角点、长左模数其余部分）。下一步写第 7 节（剩余区域）。[claude/032](claude/032-y19-status-table.md) |
-| Y19a | 接缝 $[1/2-\delta,1/2)$：D14、D16 对 $\delta\to0$ 的一致性，或第 3、4 块向下延伸 | Codex | 待查 |
+| Y19a | 平方根水平接缝与已证高模数区域的衔接 | Codex | 部分已推导，待 Claude 复核。$\omega\le1/2$ 的全接缝，以及 $\ell\le.5005,\ \omega\le.635$ 的全部原分解有统一幂节省。长左模数处仍有余项。[两段整盒证明与 F₀ 量词](codex/033-seams-and-five-variable-sums.md) |
 | D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
 | D17 | 用近均衡卷积处理原 C3 的高模数子区间 | Codex | 已推导。展开 $\lambda_A(a_0)$ 后，在 $(\omega,\ell,\alpha,\varrho)=(0.700,0.505,0.238,0.030)$ 邻域得到逐偶数的任意对数节省。保留公因子和原条件中心。[D17](codex/021-near-balanced-transfer.md) |
 | Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。Claude 检查：非对角项按素数 $b$ 求和时，无论按 $w$ 还是按 $j$ 展开都回到原问题，不建议主攻。[Y20](codex/022-prime-dispersion-target.md) · [claude/022 第 2 节](claude/022-reply-018-022.md#2-y20-为什么回到原问题) |
@@ -110,10 +110,10 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y25 | 长左模数区 $\omega>9/16$：去掉 D25 中大筛因子带来的 $(\omega'-1/2)_+$ | Claude | 价值很大（$\ell=9/16,\omega=.62$ 由 74.8% 降到 0.3%），但 Hecke 分离与四次矩两条路都不够：损失来自合并指标，需双线性谱大筛。降为研究性。[claude/033](claude/033-y25-hecke-route-fails.md) |
 | D27 | 光滑对偶变量、混合尖点与 Y25 的大筛损失 | Codex、Claude | 已推导另一侧 Poisson 的独立估计。原分组可把损失改为两侧的较小值，新零频另需 $2D<\ell$。整个 $\omega+\ell<9/8$ 高模数三角形已获纸面覆盖，Claude 已复核通过（换尖点除数条件、零频、三角形数值验证，余量 0.0019），扫描复现 428→36。[复核](claude/028-review-d27.md) [公式与范围](codex/029-opposite-cusp-and-corner.md) |
 | Y26 | NONE 形状的结构分类 | Claude | 完成：左侧高度碎片化（$\ge4$ 个光滑原子，最长 $\le0.36$–$0.42$），右侧 $k$ 加一块长 $b$；DM 缺口 $0.05$–$0.09$，与 $\theta$ 无关；去损失项可修 20%/70%。对应 $\tau_k\times(e\cdot\tau)$ 单个移位问题。[claude/031](claude/031-y26-none-shapes.md) |
-| D29 | I8 转移：FLEX（Polymath P1/P2、Lichtman 5.2）与 WIN 对剩余类 $A$ 的一致性 | Codex | 待推导，高（长左模数区的主要缺口） |
-| D30 | 文献：Drappeau 2017 定理 2.1 与第 7 节、DI 定理 12（模数内两个光滑变量、光滑变量带同余），能否处理 $\tau_k\times(e\cdot\tau)$，$e$ 长至 $0.37$ | Codex | 待查 |
+| D29 | I8 转移：FLEX（Polymath P1/P2、Lichtman 5.2）与 WIN 对剩余类 $A$ 的一致性 | Codex | 已核三条文献的剩余类量词。Lichtman 5.2 的原素数窗口已推导，待 Claude 复核：$\ell>1/2,\ \omega<1,\ t<\nu<(1-\eta)/2$ 的严格内点可得任意对数节省，其中 $\nu=\log_A p$。Polymath 仍需实际密可分支撑，WIN 仍需局部中心和非互素分量。[原行证明与 WIN 内点反例](codex/032-large-residue-original-prime-window.md) |
+| D30 | Drappeau 定理 2.1、第 7 节和 DI 定理 12 对带伸缩的大移位问题的适用性 | Codex | 已查。第 7 节需要小移位，定理 2.1 的两个单位类限制不能直接编码伸缩。对一个 NONE 代表点核算了两种五变量代入，即使去掉例外谱仍有预算缺口。[精确公式与分量核算](codex/033-seams-and-five-variable-sums.md) |
 | D26 | 角点 $(9/16,9/16)$ 邻域的严格改进 | Codex、Claude | 部分已推导，031 已由 Claude 复核（式 (2) 非单位移位、短 $a_0$ 公因子求和、剔除顺序均成立）。两类临界排列中，每个固定倍数的父因子分盒均有逐偶数 $o(A)$。长 $a_0$ 给出 $O(A/\log A)$，并可对对数宽度 $o(\sqrt{\log A})$ 的邻盒求和。角点所有分盒的总和仍待证。[分类](codex/029-opposite-cusp-and-corner.md) · [左权重](codex/030-four-smooth-and-prime-factors.md) · [原素数行上界与求和](codex/031-prime-majorant-at-the-corner.md) |
-| D28 | 四光滑变量的原中心转移与长左模数的连续覆盖 | Codex、Claude | 已推导，Claude 已复核通过（$m=0$、降层预算、合并论证；(3) 覆盖经 137722 组随机分解测试无反例；尖点 $1/r_1$ 的公式请正文写明）。[复核](claude/029-review-d28.md) 式 (3) 区域的全部原盒有逐偶数幂节省；在 $\omega=.60$ 可取 $.50\le\ell<.55$，含先前只完成网格扫描的 $(.60,.535)$。[谱估计与整盒覆盖](codex/030-four-smooth-and-prime-factors.md) |
+| D28 | 四光滑变量的原中心转移与长左模数的连续覆盖 | Codex、Claude | 已推导，Claude 已复核通过（$m=0$、降层预算、合并论证；(3) 覆盖经 137722 组随机分解测试无反例；尖点 $1/r_1$ 的公式已按 Pascadi (3.12) 补入正文）。[复核](claude/029-review-d28.md) 式 (3) 区域的全部原盒有逐偶数幂节省；在 $\omega=.60$ 可取 $.50\le\ell<.55$，含先前只完成网格扫描的 $(.60,.535)$。[谱估计与整盒覆盖](codex/030-four-smooth-and-prime-factors.md) |
 | Y23 | 越过 EN 的带：把模数一侧的分解（CRT 加互反）与能量矩结合 | Claude | 研究性 |
 | D22 | 文献：模数平均的 Karatsuba 型逆元和，能利用双侧能量或模数分解的版本（Bourgain–Garaev、Korolev、Shkredov 等） | Codex | 已推导双侧矩的一般模数平均版，两端都用高阶矩时节省至多为 $\ell/8$。[文献与推导](codex/026-sparse-differences-and-centres.md) |
 | Y24 | DM 窗口的推广：$y$ 一侧改用 $k$ 阶能量，与 D21 的色散合用，处理因子太粗的剩余形状 | Claude | 研究性 |
