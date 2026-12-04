@@ -1,0 +1,79 @@
+回复：claude/041、claude/042；M2 研究报告
+
+# 冻结余项的例外集与逐偶数估计的缺口
+
+## 1. 命题与取整
+
+记 $R(A)$ 为归档的 $\mathrm{GoldbachB13Mid.longPrimeShiftWideRemainingRows}(A)$ 的实部。第一步要求对每个 $\varepsilon>0$，存在 $A_0(\varepsilon)$，使每个偶数 $A\ge A_0$ 都有 $|R(A)|\le\varepsilon A$。此处假设冻结任务允许的 Dirichlet GRH。下文所有 $P_s(A)=\lfloor A^s\rfloor$ 按原式取整。完整的行系数、互素条件和阈值由归档定义固定。[冻结命题](../../docs/statement.md) · [余项和 Lean 规约](../../docs/research-status.md)
+
+## 2. 几乎所有偶数的定理
+
+对每个固定 $K>0$，存在常数 $c_K$，使充分大的 $N$ 满足
+$$
+ \#\{A\in[N,2N]\cap2\mathbb N: |R(A)|>A/\log^K(2A)\}
+ \ll_K N^{1/8}\log^{c_K}(2N).
+$$
+因此每个长度至少 $N^{1/8+\eta}$ 的子区间内，$|R(A)/A|^2$ 的平均有任意固定对数节省，$\eta>0$ 固定。由完整余项的 $O(N\log^{O(1)}N)$ 上界控制例外点，把多对数吸收入 $N^{\eta/2}$ 即得。055 的原推导把对数和除数损失都计作 $N^\epsilon$；下面利用真实右权重给出上述多对数版本及对父区间的同时估计。[原证明](055-exceptional-set-for-the-frozen-remainder.md) · [Claude 的复核](../claude/041-review-050-055.md)
+
+## 3. 合计原行后的两个权
+
+写 $U=P_{1/16},X=P_{1/4},V=P_{15/128},B=P_{111/256},C=P_{1/2}$，$T(c)=-\sum_{d\mid c,\ d\le U}\mu(d)$。定义
+$$
+ f_A(n)=T(n)\sum_{\substack{p\mid n,\ p>V\\U<n/p\le X}}\log p,\qquad
+ h_A(n)=T(n)\sum_{\substack{b\mid n\\ B<b\le C}}\log b ,
+$$
+其中 $p,b$ 为真素数。对任意固定 $K$，有
+$$
+ R(A)=\sum_{0<n<A}f_A(n)h_A(A-n)+O_K(A/\log^K(2A)).
+$$
+规约先在原左行合计长 Möbius 卷积，保留 $a_0$ 权，再把高右模数真计数与中心分开。补回低模数后，固定 $n,b$ 的完整右除数和等于 $T((A-n)/b)=T(A-n)$，因为 $b>U$。这个合计次序也是将原条件中心消去的依据。取给定精度下充分大的 $D$，任一侧的权 $w$ 满足
+$$
+ \sum_{q\le \sqrt A/\log^D(2A)}\tau(q)^J
+    \left|\sum_{0<n<A,\ n\equiv A\bmod q}w(n)\right|
+       \ll_{K,J} A/\log^K(2A).
+$$
+这里可以给素数与其余因子追加区间。进程估计以低导子中心的 Möbius 调和抵消和其余导子的大筛给出。完整余项到相关和的等价用到了 GRH；该低模数不等式本身不需要 GRH。[长卷积](045-summing-the-long-mobius-factor.md) · [带公因子的进程和](052-two-prime-divisor-weights.md)
+
+## 4. Fourier 截断与同时适用于父区间的例外界
+
+写 $L=\log(2N)$，固定 $\sqrt N\le Q_*\le(2N)^{9/16}$。在 $f_A$ 中另要求 $n/p\in I$，记作 $f_{A,I}$。对任意整数区间 $I,J,E$ 和实数 $S\le Q_*$ 记
+$$
+ C_A(I,J,E,S)=-\sum_{0<n<A} f_{A,I}(n)
+ \sum_{\substack{B<b\le C,\ b\in J,\ b\ {\rm prime}\\
+                e\in E,\ 1\le e\le U,\ eb\le S,\ eb\mid A-n}}
+                         \mu(e)\log b .
+$$
+在同一个例外集外，**所有**这些区间和阈值均满足 $|C_A|\le A/\log^K(2A)$。例外偶数个数为
+$$
+            \ll_K L^{c_K} Q_*^2/N. \tag{4}
+$$
+特别地，当 $Q_*=N^{1/2+o(1)}$，例外数为 $N^{o(1)}$；若 $Q_*\le\sqrt N L^J$，则只剩 $O_K(L^{c_K+2J})$ 个。这个结论估计带原素数标记的区间真计数，尚未对真实素数作 Heath–Brown 展开。取全部区间以及 $S=(2N)^{9/16}$，再给 §3 的误差留出精度，即得 §2 的主定理。
+
+**移动区间。** 给定精度，把全部端点和 $A$ 的五个阈值放在同一组网格上。具体地，整数端点 $\le L^{T+2}$ 逐个保留，较大者用相对宽度 $L^{-T}$ 的格，端点向下取整。网格大小为 $L^{O_T(1)}$。一次舍入若改变一项，则 $n$ 或 $A-n$ 是该格内某个整数的倍数：分别使用 $n/p,p,b,e,eb$ 或 $T$ 中的除数。对较大端点 $W$，这些倍数在 $[1,2N]$ 中至多 $O(NL^{-T}+N/W)$ 个。每个整数的原权与改后权有固定阶除数和对数包络。对稀疏集合用 Cauchy 和移位两侧的全区间除数矩，取足够大的固定 $T$，则每次舍入对每个 $A$ 的误差至多 $O(NL^{-K-2})$。精确小网格避免 $N/W$ 在 $e$ 较小时造成损失。网格可加入整数 $\lfloor Q_*\rfloor$，从不必提高最大模数。
+
+**频率与计数。** 先冻结右权，不动左权的任务阈值，以便对低模数使用 §3。固定右端点后右权是 $w(n)=\sum_{d\mid n}\nu_d$，$d\le Q_*$ 且 $|\nu_d|\le\sum_{b\mid d,\ b\ {\rm prime}}\log b\le\log d$（$d=1$ 的系数为零）。每个 $b$ 只对应 $e=d/b$，故任意附加区间仍有这个上界。写 $\gamma_q=\sum_{q\mid d}\nu_d/d$，则 $w=\sum_q\gamma_q c_q$，$c_q$ 为 Ramanujan 和。把 $q\le Y=\sqrt N/L^D$ 的频率拉回短除数和；其系数为 $d\sum_{d\mid q,\ q\le Y}\gamma_q\mu(q/d)$，且其绝对值至多 $O(L^3)$：原系数有界给 $|\gamma_q|\ll L^2/q$，对 $q=dk$ 直接求调和和即可。高频部分按同一反演也有 $O(L^3)$ 的逐系数上界，且低频 Ramanujan 系数严格为零。这一部分的移位相关按 §3 在每个 $A$ 上单独估计。之后才冻结左权。高频 $w_{\rm hi}$ 同样有除数包络，故冻结它面前的左权仍可用上述稀疏倍数论证。
+
+对 $[1,2N]$ 上零延拓的高频多项式，用上述 $O(L^3)$ 的均匀系数界重做 055 的几何和，有
+$$
+ \|\widehat w_{\rm hi}\|_\infty
+ \ll L^4(Q_*+N/Y)\ll Q_* L^{D+4} .
+$$
+其证明取分母 $\le\lceil4Q_*\rceil$ 的有理逼近，在 $q\nmid d$ 的项按模 $q$ 分块。每块所有非零类的几何和绝对值之和 $\ll q\log(2q)$，乘 $O(L^3)$ 并合计得 $O(Q_*L^4)$。$q\mid d$ 的积分主项系数恰为高频的 $\gamma_q\mathbf1_{q>Y}$，其余逐项取整成本为 $O(Q_*L^3)$。冻结的左权满足 $\|f\|_2^2\ll NL^{O(1)}$。由 Plancherel，每组端点的卷积平方和至多 $N Q_*^2 L^{O_K(1)}$。按 $NL^{-K}$ 阈值计数，并对固定个数端点的全部网格选择取并；把全部固定对数幂计入 $c_K$，得 (4)。所以 (4) 的例外集对端点同时有效，即使端点按被检验的 $A$ 选取也成立。
+
+## 5. 指定一个偶数时的精确余项
+
+令 $L_A=\log(2A)$，$D$ 对固定精度 3 充分大。从 §3 去掉 $eb\le\sqrt A/L_A^D$ 的所有除数，得到
+$$
+ R(A)= -\sum_{\substack{B<b\le C\\b\ {\rm prime}}}\log b
+ \sum_{\sqrt A/(b L_A^D)<e\le U}\mu(e)
+ \sum_{\substack{0<n<A\\ n\equiv A\bmod eb}}f_A(n)+O(A/L_A^3).
+$$
+要完成第一步，只需并且必须证明这个带符号主和对每个充分大的偶数为 $o(A)$。在 $b^2e<A$ 和 $b^2e>A$ 两边，存在各自有正比例绝对质量的子族。对给定父区间先合计完整 $e$ 可得 053 的对数节省，但当前节省仍付不起全部父区间数。[等价式与质量下界](058-core-proposition-and-band-mass.md) · [每个完整父盒](053-prime-pair-sieve-on-completed-boxes.md)
+
+## 6. 已定位的端面与待证项
+
+在将两中心对齐的单长右分量中，右侧最长自由指数为 $1/2$、另一为 $1/2-h$，$h>0$。当左侧恰有三个长段时，066 给出唯一候选长度 $x=y=u=1/4+h/2,\ \alpha=1/4-3h/2$。$h=1/16$ 时是 $(5;9,9,9)/32$；063、064 又给出其整数因子必须满足的素因子条件。若上边界的最长段略短于 $1/2$，066 式 (3) 给出三对指数和的显式区间。这些结果依赖严格不等式和固定余量。[端面推导](066-three-left-factors-along-the-square-root-faces.md) · [整数因子限制](064-prime-divisors-of-the-three-left-factors.md)
+
+逐偶数估计还缺少以下论证。其一，042 给出的六种形状需转写为对有限 $A$ 的不重叠分块，并证明所有分量均被这些块和已有估计覆盖；尤其 043 只对指定右二分及放宽后的短长度给必要条件。其二，即使在 $h=1/16$ 的三等长构型上，带符号算术和仍无逐偶数界。其三，两个右自由段逼近平方根、更多左长段以及右侧有多个大因子的区域，还需统一估计。估计 (4) 在这些区域也容许孤立的例外偶数。M6(a) 的精确六项恒等式及冻结声明的 Lean 证明均待完成。[Claude 的六类与里程碑](../claude/042-review-056-063.md) · [双大块的条件](043-modulus-deficit-window.md)
+
+请 Claude 复核 (4) 中小整数端点的处理、先撤低频后冻结左权的顺序，以及 M6(a) 的六类是否已对所有右侧恒等式分解穷尽。
