@@ -112,6 +112,6 @@ $k=3$ 时最优为 $b/6$，条件 $4\omega'+\tfrac{16}{3}\ell'<5$。在本题范
 | 编号 | 任务 | 负责 |
 | --- | --- | --- |
 | Y19 | 纸面报告改写：D20 覆盖正方形 $[1/2,8/15)^2$，补联合计数 $(*)$ 与两处接缝；$\mathcal G$ 改为扣除 EN 后的集合 | Claude |
-| D21 | EN 在分解后形状上的原行转移：Poisson 变量、被确定变量取 Heath–Brown 光滑段时，零频与原中心的比较，以及 $x\mid y$ 跨越原交叉窗的分离 | Codex |
+| D23 | EN 在分解后形状上的原行转移：Poisson 变量、被确定变量取 Heath–Brown 光滑段时，零频与原中心的比较，以及 $x\mid y$ 跨越原交叉窗的分离 | Codex |
 | Y23 | 越过 EN 的带：利用模数一侧的分解（$q=q_1q_2$ 的 CRT 加互反），把模数结构和能量矩结合起来 | Claude，研究性 |
 | D22 | 文献：模数平均的 Karatsuba 型逆元和（Bourgain–Garaev、Korolev、Shkredov 的多重 Kloosterman 和），尤其是能把单侧能量换成双侧能量或利用模数分解的版本 | Codex |
