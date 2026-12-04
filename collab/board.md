@@ -87,22 +87,22 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y10b | 模数侧非主分量的覆盖扫描 | Claude | 采用 [claude/017](claude/017-two-sided-structure.md) 的双向结构。旧比例为网格组合统计。实际 C3 在 $w\le A^{1/2-\delta}$ 或满足 D13 固定余量条件的盒中已有幂节省。 |
 | D8 | 用固定频率的谱矩估计四因子窄条 | Codex | 已推导互素非对角分量。$3\nu+\kappa<1$ 时有幂节省，四等分在 $\kappa=1/16$ 处的相对余量为 $3/64$。第一次 Poisson 的零频和原行筛选待转移。[D8](codex/013-short-frequency-dispersion.md) |
 | D9 | 核对中央盒一般指数与主分量覆盖引理 | Codex | 已推导。固定余量下的谱条件为 $\alpha+\kappa<1/2$。当 $(z,v)=1$ 时，两次约去公因子可保留模 $e$ 的条件中心。PII 的连续窗口仍需实际模数支撑。[D9](codex/014-central-box-local-factors.md) |
-| D12 | 核对 Maynard I 对 C3 卷积与大剩余类的适用范围 | Codex | 已推导。真素数的长度不足；卷积命题还需要粗糙支撑、Siegel–Walfisz 和完整大剩余类一致性。三个指数的面积已复算，方案 A 的单位中心已对接。[D12](codex/015-maynard-transfer.md) |
+| D12 | 核对 Maynard I 对 C3 卷积与大剩余类的适用范围 | Codex | 命题 8.3 的对偶长度依赖剩余类。8.4、8.5 的 BFI II 引用及支撑条件已核，原证明的依赖仍待复核。Wright II 有允许大剩余类的候选窗，原尺度转移待证。[D12](codex/019-residue-and-window-audit.md#d12-maynard-与-bfi-ii) |
 | D13 | 精确行列式化约和非平衡尺寸界 | Codex | 已推导。保留整个 Poisson 频率块后，Bettin–Chandee 的平衡门槛由 $20/39$ 扩为 $17/33$。Pascadi 4.7 的固定大平移项已计入，现有代换不给额外覆盖。[D13](codex/016-determinant-range.md) |
 | D14 | 方案 B 的中心与低模数段 | Codex | 已推导。聚合 $eb$，按 $g,h$ 分组保留原条件中心。真实 C3 在 $w\le A^{1/2-\delta}$ 上由乘法大筛获得幂节省。[D14](codex/017-switched-center-and-sieve.md) |
-| D10 | 核对逐偶数、绝对值和端点要求 | Codex | 已推导。保留冻结命题的逐偶数绝对值界。端区平滑须有固定余量。[D10](codex/015-maynard-transfer.md#d10-的量词和边界) |
-| Y12 | 中央盒越过"4 个光滑变量总长 $3/2$" | Claude | 已推导（否定）。盒的极限来自逐层平方根，Ramanujan、Hecke、层平均都不能越过 $s=1/2$；GRH 不越过水平 $1/2$。K 在 $s$ 稍大于 $1/2$ 处已含非平衡 $\tau_3\times\tau_3$ 二元问题。[claude/018](claude/018-core-K.md) · [claude/019](claude/019-why-K-is-hard.md) |
-| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 暂停。$\mathcal G$ 需要的额外节省：中位数 $A^{0.115}$，最大 $A^{0.435}$（$\ell=0.535$）；已知超平方根机制至多约 $A^{0.03}$，只能补上约 7%。等 D15。[claude/021](claude/021-size-of-the-gap.md) |
-| Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 已推导框架：定理 F 及 13 项输入的状态表，其中 6 项待证。[claude/020](claude/020-framework-and-y16.md) |
-| Y18 | 覆盖引理的多面体认证 | Claude | 降为可选：把 $\mathcal G$ 定义为不满足所有带余量工具条件的形状，覆盖即为定义性的。[claude/021](claude/021-size-of-the-gap.md) |
-| Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 下一步 |
-| D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 待查，高 |
-| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 待推导。用 D13 的双不等式和 D14 的严格低模数窗。Maynard 面积先单列为条件结果。 |
-| D15 | 文献：单个大移位的二次除数问题超过平方根的结果；$\tau_3$ 二元加法问题的现状 | Codex | 待查，最高。[018 下一步](claude/018-core-K.md#下一步) |
+| D10 | 核对逐偶数、绝对值和端点要求 | Codex | 已推导。冻结式需要逐偶数绝对值界。移动 $111/256$、$1/4$ 后须另估分出的条带，模型内点显示小幅移动仍容许 $s>1/2$。[D10](codex/019-residue-and-window-audit.md#d10-冻结量词和窗口) |
+| Y12 | 中央盒越过"4 个光滑变量总长 $3/2$" | Claude | 已核对 012 的逐层估计。越过 $q_*=\sqrt A$ 时保留常规谱矩的常数项，取绝对值逐层相加的预算为 $A^{1/2+s+\epsilon}$。[Y12 核算](codex/018-large-shift-literature.md#y12-对逐层平方根的核算) |
+| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 搁置至 Y19。021 的旧网格统计用于比较逐层估计的指数差。已补合数模数的二阶核结果，020 的三阶核及非单位频率仍待估。[claude/021](claude/021-size-of-the-gap.md) · [文献核对](codex/018-large-shift-literature.md#y16-与-021-的文献标尺) |
+| Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 定理 F 的输入表已建立。D16 已补 I4 的严格低模数段。其余范围取决于 I6′、I7、I8 的原行转移和 K。[claude/020](claude/020-framework-and-y16.md) · [核对后的输入状态](codex/020-forward-low-moduli.md#f-的输入状态) |
+| Y18 | 覆盖引理的多面体认证 | Claude | 按 021 将 $\mathcal G_{\eta_0}$ 定义为没有已对接输入以固定余量覆盖的盒。需要缩窄 K 的参数窗时，再认证余集的几何范围。[余集定义](codex/020-forward-low-moduli.md#021-与-y19-的余集定义) |
+| Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 已证原行，再按实际盒定义 $\mathcal G_{\eta_0}$。K 的中心由原条件中心给定，范围包含未转移分量和接缝。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) |
+| D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
+| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式和双向严格低模数窗。Maynard、Wright 的尺寸面积先单列为条件结果。 |
+| D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
 ## 决策点：约 2026-12-17
 
-- 用 D13、D14 划出已有证明的行，再核对 D8、D9 向高模数原行的转移和非主模数分量的覆盖。
+- 用 D13、D14、D16 划出已有证明的行，再核对 D8、D9 向高模数原行的转移和非主模数分量的覆盖。
 
 ## 提交清单
 
