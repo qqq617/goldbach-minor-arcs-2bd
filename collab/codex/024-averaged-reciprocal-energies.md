@@ -42,6 +42,8 @@ $$
 
 对 $h/y$ 按 $d=(h,y)$ 分组。固定 $d$ 后，每个约分分数在这一组只出现一次，约分分母至多 $2Y/d$，每个分母的分子个数至多 $H/d$，分数在 $[0,1]$ 内。由 Bloom–Maynard 定理 2，该组的有理能量至多 $A^\epsilon(HY/d^2)^m$。$m=1$ 直接数相等分数即得。为恢复原重数，在所有分母的一个公共倍数上清分母，把计数写成单位圆上指数多项式的 $L^{2m}$ 范数的 $2m$ 次幂。Minkowski 给出总范数至多 $A^\epsilon\sqrt{HY}\sum_{d\le H}1/d$。故 $E_{2m}\ll_\epsilon (HY)^m A^\epsilon$。把两个有理界代入 (4)，再在 (3) 的 $2k$ 次根上按 $q$ 用 Hölder 得 (2)。此处平均始终只对模数进行。[Bloom–Maynard，定理 2](https://arxiv.org/pdf/2011.13266#page=2) · [Bourgain–Garaev，双线性逆元和的矩方法](https://arxiv.org/pdf/1309.1124#page=10)
 
+具体地，令 $\mathbb E_q$ 为该二进段的归一化平均，$U_q=J_{2k}(R;q),V_q=J_2(B;q)$。对 $(U_qV_q)^{1/(2k)}$ 及常数函数 $1$ 用指数 $2k,2k,k/(k-1)$ 的广义 Hölder，得到 $\mathbb E_q(U_qV_q)^{1/(2k)}\le(\mathbb E_q U_q)^{1/(2k)}(\mathbb E_q V_q)^{1/(2k)}$。两个因子各自用 (4)。
+
 ## 转移到原行
 
 先按 D16 去掉右侧高次素数幂。写 $c=d_1p$。原平方自由条件和 $\mu(d_1)$ 使 $p>P_{15/128}$ 为素数。保留 $p\nmid A$，去掉 $p\nmid d_1$ 所增加的行有 $p^2\mid u=wj$，在真计数和旧中心的绝对除数包络内共花费 $O_\epsilon(A^{1-15/128+\epsilon})$。此时 $w=a_0d_1p$。固定 $(a_0,A),(d_1,A)$ 即固定了 $(w,A)=\gcd(A,(a_0,A)(d_1,A))$。原 gcd 上界留在分组上。分组数为 $A^{o(1)}$。[原算术筛选](002-row-audit.md) · [素数幂与平方因子](020-forward-low-moduli.md)
