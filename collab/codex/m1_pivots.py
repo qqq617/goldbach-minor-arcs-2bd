@@ -54,8 +54,8 @@ def type_three(smooth, pivots, extra):
 
 
 @lru_cache(None)
-def retained_difference(smooth, other, mod):
-    """Test the candidate in 041 using integer arithmetic throughout."""
+def retained_difference(smooth, other, mod, auxiliary=False):
+    """Test 041 or its auxiliary-modulus variant, with integer exponents."""
     sums = {0}
     for size in smooth:
         sums |= {n + size for n in sums}
@@ -71,18 +71,19 @@ def retained_difference(smooth, other, mod):
             f = n - q
             if f <= 0 or n + q + lam >= SCALE or 2*r + 3*n >= 2*SCALE:
                 continue
+            z = max(0, 2*n + lam - SCALE) if auxiliary else f
             base = max(0, 2*n - SCALE) + n + q + 8*r - lam
-            if 32*(base + 7*f) + 7*SCALE >= 64*SCALE:
+            if 32*(base + 7*z) + 7*SCALE >= 64*SCALE:
                 continue
-            if 32*(base + 6*f) + 14*(n - 3*r + u1) + 7*u2 >= 64*SCALE:
+            if 32*(base + 6*z) + 14*(n - 3*r + u1) + 7*u2 >= 64*SCALE:
                 continue
             return n, (q, b0, b1, b2)
 
 
-def retained_pivot(smooth, other, pivots, extra):
+def retained_pivot(smooth, other, pivots, extra, auxiliary=False):
     for i, pivot in enumerate(pivots):
         mod = tuple(sorted(pivots[:i] + pivots[i+1:] + extra))
-        if sum(mod) <= 9*SCALE//16 and (result := retained_difference(smooth, other, mod)):
+        if sum(mod) <= 9*SCALE//16 and (result := retained_difference(smooth, other, mod, auxiliary)):
             return (pivot, mod, *result)
 
 
@@ -137,6 +138,10 @@ def main():
                         tag, witness = '041, right pivot', result
                     elif result := retained_pivot(right, right_extra, left, left_extra):
                         tag, witness = '041, left pivot', result
+                    elif result := retained_pivot(left, left_extra, right, right_extra, True):
+                        tag, witness = '042, right pivot', result
+                    elif result := retained_pivot(right, right_extra, left, left_extra, True):
+                        tag, witness = '042, left pivot', result
                     else:
                         tag, witness = 'open', None
                     counts[tag] += 1
