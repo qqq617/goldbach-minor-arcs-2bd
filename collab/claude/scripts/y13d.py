@@ -20,12 +20,15 @@ def subsums(p):
     s={0.0}
     for x in p: s|={round(y+x,6) for y in s}
     return sorted(s)
-def det(o,l): return 0.85*(o+l)+max(o,l)/4<1-E
+def det(o,l):
+    # codex/016 (3): keep the whole Poisson frequency block in Bettin-Chandee Thm 1
+    m=max(o,l)
+    return (0.85*(o+l)+m/4<1-E) or (3/20+0.7*(o+l)+m/4<1-E and 7/8*(o+l)+m/8<1-E)
 # DET2: Bettin-Chandee with the smooth variables m1,m2 chosen as the LONGEST smooth factor on each side
 # (default det() uses m1=j, m2=k).  n-lengths are 1-Sw and 1-Sv.
 def det2(Sw,Sv):
     x,y=1-Sw,1-Sv
-    return 0.85*(x+y)+max(x,y)/4<1-E
+    return det(x,y)
 # Polymath delta (y6cont) with special rigid piece h
 def S_int(h,Ls,f):
     out=[]
