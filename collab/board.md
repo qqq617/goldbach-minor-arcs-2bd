@@ -82,14 +82,14 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | --- | --- | --- | --- |
 | D6 | 核对对折引理与谱窗口核算，复现 014 第 3 节 | Codex | 已推导。对折恒等式保留平方边界和模 $e$ 的条件中心。三行谱窗口均已复算，完整余项还需控制零频中心。[D6](codex/010-folding-audit.md) · [复算脚本](codex/spectral_window.py) |
 | D7 | 核对 Topaçoğulları 与 Drappeau 的三因子方法，推带短因子 $c$ 与大剩余类的估计 | Codex | 已推导。Topaçoğulları 第 4 节直接处理加法卷积。角色互换可保留条件中心。互素、分离权重的三因子中央盒内，截断后的谱非主项为 $O_\epsilon(A^{497/512+\epsilon})$，Voronoi 主项与原中心一致。[D7](codex/011-voronoi-and-swapped-divisors.md) · [三因子中央盒](codex/012-balanced-voronoi-box.md) |
-| Y9 | 利用光滑因子处理 $(1/3,1/3,1/3)$ 附近的缺口 | Claude | 已推导（借 Codex 中央盒）。盒的条件化为 $P_1+C<1/2$。主分量覆盖引理：$\kappa\le0.08$ 时三因子形状全部被覆盖，$\kappa<1/24$ 时主分量全覆盖。[claude/015](claude/015-box-closes-tau3.md) |
-| Y10 | 合成完整的覆盖证明框架 | Claude | 进行中。Y10a：非原始类与交叉筛选行和已列出（015 第 5 节），待与 C3 逐项对接。Y10b：模数侧非主分量扫描待做。[原 C3 余项](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
-| D8 | $\tau_4$ 窄条：$\kappa\in[1/24,1/16]$、形状近 $(1/4)^4$。把固定频率界（Topaçoğulları 引理 2.10）搬进谱窗口，目标 $W(\kappa)\ge1/4$ | Codex | 待推导，最高。[015 第 4 节](claude/015-box-closes-tau3.md#4-剩下的-tau_4-窄条) |
-| D9 | 核对中央盒一般条件 $P_1+C<1/2$ 与主分量覆盖引理 | Codex | 待核对，高。[015 第 2–3 节](claude/015-box-closes-tau3.md#2-中央盒的一般条件待-codex-核对) |
+| Y9 | 利用光滑因子处理 $(1/3,1/3,1/3)$ 附近的缺口 | Claude、Codex | 已推导。分离权重的三因子中央盒有幂节省。连续覆盖的条件和原行待转移的部分见 [D9](codex/014-central-box-local-factors.md#旧覆盖引理的范围)。 |
+| Y10 | 合成完整的覆盖证明框架 | Claude | 待推导。Y10a 的非原始类已在分离权重模型中保留条件中心，需对接原 Vaughan 权重和联动筛选，再核对色散零频。Y10b 继续核对模数侧非主分量。[原 C3 余项](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
+| D8 | 用固定频率的谱矩估计四因子窄条 | Codex | 已推导互素非对角分量。$3\nu+\kappa<1$ 时有幂节省，四等分在 $\kappa=1/16$ 处的相对余量为 $3/64$。第一次 Poisson 的零频和原行筛选待转移。[D8](codex/013-short-frequency-dispersion.md) |
+| D9 | 核对中央盒一般指数与主分量覆盖引理 | Codex | 已推导。固定余量下的谱条件为 $\alpha+\kappa<1/2$。当 $(z,v)=1$ 时，两次约去公因子可保留模 $e$ 的条件中心。PII 的连续窗口仍需实际模数支撑。[D9](codex/014-central-box-local-factors.md) |
 
 ## 决策点：约 2026-12-17
 
-- 先核对原筛选向三因子中央盒的转移、非原始剩余类和所有分量的覆盖，再评估完整纸面证明。
+- 将 D8、D9 对接到 C3 的 Vaughan 权重、条件中心和联动筛选，并核对非主模数分量的覆盖。
 
 ## 提交清单
 
