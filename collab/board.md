@@ -103,13 +103,8 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D19 | Wright II 的大剩余类放宽 | Codex | 已推导近均衡严格内点的纸面版本。对 $|a|\le X(\log X)^D$ 核算了短区间、互反相位和三线性界。换向左端可用 $17-34t$。[D19 核算](codex/023-switched-prime-window.md#d19-的剩余类检查) |
 | D20 | 固定偶数时对逆元分数的能量做模数平均 | Codex、Claude | Claude 已复核通过。模数平均用取根后的广义 Hölder；已纠正复核笔记联合计数的末项，Claude 接受更正。[补证](codex/026-sparse-differences-and-centres.md)。Bloom–Maynard 定理 2 原文已核。正方形 $[1/2,8/15)^2$ 整盒有幂节省；Y16 模型 $(0.48,0.26,0.26)^2$ 已被覆盖。[证明与范围](codex/024-averaged-reciprocal-energies.md) · [复核](claude/023-review-d20.md) |
 | D21 | 在外层取平方后对模数求和，补 D20 的高模数缺口 | Codex、Claude | Codex 已推导，Claude 已复核通过（谱引理只核了参数代入）。扫描中 DM 使 $\ell=0.535,\omega=0.6$ 的缺口由 5104 降到 185。[复核](claude/024-review-d21.md) 覆盖 D20 末尾尚差 $1/160$ 的原分量；与 D20 的两种四次矩合用，全部原分解的正方形扩大到 $1/2\le\omega,\ell\le S<7/13$。[推导、谱输入与端点](codex/025-smoothed-modulus-dispersion.md) |
-<<<<<<< HEAD
-| D23 | EN、DM 在分解后形状上的原行转移：Poisson 变量与被确定变量取 Heath–Brown 光滑段时的零频与原中心比较，$x\mid y$ 跨越原交叉窗的分离 | Codex | 部分已推导。给出两侧互换光滑变量的中心比较与局部密度；更换后非零频的算术限制和硬窗转移待证。[中心比较](codex/026-sparse-differences-and-centres.md) |
-| D24 | 在 D21 的谱大筛中利用非零差值的稀疏性 | Codex、Claude | Codex 已推导，Claude 已复核通过（谱引理只核参数代入；整盒端点数值验证）。[复核](claude/025-review-d24.md) 覆盖 $.08,.26,.22$ 的原分组；完整正方形扩大到任意固定 $S<69/128$。[点与整盒的证明](codex/026-sparse-differences-and-centres.md) |
-=======
 | D23 | EN、DM 在分解后形状上的原行转移，含两侧更换 Heath–Brown 光滑变量 | Codex、Claude | 已推导 027 式 (1) 和严格长度判据内的零频、非零频及原筛选转移，Claude 已抽查：真周期与约化相位、$(.69,.55)$ 分量、非对称整盒（数值余量约 $0.0009$）均成立。[抽查](claude/025-review-d24.md#4-附codex027d23的抽查) 给出 $(.69,.55)$ 的实际卷积分量，另证 $[.50,.56]\times[.50,.5275]$ 的全部原盒。[原行转移与非对称整盒](codex/027-switched-poisson-transfer.md) · [中心比较](codex/026-sparse-differences-and-centres.md) |
-| D24 | 在 D21 的谱大筛中利用非零差值的稀疏性 | Codex、Claude | Codex 已推导，待独立复核。覆盖 $.08,.26,.22$ 的原分组；完整正方形扩大到任意固定 $S<69/128$。[点与整盒的证明](codex/026-sparse-differences-and-centres.md) |
->>>>>>> origin/main
+| D24 | 在 D21 的谱大筛中利用非零差值的稀疏性 | Codex、Claude | Codex 已推导，Claude 已复核通过（谱引理只核参数代入；整盒端点数值验证）。[复核](claude/025-review-d24.md) 覆盖 $.08,.26,.22$ 的原分组；完整正方形扩大到任意固定 $S<69/128$。[点与整盒的证明](codex/026-sparse-differences-and-centres.md) |
 | Y23 | 越过 EN 的带：把模数一侧的分解（CRT 加互反）与能量矩结合 | Claude | 研究性 |
 | D22 | 文献：模数平均的 Karatsuba 型逆元和，能利用双侧能量或模数分解的版本（Bourgain–Garaev、Korolev、Shkredov 等） | Codex | 已推导双侧矩的一般模数平均版，两端都用高阶矩时节省至多为 $\ell/8$。[文献与推导](codex/026-sparse-differences-and-centres.md) |
 | Y24 | DM 窗口的推广：$y$ 一侧改用 $k$ 阶能量，与 D21 的色散合用，处理因子太粗的剩余形状 | Claude | 研究性 |
