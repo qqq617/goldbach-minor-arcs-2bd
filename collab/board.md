@@ -84,18 +84,19 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D7 | 核对 Topaçoğulları 与 Drappeau 的三因子方法，推带短因子 $c$ 与大剩余类的估计 | Codex | 已推导。Topaçoğulları 第 4 节直接处理加法卷积。角色互换可保留条件中心。互素、分离权重的三因子中央盒内，截断后的谱非主项为 $O_\epsilon(A^{497/512+\epsilon})$，Voronoi 主项与原中心一致。[D7](codex/011-voronoi-and-swapped-divisors.md) · [三因子中央盒](codex/012-balanced-voronoi-box.md) |
 | Y9 | 利用光滑因子处理 $(1/3,1/3,1/3)$ 附近的缺口 | Claude、Codex | 已推导。分离权重的三因子中央盒有幂节省。连续覆盖的条件和原行待转移的部分见 [D9](codex/014-central-box-local-factors.md#旧覆盖引理的范围)。 |
 | Y10 | 合成完整的覆盖证明框架 | Claude | 进行中。Y10a 的非原始类已在分离权重模型中保留条件中心，需对接原 Vaughan 权重和联动筛选。Y10b 见下。[原 C3 余项](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
-| Y10b | 模数侧非主分量的覆盖扫描 | Claude | 016 的否定结论**作废**：016 误把序列侧当作素数。按 C3 真实结构 $N=wj+vk$（$j,k$ 自由）双向扫描后，$\omega\le1/2$ 全覆盖，$\ell\le0.52$ 未覆盖约 1%，最难点 $\ell=0.5625$ 约 6–16%。[claude/017](claude/017-two-sided-structure.md) |
+| Y10b | 模数侧非主分量的覆盖扫描 | Claude | 采用 [claude/017](claude/017-two-sided-structure.md) 的双向结构。旧比例为网格组合统计。实际 C3 在 $w\le A^{1/2-\delta}$ 或满足 D13 固定余量条件的盒中已有幂节省。 |
 | D8 | 用固定频率的谱矩估计四因子窄条 | Codex | 已推导互素非对角分量。$3\nu+\kappa<1$ 时有幂节省，四等分在 $\kappa=1/16$ 处的相对余量为 $3/64$。第一次 Poisson 的零频和原行筛选待转移。[D8](codex/013-short-frequency-dispersion.md) |
 | D9 | 核对中央盒一般指数与主分量覆盖引理 | Codex | 已推导。固定余量下的谱条件为 $\alpha+\kappa<1/2$。当 $(z,v)=1$ 时，两次约去公因子可保留模 $e$ 的条件中心。PII 的连续窗口仍需实际模数支撑。[D9](codex/014-central-box-local-factors.md) |
-| D12 | Maynard I 定理 1.1 能否用于 C3 的序列 $a\,c\,j$，以及对剩余类 $N$ 的一致性（原 D4）。成立则 R 的一半整体解决 | Codex | 待查，**最高**。[017 第 5 节](claude/017-two-sided-structure.md#5-分工) |
-| D13 | C3 行到行列式方程 $wj+vk=N$ 的精确转化；用 Pascadi 定理 4.7 推非平衡尺寸的 DET 条件 | Codex | 待查，高 |
-| D14 | 角色互换（模数 $a\,c$）后的主项与原中心对接 | Codex | 待查，高 |
-| D10 | 引理有无松弛（能否对 $N$ 平均、单侧界、R 的边界） | Codex | 降为中 |
+| D12 | 核对 Maynard I 对 C3 卷积与大剩余类的适用范围 | Codex | 已推导。真素数的长度不足；卷积命题还需要粗糙支撑、Siegel–Walfisz 和完整大剩余类一致性。三个指数的面积已复算，方案 A 的单位中心已对接。[D12](codex/015-maynard-transfer.md) |
+| D13 | 精确行列式化约和非平衡尺寸界 | Codex | 已推导。保留整个 Poisson 频率块后，Bettin–Chandee 的平衡门槛由 $20/39$ 扩为 $17/33$。Pascadi 4.7 的固定大平移项已计入，现有代换不给额外覆盖。[D13](codex/016-determinant-range.md) |
+| D14 | 方案 B 的中心与低模数段 | Codex | 已推导。聚合 $eb$，按 $g,h$ 分组保留原条件中心。真实 C3 在 $w\le A^{1/2-\delta}$ 上由乘法大筛获得幂节省。[D14](codex/017-switched-center-and-sieve.md) |
+| D10 | 核对逐偶数、绝对值和端点要求 | Codex | 已推导。保留冻结命题的逐偶数绝对值界。端区平滑须有固定余量。[D10](codex/015-maynard-transfer.md#d10-的量词和边界) |
 | Y12 | 中央盒越过"4 个光滑变量总长 $3/2$"：Kuznetsov 侧任意部分含光滑变量时对层数平均 | Claude | 进行中，最高 |
+| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 待推导。用 D13 的双不等式和 D14 的严格低模数窗。Maynard 面积先单列为条件结果。 |
 
 ## 决策点：约 2026-12-17
 
-- 将 D8、D9 对接到 C3 的 Vaughan 权重、条件中心和联动筛选，并核对非主模数分量的覆盖。
+- 用 D13、D14 划出已有证明的行，再核对 D8、D9 向高模数原行的转移和非主模数分量的覆盖。
 
 ## 提交清单
 
