@@ -68,7 +68,8 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D4 | 核对 Zhang 型估计（Maynard I 第 17 节）对剩余类 $\lvert a\rvert\approx x$ 的一致性 | Codex | 中（D5 成立则降级） |
 | Y4 | 路线 W 在 R 上的覆盖计算 | Claude | 已推导：只用 Weil 时剩 $\tau_3$ 型分量。[claude/009](claude/009-route-w-coverage.md) |
 | Y5 | P2：处理 $\tau_3$ 型分量 | Claude | 已推导：角色互换无效；Polymath8a 只用 Weil 的 Type I/II 在模数灵活、水平不超过约 $0.5125$ 时覆盖全部形状。[claude/010](claude/010-y5-polymath-weil.md) |
-| Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 进行中 |
+| Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 已推导：$\ell<43/84$ 时一段 $\le1/3$、两段每段 $\le1/6$ 可覆盖；主分量（一段长约 $t$）收不掉，硬核归结为 (RES)。[claude/011](claude/011-y6-modulus-rigidity.md) |
+| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 进行中 |
 | Y7 | 水平高于约 $0.52$ 的部分（约占 R 的 44%） | Claude | 待推导 |
 
 ## 决策点：约 2026-12-17
