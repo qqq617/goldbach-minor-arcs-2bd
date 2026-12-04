@@ -102,6 +102,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D18 | 将近均衡估计推广到原行，含模数为 $ac$ 的一侧 | Codex | 部分已推导。换向后可把整个素数 $b$ 放一侧。在 $(39-56t)/23<\omega<1-t$ 的固定余量区，整盒有任意对数节省。其余 Heath–Brown 子积仍须逐项认证。[换向证明](codex/023-switched-prime-window.md) |
 | D19 | Wright II 的大剩余类放宽 | Codex | 已推导近均衡严格内点的纸面版本。对 $|a|\le X(\log X)^D$ 核算了短区间、互反相位和三线性界。换向左端可用 $17-34t$。[D19 核算](codex/023-switched-prime-window.md#d19-的剩余类检查) |
 | D20 | 固定偶数时对逆元分数的能量做模数平均 | Codex、Claude | Codex 已给纸面推导，待 Claude 独立复核。实际 C3 的 $1/2\le\omega,\ell\le S<8/15$ 整盒有幂节省。另给出 $(0.56,0.535)$ 的一族及 Y16 对称光滑模型在 $1/2<s<6/11$ 的估计。[证明与范围](codex/024-averaged-reciprocal-energies.md) |
+| D21 | 在外层取平方后对模数求和，补 D20 的高模数缺口 | Codex、Claude | Codex 已推导，待 Claude 独立复核。覆盖 D20 末尾尚差 $1/160$ 的原分量；与 D20 的两种四次矩合用，全部原分解的正方形扩大到 $1/2\le\omega,\ell\le S<7/13$。[推导、谱输入与端点](codex/025-smoothed-modulus-dispersion.md) |
 | Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
