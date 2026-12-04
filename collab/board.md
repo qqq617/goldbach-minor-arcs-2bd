@@ -92,8 +92,10 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D14 | 方案 B 的中心与低模数段 | Codex | 已推导。聚合 $eb$，按 $g,h$ 分组保留原条件中心。真实 C3 在 $w\le A^{1/2-\delta}$ 上由乘法大筛获得幂节省。[D14](codex/017-switched-center-and-sieve.md) |
 | D10 | 核对逐偶数、绝对值和端点要求 | Codex | 已推导。保留冻结命题的逐偶数绝对值界。端区平滑须有固定余量。[D10](codex/015-maynard-transfer.md#d10-的量词和边界) |
 | Y12 | 中央盒越过"4 个光滑变量总长 $3/2$" | Claude | 已推导（否定）。盒的极限来自逐层平方根，Ramanujan、Hecke、层平均都不能越过 $s=1/2$；GRH 不越过水平 $1/2$。K 在 $s$ 稍大于 $1/2$ 处已含非平衡 $\tau_3\times\tau_3$ 二元问题。[claude/018](claude/018-core-K.md) · [claude/019](claude/019-why-K-is-hard.md) |
-| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 研究性，成功率低 |
-| Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 可完成 |
+| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 进行中。$(0.48,0.26,0.26)^2$ 上中央盒、DET、Weil、Deligne 都恰好停在平方根处；Heath-Brown 的 $\tau_3$ 水平不改变覆盖。下一步：光滑模数上的短 Kloosterman 和。[claude/020 第 4 节](claude/020-framework-and-y16.md#4-y16w-v-0-48-0-26-0-26) |
+| Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 已推导框架：定理 F 及 13 项输入的状态表，其中 6 项待证。[claude/020](claude/020-framework-and-y16.md) |
+| Y18 | 覆盖引理的多面体认证（有理数线性规划，代替网格扫描） | Claude | 待推导，高 |
+| D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 待查，高 |
 | Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 待推导。用 D13 的双不等式和 D14 的严格低模数窗。Maynard 面积先单列为条件结果。 |
 | D15 | 文献：单个大移位的二次除数问题超过平方根的结果；$\tau_3$ 二元加法问题的现状 | Codex | 待查，最高。[018 下一步](claude/018-core-K.md#下一步) |
 

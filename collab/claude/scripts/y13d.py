@@ -68,6 +68,9 @@ def tools(L,h,Ls,f,S,R,s):
             lo=0.5-kap; hi=(1-kap)/2+(1-17*kap)/14-E
             if any(x<=hi and x+s>=lo for x in ss): return 'PII'
     if S and S[0]>=L: return 'T3'
+    # T3HB: Heath-Brown (1986) d3 in APs to an individual modulus, level 1/2+1/82 of the d3-length, uniform in the
+    # residue; three smooth sequence pieces, the rest of the sequence is a multiplier summed trivially.
+    if T3HB and len(S)>=3 and L<TH3*(S[0]+S[1]+S[2])-E: return 'T3HB'
     if len(S)>=2 and (L<=2/3-(1-S[0]-S[1]) or (T2NEW and L<2*(S[0]+S[1])/3-E)): return 'T2'
     g=flexset(round(L,4),h,tuple(Ls),f)
     for x in ss:
@@ -86,6 +89,8 @@ def comps(total,step,maxk=3):
         for pr in parts(n-d,n,maxk): out.append(([x*step for x in pr],d*step))
     return out
 DET2=True
+T3HB=True
+TH3=0.5+1/82
 T2NEW=True
 cnt={}
 def run(t,eta,step=0.02):
