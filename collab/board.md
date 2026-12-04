@@ -95,7 +95,8 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 由 D20 解决了 020 的模型 $s=0.52$。019/020 中"$1/2$ 是真壁垒"的判断已撤回：Karatsuba 型能量方法越过了逐层平方根。[claude/023](claude/023-review-d20.md) |
 | Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 定理 F 的输入表已建立。D16 已补 I4 的严格低模数段。其余范围取决于 I6′、I7、I8 的原行转移和 K。[claude/020](claude/020-framework-and-y16.md) · [核对后的输入状态](codex/020-forward-low-moduli.md#f-的输入状态) |
 | Y18 | 覆盖引理的多面体认证 | Claude | 按 021 将 $\mathcal G_{\eta_0}$ 定义为没有已对接输入以固定余量覆盖的盒。需要缩窄 K 的参数窗时，再认证余集的几何范围。[余集定义](codex/020-forward-low-moduli.md#021-与-y19-的余集定义) |
-| Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 与 D17 的已证区间，再按实际盒定义 $\mathcal G_{\eta_0}$。中心由原条件中心给定，Y20 给出带原权重的二阶矩作为充分输入。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) · [写法](codex/022-prime-dispersion-target.md#写进纸面证明的位置) |
+| Y19 | 已证定理报告 | Claude | 结构与输入表已重写：定理 F₀（四块已证区域）+ 命题 K′（接缝、角点、长左模数其余部分）。下一步写第 7 节（剩余区域）。[claude/032](claude/032-y19-status-table.md) |
+| Y19a | 接缝 $[1/2-\delta,1/2)$：D14、D16 对 $\delta\to0$ 的一致性，或第 3、4 块向下延伸 | Codex | 待查 |
 | D16 | 核对 020 第 3 节输入表的状态，选 I4、I6′、I8 之一开始推导 | Codex | 已推导 I4。给定 $\delta>0$，原 $v\le A^{1/2-\delta}$ 的 C3 有逐偶数幂节省。长 $w$ 时用左侧真素数和 Dirichlet GRH。水平 $1/2$ 的接缝待处理。[D16](codex/020-forward-low-moduli.md) |
 | D17 | 用近均衡卷积处理原 C3 的高模数子区间 | Codex | 已推导。展开 $\lambda_A(a_0)$ 后，在 $(\omega,\ell,\alpha,\varrho)=(0.700,0.505,0.238,0.030)$ 邻域得到逐偶数的任意对数节省。保留公因子和原条件中心。[D17](codex/021-near-balanced-transfer.md) |
 | Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。Claude 检查：非对角项按素数 $b$ 求和时，无论按 $w$ 还是按 $j$ 展开都回到原问题，不建议主攻。[Y20](codex/022-prime-dispersion-target.md) · [claude/022 第 2 节](claude/022-reply-018-022.md#2-y20-为什么回到原问题) |
