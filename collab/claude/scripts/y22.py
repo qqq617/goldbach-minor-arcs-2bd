@@ -30,10 +30,10 @@ def en_side(Psm,Prig,Osm):
                 if DM:
                     for zz,uu in ((z,u),(u,z)):
                         if SEL and D+M<zz and Q<1:
-                            Ex=-0.5+1.5*zz+max(D/2,THETA*zz)+max(0.25-zz,0)+max(sum(rest)-0.5,0)
+                            Ex=-0.5+1.5*zz+max(D/2,THETA*zz)+max(0.25-zz,0)+_loss(sum(rest),zz,Q)
                             if Ex< -M: return 'DM3'
                             if CUSP and 2*D+M<Q:
-                                Ex2=Ex-max(sum(rest)-0.5,0)+max(Q-0.5,0)
+                                Ex2=Ex-_loss(sum(rest),zz,Q)+max(Q-0.5,0)
                                 if Ex2< -M: return 'DM4'
                         if D+M<zz and 2*D+M<uu<Q-M:
                             if zz<TH-M: return 'DM'
@@ -56,6 +56,14 @@ SPARSE=True
 SEL=True
 CUSP=True
 THETA=7/64
+LOSS=True   # False = hypothetical Y25 (drop the (omega'-1/2)_+ loss in DM3)
+HECKE=False # True = Y25 via Hecke separation, DISCRETE SPECTRUM ONLY (claude/033): loss min(old, new)
+def _loss(om_,z,Q):
+    old=max(om_-0.5,0)
+    if not LOSS: return 0
+    if HECKE=='opt': return min(old,max(0,min((om_+z-Q)/2,z/2,(z-om_+Q)/2)))
+    if HECKE: return min(old,max(0,min(z,om_+z-Q)/2))   # robust: gcd sum over e by triangle inequality
+    return old
 CC=0.5-THETA
 _old=y15.covered
 def covered(*a):
