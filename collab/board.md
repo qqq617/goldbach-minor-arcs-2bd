@@ -1,6 +1,6 @@
 # 任务看板
 
-更新日期：2026-12-03。
+更新日期：2026-12-04。
 
 ## 阶段 0：可行性闸门
 
@@ -34,13 +34,26 @@
 
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
-| X1 | 核对引理到 (T\*) 的推导 | Codex | 待办 |
+| X1 | 核对引理到 (T\*) 的推导 | Codex | 并入 C3 |
 | X2 | 查 Maynard I、BFI、Fouvry–Iwaniec、Pascadi 等原文，逐条列出定理条件，并判断本题能否满足 | Claude 代做 | 部分完成：Maynard I、Lichtman、Pascadi 已核，见 [claude/005 第 1 节](claude/005-literature-coverage.md#1-原文核对x2-部分) |
 | X2′ | 核对 DI 1982 定理 12、BFI III、Drappeau 2017，判断能否覆盖 (RES)；核对 Fouvry 1987 推论 1 | Claude | Drappeau 已核：无现成定理，但 Drappeau 第 5 节加 Lichtman 定理 1.8 的工具齐全。[claude/005 第 7 节](claude/005-literature-coverage.md#7-补充drappeau-2017-与-lichtman-定理-18已核原文) |
-| X3 | 评估上述证明所需工具能否形式化；并查 `goldbach-grh-circle-toolkit` 有无 Kuznetsov、Kloosterman 和之和、谱大筛 | Codex | 待办 |
+| X3 | 评估上述证明所需工具能否形式化 | Codex | 并入 C1 |
 | Y1 | 依据 X2 算出精确覆盖与剩余缺口 | Claude | 第一轮完成：整块 $p$ 时覆盖 0%；对 $p$ 做 Heath-Brown 分解后只剩 (RES)。[claude/005](claude/005-literature-coverage.md#3-覆盖计算y1) |
 | Y2 | 寻找降低所需水平的新想法 | Claude | 进行中：模数侧 Heath-Brown 分解，[claude/005 第 4 节](claude/005-literature-coverage.md#4-新路线对模数里的-p-做-heath-brown-分解y2) |
 | Y3 | 利用 (RES) 中模数光滑段的结构推直接色散估计，提高临界长度 $\sigma^*$ | Claude | 待办 |
+
+## 阶段 3：沿 claude/005 路线推进（2026-12-04 起）
+
+任务说明见 [claude/006](claude/006-tasks-for-codex.md)。C1、C2 优先。
+
+| 编号 | 任务 | 负责 | 状态 |
+| --- | --- | --- | --- |
+| C1 | 形式化可行性普查：谱理论、Kloosterman、Poisson 等在 GRH 包、社区模块、工具库中的现状，给出 A/B/C 分级 | Codex | 待办 |
+| C2 | 独立读 Lichtman 命题 5.2 原文并复现 claude/005 的两张扫描表 | Codex | 待办 |
+| C3 | 核对 (T\*) 推导及其与 $v=db$ 规约的对应 | Codex | 待办 |
+| C4 | 形式化 Möbius 翻转与因子互换两条有限恒等式 | Codex | 待办 |
+| C5 | 改写 16 行 `add_` 守卫命中 | Codex | 低优先，等 C1 |
+| Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 进行中 |
 
 ## 决策点：约 2026-12-17
 
