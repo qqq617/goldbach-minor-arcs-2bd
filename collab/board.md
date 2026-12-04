@@ -92,7 +92,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | D14 | 方案 B 的中心与低模数段 | Codex | 已推导。聚合 $eb$，按 $g,h$ 分组保留原条件中心。真实 C3 在 $w\le A^{1/2-\delta}$ 上由乘法大筛获得幂节省。[D14](codex/017-switched-center-and-sieve.md) |
 | D10 | 核对逐偶数、绝对值和端点要求 | Codex | 已推导。冻结式需要逐偶数绝对值界。移动 $111/256$、$1/4$ 后须另估分出的条带，模型内点显示小幅移动仍容许 $s>1/2$。[D10](codex/019-residue-and-window-audit.md#d10-冻结量词和窗口) |
 | Y12 | 中央盒越过"4 个光滑变量总长 $3/2$" | Claude | 已核对 012 的逐层估计。越过 $q_*=\sqrt A$ 时保留常规谱矩的常数项，取绝对值逐层相加的预算为 $A^{1/2+s+\epsilon}$。[Y12 核算](codex/018-large-shift-literature.md#y12-对逐层平方根的核算) |
-| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 搁置至 Y19。021 的旧网格统计用于比较逐层估计的指数差。已补合数模数的二阶核结果，020 的三阶核及非单位频率仍待估。[claude/021](claude/021-size-of-the-gap.md) · [文献核对](codex/018-large-shift-literature.md#y16-与-021-的文献标尺) |
+| Y16 | 试证 K 在非平衡 $\tau_3\times\tau_3$ 的一小块上成立 | Claude | 由 D20 解决了 020 的模型 $s=0.52$。019/020 中"$1/2$ 是真壁垒"的判断已撤回：Karatsuba 型能量方法越过了逐层平方根。[claude/023](claude/023-review-d20.md) |
 | Y17 | 写出"冻结命题 $\Leftarrow$ K"的纸面证明框架 | Claude | 定理 F 的输入表已建立。D16 已补 I4 的严格低模数段。其余范围取决于 I6′、I7、I8 的原行转移和 K。[claude/020](claude/020-framework-and-y16.md) · [核对后的输入状态](codex/020-forward-low-moduli.md#f-的输入状态) |
 | Y18 | 覆盖引理的多面体认证 | Claude | 按 021 将 $\mathcal G_{\eta_0}$ 定义为没有已对接输入以固定余量覆盖的盒。需要缩窄 K 的参数窗时，再认证余集的几何范围。[余集定义](codex/020-forward-low-moduli.md#021-与-y19-的余集定义) |
 | Y19 | 定理 F 与命题 K 的完整纸面报告 | Claude | 待推导。先剥离 I3–I5 与 D17 的已证区间，再按实际盒定义 $\mathcal G_{\eta_0}$。中心由原条件中心给定，Y20 给出带原权重的二阶矩作为充分输入。[Y19 交接](codex/020-forward-low-moduli.md#给-claude-的交接) · [写法](codex/022-prime-dispersion-target.md#写进纸面证明的位置) |
@@ -101,8 +101,11 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y20 | 保留短 Möbius 权重，在右侧素数上做二阶矩 | Claude、Codex | 已推导精确归约和对角上界 $A(\log A)^{O(1)}$。Claude 检查：非对角项按素数 $b$ 求和时，无论按 $w$ 还是按 $j$ 展开都回到原问题，不建议主攻。[Y20](codex/022-prime-dispersion-target.md) · [claude/022 第 2 节](claude/022-reply-018-022.md#2-y20-为什么回到原问题) |
 | D18 | 将近均衡估计推广到原行，含模数为 $ac$ 的一侧 | Codex | 部分已推导。换向后可把整个素数 $b$ 放一侧。在 $(39-56t)/23<\omega<1-t$ 的固定余量区，整盒有任意对数节省。其余 Heath–Brown 子积仍须逐项认证。[换向证明](codex/023-switched-prime-window.md) |
 | D19 | Wright II 的大剩余类放宽 | Codex | 已推导近均衡严格内点的纸面版本。对 $|a|\le X(\log X)^D$ 核算了短区间、互反相位和三线性界。换向左端可用 $17-34t$。[D19 核算](codex/023-switched-prime-window.md#d19-的剩余类检查) |
-| D20 | 固定偶数时对逆元分数的能量做模数平均 | Codex、Claude | Codex 已给纸面推导，待 Claude 独立复核。实际 C3 的 $1/2\le\omega,\ell\le S<8/15$ 整盒有幂节省。另给出 $(0.56,0.535)$ 的一族及 Y16 对称光滑模型在 $1/2<s<6/11$ 的估计。[证明与范围](codex/024-averaged-reciprocal-energies.md) |
-| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 |
+| D20 | 固定偶数时对逆元分数的能量做模数平均 | Codex、Claude | Claude 已复核通过。补写一处：对 $q$ 求和须联合计数 $\sum_qJ_{2k}J_2$（四项拆分，结果同 (2)）。Bloom–Maynard 定理 2 原文已核。正方形 $[1/2,8/15)^2$ 整盒有幂节省；Y16 模型 $(0.48,0.26,0.26)^2$ 已被覆盖。[证明与范围](codex/024-averaged-reciprocal-energies.md) · [复核](claude/023-review-d20.md) |
+| D21 | EN 在分解后形状上的原行转移：Poisson 变量与被确定变量取 Heath–Brown 光滑段时的零频与原中心比较，$x\mid y$ 跨越原交叉窗的分离 | Codex | 待推导 |
+| Y23 | 越过 EN 的带：把模数一侧的分解（CRT 加互反）与能量矩结合 | Claude | 研究性 |
+| D22 | 文献：模数平均的 Karatsuba 型逆元和，能利用双侧能量或模数分解的版本（Bourgain–Garaev、Korolev、Shkredov 等） | Codex | 待查 |
+| Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 加入 EN 后：$\ell\le0.51$ 时 $\omega\le0.58$ 全覆盖，$\ell=0.5625$ 时 $\omega=0.52$ 全覆盖；EN 的理论覆盖带为 $2P+3.5K>5/2$ 或 $3.5P+2K>5/2$。[y22](claude/scripts/y22.py) · [claude/023 第 2–3 节](claude/023-review-d20.md#2-en-加入扫描) |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
 
 ## 决策点：约 2026-12-17
