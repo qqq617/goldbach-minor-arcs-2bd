@@ -26,9 +26,11 @@ def gaps(t,eta,oms,step=0.02):
                         b4=sum(sorted(Wsm)[-2:])+sum(sorted(Vsm)[-2:])
                         out.append((om,al,len(cs),cd,len(bs),bd,round(b4,3),tuple(cs),tuple(bs)))
     return out
-t,eta=map(float,sys.argv[1].split(','))
-g=gaps(t,eta,[0.56,0.6,0.64,0.7,0.8])
-print('n gaps',len(g))
-for name,idx in [('omega',0),('alpha',1),('#c pieces',2),('c dust',3),('#b pieces',4),('b dust',5),('best4',6)]:
-    c=collections.Counter(x[idx] for x in g); print(name,sorted(c.items()))
-c=collections.Counter(tuple(sorted(x[8],reverse=True)) for x in g); print('b shapes',c.most_common(12))
+if __name__!="__main__": pass
+if __name__=='__main__':
+    t,eta=map(float,sys.argv[1].split(","))
+    g=gaps(t,eta,[0.56,0.6,0.64,0.7,0.8])
+    print('n gaps',len(g))
+    for name,idx in [('omega',0),('alpha',1),('#c pieces',2),('c dust',3),('#b pieces',4),('b dust',5),('best4',6)]:
+        c=collections.Counter(x[idx] for x in g); print(name,sorted(c.items()))
+    c=collections.Counter(tuple(sorted(x[8],reverse=True)) for x in g); print('b shapes',c.most_common(12))
