@@ -9,7 +9,7 @@
 | 编号 | 任务 | 负责 | 状态 | 核对结果 |
 | --- | --- | --- | --- | --- |
 | G1 | 查研究台指南与社区模块清单，确认 GRH 可用的模块名 | Codex | 已推导 | 可直接 `import Main`。9 个社区依赖均在现行索引，源码摘要相符。[G1](codex/001-gate.md#g1-grh-导入) |
-| G2 | 查静态守卫对 `%` 的确切规则 | Codex | 已推导 | 49 处取模均通过 `%` 规则。整文件另有 16 行命中行首 `add_` 规则，待改写。[G2](codex/001-gate.md#g2-静态守卫) |
+| G2 | 查静态守卫对 `%` 的确切规则 | Codex | 已推导 | 49 处取模均通过 `%` 规则。原归档另有 16 处行首 `add_` 命中，补丁候选已通过静态检查。[G2](codex/001-gate.md#g2-静态守卫) · [C5](codex/004-intrinsic-reduction.md#c5-静态守卫补丁) |
 | G3 | 查认领期限、释放规则和占用影响 | Codex | 已推导 | 认领为 `working`，研究阶段无截止时间。未提交的认领占用普通账号的研究名额。[G3](codex/001-gate.md#g3-认领期限与释放) |
 | G4 | 从源码构建 `Main@96a5ffa5` 并核对 GRH 定理来源 | Codex | 已编译 | 已核对 803 个源码及本地构建指纹，重编入口。定理类型与公理审计通过。[G4](codex/001-gate.md#g4-grh-源码构建与公理审计) |
 | G5 | 检查 2 MiB 单文件提交上限 | Codex | 已推导 | 当前草稿 1,360,357 字节，余量 736,795 字节。[G5](codex/001-gate.md#g5-单文件字节数) |
@@ -52,7 +52,7 @@
 | C2 | 独立核对 Lichtman 命题 5.2 并复算两张表 | Codex | 已推导 | 分布水平复算为 $153/256$、$66/107$，段长差值至多 $0.003$。[C2](codex/003-route-audit.md#c2-lichtman-指数复算) |
 | C3 | 核对 (T\*) 推导及其与 $v=db$ 规约的对应 | Codex | 已推导 | 已写出精确的条件中心项和筛选，标准分布式的转移待证。[C3](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
 | C4 | 形式化 Möbius 翻转与因子互换两条有限恒等式 | Codex | 已编译 | 两条恒等式及加权求和版通过公理审计。[Lean 文件](codex/FiniteReductions.lean) · [C4](codex/004-intrinsic-reduction.md#c4-已形式化的恒等式) |
-| C5 | 改写 16 处行首 `add_` 命中 | Codex | 已推导 | 补丁候选通过整文件静态内容检查。[补丁](codex/archive-static-guard.patch) |
+| C5 | 改写 16 处行首 `add_` 命中 | Codex | 已编译 | 候选通过静态、导入及整文件 Lean 审计。本机双线程约 30 分 29 秒，时间预算待达标。[C5](codex/004-intrinsic-reduction.md#c5-静态守卫补丁) |
 | Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 待推导 | 互素分量可取 $q_0=1$，已得到精确相位及系数平方范数。一般互素条件、中心项与总估计待证。[Y3 代换](codex/005-y3-crt.md) |
 
 ## 决策点：约 2026-12-17

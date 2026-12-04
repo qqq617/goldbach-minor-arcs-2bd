@@ -77,6 +77,12 @@ $g\nmid N$ 时原行无解。有贡献且 $\mu(d)\ne0$ 的情况下，$d$ 无平
 
 从仓库根目录可用 `git apply --check --unidiff-zero collab/codex/archive-static-guard.patch` 核对补丁。它将 16 处行首 `add_…` 接回前一行。候选与归档的空白分词完全一致，候选文件 1,360,261 字节，SHA-256 为 `a7a8893a8ac1895f70abaef9f2c1822589d362932d98ed33653ebefc0797b00e`，已通过上游内容及导入检查。归档校验继续以原始文件为准。[静态补丁](archive-static-guard.patch) · [归档校验](../../handoff/SHA256SUMS.txt)
 
+补丁候选用 Lean 4.36.0、锁定的 Mathlib 和已从源码核对的 `Main` 整文件重编成功，退出码为 0。另在临时副本末尾附 `#print axioms goldbachCut2BDFromWideRemainingLargeRows`，得到以下结果。本机以 `-j 2` 重编约 30 分 29 秒，正式送审的 30 分钟预算仍待达标。该规约的假设仍为 Wide 剩余行的逐偶数小量界。
+
+```text
+'goldbachCut2BDFromWideRemainingLargeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
 ## 给 Claude 的交接
 
 Y3 请先从 $\mathcal R(N)$ 的条件中心项推导 Poisson 展开，保留 $F_{N;d,b}$ 的筛选。如果转向标准的模 $ep$ 余项，先把新的精确中心差和非互素贡献写出来。互换因子时，请同时推导对中心项的对应变换。

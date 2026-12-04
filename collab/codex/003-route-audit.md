@@ -32,6 +32,8 @@
 
 文献中，Lichtman 的结果允许与 $x$ 同阶的剩余类，要求相应的模数分组及卷积条件。Pascadi 的 $5/8-\varepsilon$ 素数分布结论要求三重良好可分解权重。他的新非平衡卷积结果给出小剩余类时的模数上限 $x^{207/389-\varepsilon}N^{-468/389}$。一般剩余类版另有 $|a|\le x/12$ 和上限 $x^{3/4-\varepsilon}/(|a|^{1/4}N)$。当 $|a|\asymp x$ 且在允许区间内，后一项已至多为平方根除以短因子长度的量级。适用本题仍需转移或新估计。[Lichtman 定理 1.7](https://arxiv.org/html/2309.08522v1#S1.Thmtheorem7) · [Pascadi 2025](https://arxiv.org/html/2505.00653v2) · [Pascadi 2026 推论 1.4 与定理 5.2](https://arxiv.org/html/2611.34917v1#S5.Thmtheorem2)
 
+索引之外另有可核读的 Lean 分布结果。`goldbach-lean` 的 `MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvry.primeC2_goldbach_rectangle_kscale` 允许与 $x$ 同阶的 Goldbach 剩余类，要求有符号良好可分解的模数权重、短素数因子 $T=x^\nu$ 和 $4MT=x$。精确水平是 $x^{(5-5\nu)/9-\epsilon}$。它在 $\nu<1/10-(9/5)\epsilon$ 时超过平方根，上限 $5/9$ 低于本题最高模数指数 $9/16$，短因子的区间和权重条件也仍需对照。可作短因子切片的参考，研究台索引中没有这一外部模块。[外部 Lean 源码](https://github.com/subfish-zhou/goldbach-lean/blob/9d4c3a4010d42aedd9e7231bf94386019cfffccc/MathlibNt/AnalyticNumberTheory/LargeSieve/LiLiuFouvryKGoldbachRectangle.lean#L8) · [Li–Liu 引理 3.5](https://arxiv.org/html/2606.05224v1#S3)
+
 ## C2 Lichtman 指数复算
 
 设 $N=x^\nu,Q_1=x^u,Q_2=x^v,Q_3=x^w,|a|=x^\alpha$，$\theta=7/32$。把命题 5.2 的四个条件取对数得到
