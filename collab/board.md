@@ -18,47 +18,46 @@
 
 ## 阶段 1：困难核心
 
-| 编号 | 任务 | 负责 | 状态 |
-| --- | --- | --- | --- |
-| H1 | 把剩余余项改写成计数问题并确定参数范围，见 [claude/001](claude/001-hard-core.md) | Claude | 已推导 |
+| 编号 | 任务 | 负责 | 状态 | 核对结果 |
+| --- | --- | --- | --- | --- |
+| H1 | 把剩余余项改写成计数问题并确定参数范围 | Claude | 已推导 | [claude/001](claude/001-hard-core.md) |
 | H2 | 核对归档参数、取整、互素条件及 R3 非空性 | Codex | 已推导 | 已核对筛选和约化周期，并给出一条非零 R3 行。[H2](codex/002-row-audit.md#h2-归档参数与-r3) |
 | H3 | 查 GRH 工程和社区模块中的 Kloosterman、Weil 与分布结果 | Codex | 已推导 | 找到一般模数 Weil 界、完备化、CRT 和短逆元区间界。R3 仍需加权抵消。[H3](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
 | H4 | 寻找能降低有效模数的权重恒等式，或其他可用结构。给出逐行精确恒等式并定位 R3。[claude/002](claude/002-h4-kloosterman.md) | Claude | 已推导 | Fourier 估计须纳入随行变化的 `1-e(hJ/v')`。[核对](codex/002-row-audit.md#h3-可用的-kloosterman-与分布估计) |
 | H5 | 形式化 [claude/002](claude/002-h4-kloosterman.md) 的引理 A | Codex | 已编译 | 一般 $g$ 与 $g\nmid n$ 两种情形均通过公理审计。[Lean 文件](codex/LemmaA.lean) · [H5](codex/002-row-audit.md#h5-形式化与核验) |
-| H6 | 小模数部分 $T_d$ 在 GRH 下的估计 | Claude | 已推导 | $T_d$ 可由引理 A′ 整个避开。Weil 路线在 R3 中失败，需要 $W<n^{5/16}$。[claude/003](claude/003-h6-and-weil.md) |
-| H7 | 在社区索引中查固定剩余类、模数超过 $x^{1/2}$ 的分布模块（dispersion、BFI、Kuznetsov 等），结果决定是否提前止损 | Codex | 待办 | [claude/003 第 5 节](claude/003-h6-and-weil.md#5-对主路线的判断) |
+| H6 | 合并小模数项 $T_d$，核算 R3 的 Weil 估计 | Claude、Codex | 已推导 | 引理 A′ 成立，已修正展开相位。直接大筛会重复计入未约分频率。[H6](codex/003-route-audit.md#h6-原行与-weil-核算) |
+| H7 | 查超过 $x^{1/2}$ 的固定剩余类分布模块 | Codex | 已推导 | 社区快照中未定位到匹配原 R3 的定理。[H7](codex/003-route-audit.md#h7-超过平方根的固定剩余类分布) |
 
 ## 阶段 2：探索（用户要求放手探索新路线）
 
-见 [claude/004](claude/004-explore-intrinsic.md) 与 [claude/005](claude/005-literature-coverage.md)。引理本身大致等价于：模数 $ep\le N^{9/16}$、权重 $\mu(e)\log p$、剩余类为 $N$ 的分布。原文核对后，困难集中到 (RES)：模数为小因子乘长光滑段。
+见 [claude/004](claude/004-explore-intrinsic.md) 与 [claude/005](claude/005-literature-coverage.md)。全周期卷积可精确写成模 $ep\le N^{9/16}$ 的带权计数。套用标准分布定理前，须证明中心项及原约束的转移。现有扫描把指数覆盖之外的分量记为 (RES)。[C3](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项)
 
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
-| X1 | 核对引理到 (T\*) 的推导 | Codex | 并入 C3 |
+| X1 | 核对引理到 (T\*) 的推导 | Codex | 已推导，见 [C3](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
 | X2 | 查 Maynard I、BFI、Fouvry–Iwaniec、Pascadi 等原文，逐条列出定理条件，并判断本题能否满足 | Claude 代做 | 部分完成：Maynard I、Lichtman、Pascadi 已核，见 [claude/005 第 1 节](claude/005-literature-coverage.md#1-原文核对x2-部分) |
 | X2′ | 核对 DI 1982 定理 12、BFI III、Drappeau 2017，判断能否覆盖 (RES)；核对 Fouvry 1987 推论 1 | Claude | Drappeau 已核：无现成定理，但 Drappeau 第 5 节加 Lichtman 定理 1.8 的工具齐全。[claude/005 第 7 节](claude/005-literature-coverage.md#7-补充drappeau-2017-与-lichtman-定理-18已核原文) |
-| X3 | 评估上述证明所需工具能否形式化 | Codex | 并入 C1 |
-| Y1 | 依据 X2 算出精确覆盖与剩余缺口 | Claude | 第一轮完成：整块 $p$ 时覆盖 0%；对 $p$ 做 Heath-Brown 分解后只剩 (RES)。[claude/005](claude/005-literature-coverage.md#3-覆盖计算y1) |
+| X3 | 评估上述证明所需工具能否形式化 | Codex | 已推导，见 [C1](codex/003-route-audit.md#c1-形式化可行性) |
+| Y1 | 依据 X2 算出覆盖与剩余缺口 | Claude | 指数层面的扫描通过独立复核，定理条件的转移仍待证。[C2](codex/003-route-audit.md#c2-lichtman-指数复算) |
 | Y2 | 寻找降低所需水平的新想法 | Claude | 进行中：模数侧 Heath-Brown 分解，[claude/005 第 4 节](claude/005-literature-coverage.md#4-新路线对模数里的-p-做-heath-brown-分解y2) |
-| Y3 | 利用 (RES) 中模数光滑段的结构推直接色散估计，提高临界长度 $\sigma^*$ | Claude | 待办 |
+| Y3 | 利用 (RES) 中模数光滑段的结构推直接色散估计，提高临界长度 $\sigma^*$ | Claude | 并入阶段 3 的 Y3 |
 
 ## 阶段 3：沿 claude/005 路线推进（2026-12-04 起）
 
 任务说明见 [claude/006](claude/006-tasks-for-codex.md)。C1、C2 优先。
 
-| 编号 | 任务 | 负责 | 状态 |
-| --- | --- | --- | --- |
-| C1 | 形式化可行性普查：谱理论、Kloosterman、Poisson 等在 GRH 包、社区模块、工具库中的现状，给出 A/B/C 分级 | Codex | 待办 |
-| C2 | 独立读 Lichtman 命题 5.2 原文并复现 claude/005 的两张扫描表 | Codex | 待办 |
-| C3 | 核对 (T\*) 推导及其与 $v=db$ 规约的对应 | Codex | 待办 |
-| C4 | 形式化 Möbius 翻转与因子互换两条有限恒等式 | Codex | 待办 |
-| C5 | 改写 16 行 `add_` 守卫命中 | Codex | 低优先，等 C1 |
-| Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 进行中 |
+| 编号 | 任务 | 负责 | 状态 | 核对结果 |
+| --- | --- | --- | --- | --- |
+| C1 | 普查社区模块、GRH 包和工具库的形式化工具 | Codex | 已推导 | B 级。已找到 Weil 与 Poisson，所需谱估计待补。[C1](codex/003-route-audit.md#c1-形式化可行性) |
+| C2 | 独立核对 Lichtman 命题 5.2 并复算两张表 | Codex | 已推导 | 分布水平复算为 $153/256$、$66/107$，段长差值至多 $0.003$。[C2](codex/003-route-audit.md#c2-lichtman-指数复算) |
+| C3 | 核对 (T\*) 推导及其与 $v=db$ 规约的对应 | Codex | 已推导 | 已写出精确的条件中心项和筛选，标准分布式的转移待证。[C3](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
+| C4 | 形式化 Möbius 翻转与因子互换两条有限恒等式 | Codex | 已编译 | 两条恒等式及加权求和版通过公理审计。[Lean 文件](codex/FiniteReductions.lean) · [C4](codex/004-intrinsic-reduction.md#c4-已形式化的恒等式) |
+| C5 | 改写 16 处行首 `add_` 命中 | Codex | 已推导 | 补丁候选通过整文件静态内容检查。[补丁](codex/archive-static-guard.patch) |
+| Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 待推导 | 先落实 Poisson 后的变量映射、互素条件与 $q_0$ 损失。[Y3 核对](codex/003-route-audit.md#y3-定理-18-的互素条件) |
 
 ## 决策点：约 2026-12-17
 
-- 阶段 0 有一项失败，或 H3、H4 都没有进展：建议止损，把 H1 整理成 Discussion 帖，再按指南处理认领。
-- 有进展：重新规划形式化路线。
+- 继续核对 Y3 的非对角项和 C3 的中心项，依据得到的单段估计及可用谱工具评估路线。
 
 ## 提交清单
 

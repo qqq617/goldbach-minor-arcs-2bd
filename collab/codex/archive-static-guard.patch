@@ -1,0 +1,66 @@
+--- a/handoff/verified/Task2BDMidIntegratedReceipt.lean
++++ b/handoff/verified/Task2BDMidIntegratedReceipt.lean
+@@ -401,2 +401 @@
+-    simpa only [primeAdditiveError, localUnitWave_eq_additiveModel, zero_pow (by decide : 2 ≠ 0),
+-      add_zero] using hterm.trans hg
++    simpa only [primeAdditiveError, localUnitWave_eq_additiveModel, zero_pow (by decide : 2 ≠ 0), add_zero] using hterm.trans hg
+@@ -658,2 +657 @@
+-    _ ≤ (2 * Real.pi + 2) + 1 * (2 * Real.pi) :=
+-      add_le_add (add_le_add h1 h2) (mul_le_mul hInv h3 (norm_nonneg _) zero_le_one)
++    _ ≤ (2 * Real.pi + 2) + 1 * (2 * Real.pi) := add_le_add (add_le_add h1 h2) (mul_le_mul hInv h3 (norm_nonneg _) zero_le_one)
+@@ -1568,2 +1566 @@
+-      _ ≤ (C * Q) * (1 + 2 * Real.pi) + M * Q :=
+-        add_le_add (mul_le_mul_of_nonneg_right hE (by positivity))
++      _ ≤ (C * Q) * (1 + 2 * Real.pi) + M * Q := add_le_add (mul_le_mul_of_nonneg_right hE (by positivity))
+@@ -3547,2 +3544 @@
+-    _ ≤ 2 * ((P.card : ℝ) * (T * B ^ 2)) + 2 * ((P.card : ℝ) * (T * B ^ 2)) :=
+-      add_le_add (mul_le_mul_of_nonneg_left htmp (by norm_num)) le_rfl
++    _ ≤ 2 * ((P.card : ℝ) * (T * B ^ 2)) + 2 * ((P.card : ℝ) * (T * B ^ 2)) := add_le_add (mul_le_mul_of_nonneg_left htmp (by norm_num)) le_rfl
+@@ -4637,2 +4633 @@
+-    have hLB : 1 + Real.log (n : ℝ) ≤ L :=
+-      add_le_add (le_refl (1 : ℝ)) (Real.log_le_log hnR (by linarith))
++    have hLB : 1 + Real.log (n : ℝ) ≤ L := add_le_add (le_refl (1 : ℝ)) (Real.log_le_log hnR (by linarith))
+@@ -4735,2 +4730 @@
+-    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) :=
+-      add_le_add ((Complex.abs_re_le_norm _).trans (hK n (by omega) s hs)) (hN n (by omega) hEven)
++    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) := add_le_add ((Complex.abs_re_le_norm _).trans (hK n (by omega) s hs)) (hN n (by omega) hEven)
+@@ -5126,2 +5120 @@
+-    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) :=
+-      add_le_add ((Complex.abs_re_le_norm _).trans (hK n (by omega) s hs)) (hN n (by omega) hEven)
++    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) := add_le_add ((Complex.abs_re_le_norm _).trans (hK n (by omega) s hs)) (hN n (by omega) hEven)
+@@ -7790,2 +7783 @@
+-    _ ≤ (U : ℝ)^2 * (2 * L) + (U : ℝ) * ((U : ℝ) * L * 2) :=
+-      add_le_add_left (mul_le_mul_of_nonneg_right hU2 (by positivity)) _
++    _ ≤ (U : ℝ)^2 * (2 * L) + (U : ℝ) * ((U : ℝ) * L * 2) := add_le_add_left (mul_le_mul_of_nonneg_right hU2 (by positivity)) _
+@@ -8109,2 +8101 @@
+-    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) :=
+-      add_le_add (hActual.trans hB₁) (hCenter.trans hB₂)
++    _ ≤ (e / 2) * (n : ℝ) + (e / 2) * (n : ℝ) := add_le_add (hActual.trans hB₁) (hCenter.trans hB₂)
+@@ -8558,2 +8549 @@
+-    _ ≤ ((e / 3) * (n : ℝ) + (e / 3) * (n : ℝ)) + (e / 3) * (n : ℝ) :=
+-      add_le_add (add_le_add ((Complex.abs_re_le_norm _).trans (hI n (by omega) s hs))
++    _ ≤ ((e / 3) * (n : ℝ) + (e / 3) * (n : ℝ)) + (e / 3) * (n : ℝ) := add_le_add (add_le_add ((Complex.abs_re_le_norm _).trans (hI n (by omega) s hs))
+@@ -10062,2 +10052 @@
+-  have hD : (((R / q : ℕ) : ℝ) + 1) ≤ (R : ℝ) / (q : ℝ) + 1 :=
+-    add_le_add (nat_div_cast_range R q (NeZero.pos q)).1 le_rfl
++  have hD : (((R / q : ℕ) : ℝ) + 1) ≤ (R : ℝ) / (q : ℝ) + 1 := add_le_add (nat_div_cast_range R q (NeZero.pos q)).1 le_rfl
+@@ -11763,2 +11752 @@
+-    _ ≤ A₁ * (4 * (Real.sqrt (W₀ : ℝ))⁻¹) + A₂ * (2 * (W₀ : ℝ)⁻¹) + A₃ * L :=
+-      add_le_add (add_le_add (mul_le_mul_of_nonneg_left hFirst hA₁)
++    _ ≤ A₁ * (4 * (Real.sqrt (W₀ : ℝ))⁻¹) + A₂ * (2 * (W₀ : ℝ)⁻¹) + A₃ * L := add_le_add (add_le_add (mul_le_mul_of_nonneg_left hFirst hA₁)
+@@ -16812,2 +16800 @@
+-    _ ≤ A₁ * (4 * (Real.sqrt (W₀ : ℝ))⁻¹) + A₂ * (2 * (W₀ : ℝ)⁻¹) + A₃ * L :=
+-      add_le_add (add_le_add (mul_le_mul_of_nonneg_left hFirst hA₁)
++    _ ≤ A₁ * (4 * (Real.sqrt (W₀ : ℝ))⁻¹) + A₂ * (2 * (W₀ : ℝ)⁻¹) + A₃ * L := add_le_add (add_le_add (mul_le_mul_of_nonneg_left hFirst hA₁)
+@@ -19207,2 +19194 @@
+-    _ ≤ 2 * N^(-(3 / 16 : ℝ)) * T^4 * L^2 + N^(-(3 / 16 : ℝ)) * T^5 * L^2 :=
+-      add_le_add hBoundF hBoundG
++    _ ≤ 2 * N^(-(3 / 16 : ℝ)) * T^4 * L^2 + N^(-(3 / 16 : ℝ)) * T^5 * L^2 := add_le_add hBoundF hBoundG
+@@ -19265,2 +19251 @@
+-    _ ≤ |(A - B).re| + |(B - C).re| + |C.re| :=
+-      add_le_add (abs_add_le (A - B).re (B - C).re) (le_refl |C.re|)
++    _ ≤ |(A - B).re| + |(B - C).re| + |C.re| := add_le_add (abs_add_le (A - B).re (B - C).re) (le_refl |C.re|)
+@@ -22617,2 +22602 @@
+-    _ ≤ (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) :=
+-      add_le_add (add_le_add (add_le_add hY hZ) hX) hR
++    _ ≤ (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) + (e / 4) * (n : ℝ) := add_le_add (add_le_add (add_le_add hY hZ) hX) hR
