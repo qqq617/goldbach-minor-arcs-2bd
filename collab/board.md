@@ -53,7 +53,7 @@
 | C3 | 核对 (T\*) 推导及其与 $v=db$ 规约的对应 | Codex | 已推导 | 已写出精确的条件中心项和筛选，标准分布式的转移待证。[C3](codex/004-intrinsic-reduction.md#c3-从全周期到精确余项) |
 | C4 | 形式化 Möbius 翻转与因子互换两条有限恒等式 | Codex | 已编译 | 两条恒等式及加权求和版通过公理审计。[Lean 文件](codex/FiniteReductions.lean) · [C4](codex/004-intrinsic-reduction.md#c4-已形式化的恒等式) |
 | C5 | 改写 16 处行首 `add_` 命中 | Codex | 已推导 | 补丁候选通过整文件静态内容检查。[补丁](codex/archive-static-guard.patch) |
-| Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 待推导 | 先落实 Poisson 后的变量映射、互素条件与 $q_0$ 损失。[Y3 核对](codex/003-route-audit.md#y3-定理-18-的互素条件) |
+| Y3 | 用 Drappeau 色散框架与 Lichtman 定理 1.8 推 (RES)，先做单段 | Claude | 待推导 | 互素分量可取 $q_0=1$，已得到精确相位及系数平方范数。一般互素条件、中心项与总估计待证。[Y3 代换](codex/005-y3-crt.md) |
 
 ## 决策点：约 2026-12-17
 
