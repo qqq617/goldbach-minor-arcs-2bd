@@ -57,19 +57,19 @@
 
 ## 阶段 4：路线 W，只用 Weil 的色散（2026-12-04 起）
 
-C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W 以 Fouvry 1984 推论 2(i)（Li–Liu 引理 3.5）为核心工具，水平上限 $5/9$。说明见 [claude/008](claude/008-reply-and-route-w.md)。
+C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W 使用 Fouvry 1987 推论 2(i)（Li–Liu 引理 3.5）、Maynard 及 Polymath8a。Fouvry 的水平上限为 $5/9$。说明见 [claude/008](claude/008-reply-and-route-w.md) 和 [D5](codex/007-polymath-weil.md)。
 
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
-| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 中，D3 之后 |
-| D2 | 归档编译时间画像与压缩方案 | Codex | 暂缓（用户决定先做出数学） |
-| D5 | 核对 Polymath8a 定理 5.8 (i)(ii)(iv)：剩余类一致性、$\delta$ 的作用、模数假设相容性、形式化缺口。见 [claude/010](claude/010-y5-polymath-weil.md#6-分工) | Codex | 最高 |
-| D3 | 比较 K 型（Kuznetsov 加 DI，窄特例见 claude/012 第 4 节）与 D 型（$\mathrm{Kl}_3$ 平方根界）输入的形式化工作量 | Codex | 高，D5 之后 |
-| D4 | 核对 Zhang 型估计（Maynard I 第 17 节）对剩余类 $\lvert a\rvert\approx x$ 的一致性 | Codex | 中（D5 成立则降级） |
-| Y4 | 路线 W 在 R 上的覆盖计算 | Claude | 已推导：只用 Weil 时剩 $\tau_3$ 型分量。[claude/009](claude/009-route-w-coverage.md) |
-| Y5 | P2：处理 $\tau_3$ 型分量 | Claude | 已推导：角色互换无效；Polymath8a 只用 Weil 的 Type I/II 在模数灵活、水平不超过约 $0.5125$ 时覆盖全部形状。[claude/010](claude/010-y5-polymath-weil.md) |
-| Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 已推导：$\ell<43/84$ 时一段 $\le1/3$、两段每段 $\le1/6$ 可覆盖；主分量（一段长约 $t$）收不掉，硬核归结为 (RES)。[claude/011](claude/011-y6-modulus-rigidity.md) |
-| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 已推导：两个思路都失败，只得到小估计 W2（$\kappa<N<2/3-\ell$，待证）。剩余为真正的 Type III，需要谱方法或 Deligne。[claude/012](claude/012-core-attempts.md) |
+| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 待推导。依赖闭包已计量，正从锁定版源码重建定理入口。 |
+| D2 | 归档编译时间画像与压缩方案 | Codex | 搁置（用户决定先做出数学） |
+| D5 | 核对 Polymath8a 定理 5.8 (i)(ii)(iv)：剩余类一致性、$\delta$ 的作用、模数假设相容性、形式化缺口 | Codex | 已推导。剩余类一致性和参数已核。应用仍需模数密可分、原筛选的转移及多极点一元 Weil 界。[D5](codex/007-polymath-weil.md) |
+| D3 | 比较 K 型两尖点谱估计与 D 型 Type III 相关和的形式化工作量 | Codex | 待推导。两尖点版本预计补 1.6–4.25 万行 Lean。D 型输入正在核对。[K 型](codex/006-spectral-and-maynard.md#d3-谱路线的最小交付) |
+| D4 | 核对 Zhang 型估计（Maynard I 第 17 节）对剩余类 $\lvert a\rvert\approx x$ 的一致性 | Codex | 已推导。第 17 节指数和对大剩余类一致，完整命题的转移待证。[D4](codex/006-spectral-and-maynard.md#d4-maynard-的大剩余类) |
+| Y4 | 路线 W 在 R 上的覆盖计算 | Claude | 已推导。按正确 T2 上限重算后，旧工具仍留下三因子及更多因子的形状。[复算](codex/006-spectral-and-maynard.md#y4-覆盖扫描校正) |
+| Y5 | P2：处理 $\tau_3$ 型分量 | Claude、Codex | 已推导。连续形状 $(1/3,1/3,1/3)$ 排除 $0.5125$ 的全覆盖，零松弛上限为 $43/84$。[claude/011](claude/011-y6-modulus-rigidity.md) · [D5](codex/007-polymath-weil.md#指数条件与连续反例) |
+| Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 待推导。已有模型扫描。实际模数的 2 重密可分充分条件为 $2s<f+\delta$。长光滑主分量转入 Y6′。[claude/011](claude/011-y6-modulus-rigidity.md) · [D5 核对](codex/007-polymath-weil.md#对-claude011-的核对) |
+| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 待推导。W1 超出参数，W2 的互反律、坏公因子和中心项在核对。[claude/012](claude/012-core-attempts.md) |
 | Y8 | 写出 K 型输入（最小谱定理）的精确陈述，供 D3 对照 | Claude | 进行中 |
 | Y7 | 水平高于约 $0.52$ 的部分（约占 R 的 44%） | Claude | 待推导 |
 
