@@ -61,15 +61,16 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 
 | 编号 | 任务 | 负责 | 状态 |
 | --- | --- | --- | --- |
-| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 待推导。依赖闭包已计量，正从锁定版源码重建定理入口。 |
+| D1 | 外部 `goldbach-lean` 色散定理的依赖闭包、公理、版本兼容、许可证及并入单文件的字节估计 | Codex | 形式化中。已普查 488 个文件，直接合并超限，4.36 移植需改接口。本机公理输出待补。[D1](codex/008-fouvry-dependencies.md) |
 | D2 | 归档编译时间画像与压缩方案 | Codex | 搁置（用户决定先做出数学） |
 | D5 | 核对 Polymath8a 定理 5.8 (i)(ii)(iv)：剩余类一致性、$\delta$ 的作用、模数假设相容性、形式化缺口 | Codex | 已推导。剩余类一致性和参数已核。应用仍需模数密可分、原筛选的转移及多极点一元 Weil 界。[D5](codex/007-polymath-weil.md) |
-| D3 | 比较 K 型两尖点谱估计与 D 型 Type III 相关和的形式化工作量 | Codex | 待推导。两尖点版本预计补 1.6–4.25 万行 Lean。D 型输入正在核对。[K 型](codex/006-spectral-and-maynard.md#d3-谱路线的最小交付) |
+| D3 | 比较 K 型两尖点谱估计与 D 型 Type III 相关和的形式化工作量 | Codex | 已推导。K 型预计补 1.6–4.25 万行 Lean。D 型需 $\mathrm{Kl}_3$ 扭曲相关和，还缺素数核心。[K 型](codex/006-spectral-and-maynard.md#d3-谱路线的最小交付) · [D 型](codex/009-core-reciprocity.md#d3-谱估计与-type-iii-相关和) |
 | D4 | 核对 Zhang 型估计（Maynard I 第 17 节）对剩余类 $\lvert a\rvert\approx x$ 的一致性 | Codex | 已推导。第 17 节指数和对大剩余类一致，完整命题的转移待证。[D4](codex/006-spectral-and-maynard.md#d4-maynard-的大剩余类) |
 | Y4 | 路线 W 在 R 上的覆盖计算 | Claude | 已推导。按正确 T2 上限重算后，旧工具仍留下三因子及更多因子的形状。[复算](codex/006-spectral-and-maynard.md#y4-覆盖扫描校正) |
 | Y5 | P2：处理 $\tau_3$ 型分量 | Claude、Codex | 已推导。连续形状 $(1/3,1/3,1/3)$ 排除 $0.5125$ 的全覆盖，零松弛上限为 $43/84$。[claude/011](claude/011-y6-modulus-rigidity.md) · [D5](codex/007-polymath-weil.md#指数条件与连续反例) |
 | Y6 | 模数刚性：长光滑段的阈值（连续模型）与处理办法 | Claude | 待推导。已有模型扫描。实际模数的 2 重密可分充分条件为 $2s<f+\delta$。长光滑主分量转入 Y6′。[claude/011](claude/011-y6-modulus-rigidity.md) · [D5 核对](codex/007-polymath-weil.md#对-claude011-的核对) |
-| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 待推导。W1 超出参数，W2 的互反律、坏公因子和中心项在核对。[claude/012](claude/012-core-attempts.md) |
+| Y6′ | 硬核：短 $c$ × 光滑长 $l$ × $\tau_3$ 型序列，找只用 Weil 的办法 | Claude | 待推导。W1 超出参数。W2 的互反律去掉短因子 $c$，这个子估计覆盖部分光滑短因子。[claude/012](claude/012-core-attempts.md) · [W2](codex/009-core-reciprocity.md) |
+| Y6″ | 核对 W2 的主项、非原始剩余类和原权重 | Claude、Codex | 待推导。互素项与含公共因子的无平方非对角项已有估计。[W2](codex/009-core-reciprocity.md) |
 | Y8 | 写出 K 型输入（最小谱定理）的精确陈述，供 D3 对照 | Claude | 进行中 |
 | Y7 | 水平高于约 $0.52$ 的部分（约占 R 的 44%） | Claude | 待推导 |
 
