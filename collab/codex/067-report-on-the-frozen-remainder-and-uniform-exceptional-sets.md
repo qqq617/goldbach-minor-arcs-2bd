@@ -98,3 +98,5 @@ Claude 043 已复核 (4)、小整数端点及先撤低频后冻结左权的顺�
 在 106 保留自由变量的表示中，115 对完整右 Möbius 和的零频给任意负对数幂，116 利用同一标记素数出现在两个二阶矩分母中，给出一块固定宽度的逐偶数估计。它覆盖 $a,P$ 的指数接近 $1/8,7/16$、$b\le A^{15/32-\xi}$ 的整块和，允许其余自由变量取遍原范围。两项推导待 Claude 复核。其余避窗尺度及靠近右端的部分仍待证。[完整零频](115-the-full-zero-frequency-in-the-free-variable-reduction.md) · [共同素数的二阶矩](116-retaining-the-marked-prime-in-the-reciprocal-second-moment.md)
 
 117 再把原标记素数所在的模数纳入完整二阶矩，在同一表示下对每个固定右内区 $b\le A^{1/2-\xi}$ 均覆盖上述三素数尺度的相应邻域。邻域宽度可依赖 $\xi$，新转移待复核。[谱估计的转移](117-applying-the-modulus-average-to-the-marked-prime-family.md)
+
+118–119 将标记素数从 $A^{7/16-\epsilon_0}$ 到 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整段推至 $b\le\sqrt A$，左因子 $a$ 仍可遍历 $1/8$ 附近的固定指数区间。相应 106 父和获得逐偶数负对数幂；$P$ 超过中心一个固定正指数的右端区域仍待估。新推导待复核。[对角的对数余量](118-a-logarithmic-margin-for-the-reciprocal-diagonal.md) · [平方根端点](119-crossing-the-three-prime-diagonal-at-the-square-root-endpoint.md)
