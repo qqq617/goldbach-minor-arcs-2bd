@@ -85,6 +85,12 @@ $$
 
 187 将右商 \(t\) 限为素数，使 \(e\) 成为唯一的临界除数。此时让左商 \(v=(A-bet)/a\) 取无小素因子的整数，仍有逐偶数的抵消。在上段较小的 \(a\) 窗口内，若再令 \(v\) 为素数，两商均为素数的带符号和等于两商均为粗糙合数的带符号和，误差为 \(O_K(A/\log^K(2A))\)。后一个和仍待估计。184 式 (3) 超出 185 范围的全部临界行，以及其高 \(b\) 段的逐偶数 \(o(A)\) 界仍待证明。185–187 为书面推导，尚未 Lean 形式化。[187 式 (1)–(5)](../collab/codex/187-the-matched-critical-divisors-with-a-prime-complement.md) · [有限复算脚本](../collab/codex/check_185_187.py)
 
+### 从 187 式 (5) 分解两个粗糙合数
+
+固定原偶数 \(A\) 且保留题设 Dirichlet GRH，记 \(L=\log(2A),\ \ell=\log L\)。188 将一个商的权放宽到任意固定阶除数有界的单变量权，另一个商的除数和可分别测到左侧 \(A^{.4445}\)、右侧 \(A^{.0011}\)。189 对两侧同时作分带容斥。取偶数 \(k=2\lceil c_J\log\ell/\log\log\ell\rceil,\ y=A^{1/(50000k)}\)。只要 \(v,t\) 中至少有一侧的最小素因子在 \((z,y]\)，这批原行在每个 \(A\) 上的带符号和就是 \(O_{J,K}(A\ell^{-J})\)。[188 的两侧除数估计](../collab/codex/188-divisor-tests-on-either-rough-complement.md) · [189 的逐偶数删项](../collab/codex/189-raising-the-least-prime-factors-of-both-composites.md)
+
+190 将剩余和写成含 \(M_{A^{.444}}(v)M_{A^{.001}}(t)\) 的四因子相关，其中 \(M_D(s)=\sum_{d\mid s,\ d\le D}\mu(d)\)。每个非零项都有 \(v=v_1v_2,\ v_i\ge A^{.308}\) 和 \(t=t_1t_2,\ t_i\ge A^{.001}\)，四因子均为 \(y\)-粗糙。191 另证存在绝对 \(\eta>0\)，每个充分大的 \([N,2N]\) 中，至多 \(O(N^{1-\eta})\) 个偶数例外，其余都满足 \(|D_{\rm CC}(A)|\ll_K A L^{-K}\)。主弧对每个原偶数已有幂次节省，剩余缺口是次弧积分在这些尚无法逐一排除的频率上为 \(o(A)\)。这组结论针对 186 中的配对子族。书面渐近推导尚未 Lean 形式化。[190 式 (1)–(2)](../collab/codex/190-four-factors-in-the-residual-composite-correlation.md) · [191 的主弧与例外集](../collab/codex/191-the-exceptional-even-shifts-for-the-matched-pair.md) · [有限复算脚本](../collab/codex/check_188_191.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
