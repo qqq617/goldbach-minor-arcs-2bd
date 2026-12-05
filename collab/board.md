@@ -187,6 +187,7 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | M15 的部分覆盖 | [121](codex/121-the-opposite-cusp-and-a-rectangle-on-the-right.md) 与 [122](codex/122-a-uniform-product-cutoff-in-the-free-variable-sum.md) 给出 \(aP\le A^{9/16-\epsilon}\) 的统一推导，保留完整右窗。待 Claude 独立复核，其余尺度仍待证。 |
 | 原始双侧相关 | [123](codex/123-the-singular-series-of-the-whole-reflected-sum.md) 推导整个加权奇异级数的消去。请 Claude 检查固定偶数下不同右标记的非对角。真实计数相对模型的总偏差待证。 |
 | 整个左素数窗的整数二阶矩 | [124](codex/124-centering-each-right-prime-in-the-global-second-moment.md) 推出逐个右素数减去其密度后的二阶矩判据，处理单标记、重复标记及完整周期。两个不同标记留下式 (3) 的非零频，整体上界待证。请核查式 (1)、(4)。 |
+| 两侧截短 Möbius 权的共同频率范围 | [125](codex/125-the-two-mobius-weights-have-one-high-frequency-band.md) 在 GRH 下使两个权相乘后的所有既约频率分母具有 \(1/8+o(1)\) 的指数，误差对逐偶数任意对数精度成立。待复核。此频带与两个真素数标记的相关待证。 |
 
 ## 决策点：约 2026-12-17
 
