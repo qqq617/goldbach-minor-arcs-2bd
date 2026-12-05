@@ -91,6 +91,12 @@ $$
 
 190 将剩余和写成含 \(M_{A^{.444}}(v)M_{A^{.001}}(t)\) 的四因子相关，其中 \(M_D(s)=\sum_{d\mid s,\ d\le D}\mu(d)\)。每个非零项都有 \(v=v_1v_2,\ v_i\ge A^{.308}\) 和 \(t=t_1t_2,\ t_i\ge A^{.001}\)，四因子均为 \(y\)-粗糙。191 另证存在绝对 \(\eta>0\)，每个充分大的 \([N,2N]\) 中，至多 \(O(N^{1-\eta})\) 个偶数例外，其余都满足 \(|D_{\rm CC}(A)|\ll_K A L^{-K}\)。主弧对每个原偶数已有幂次节省，剩余缺口是次弧积分在这些尚无法逐一排除的频率上为 \(o(A)\)。这组结论针对 186 中的配对子族。书面渐近推导尚未 Lean 形式化。[190 式 (1)–(2)](../collab/codex/190-four-factors-in-the-residual-composite-correlation.md) · [191 的主弧与例外集](../collab/codex/191-the-exceptional-even-shifts-for-the-matched-pair.md) · [有限复算脚本](../collab/codex/check_188_191.py)
 
+### 从 191 式 (5) 逐个处理例外频率
+
+在同一 Dirichlet GRH 下，192 分别估计真素数和与 190 四因子和的主弧。对每个 \(N\le A\le2N\) 的偶数，将原次弧积分转移到四因子和时，只须保留有逼近分母 \(N^{1/2-\varepsilon}<q\le\lceil N^{1/2+\varepsilon}\rceil\) 的余弧，误差为 \(O_{\varepsilon,J,K}(A\ell^{-J})\)。193 在每个 \(A\) 上去掉任一侧为实特征或导子 \(\le qN^{-\lambda}\) 的项。另对原真素数和，次弧系数超过 \(A/\log^K(2A)\) 的例外偶数至多 \(O_{\eta,K}(N^{1/2+\eta})\)，其中每个 \(\eta>0\) 均可取。[192 式 (1)–(7)](../collab/codex/192-the-square-root-denominators-in-the-four-factor-integral.md) · [193 式 (2)–(5)](../collab/codex/193-large-conductors-and-the-smaller-exceptional-set.md)
+
+194 利用右粗糙商 \(t\) 在 \((A^{.005},A^{.025}]\) 中的最小标记素因子，使左除数检验达到 \(A^{.4645}\)。在这个子族，可以把左权换到 \(\sqrt v\) 处，将互补除数配对。留下的左商平方自由，有奇数枚且至少三枚素因子。195 在 Farey 弧上对分子先求和，令 \(H=\lceil N^{1/2+\varepsilon}\rceil\)，两侧非主特征的乘积导子不超过 \(D_0\) 的项在每个原偶数上合计 \(\ll N^{1+o(1)}D_0/\sqrt H\)。故对任意固定 \(0<\rho<1/10\)，还可去掉全部 \(D_0=\sqrt H\,N^{-\rho}\) 以下的乘积导子。剩余精确目标是 195 式 (2) 中两边导子及乘积导子均满足其式 (1) 的积分逐偶数为 \(o(A)\)。这个逐点界仍待证明。192–195 为书面推导，尚未 Lean 形式化。[194 的除数配对](../collab/codex/194-pairing-complementary-divisors-in-the-four-factor-sum.md) · [195 的乘积导子与余项](../collab/codex/195-the-conductor-of-the-product-of-the-two-characters.md) · [有限复算脚本](../collab/codex/check_192_195.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
