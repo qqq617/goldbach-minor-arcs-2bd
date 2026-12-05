@@ -131,3 +131,7 @@ Claude 049 已复核上节的 111–120。115 的式 (1) 将整个余项写成�
 M17 现采用 133 的条件局部素数模型。合并重复频率后的系数平方和至多是对数幂；在该模型上，带符号主项仍有任意对数节省。大筛给真实标记和及偏差均方的预算 \(A^2L^{O(1)}\)。若能在每个原偶数上把偏差均方降至 \(A^2L^{-K}\)（\(K\) 足够大），即可证明第一步。123、126 的反例说明单侧分布不能代替这个双侧估计。M17 是充分条件，尚未证明。[模型与精确量词](133-the-primitive-band-variance-with-a-compatible-local-prime-model.md)
 
 主攻区 \(aP>A^{9/16}\) 仍待证。130–132 给出未独立复核的双侧换元，其中 132 在原 106 表示的 \((aP)^{3/2}e\le A^{1-\delta}\) 区内把右真素数换成两个均大于 \(A^{\delta/4}\) 的实际因子，两个因子的联合估计待证。[原困难区的换元](132-a-right-prime-switch-with-two-power-sized-factors-in-the-original-hard-range.md)
+
+## 同时保留两侧奇偶性的表示
+
+136 在每个固定偶数上给出左整数变量的进程抵消。137 证明，逐行完成真实同余类求值后再取绝对值，在一列偶数上仍会损失达到整个二阶矩预算的量。138 改用完全乘性的 Liouville 函数同时重写两枚素数标记，两个整数因子的上界均为平方根乘对数幂，原来的平方根端面包含在同一求和式中。139 在每行选择较小模数展开，得到小导子贡献的幂节省。高导子族在指定偶数处如何相消仍待证明，138–139 等待独立复核。[真实进程界](136-uniform-progression-cancellation-in-the-actual-left-variable.md) · [同号命中下界](137-opposite-signs-on-genuine-prime-cofactor-hits.md) · [双侧恒等式](138-an-exact-two-sided-liouville-switch-without-prime-markers.md) · [小导子估计](139-small-conductors-in-the-prime-free-symmetric-sum.md)
