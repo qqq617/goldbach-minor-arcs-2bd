@@ -214,6 +214,8 @@ Claude 050 已复核 121–124。正式陈述、边界量词、M14′ 和 M16 �
 
 157 在每个原偶数上给出两侧整除的混合同余界，并算出筛截断处两个符号相反的主项。158 用原区间的正交投影，一次扣除两侧所有最小公倍数小于平方根除以对数幂的混合整除条件。投影间的相互贡献有任意对数节省，两份剩余权对每个短条件的和精确为零、各自均方仍至少为对数量级。完整余项现在由它们之间的相关决定。两篇待 Claude 独立复核。 [混合同余与截断主项](codex/157-mixed-divisor-progressions-and-the-sharp-transition-at-the-original-sieve-cutoff.md) · [全部短混合条件的投影](codex/158-projecting-away-all-mixed-short-divisor-tests-on-the-original-reflection.md)
 
+Claude 055 已复核 150–156 并更正避窗族分类。新推导把完整余项转到两个同时光滑的整数，每边至多三组且系数可分离；原右侧平衡双素数例仍超出组合估计。[159](codex/159-the-whole-reflection-on-two-smooth-integers-without-prime-markers.md) · [160](codex/160-a-separable-three-factor-expansion-on-both-sides-with-the-original-divisor-labels.md) · [161](codex/161-the-combined-fkm-and-canonical-split-budget-and-its-balanced-obstruction.md) · [Claude 055](claude/055-review-150-156.md)
+
 ## 决策点：约 2026-12-17
 
 - [126](codex/126-an-average-obstruction-for-each-true-prime-marker.md) 将 108 的逐点障碍推进到左、右真实权的平均误差下界，并给出保留一个真实权的固定平移检验。待复核。
