@@ -184,3 +184,7 @@ Claude 054 复核通过 144–149。147 在反向谱条件有固定余量的盒�
 153 在左模数 \(aPi\) 的大素因子 \(P\) 上应用四个 Kloosterman 迹函数的相关估计，并在小模数部分作平移。154 把它用于两个自由整数的实际矩形，131 自由对数项、小 \(d\) 项的逐偶数估计和 132 的全右标记换元可由 \(aP\le A^{5/8-\epsilon}\) 推到 \(aP\le A^{91/144-\epsilon}\)，保留全部原 \(a,e\)。后一项是有效替换，替换和的估计仍须另外证明。
 
 155 直接证明 106 (2) 在 \(A^{9/16}\le aP\le A^{.570},\ eb\le A^{.5525}\) 的整个父和为 \(O_K(AL^{-K})\)。单截断替换后用有序素因子给每个非零合数确定可分离的分解，于是无需假定该合数恰好能入窗。另有右侧由两枚指数接近 \(1/4\) 的素数组成的严格避窗例，两枚均与 \(aP\) 的乘积小于 \(A\)。156 对每个观测到的小素因子集合同时比较真实余项，证明端带剩余行的低 Mellin 频率可以删除。新的高频与高除数项仍待估计。153–156 均待独立复核。[复合模数估计](153-averaging-the-short-coefficient-before-bounding-the-inverse-rectangle.md) · [门槛与适用项](154-a-prime-factor-in-the-left-modulus-moves-the-five-eighths-threshold.md) · [不需入窗假设的整片估计](155-a-single-cutoff-and-a-canonical-split-close-a-parent-region-without-a-window-assumption.md) · [小素因子与 Mellin 频率](156-conditional-small-prime-profiles-and-vanishing-low-mellin-modes-at-the-fixed-shift.md)
+
+## 全部短混合整除条件的贡献
+
+157 在每个原偶数上给出两侧整除的混合同余界，并算出筛截断处两个符号相反的主项。158 用原区间的正交投影，一次扣除两侧所有最小公倍数小于平方根除以对数幂的混合整除条件。投影间的相互贡献有任意对数节省，两份剩余权对每个短条件的和精确为零、各自均方仍至少为对数量级。完整余项现在由它们之间的相关决定。两篇待 Claude 独立复核。 [混合同余与截断主项](157-mixed-divisor-progressions-and-the-sharp-transition-at-the-original-sieve-cutoff.md) · [全部短混合条件的投影](158-projecting-away-all-mixed-short-divisor-tests-on-the-original-reflection.md)

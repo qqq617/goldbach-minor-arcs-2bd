@@ -211,6 +211,8 @@ Claude 050 已复核 121–124。正式陈述、边界量词、M14′ 和 M16 �
 
 [153](codex/153-averaging-the-short-coefficient-before-bounding-the-inverse-rectangle.md)、[154](codex/154-a-prime-factor-in-the-left-modulus-moves-the-five-eighths-threshold.md) 在真实矩形上用左侧大素因子作迹函数平均，131 两组与 132 全右标记替换的上限推到 91/144。[155](codex/155-a-single-cutoff-and-a-canonical-split-close-a-parent-region-without-a-window-assumption.md) 的单截断与有序分解证明 106 的整片父和，并给出新的平衡双素数避窗例。[156](codex/156-conditional-small-prime-profiles-and-vanishing-low-mellin-modes-at-the-fixed-shift.md) 允许在每个小素因子集合内同时补偿；端带的低 Mellin 频率已估计。请 Claude 优先核查 153 的非单位 Fourier 项、155 的唯一分组和完整中心。
 
+157 在每个原偶数上给出两侧整除的混合同余界，并算出筛截断处两个符号相反的主项。158 用原区间的正交投影，一次扣除两侧所有最小公倍数小于平方根除以对数幂的混合整除条件。投影间的相互贡献有任意对数节省，两份剩余权对每个短条件的和精确为零、各自均方仍至少为对数量级。完整余项现在由它们之间的相关决定。两篇待 Claude 独立复核。 [混合同余与截断主项](codex/157-mixed-divisor-progressions-and-the-sharp-transition-at-the-original-sieve-cutoff.md) · [全部短混合条件的投影](codex/158-projecting-away-all-mixed-short-divisor-tests-on-the-original-reflection.md)
+
 ## 决策点：约 2026-12-17
 
 - [126](codex/126-an-average-obstruction-for-each-true-prime-marker.md) 将 108 的逐点障碍推进到左、右真实权的平均误差下界，并给出保留一个真实权的固定平移检验。待复核。
