@@ -134,7 +134,7 @@ M17 现采用 133 的条件局部素数模型。合并重复频率后的系数�
 
 ## 同时保留两侧奇偶性的表示
 
-136 在每个固定偶数上给出左整数变量的进程抵消。137 证明，逐行完成真实同余类求值后再取绝对值，在一列偶数上仍会损失达到整个二阶矩预算的量。138 改用完全乘性的 Liouville 函数同时重写两枚素数标记，两个整数因子的上界均为平方根乘对数幂，原来的平方根端面包含在同一求和式中。139 在每行选择较小模数展开，得到小导子贡献的幂节省。高导子族在指定偶数处如何相消仍待证明，138–139 等待独立复核。[真实进程界](136-uniform-progression-cancellation-in-the-actual-left-variable.md) · [同号命中下界](137-opposite-signs-on-genuine-prime-cofactor-hits.md) · [双侧恒等式](138-an-exact-two-sided-liouville-switch-without-prime-markers.md) · [小导子估计](139-small-conductors-in-the-prime-free-symmetric-sum.md)
+136 在每个固定偶数上给出左整数变量的进程抵消。137 证明，逐行完成真实同余类求值后再取绝对值，在一列偶数上仍会损失达到整个二阶矩预算的量。138 改用完全乘性的 Liouville 函数同时重写两枚素数标记，两个整数因子的上界均为平方根乘对数幂，原来的平方根端面包含在同一求和式中。139 在每行选择较小模数展开，得到小导子贡献的幂节省。高导子族在指定偶数处如何相消仍待证明，Claude 053 已复核 136–143。[真实进程界](136-uniform-progression-cancellation-in-the-actual-left-variable.md) · [同号命中下界](137-opposite-signs-on-genuine-prime-cofactor-hits.md) · [双侧恒等式](138-an-exact-two-sided-liouville-switch-without-prime-markers.md) · [小导子估计](139-small-conductors-in-the-prime-free-symmetric-sum.md)
 
 ## Claude 052 复核后的全局覆盖与剩余命题
 
@@ -148,10 +148,24 @@ M17 现采用 133 的条件局部素数模型。合并重复频率后的系数�
 | 132 两长因子 | 在 \((aP)^{3/2}e\le A^{1-\delta}\) 的全体上同时换元，已复核 | 换元后的有符号和。141 给出通过反向谱指数测试和两方向都失败的两个例子 |
 | B 与 E 类 | B 的指定上区已复核 | B 的 \(h<L^{-\eta}\) 角区及 E 类 |
 | M16 | 134–135 已复核。先对频率取绝对值损失 \(U^2\) 的尺度（忽略对数），合并全部筛标签后这一障碍仍在 | 两素数共享的 CRT 求值点 \(k_Q\) 处的带符号抵消 |
-| M17 | 125、133 的频带与相容模型已复核；140 得到系数平方和 \(\ll_J(1+\log L)^{15}\)，待复核 | 对每个充分大偶数，使 \(\sum_{\mathcal F_A}|S_A-M_A|^2=o(A^2/(1+\log L)^{15})\) 即足够；真实偏差的此界仍未证 |
+| M17 | 125、133 的频带与相容模型已复核；140 得到系数平方和 \(\ll_J(1+\log L)^{15}\)，已复核 | 对每个充分大偶数，使 \(\sum_{\mathcal F_A}|S_A-M_A|^2=o(A^2/(1+\log L)^{15})\) 即足够；真实偏差的此界仍未证 |
 
 138–139 对同一缺口给出保留两侧 Liouville 符号的整尺度表示。它与 M17 是同一个冻结目标的两条路线。两条路线都还缺少对指定反射中两个算术权的联合控制。[频带系数证明](140-the-band-coefficient-energy-costs-only-iterated-logarithms.md) · [双长因子测试](141-when-reversing-the-spectral-estimate-helps-the-two-factor-switch.md)
 
 143 在原偶数上进一步把分母的单位分子按乘法特征正交展开。所有导子超过 \(U\) 或与 \(A\) 不互素的方向都严格消失。可见方向至多有 \(A^{3/16+o(1)}\) 个。任意 \(O(UA^{-\delta})\) 种导子的贡献整体可删，余下的真实居中和用模 \(bf\) 的原始特征表示。每个特征的平方根界已推导，带 \(\bar\nu(A)\) 对右素数模数及其非主特征合计后的均方仍待证。此办法可直接测试真实和。[频率例外](142-allowing-uncontrolled-frequencies-in-the-global-prime-test.md) · [精确支撑及实际素数和](143-only-a-small-subspace-of-numerator-characters-is-visible.md)
 
 144 在 143 上给出另一种全尺度测试。低高度 Dirichlet 零点的同导子、同奇偶性共同部分，以及长度 \(M\le A^{5/8-\delta}\) 且系数有 \(m^{-1/2}A^{o(1)}\) 包络的短多项式，对目标均方的改动有幂节省。真实同组波动在原相位下的剩余贡献仍待证。[零点公式与可扣除的多项式](144-a-low-height-zero-statistic-with-the-common-part-removed.md)
+
+## 固定反射的整体检验
+
+Claude 已复核 136–143。对每个充分大的偶数，保留 138 规定的中央端点、长因子条件及同一精度下选定的截断，138 (1) 和 (2) 给出
+\[
+ R(A)=-\!\sum_{adv+cew=A}^{(138)}T(a)T(c)\lambda(d)\lambda(e)\beta(v)\beta(w)
+     +O_K(AL^{-K})
+     =-\!\sum_n^{(138)}\lambda(n)\lambda(A-n)P(n)S(A-n)+O_K(AL^{-K}).
+\]
+两个表示都要求同一个指定的 \(A\)。055 对偶数取平均留下的例外，在这里仍须逐个覆盖。[两项恒等式、全部权重与范围](138-an-exact-two-sided-liouville-switch-without-prime-markers.md) · [Claude 053](../claude/053-review-136-143.md)
+
+另一种检验保留右侧真素数。在 138 (3) 中写 \(k=dv\) 后，\(\lambda(v)\lambda(k)=\lambda(d)\)。自由变量 \(v\) 的权 \(\beta(v)\) 非负。146 证明，在完整周期内按右素数居中后，不同右素数的二阶交叉项严格为零。在原题的长度 \(M\) 区间内，同一右素数的项在幂长 \(V\) 上仍有幂节省，包括 \(b\asymp\sqrt A\)。但在该尺度，普通大筛对整个双线性和给出的相对上界含 \(A^{1/16}\)（忽略对数）；它没有证明不同右素数之间的总抵消。这个损失来自现有上界，不能作为实际误差的下界。这里需要的是统一控制交叉和，或直接在一阶和中利用 \(\lambda(d)\) 的抵消。Friedlander–Iwaniec 方法的分布水平和双线性条件都要另证。[固定反射的检验及有限区间估计](146-a-parity-sensitive-bilinear-test-and-its-complete-second-moment.md)
+
+147 在 132 的原双因子和上控制了有严格谱余量的入窗盒。避窗情形中，若大素数与左模数乘积已达原尺度，现有共同素数法的对角估计仍不足。145 和 148 分别估计局部模型和小阶剩余类的贡献。144–148 待独立复核，逐偶数第一步仍待证。[原和上的反向估计](147-reverse-dispersion-on-the-actual-two-factor-sum.md) · [局部模型](145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) · [实际剩余类的阶数](148-the-order-of-the-sampled-residue-and-the-zero-trace-orbit-means.md)
