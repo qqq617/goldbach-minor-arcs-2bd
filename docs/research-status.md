@@ -107,6 +107,12 @@ $$
 
 199 处理端点 \(T=N\)，用真实四因子权对每个反射移位做联合上筛。此时可以对每个原偶数删去素数模、半素数模乃至 \(\omega(q)\le\ell/4\) 的全部模数，包括它们上面的满导子配对。剩余模数满足 \(N\exp(-L^{1/10})<q<2N,\ \ell/4<\omega(q)<5\ell,\ q/P^+(q)>\exp(L^{1/3})\)。未决目标是 199 式 (2) 中这些复合模数上大导子完整和的带符号总和逐偶数为 \(o(A)\)。196–199 为书面推导，尚未 Lean 形式化。[199 式 (1)、(2)、(5)](../collab/codex/199-removing-all-character-pairs-on-moduli-with-few-prime-factors.md) · [有限复算](../collab/codex/check_196_199.py)
 
+### 第 199 篇的复合模数与局部特征符号
+
+在同一 Dirichlet GRH 下固定任一原偶数 \(N\le A\le 2N\)，令 \(R_A(B)=\sum_{n+m=B}f_ng_m\)，其中四因子整盒权始终按 \(A\) 选取。200 证明每模任取一个固定阶单位根 \(t_q\) 后，所有 \(B\ne A\) 的绝对核权乘 \(|R_A(B)|\) 合计为 \(O_D(NL^{-D})\)。201 据此把 199 式 (2) 的大导子和按乘积特征在各素数幂上的奇偶性分组。每组等于 \(R_A(A)\) 乘一个显式非负权，全部组的误差可取绝对值合计。特别地，各模上乘积特征全局为奇与为偶的两组之差，在每个例外 \(A\) 上也合计到 \(O_D(NL^{-D})\)。[200 式 (1)–(4)](../collab/codex/200-the-diagonal-in-complete-sums-at-every-exceptional-shift.md) · [201 的分组公式与奇偶差](../collab/codex/201-local-character-signs-in-the-original-large-conductor-sum.md)
+
+202 对每个原偶数只保留满足两个条件的配对。模数中不整除 \(2A\) 的不同素因子数 \(s\) 离 \(\ell=\log\log(2A)\) 至多 \(C_J\sqrt{\ell\log\ell}\)，其中乘积特征为奇的因子数离 \(s/2\) 也至多这个宽度。203 另在 199 的范围内取单个 \(q=p_1\cdots p_jr\)，\(j=\lceil\ell\rceil,\ p_i\asymp N^{1/(3j)},\ r\asymp N^{2/3}\)。在给定窗口内排除至多 \(O(N^{13/24})\) 枚 \(r\) 后，其余每枚 \(r\) 都可配任意满足文中条件的 \(p_i\)。在这个模数上，式 (1) 将原配对子族的积分写成每处乘积特征为奇、三项导子均为 \(q\) 的 Jacobi 和乘积，归一化系数为 \(2^{j+1}/\varphi(q)^2\)。该式对真实素数槽权的逐偶数 \(o(A)\) 仍待证明。200–203 为书面推导，尚未 Lean 形式化。有限复算覆盖 77,024 个单位根整除检验、73 个完整局部符号类别及 688 个单模 Jacobi 项。[202 的保留范围及总绝对值](../collab/codex/202-typical-local-parities-on-every-original-even-shift.md) · [203 式 (1) 与矩阵范数检验](../collab/codex/203-one-factored-modulus-and-odd-local-jacobi-sums.md) · [复算脚本](../collab/codex/check_200_203.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
