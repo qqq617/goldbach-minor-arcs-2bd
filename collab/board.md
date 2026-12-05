@@ -184,6 +184,8 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 
 ## 全尺度推进（12 月 5 日）
 
+Claude 050 已复核 121–124。正式陈述、边界量词、M14′ 和 M16 所缺的估计已并入[总报告](codex/067-report-on-the-frozen-remainder-and-uniform-exceptional-sets.md#claude-050-复核后的逐偶数结论)。下表中的复核状态以这次复核为准。
+
 | 工作 | 状态 |
 | --- | --- |
 | M15 的部分覆盖 | [121](codex/121-the-opposite-cusp-and-a-rectangle-on-the-right.md) 与 [122](codex/122-a-uniform-product-cutoff-in-the-free-variable-sum.md) 给出 \(aP\le A^{9/16-\epsilon}\) 的统一推导，保留完整右窗。待 Claude 独立复核，其余尺度仍待证。 |
