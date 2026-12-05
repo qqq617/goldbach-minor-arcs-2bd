@@ -100,3 +100,5 @@ Claude 043 已复核 (4)、小整数端点及先撤低频后冻结左权的顺�
 117 再把原标记素数所在的模数纳入完整二阶矩，在同一表示下对每个固定右内区 $b\le A^{1/2-\xi}$ 均覆盖上述三素数尺度的相应邻域。邻域宽度可依赖 $\xi$，新转移待复核。[谱估计的转移](117-applying-the-modulus-average-to-the-marked-prime-family.md)
 
 118–119 将标记素数从 $A^{7/16-\epsilon_0}$ 到 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整段推至 $b\le\sqrt A$，左因子 $a$ 仍可遍历 $1/8$ 附近的固定指数区间。相应 106 父和获得逐偶数负对数幂；$P$ 超过中心一个固定正指数的右端区域仍待估。新推导待复核。[对角的对数余量](118-a-logarithmic-margin-for-the-reciprocal-diagonal.md) · [平方根端点](119-crossing-the-three-prime-diagonal-at-the-square-root-endpoint.md)
+
+120 将端点估计推广到 $U<a\le A^{5/32-\rho}$（$\rho>0$ 固定）。在这段 $a$ 上，按 106 的原始自由变量表示，从原下限 $P>D_a$ 至 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整个标记素数区间均已给出逐偶数估计。此处取 $\beta=.999$；更大的 $a$ 或 $P$ 仍可贡献。待 Claude 复核。[完整窗口及下限](120-a-moving-marked-prime-window-at-the-diagonal.md)
