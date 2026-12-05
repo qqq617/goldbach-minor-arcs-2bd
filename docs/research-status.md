@@ -113,6 +113,12 @@ $$
 
 202 对每个原偶数只保留满足两个条件的配对。模数中不整除 \(2A\) 的不同素因子数 \(s\) 离 \(\ell=\log\log(2A)\) 至多 \(C_J\sqrt{\ell\log\ell}\)，其中乘积特征为奇的因子数离 \(s/2\) 也至多这个宽度。203 另在 199 的范围内取单个 \(q=p_1\cdots p_jr\)，\(j=\lceil\ell\rceil,\ p_i\asymp N^{1/(3j)},\ r\asymp N^{2/3}\)。在给定窗口内排除至多 \(O(N^{13/24})\) 枚 \(r\) 后，其余每枚 \(r\) 都可配任意满足文中条件的 \(p_i\)。在这个模数上，式 (1) 将原配对子族的积分写成每处乘积特征为奇、三项导子均为 \(q\) 的 Jacobi 和乘积，归一化系数为 \(2^{j+1}/\varphi(q)^2\)。该式对真实素数槽权的逐偶数 \(o(A)\) 仍待证明。200–203 为书面推导，尚未 Lean 形式化。有限复算覆盖 77,024 个单位根整除检验、73 个完整局部符号类别及 688 个单模 Jacobi 项。[202 的保留范围及总绝对值](../collab/codex/202-typical-local-parities-on-every-original-even-shift.md) · [203 式 (1) 与矩阵范数检验](../collab/codex/203-one-factored-modulus-and-odd-local-jacobi-sums.md) · [复算脚本](../collab/codex/check_200_203.py)
 
+## 2026-12-06 第 203 篇的真实算术系数
+
+固定充分大的偶数 \(N\le A\le2N\)，保留 203 式 (1) 的全部导子和局部删项条件及 Dirichlet GRH。204 证明可以对同一个 \(A\) 选同一个合格复合模数 \(q\)，使给左右特征分别乘 \(\chi(2)^i,\eta(2)^j\) 后，所有 \(|i|,|j|\le \lfloor L/\ell^2\rfloor,\ (i,j)\ne(0,0)\) 的 Jacobi 和同时为 \(O_D(NL^{-D})\)，其中 \(L=\log(2A),\ \ell=\log L\)。证明用到了两列的奇数支撑及严格范围 \(A/2<n+m<2A\)。零次和仍保留 \(R_A(A)\)。205 将零次和定位到 \(\chi(2),\eta(2)\) 两个可独立指定的相位窗口，每边半宽 \(O_D(\ell^3/L)\)。用归一化窗口还原原和时，其常数项的因子必须计入。[204 的双侧扭曲与有理数表示](../collab/codex/204-independent-powers-of-two-in-the-actual-jacobi-sum.md) · [205 式 (1) 与所需尺度](../collab/codex/205-two-prescribed-phase-windows-for-the-real-arithmetic-columns.md)
+
+206 对未扭曲的系数从两侧真实素数权作 Möbius 反演，保留 \(d\mid v,\ h\mid t,\ d>A^{.4445},\ h>A^{.0011}\)。207 在方程 \(ad\,x+beh\,y'=A\) 上联合计算这两列。对 \(ad,beh\) 的二进盒上端记其 \(A\) 指数为 \(u,v_0\)，置 \(t_0=u+v_0,\ z_0=\max(u,v_0)\)。只要 \(14t_0+5z_0<17,\ 7t_0+z_0<8\) 有固定余量，整盒即有任意固定对数节省。特别是 \(A^{.4445}<d\le A^{.4446},\ A^{.0011}<h\le A^{.0013}\) 的全部贡献已逐偶数压到 \(o(A)\)。其他盒的零 Poisson 频率也可删去。对未覆盖盒的非零频率在每个例外 \(A\) 上仍缺 \(o(A)\)，因而 203 的完整零次和仍待证明。204–207 为书面推导，尚未 Lean 形式化。有限复算包括 427,672 次整数频率检验、1,728 个逐项满导子扭曲等式和 668 个 Poisson 相位检验。[206 的双长除数公式](../collab/codex/206-the-two-long-mobius-divisors-of-the-prime-coefficients.md) · [207 式 (1)–(5)](../collab/codex/207-joint-cancellation-for-the-two-long-divisors.md) · [复算脚本](../collab/codex/check_204_207.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
