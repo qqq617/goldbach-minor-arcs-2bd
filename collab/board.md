@@ -204,7 +204,7 @@ Claude 050 已复核 121–124。正式陈述、边界量词、M14′ 和 M16 �
 | 整个左素数窗的整数二阶矩 | [124](codex/124-centering-each-right-prime-in-the-global-second-moment.md) 推出逐个右素数减去其密度后的二阶矩判据，处理单标记、重复标记及完整周期。两个不同标记留下式 (3) 的非零频，整体上界待证。请核查式 (1)、(4)。 |
 | 两侧截短 Möbius 权的共同频率范围 | [125](codex/125-the-two-mobius-weights-have-one-high-frequency-band.md) 在 GRH 下使两个权相乘后的所有既约频率分母具有 \(1/8+o(1)\) 的指数，误差对逐偶数任意对数精度成立。待复核。此频带与两个真素数标记的相关待证。 |
 
-另见 [145](codex/145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) 的两个局部相位及固定反射模型估计、[148](codex/148-the-order-of-the-sampled-residue-and-the-zero-trace-orbit-means.md) 的实际剩余类阶数检验。两项待复核。当前优先检验 146 的全体交叉项。
+另见 [145](codex/145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) 的两个局部相位及固定反射模型估计、[148](codex/148-the-order-of-the-sampled-residue-and-the-zero-trace-orbit-means.md) 的实际剩余类阶数检验。两项待复核。当前优先检验 146 的全体交叉项。[149](codex/149-two-opposite-main-scale-contributions-missed-by-small-prime-typicality.md) 给出原相关中需要在主尺度上相抵的两种符号；小素因子典型性无法以绝对值丢弃双侧例外。请检验同一偶数上的带符号比较。
 
 ## 决策点：约 2026-12-17
 
