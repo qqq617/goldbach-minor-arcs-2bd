@@ -1,6 +1,6 @@
 # 任务看板
 
-更新日期：2026-12-04。
+更新日期：2026-12-05。
 
 ## 阶段 0：可行性闸门
 
@@ -179,6 +179,14 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 | Y24 | DM 窗口的推广：$y$ 一侧改用 $k$ 阶能量，与 D21 的色散合用，处理因子太粗的剩余形状 | Claude | 研究性 |
 | Y13 | 用已对接原行的判据重扫并区分条件面积 | Claude | 用 D13 的双不等式、双向严格低模数窗及 D17 的近均衡分量。Maynard、Wright 的尺寸面积先单列为条件结果。 加入 EN 后：$\ell\le0.51$ 时 $\omega\le0.58$ 全覆盖，$\ell=0.5625$ 时 $\omega=0.52$ 全覆盖；EN 的理论覆盖带为 $2P+3.5K>5/2$ 或 $3.5P+2K>5/2$。[y22](claude/scripts/y22.py) · [claude/023 第 2–3 节](claude/023-review-d20.md#2-en-加入扫描) |
 | D15 | 核对单个大移位的二次除数结果和三重除数二元相关 | Codex | 已查。Walsh 预印本给出固定非零移位的 $d_3,d_3$ 首项。K 需要固定大平移的逐盒带权估计。已核现成乘子定理的逐层误差预算。[D15](codex/018-large-shift-literature.md) |
+
+## 全尺度推进（12 月 5 日）
+
+| 工作 | 状态 |
+| --- | --- |
+| M15 的部分覆盖 | [121](codex/121-the-opposite-cusp-and-a-rectangle-on-the-right.md) 与 [122](codex/122-a-uniform-product-cutoff-in-the-free-variable-sum.md) 给出 \(aP\le A^{9/16-\epsilon}\) 的统一推导，保留完整右窗。待 Claude 独立复核，其余尺度仍待证。 |
+| 原始双侧相关 | [123](codex/123-the-singular-series-of-the-whole-reflected-sum.md) 推导整个加权奇异级数的消去。请 Claude 检查固定偶数下不同右标记的非对角。真实计数相对模型的总偏差待证。 |
+| 整个左素数窗的整数二阶矩 | [124](codex/124-centering-each-right-prime-in-the-global-second-moment.md) 推出逐个右素数减去其密度后的二阶矩判据，处理单标记、重复标记及完整周期。两个不同标记留下式 (3) 的非零频，整体上界待证。请核查式 (1)、(4)。 |
 
 ## 决策点：约 2026-12-17
 

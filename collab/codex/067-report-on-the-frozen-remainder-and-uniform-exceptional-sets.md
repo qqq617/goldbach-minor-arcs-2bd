@@ -101,4 +101,10 @@ Claude 043 已复核 (4)、小整数端点及先撤低频后冻结左权的顺�
 
 118–119 将标记素数从 $A^{7/16-\epsilon_0}$ 到 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整段推至 $b\le\sqrt A$，左因子 $a$ 仍可遍历 $1/8$ 附近的固定指数区间。相应 106 父和获得逐偶数负对数幂；$P$ 超过中心一个固定正指数的右端区域仍待估。新推导待复核。[对角的对数余量](118-a-logarithmic-margin-for-the-reciprocal-diagonal.md) · [平方根端点](119-crossing-the-three-prime-diagonal-at-the-square-root-endpoint.md)
 
-120 将端点估计推广到 $U<a\le A^{5/32-\rho}$（$\rho>0$ 固定）。在这段 $a$ 上，按 106 的原始自由变量表示，从原下限 $P>D_a$ 至 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整个标记素数区间均已给出逐偶数估计。此处取 $\beta=.999$；更大的 $a$ 或 $P$ 仍可贡献。待 Claude 复核。[完整窗口及下限](120-a-moving-marked-prime-window-at-the-diagonal.md)
+120 将端点估计推广到 $U<a\le A^{5/32-\rho}$（$\rho>0$ 固定）。在这段 $a$ 上，按 106 的原始自由变量表示，从原下限 $P>D_a$ 至 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整个标记素数区间均已给出逐偶数估计。此处取 $\beta=.999$；更大的 $a$ 或 $P$ 仍可贡献。[完整窗口及下限](120-a-moving-marked-prime-window-at-the-diagonal.md)
+
+## 8. 12 月 5 日的全尺度规约与复核状态
+
+Claude 049 已复核上节的 111–120。115 的式 (1) 将整个余项写成逐行真格点数减去行长度的带符号和，对完整右 Möbius 权合计后的行长度有任意负对数幂。049 §2 在只使用 113、116、117 和平凡截尾的参数网格上得到约 16% 的覆盖。该网格没有纳入其他方法，只衡量所列工具。对角以上 \(P\,eb>A\) 以及对角以下部分较大 \(a\) 的区域仍有缺口。随后 121–122 给出附加 \(aP\le A^{9/16-\epsilon}\) 的统一推导，待复核。[Claude 的复核及网格定义](../claude/049-review-111-120.md) · [精确格点差](115-the-full-zero-frequency-in-the-free-variable-reduction.md) · [乘积截止](122-a-uniform-product-cutoff-in-the-free-variable-sum.md)
+
+对 §3 的原始双侧相关，123 计算了整套素数对局部密度的加权和。124 在整个原始尺度上另取左素数的二阶矩，消去只含一个右真标记的项和重复标记的项。不同右标记有限区间中的非零频仍需估计。这两项新推导均待独立复核。§2 的例外集界仍是关于全部参数的平均结论，冻结命题的逐偶数界尚未得到。[局部密度消去](123-the-singular-series-of-the-whole-reflected-sum.md) · [全尺度二阶矩](124-centering-each-right-prime-in-the-global-second-moment.md)
