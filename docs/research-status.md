@@ -50,6 +50,27 @@ $$
 
 两份快照供研究参考，复编以各自的上游依赖环境为准。[上游大窗口证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/Goldbach/B13ResidualDyadicMeanSquare.lean) · [上游短窗口证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/main/lean/Conjectures/Goldbach/B13ResidualShortWindowConcentration.lean) · [上游许可证](../lean/UPSTREAM-LICENSE.txt)
 
+## 2026-12-05 独立推导
+
+在 052 的 Dirichlet GRH 规约下，固定每个充分大的偶数 \(A\) 后，实际算术余项有两种进一步的表示。
+
+- 172 在原整数频率 \(h/q\) 上将可删有理邻域的分母推进至 \(A^{7/16-\delta}\)，并以给定分母的素数因子为新分母，得到唯一的 Farey 换元。完整余项可保留四个长变量；提取总乘积至多为对数幂的因子后，它们无平方、两两互素。174 取 Farey 阶数约 \(b^{1/3}\)，证明相应素数进程连续项合计为 \(O_\varepsilon(A^{5/6+\varepsilon})\)。带符号的进程偏差仍待估计。[172 的界与换元](../collab/codex/172-prime-grid-large-sieve-and-farey-coordinates.md) · [174 的连续主项](../collab/codex/174-cancelling-the-prime-progression-main-term-at-every-even-shift.md)
+- 175 式 (1) 将同一余项写为普通 \(\zeta\) 函数在高度 \(A/\log^{O_K(1)}(2A)\) 至 \(16A\) 之间的零点和。连续零点密度及任取的至多 \(A/\log^{M}(2A)\) 个零点均可删去，\(M\) 依精度足够大。固定反射 \(f(A-m)T(m)\) 与其余零点的相关为 \(o(A)\) 仍是待证命题。173 另给固定 \(A\)、仅平移素数标记时的离散二阶界。[175 的零点公式与稀疏集界](../collab/codex/175-a-high-band-of-ordinary-zeta-zeros-for-the-original-shift.md) · [173 的平移估计](../collab/codex/173-exceptional-translations-of-the-prime-window-at-fixed-A.md)
+
+本组是书面推导，尚未 Lean 形式化。有限核验包括 10,149 行 Farey 正反向枚举、36,630 组进程区间比较，以及 Poisson 符号及 Mellin 近似的数值测试。[复算脚本](../collab/codex/check_172_175.py)
+
+### 原高度窗的非零偏移与精确素数比值
+
+固定每个充分大的偶数 \(A\)，令 \(L=\log(2A)\)。176 对 175 的每一对 \(m,j\) 先求普通 \(\zeta\) 的零点和，再依邻近素数幂 \(b\) 的整数偏移 \(r=m-bj\) 分组。对任意固定 \(K>0\)，非零偏移在各组内保留符号后有 \(\sum_{r\ne0}|S_r|\ll_K AL^{-K}\)。远离所有素数幂的行可逐行绝对估计。177 另构造了全局高度带内的光滑窗，在新窗下，所有非精确素数幂行先逐行取绝对值再合计也只有 \(A^{-1}L^{O_K(1)}\)。精确素数行保留原来的 \(\log b\) 系数和符号。[176 的逐组界](../collab/codex/176-nonzero-integer-shifts-of-the-signed-zero-sum.md) · [177 的换窗与对角项](../collab/codex/177-the-exact-prime-ratios-and-a-double-zero-height-window.md)
+
+178 对精确素数行中的短 Möbius 和先合计诱导特征。取 \(U=\lfloor A^{1/16}\rfloor,\ \ell=\log L,\ Y=\exp(c_K\ell^2/\log\ell)\)，只须保留 \(U/Y^2<d\le U\) 的短导子，每个合成特征在模 \(bd\) 上本原，\(b\) 是原右素数。这个导子区间与原左权 \(f(n)\) 在同一 \(A\) 上的总相关仍需压到 \(o(A)\)。本组是题设 Dirichlet GRH 下的书面推导。有限检查还包括与 LMFDB 零点表的 40 组比较及对本原特征展开的有理数核对。[178 式 (1)](../collab/codex/178-primitive-conductors-at-the-mobius-cutoff-on-the-exact-prime-rows.md) · [复算脚本](../collab/codex/check_176_178.py)
+
+### 真素数行中超过平方根的模数
+
+在同一 Dirichlet GRH 假设下，179–180 对每个充分大的原偶数 \(A\) 处理了一批 \(bd>\sqrt A\) 的本原特征。取 \(\theta=51/100,\ \kappa=1/300\)。若左余因子 \(a\) 含有 \((\log^H(2A), A^\kappa]\) 中的素因子，则 \(bd\le A^\theta\) 的贡献为 \(O_K(A\log^{-K}(2A))\)，可在每个导子和短除数标签上分别取绝对值。这里的 \(H\) 依 \(K\) 选定。证明在原剩余类上直接计算色散方差，再用 Bettin–Chandee 三线性界。一般范围是 \(1/2<\theta<17/33,\ 0<\kappa<\min((17-33\theta)/36,8/15-\theta)\)。[179 的大平移估计](../collab/codex/179-dispersion-with-a-short-prime-at-the-original-large-shift.md) · [180 的两种原权估计](../collab/codex/180-the-original-primitive-rows-with-a-short-prime-in-the-left-cofactor.md)
+
+在完整右素数窗 \(B<b\le C\)，若任一侧余因子有 \(\le\log^H(2A)\) 的素因子，却无该中间区间内的素因子，则其绝对贡献为 \(o(A)\)。与 180 合并，在 \(B<b\le A^{51/100}/U\) 内可从原相关中删去所有 \(P^-(a)\le A^{1/300}\) 的行。其余行中有四枚变量全为素数的子族，在每个充分大的 \([N,2N]\) 中某些偶数上贡献 \(\gg A\) 的正质量。全零点和仍须证明 181 式 (6) 在原偶数上的符号抵消。本组为书面推导，有限复算覆盖 2,008 个精确相位及 2,178 行原算术方程。[181 的剩余表达式及正贡献](../collab/codex/181-rough-left-cofactors-in-a-power-range-of-the-true-prime-window.md) · [复算脚本](../collab/codex/check_179_181.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
