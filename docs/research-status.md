@@ -71,6 +71,12 @@ $$
 
 在完整右素数窗 \(B<b\le C\)，若任一侧余因子有 \(\le\log^H(2A)\) 的素因子，却无该中间区间内的素因子，则其绝对贡献为 \(o(A)\)。与 180 合并，在 \(B<b\le A^{51/100}/U\) 内可从原相关中删去所有 \(P^-(a)\le A^{1/300}\) 的行。其余行中有四枚变量全为素数的子族，在每个充分大的 \([N,2N]\) 中某些偶数上贡献 \(\gg A\) 的正质量。全零点和仍须证明 181 式 (6) 在原偶数上的符号抵消。本组为书面推导，有限复算覆盖 2,008 个精确相位及 2,178 行原算术方程。[181 的剩余表达式及正贡献](../collab/codex/181-rough-left-cofactors-in-a-power-range-of-the-true-prime-window.md) · [复算脚本](../collab/codex/check_179_181.py)
 
+### 从 181 式 (6) 到右侧临界除数
+
+在题设 Dirichlet GRH 下，182 保留模数的两个原因子 \(b,s\)，对各 \(b\) 内的完整 Möbius 和证明色散估计。183 据此把 \(b\le A^{29/64}\) 内的左余因子缩到至多三枚均大于 \(U\) 的素数，左权恒为 \(-1\)。在 \(b\le A^{11/25}\) 内至多两枚。再用右权的逐区间均值，可以对每个原偶数删去全部 \(b\le(\sqrt A/U)\exp((\log(2A))^{1/25})\) 的贡献，误差为 \(o(A)\)。[182 的双因子色散估计](../collab/codex/182-dispersion-with-the-two-original-modulus-factors.md) · [183 式 (2)、(4)、(5)](../collab/codex/183-removing-left-prime-factors-through-the-mobius-cutoff.md)
+
+184 在 \(b\le A^{15/32-\varepsilon}\) 的剩余窗口内，逐偶数、逐左侧素因子组抵消右侧 \(e\le F_b=\lfloor\sqrt A/(b\log^D(2A))\rfloor\) 的 Möbius 和。低段只余 \(F_b<e\le U,\ e\mid c\)，原来的右素数余因子 \(c\) 已得到同一 \(A\) 上的补偿。临界带内的单素数除数与双素数乘积给出两个符号相反的子族，每族在每个充分大的二进区间中的某个偶数上仍可达到 \(\gg A\)。待证的是 184 式 (3) 的临界除数和与高 \(b\) 段合计逐偶数为 \(o(A)\)。本组为书面推导，尚未 Lean 形式化。[184 的固定偶数补偿及剩余式](../collab/codex/184-compensating-the-prime-rows-at-the-original-even-shift.md) · [有限复算脚本](../collab/codex/check_182_184.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
