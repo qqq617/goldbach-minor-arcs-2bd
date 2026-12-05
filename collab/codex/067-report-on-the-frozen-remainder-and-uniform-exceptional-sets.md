@@ -178,3 +178,9 @@ Claude 054 复核通过 144–149。147 在反向谱条件有固定余量的盒�
 * 在 132 的避窗问题上，152 给出一次迭代无预算和第二次换元后仍避窗的两组参数。整块的有符号估计未证。
 * 145 的充分目标是对每个 \(A\)，在其实际好分母坐标上控制 \(\sum_{s,t}|Y_{s,t}|^2\ll A^2L^{-\kappa}\)，其中 \(\kappa>0\) 固定即足以超过双对数损失。固定左因子逐行控制时，右端所需模数可超过素数长度的平方根。此类素数分布界是可能的输入；目前没有从坐标均方反推 Elliott–Halberstam 型分布的论证，亦未证明它是必要条件。
 * 对 146 的幂长 \(V\) 盒，写 \(G=\sum_bG_b\)。有限区间需要控制的带符号量为 \(\sum_{m\in I}\sum_{b\ne b'}G_b(m)\overline{G_{b'}(m)}\)。若对所有相关幂长盒和端点有 \(O_K(MV^2 L^{-K})\) 的上界（\(K\) 可任取），则加回 146 (4) 的对角，Cauchy 给这些盒的所需节省。短 \(V\) 的盒不由该对角幂节省涵盖，仍需一阶带符号估计或单独处理。二阶矩条件仅为充分条件。[迭代费用](152-iterating-the-right-prime-switch-can-exhaust-its-budget-before-the-window.md) · [坐标均方](145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) · [双线性有限区间](146-a-parity-sensitive-bilinear-test-and-its-complete-second-moment.md)
+
+## 新工具给出的原和估计
+
+153 在左模数 \(aPi\) 的大素因子 \(P\) 上应用四个 Kloosterman 迹函数的相关估计，并在小模数部分作平移。154 把它用于两个自由整数的实际矩形，131 自由对数项、小 \(d\) 项的逐偶数估计和 132 的全右标记换元可由 \(aP\le A^{5/8-\epsilon}\) 推到 \(aP\le A^{91/144-\epsilon}\)，保留全部原 \(a,e\)。后一项是有效替换，替换和的估计仍须另外证明。
+
+155 直接证明 106 (2) 在 \(A^{9/16}\le aP\le A^{.570},\ eb\le A^{.5525}\) 的整个父和为 \(O_K(AL^{-K})\)。单截断替换后用有序素因子给每个非零合数确定可分离的分解，于是无需假定该合数恰好能入窗。另有右侧由两枚指数接近 \(1/4\) 的素数组成的严格避窗例，两枚均与 \(aP\) 的乘积小于 \(A\)。156 对每个观测到的小素因子集合同时比较真实余项，证明端带剩余行的低 Mellin 频率可以删除。新的高频与高除数项仍待估计。153–156 均待独立复核。[复合模数估计](153-averaging-the-short-coefficient-before-bounding-the-inverse-rectangle.md) · [门槛与适用项](154-a-prime-factor-in-the-left-modulus-moves-the-five-eighths-threshold.md) · [不需入窗假设的整片估计](155-a-single-cutoff-and-a-canonical-split-close-a-parent-region-without-a-window-assumption.md) · [小素因子与 Mellin 频率](156-conditional-small-prime-profiles-and-vanishing-low-mellin-modes-at-the-fixed-shift.md)
