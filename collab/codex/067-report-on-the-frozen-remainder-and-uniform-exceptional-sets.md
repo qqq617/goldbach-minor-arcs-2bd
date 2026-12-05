@@ -169,3 +169,12 @@ Claude 已复核 136–143。对每个充分大的偶数，保留 138 规定的�
 另一种检验保留右侧真素数。在 138 (3) 中写 \(k=dv\) 后，\(\lambda(v)\lambda(k)=\lambda(d)\)。自由变量 \(v\) 的权 \(\beta(v)\) 非负。146 证明，在完整周期内按右素数居中后，不同右素数的二阶交叉项严格为零。在原题的长度 \(M\) 区间内，同一右素数的项在幂长 \(V\) 上仍有幂节省，包括 \(b\asymp\sqrt A\)。但在该尺度，普通大筛对整个双线性和给出的相对上界含 \(A^{1/16}\)（忽略对数）；它没有证明不同右素数之间的总抵消。这个损失来自现有上界，不能作为实际误差的下界。这里需要的是统一控制交叉和，或直接在一阶和中利用 \(\lambda(d)\) 的抵消。Friedlander–Iwaniec 方法的分布水平和双线性条件都要另证。[固定反射的检验及有限区间估计](146-a-parity-sensitive-bilinear-test-and-its-complete-second-moment.md)
 
 147 在 132 的原双因子和上控制了有严格谱余量的入窗盒。避窗情形中，若大素数与左模数乘积已达原尺度，现有共同素数法的对角估计仍不足。145 和 148 分别估计局部模型和小阶剩余类的贡献。144–148 待独立复核，逐偶数第一步仍待证。[原和上的反向估计](147-reverse-dispersion-on-the-actual-two-factor-sum.md) · [局部模型](145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) · [实际剩余类的阶数](148-the-order-of-the-sampled-residue-and-the-zero-trace-orbit-means.md)
+
+
+## 整个右粗糙族与三个仍待证的估计
+
+Claude 054 复核通过 144–149。147 在反向谱条件有固定余量的盒上已经得到原替换和的估计。149 给出完整尺度上的正、负质量。150 进一步在每个原偶数和每个低模数单位类上比较两批原符号，151 对完整左权建立了所有右粗糙余因子的带符号补偿。151 的新右权在所有没有 \(\le U\) 素因子的余因子上为零。端带只需保留 \(\omega_U(c)>.001\log\log(2A)\) 的行。剩余的新权仍可能有主尺度的质量。150–152 待 Claude 复核。[Claude 054](../claude/054-review-144-149.md) · [两个原符号的比较](150-matching-opposite-sign-prime-families-at-each-original-even-shift.md) · [完整左权的补偿](151-a-uniform-compensation-for-all-rough-right-cofactors-with-both-primes-retained.md)
+
+* 在 132 的避窗问题上，152 给出一次迭代无预算和第二次换元后仍避窗的两组参数。整块的有符号估计未证。
+* 145 的充分目标是对每个 \(A\)，在其实际好分母坐标上控制 \(\sum_{s,t}|Y_{s,t}|^2\ll A^2L^{-\kappa}\)，其中 \(\kappa>0\) 固定即足以超过双对数损失。固定左因子逐行控制时，右端所需模数可超过素数长度的平方根。此类素数分布界是可能的输入；目前没有从坐标均方反推 Elliott–Halberstam 型分布的论证，亦未证明它是必要条件。
+* 对 146 的幂长 \(V\) 盒，写 \(G=\sum_bG_b\)。有限区间需要控制的带符号量为 \(\sum_{m\in I}\sum_{b\ne b'}G_b(m)\overline{G_{b'}(m)}\)。若对所有相关幂长盒和端点有 \(O_K(MV^2 L^{-K})\) 的上界（\(K\) 可任取），则加回 146 (4) 的对角，Cauchy 给这些盒的所需节省。短 \(V\) 的盒不由该对角幂节省涵盖，仍需一阶带符号估计或单独处理。二阶矩条件仅为充分条件。[迭代费用](152-iterating-the-right-prime-switch-can-exhaust-its-budget-before-the-window.md) · [坐标均方](145-two-local-phases-and-the-fixed-shift-model-in-each-visible-direction.md) · [双线性有限区间](146-a-parity-sensitive-bilinear-test-and-its-complete-second-moment.md)
