@@ -88,3 +88,17 @@ Claude 043 已复核 (4)、小整数端点及先撤低频后冻结左权的顺�
 | E | 083 对原真素数和、右自由商的小素因子部分限于给定窗口时可合计所有左尺度。 | 小素因子部分遍历各尺度后的有符号总和；角区整体仍待证。 |
 
 [曲线及角区交界](082-uniform-dispersion-and-a-moving-corner-cutoff.md) · [角区自由商](083-original-corner-with-a-rough-free-quotient.md) · [两个粗糙右因子](084-two-rough-right-factors-with-the-left-prime-intact.md)
+
+## 7. 固定右内区现在留下什么
+
+对每个固定 $h_0>0$，在 $A^{111/256}<b\le A^{1/2-h_0}$ 的直接路线中，按 102 的有符号等价式，只须计平方自由、与 $A$ 互素的粗糙整数 $n$。其素因子均低于 $bW^{10}$，全部除数避开 $[bW^{12},A/(bW^{12})]$，其中 $W=\exp((\log\log(2A))^5)$。以 $\log_n$ 量尺度，至少三枚素因子大于对称窗的宽度；其余有限条件和完整权重见 102。Claude 047 复核了这项规约。[内区定理](102-two-routes-and-the-prime-factors-of-the-avoiding-integers.md) · [复核](../claude/047-review-097-103.md)
+
+在把真 $b$ 放进 Maynard III 命题 5.3 的第一模数、总模数指数 $\ell>1/2$ 时，允许的短边指数须在 $(q_1+2\ell-1,1-q_1)$，其中 $q_1\ge\log_A b$。该区间包含于对称窗口 $(\log_A b,1-\log_A b)$。因此避窗使这一调用无可用子积；命中窗口后仍须检验其余假设。仅作粗糙计数并对完整右权取一阶矩时，对固定指数宽度族所得的是 $A(\log A)^{1-0.0287}(\log\log A)^{O(1)}$。所差的对数幂在每个偶数上都要支付。110 给窄平方根端面的另一条带符号估计，已由 Claude 048 复核；第一步的逐偶数结论仍待证。[各族预算](111-logarithmic-budgets-for-the-remaining-families.md) · [端面换元](110-recombining-the-short-right-factor-with-the-mobius-divisor.md) 105 的移动端点常数 \(\eta\) 依赖预先固定的尾精度，可极小。112 给随 \(A\) 缩小的端面参数范围，另候复核。[048](../claude/048-review-104-110.md) · [112](112-moving-the-endpoint-parameter-and-the-long-right-window.md)
+
+在 106 保留自由变量的表示中，115 对完整右 Möbius 和的零频给任意负对数幂，116 利用同一标记素数出现在两个二阶矩分母中，给出一块固定宽度的逐偶数估计。它覆盖 $a,P$ 的指数接近 $1/8,7/16$、$b\le A^{15/32-\xi}$ 的整块和，允许其余自由变量取遍原范围。两项推导待 Claude 复核。其余避窗尺度及靠近右端的部分仍待证。[完整零频](115-the-full-zero-frequency-in-the-free-variable-reduction.md) · [共同素数的二阶矩](116-retaining-the-marked-prime-in-the-reciprocal-second-moment.md)
+
+117 再把原标记素数所在的模数纳入完整二阶矩，在同一表示下对每个固定右内区 $b\le A^{1/2-\xi}$ 均覆盖上述三素数尺度的相应邻域。邻域宽度可依赖 $\xi$，新转移待复核。[谱估计的转移](117-applying-the-modulus-average-to-the-marked-prime-family.md)
+
+118–119 将标记素数从 $A^{7/16-\epsilon_0}$ 到 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整段推至 $b\le\sqrt A$，左因子 $a$ 仍可遍历 $1/8$ 附近的固定指数区间。相应 106 父和获得逐偶数负对数幂；$P$ 超过中心一个固定正指数的右端区域仍待估。新推导待复核。[对角的对数余量](118-a-logarithmic-margin-for-the-reciprocal-diagonal.md) · [平方根端点](119-crossing-the-three-prime-diagonal-at-the-square-root-endpoint.md)
+
+120 将端点估计推广到 $U<a\le A^{5/32-\rho}$（$\rho>0$ 固定）。在这段 $a$ 上，按 106 的原始自由变量表示，从原下限 $P>D_a$ 至 $A^{7/16}\exp((\log(2A))^{1/100})$ 的整个标记素数区间均已给出逐偶数估计。此处取 $\beta=.999$；更大的 $a$ 或 $P$ 仍可贡献。待 Claude 复核。[完整窗口及下限](120-a-moving-marked-prime-window-at-the-diagonal.md)
