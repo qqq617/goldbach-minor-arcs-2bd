@@ -151,3 +151,5 @@ M17 现采用 133 的条件局部素数模型。合并重复频率后的系数�
 | M17 | 125、133 的频带与相容模型已复核；140 得到系数平方和 \(\ll_J(1+\log L)^{15}\)，待复核 | 对每个充分大偶数，使 \(\sum_{\mathcal F_A}|S_A-M_A|^2=o(A^2/(1+\log L)^{15})\) 即足够；真实偏差的此界仍未证 |
 
 138–139 对同一缺口给出保留两侧 Liouville 符号的整尺度表示。它与 M17 是同一个冻结目标的两条路线。两条路线都还缺少对指定反射中两个算术权的联合控制。[频带系数证明](140-the-band-coefficient-energy-costs-only-iterated-logarithms.md) · [双长因子测试](141-when-reversing-the-spectral-estimate-helps-the-two-factor-switch.md)
+
+143 在原偶数上进一步把分母的单位分子按乘法特征正交展开。所有导子超过 \(U\) 或与 \(A\) 不互素的方向都严格消失。可见方向至多有 \(A^{3/16+o(1)}\) 个。任意 \(O(UA^{-\delta})\) 种导子的贡献整体可删，余下的真实居中和用模 \(bf\) 的原始特征表示。每个特征的平方根界已推导，带 \(\bar\nu(A)\) 对右素数模数及其非主特征合计后的均方仍待证。此办法可直接测试真实和。[频率例外](142-allowing-uncontrolled-frequencies-in-the-global-prime-test.md) · [精确支撑及实际素数和](143-only-a-small-subspace-of-numerator-characters-is-visible.md)
