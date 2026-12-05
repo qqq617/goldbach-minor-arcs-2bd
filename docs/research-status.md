@@ -97,6 +97,16 @@ $$
 
 194 利用右粗糙商 \(t\) 在 \((A^{.005},A^{.025}]\) 中的最小标记素因子，使左除数检验达到 \(A^{.4645}\)。在这个子族，可以把左权换到 \(\sqrt v\) 处，将互补除数配对。留下的左商平方自由，有奇数枚且至少三枚素因子。195 在 Farey 弧上对分子先求和，令 \(H=\lceil N^{1/2+\varepsilon}\rceil\)，两侧非主特征的乘积导子不超过 \(D_0\) 的项在每个原偶数上合计 \(\ll N^{1+o(1)}D_0/\sqrt H\)。故对任意固定 \(0<\rho<1/10\)，还可去掉全部 \(D_0=\sqrt H\,N^{-\rho}\) 以下的乘积导子。剩余精确目标是 195 式 (2) 中两边导子及乘积导子均满足其式 (1) 的积分逐偶数为 \(o(A)\)。这个逐点界仍待证明。192–195 为书面推导，尚未 Lean 形式化。[194 的除数配对](../collab/codex/194-pairing-complementary-divisors-in-the-four-factor-sum.md) · [195 的乘积导子与余项](../collab/codex/195-the-conductor-of-the-product-of-the-two-characters.md) · [有限复算脚本](../collab/codex/check_192_195.py)
 
+### 第 195 篇高导子积分中的双侧抵消
+
+在同一 Dirichlet GRH 下，196 直接使用 195 的 Farey 弧。对固定非零整数 \(u,v\)，每个 \(q\) 任取参照特征 \(\xi_q\)，满足 \({\rm cond}(\chi^u\eta^v\bar\xi_q)\le D\) 的全部非主配对在每个原偶数上合计 \(\ll N^{1+o(1)}\sqrt{D/H}\)。因此可要求乘积和商等任意固定有限组关系的导子都超过 \(HN^{-\lambda}\)。即使从满导子乘积中逐模任选 \(\sqrt H\,N^{-\lambda}\) 个，其全部配对也可逐偶数去掉。素数模的矩阵例子说明，剩余项仅凭左右系数的平方和界仍可达到原尺度。[196 式 (1)、(2)、(6)](../collab/codex/196-nearly-full-conductors-for-both-character-powers.md)
+
+197 利用粗糙 Möbius 除数和的调和抵消，分别估计正、负两族的单位中心。两侧都是真素数的质量与 190 的加权双合数系数，现在对每个符号分别相等至 \(O_{J,K}(A\ell^{-J})\)。负号族 \(e=rs\) 自带符合 194 色散预算的短素数 \(r\)，因此无论 \(t\) 的分解如何，均可把该族的左权变换到 \(\sqrt v\)，只保留平方自由、至少含三枚且含奇数枚素因子的左商。[197 的逐族等式及整数余项](../collab/codex/197-the-hyperbola-pairing-for-the-entire-negative-family.md)
+
+198 另证每个固定 \(1/2<\theta<1\) 都可取 \(T=N^\theta\)，用 \(TN^{-\lambda}<q<2T\) 处的完整分子和表示同一原次弧系数，见其式 (1) 的参数范围。这个表示中，乘积导子 \(\le D\) 的非主项合计 \(\ll N^{1+o(1)}D/T\)。各素数幂还有与 \(v_p(A)\) 有关的精确零项。[198 的完整分子与 Jacobi 和](../collab/codex/198-a-complete-numerator-formula-at-a-free-modulus-scale.md)
+
+199 处理端点 \(T=N\)，用真实四因子权对每个反射移位做联合上筛。此时可以对每个原偶数删去素数模、半素数模乃至 \(\omega(q)\le\ell/4\) 的全部模数，包括它们上面的满导子配对。剩余模数满足 \(N\exp(-L^{1/10})<q<2N,\ \ell/4<\omega(q)<5\ell,\ q/P^+(q)>\exp(L^{1/3})\)。未决目标是 199 式 (2) 中这些复合模数上大导子完整和的带符号总和逐偶数为 \(o(A)\)。196–199 为书面推导，尚未 Lean 形式化。[199 式 (1)、(2)、(5)](../collab/codex/199-removing-all-character-pairs-on-moduli-with-few-prime-factors.md) · [有限复算](../collab/codex/check_196_199.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
