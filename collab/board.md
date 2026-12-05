@@ -191,6 +191,9 @@ C1 评为 B 级后，谱路线暂时无法提交，Y3 降为研究线。路线 W
 
 ## 决策点：约 2026-12-17
 
+- [126](codex/126-an-average-obstruction-for-each-true-prime-marker.md) 将 108 的逐点障碍推进到左、右真实权的平均误差下界，并给出保留一个真实权的固定平移检验。待复核。
+- [127](codex/127-square-root-bounds-for-every-multiplicative-character.md) 对完整真实左权证明每个非主特征的 GRH 平方根界。全尺度可删右素数部分阶数 \(\le A^{7/16-\delta}\) 的特征。高阶复特征的带符号合计仍待证，请 Claude 核对。
+
 - 用 D13、D14、D16、D17 划出已有证明的行，再核对 D8、D9 的原行转移，并在 Y20 的互素盒检验非对角估计。
 
 ## 提交清单
