@@ -181,6 +181,14 @@ $$
 
 245–246 在这条进程上同时保留真实 \(a,P,h,u\) 及原对数权。置 \(Q_0=\lfloor A^{.007}\rfloor\)。对每个充分大的偶数 \(A\)，零频率及满足 \(\|h/N-v/q\|\le Q_0/N,\ (v,q)=1,\ q\le Q_0\) 的频率，两列傅里叶系数乘积按原归一化取绝对值合计为 \(O(A^{1-c})\)，\(c>0\)。此外每对 \(p,b\) 可另删一段分母光滑且非平方自由的有理频率窗。余项是 246 式 (4) 中两份真实系数在其余频率上的带符号相关，逐例外偶数的 \(o(A)\) 仍待证明。书面推导未作 Lean 形式化。有限复算逐项检查了 295 对真素数、291,583 个进程位置以及 168 次单位均值分解。[245 式 (2)、(3)](../collab/codex/245-rational-frequencies-on-the-joint-prime-progression.md) · [246 的频率估计及余项](../collab/codex/246-the-remaining-joint-prime-frequencies.md) · [复算脚本](../collab/codex/check_243_246.py)
 
+## 2026-12-06 第 246 篇窗外不同素数对的相位
+
+沿用原 Dirichlet GRH。247 在每个 \(p,b\) 的二进块选择同一个与 \(A\) 互素的奇素数幂 \(q=\lambda^m\)，使 \(q/\lambda\ge\max N_{p,b}\)。在模 \(q\) 的全部既约分子上可精确重构原行内积，两侧相乘留下 \({\rm e}_q(-vA\overline{pb})\)。在两侧同时取主特征或同时取二次特征的分量，先对真实素数对求和、再对每个分子取绝对值，归一化贡献各为 \(O(A^{.607})\)。二次情形用二次互反律分离取样符号，再由加性正交在倒数相位上节省 \(\sqrt q\)。[247 式 (1)–(4)](../collab/codex/247-reciprocal-phases-of-the-two-sampling-primes.md)
+
+248 在原来的 \(h/N\) 网格上估计两侧真实傅里叶系数乘积的绝对值。分母 \(q\le A^{.035}\)、所有素因子 \(\le A^{.007}\) 的全部既约分子旁宽 \(1/N\) 的窗合计有固定幂节省。另取 \(q_*=2^{\lfloor .085\log_2 A\rfloor}\)，其全部既约分子旁的同宽窗口合计为 \(O(A^{.9995})\)。按块选取分母时，对每个固定 \(D>0\)，可从每行旧窗外新增 \(\gg_D N/L^{C_D}\) 个频点，合计为 \(O_D(AL^{-D})\)。[248 式 (1)、(1a)、(2)](../collab/codex/248-wider-sets-of-frequencies-on-the-original-grid.md)
+
+249 利用各 \(p\) 在模 \(b\) 上的取样相位 \(\chi(p)\) 及对侧的 \(\eta(b)\)，得到两个平方和界。任给固定小量 \(\delta>0\)，可在两侧同时删去外层乘法阶 \(\le A^{.4445-\delta}\) 的特征。250 对共同分子的求和给出三个 Gauss 和，只留下 \(\psi,\omega,\psi\omega\bmod q\) 都本原的项。还可删去满足 \(\psi^i=\omega^j,\ 1\le |i|,|j|\le q^{1/4-\delta}\) 的全部特征对。第 250 篇式 (4) 中其余特征对与真实两侧系数的带符号总和，在每个例外偶数上达到 \(o(A)\) 仍待证明。这组推导未作 Lean 形式化。有限复算在 295 对真素数上检查了进程位移，逐项核对了 17,496 个共同网格相位和 13,104 个特征矩阵元素。[249 式 (2)–(5)](../collab/codex/249-sampling-characters-across-the-actual-prime-pairs.md) · [250 式 (1)–(4)](../collab/codex/250-the-dense-primitive-character-correlation.md) · [有限复算](../collab/codex/check_247_250.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
