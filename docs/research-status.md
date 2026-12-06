@@ -153,6 +153,14 @@ $$
 
 226 在同一 \(A,a\) 上按真实右权配对。两端左商都分解为两枚大于 \(D_0=A^{.4445}\) 的素数时，格内对数的变动可用固定幂节省支付。227 还逐点删去两侧素因子之比至多 \(A^{1/\ell^{J+6}}\) 的近对角子族，其中 \(\ell=\log L\)，右侧删项在双大左因子子族上使用。重新配对后，两个左商都无 \(\le A^{.001/\lceil C_B\ell\rceil}\) 的素因子，且二者相差至多 \(O(aA^{.002}L^{C'_B})\)。尚缺 227 式 (5) 中仅正端命中与仅负端命中的加权质量差在每个例外 \(A\) 上为 \(o(A)\)。书面推导未作 Lean 形式化。有限复算核对了 3,040 个素数对数系数、611 段异号配对及 1,338 个粗糙筛与进程恒等式。[226 的配对与左权](../collab/codex/226-pairing-nearby-right-integers-at-the-original-shift.md) · [227 式 (4)、(5) 的剩余质量](../collab/codex/227-rough-partners-and-the-diagonals-of-the-semiprime-rows.md) · [复算脚本](../collab/codex/check_224_227.py)
 
+## 2026-12-06 第 227 篇单端命中项的短位移
+
+记 \(L=\log(2A),\ \ell=\log L\)，固定 \(J>0\)。228 在第 227 篇的原配对中证明，对每个充分大的偶数 \(A\)，两种单端命中质量在 \(0<|v_+-v_-|\le L^2/\ell^{J+3}\) 上相加也只有 \(O_{J,B}(A\ell^{-J})\)。以命中端 \(v=pP\) 写另端为 \(pP+j\)，有四个可同时筛的整数。229 另证明，把半素数检验统一平移任一 \(0<|s|\le A^{.8}\) 步，两端命中质量合计 \(\ll_B A\ell^4/L\)。[228 式 (1)、(2)](../collab/codex/228-four-linear-forms-at-a-short-single-hit-displacement.md) · [229 的平移估计](../collab/codex/229-translating-the-semiprime-test-on-the-original-pairs.md)
+
+在原 Dirichlet GRH 下，230 对短格中两族真实右权分别作上下筛。231 据此在同一 \(A,a\) 上重新配对，在 \(o(A)\) 误差内保留原来的带符号总差。新的未命中左商平方自由，所有素因子超过固定正幂 \(A^\theta\)，且在两个指定素数窗中各有一个因子。[230 的两族局部质量](../collab/codex/230-positive-local-masses-with-two-prescribed-prime-factors.md) · [231 式 (1)、(5)](../collab/codex/231-single-hits-with-two-marked-factors-at-the-other-end.md)
+
+232 沿每对自身的位移 \(j\) 考察 \(v+h j\)。令 \(M=\lfloor L/\ell^{2J+12}\rfloor\)。逐个 \(A\) 舍去 \(O_{J,B}(A\ell^{-J})\) 的非负质量后，\(-M\le h\le M\) 中只有 \(h=0,1\) 的左商没有 \(\le A^{\delta_*}\) 的素因子，\(\delta_*>0\) 固定。其余各处的左商和对应右整数各有小素因子。沿该方向作一阶差分，\(h=-1\) 恰好返回原命中端，其贡献是 \(h=0\) 项的相反数。余下的逐例外偶数 \(o(A)\) 估计见 232 式 (6)，仍待证明。这组书面推导尚未 Lean 形式化。[232 式 (1)、(5)、(6)](../collab/codex/232-translates-along-the-actual-pair-displacement.md) · [有限复算](../collab/codex/check_228_232.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
