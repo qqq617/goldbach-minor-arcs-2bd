@@ -125,6 +125,12 @@ $$
 
 对原权置 \(l_1=ad,\ l_2=beh,\ s=\min(\log_A(2X),\log_A(2Y))\)，其中 \(2X,2Y\) 是两个二进盒上端。209 对两列分别建立非主特征平方根界，并在 \((|\nu|,l_i)\) 的每一类内对频率再求一次特征和。给定固定 \(0<\lambda<1/2\)，任一侧 \(l_i/(l_i,\nu)\le A^{1/2-\lambda}\) 的非零频率均可删去。两种情况在实际截断内不交。210 联合短频率三线性界和两列的特征界，可在所有原盒删去 \(0<|\nu|\le A^{s/19-\rho}\)，其中 \(\rho>0\) 固定，统一可达 \(A^{.0267}\)。两结果可与 208 的完整矩形同时使用。每个例外 \(A\) 上，210 式 (5) 内剩余高频的带符号总和仍缺 \(o(A)\)。208–210 为书面推导，尚未 Lean 形式化。有限复算核对了 24,188 个约分后的 Gauss 展开、20,752 个双侧约分互斥条件及原端点的整数恒等式。[209 式 (1)–(5)](../collab/codex/209-reduced-denominators-of-the-nonzero-poisson-frequencies.md) · [210 的频率界及余项](../collab/codex/210-an-initial-band-of-nonzero-frequencies-in-every-divisor-box.md) · [复算脚本](../collab/codex/check_208_210.py)
 
+## 2026-12-06 第 210 篇高频余项中的公因子与局部剩余类
+
+在同一 Dirichlet GRH 和 186 的配对子族上，固定原偶数 \(A\)，令 \(L=\log(2A),\ \ell=\log L\)。211 证明可以要求 \(ad\,beh\) 平方自由。若 \(R_i\mid l_i,\ (l_1,l_2)=1\)，则选取 \(R_1R_2\mid\nu\) 的完整 Poisson 和，恰等于缩短后方程 \((l_1/R_1)x+(l_2/R_2)y=A/k\) 上的原权和乘 \(1/(R_1R_2)\)。212 保留两个约分模数下限和原低频硬截点，利用 \(\mu(d),\mu(h)\) 的调和抵消，对任何固定 \(B>0\) 逐偶数删去 \(\gcd(|\nu|,dh)>\exp(C_B\ell^2/\log\ell)\) 的部分，误差 \(O_B(AL^{-B})\)。[211 的倍数恒等式与低频交集](../collab/codex/211-divisor-sampling-in-the-two-poisson-moduli.md) · [212 的大公因子估计](../collab/codex/212-the-common-part-of-the-frequency-and-the-two-mobius-divisors.md)
+
+在剩余高频中，213 对原正负 \(e\) 族证明了小模数进程中带 \({\rm e}(t/e)\) 的调和差有固定幂节省，\(|t|\le A^2\)。214 由此进一步删去 \(\nu\overline{ad\,bh}\bmod e\) 能写为 \(m\bar v\) 的全部类，其中 \(|m|,v\le A^\eta,\ v\ge1\)，\(\eta>0\) 固定且充分小。该估计也作用于与 \(ad\,beh\) 互素的高频。对第 210 篇末例，固定允许的标签后，仅 \(m/v=1\) 一类在自然频率段就有 \(A^{.683+o(1)}\) 个这样的频率。214 式 (4) 内其余剩余类的联合贡献对每个例外 \(A\) 为 \(o(A)\) 仍待证明。211–214 为书面推导，尚未 Lean 形式化。有限复算核对了 8,908 个频率投影、6,516 个双公因子展开和 2,704 个 Vaughan 恒等式的素数对数系数。[213 的倒数相位估计](../collab/codex/213-reciprocal-phases-of-the-matched-primes-and-semiprimes.md) · [214 式 (2)–(4)](../collab/codex/214-small-rational-residues-inside-the-high-poisson-frequencies.md) · [复算脚本](../collab/codex/check_211_214.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
