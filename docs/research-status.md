@@ -131,6 +131,14 @@ $$
 
 在剩余高频中，213 对原正负 \(e\) 族证明了小模数进程中带 \({\rm e}(t/e)\) 的调和差有固定幂节省，\(|t|\le A^2\)。214 由此进一步删去 \(\nu\overline{ad\,bh}\bmod e\) 能写为 \(m\bar v\) 的全部类，其中 \(|m|,v\le A^\eta,\ v\ge1\)，\(\eta>0\) 固定且充分小。该估计也作用于与 \(ad\,beh\) 互素的高频。对第 210 篇末例，固定允许的标签后，仅 \(m/v=1\) 一类在自然频率段就有 \(A^{.683+o(1)}\) 个这样的频率。214 式 (4) 内其余剩余类的联合贡献对每个例外 \(A\) 为 \(o(A)\) 仍待证明。211–214 为书面推导，尚未 Lean 形式化。有限复算核对了 8,908 个频率投影、6,516 个双公因子展开和 2,704 个 Vaughan 恒等式的素数对数系数。[213 的倒数相位估计](../collab/codex/213-reciprocal-phases-of-the-matched-primes-and-semiprimes.md) · [214 式 (2)–(4)](../collab/codex/214-small-rational-residues-inside-the-high-poisson-frequencies.md) · [复算脚本](../collab/codex/check_211_214.py)
 
+## 2026-12-06 第 214 篇高频中剩余类之间的抵消
+
+沿用 186 配对子族与 Dirichlet GRH。215 在每个原偶数 \(A\) 上从 214 式 (4) 直接删去 \(|\nu|/(D_1D_2)\le A^{s_D/19-\rho}\) 的部分，误差有固定幂节省。这里 \(D_i=(l_i,|\nu|)\)，\(s_D=\log_A\min(2X/D_1,2Y/D_2)\)。在 \(a,b,e,d,h\) 的指数分别为 \(.0735,.4495,.0585,.445,.0355\) 的盒中，若 \(e=pw\)，较大素因子 \(p\) 的指数为 \(.040\)，则 \(p\mid\nu,\ w\nmid\nu\) 的全部原剩余高频都可删去。这包括 \(A^{.0185+o(1)}\) 个没有小分数表示的类。固定允许的标签及 \(k=1\) 后，每类在正的自然频率段都有 \(A^{.0035+o(1)}\) 个两侧约分模数仍大于平方根的频率。[215 的短商估计和两个原频率例子](../collab/codex/215-short-quotients-in-the-remaining-high-frequencies.md)
+
+对余下的原和 \(S(A)\)，216 将不同标记投到同一圆周点的复系数合为 \(B_{c/f}\)，证明 \(\sum^*|B_{c/f}|^2\ll A^{2-.01+o(1)}\)，包括硬截点带来的两个物理端点。217 为每个 \(A\) 选一个素数 \(t_A\)，按 \(\{t_Ac/f\}\) 把原项无权重改动地分到 \(H=3\lfloor A^{1/500}/3\rfloor\) 个等长半开区间。每段的带符号和等于 \(S(A)/H+O(A^{1-.003})\)，全体段相对均值的绝对偏差之和为 \(O(A^{1-.001})\)。要还原完整的逐偶数 \(o(A)\)，第一段仍需 \(o(A/H)\)。[216 的平方和](../collab/codex/216-square-sum-of-the-remaining-normalized-residues.md) · [217 的硬区间估计与式 (6)](../collab/codex/217-sharp-intervals-for-the-signed-residue-classes.md)
+
+在 \(A^{.06}<h\le A^{.40},\ 0<\lambda<.02\) 内，218 进一步合计全部剩余类。在恢复已估计的频率后，\(e\nmid y\) 的整数行相位和严格为零。用正负标记的调和前缀扣除 \(1/e\) 中心，再删去含足够多完整周期的进程，剩余式 (5) 中只含短进程的 \({\bf1}_{e\mid y}-1/e\) 与两侧 Möbius 权的相关。该相关在每个例外偶数上的 \(o(A)\) 仍待证明。本组为书面推导，尚未 Lean 形式化。有限复算核对了 640 个保留硬截点的剩余类投影、9,240 个区间傅里叶重构值和 3,435 个中心化进程谐波。[218 的整除偏差](../collab/codex/218-resonant-divisibility-in-the-central-right-divisor-range.md) · [复算脚本](../collab/codex/check_215_218.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
