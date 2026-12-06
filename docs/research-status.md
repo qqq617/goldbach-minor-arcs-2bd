@@ -175,6 +175,12 @@ $$
 
 241 在标记轴将 \(p_0\) 与距离至多一个固定对数幂的 \(f\) 配对，保留完全相同的右余因子 \(bt=bhu\)。对两端 \(n_\pm=A-e_\pm bt\)，242 比较固定标记对、左素数 \(a\)、右半素数 \(t\) 和对端最小素因子 \(\lambda\) 时的两份候选质量。候选要求 \(\lambda\le\exp(\ell^{J+8})\)，且 \(a\mid n_\pm,\ P^-(n_\pm/a)>A^{.001/(\lceil C_D\ell\rceil+1)}\)。由模单位类的对合，任意固定 \(D>0\) 均有 \(\sum_i|R_i^+-R_i^-|\ll_D AL^{-D}\)。余项为 242 式 (4) 中 \(\sum_i\min(R_i^+,R_i^-)(h_i^+-h_i^-)\)，其中 \(h_i^\pm\) 是原两大素因子条件的加权命中率。此余项在每个例外偶数上的 \(o(A)\) 仍待证明。书面推导未作 Lean 形式化。有限复算核对了 3,200 个混合相位恒等式、17,952 个单位类换根，以及 237 组真实素数候选的质量分解。[241 式 (4)](../collab/codex/241-matching-the-markers-with-a-common-right-cofactor.md) · [242 的候选界、余项与整数例子](../collab/codex/242-the-left-hit-rates-at-the-same-least-prime.md) · [复算脚本](../collab/codex/check_239_242.py)
 
+## 2026-12-06 第 242 篇条件命中率中的两枚大素数
+
+在原 Dirichlet GRH 下，243 从 242 式 (4) 还原 \(p d+b g=A,\ d=aP,\ g=ehu\) 的真实整数行。固定真素数 \(p,b\) 后，两份余因子在同一条长 \(N=A/(3pb)+O(1)\gg A^{.0865}\) 的进程上同步变动。对 \(|\log(p/b)|\le L/\ell^{J+2}\) 的素数对，两族的实际命中质量相加为 \(O_J(A\ell^{-J})\)。244 利用不同 \(b\) 在模 \(p\) 上取样的二次矩，即使分别固定标记对、\(p,b\)、对端最小素因子和右半素数所在的子区间，两族候选质量之差的绝对值总和仍为 \(O_D(AL^{-D})\)。[243 式 (2)–(4)](../collab/codex/243-the-progression-for-the-two-actual-large-primes.md) · [244 式 (1)、(4)](../collab/codex/244-sampling-the-right-semiprime-with-both-large-primes-fixed.md)
+
+245–246 在这条进程上同时保留真实 \(a,P,h,u\) 及原对数权。置 \(Q_0=\lfloor A^{.007}\rfloor\)。对每个充分大的偶数 \(A\)，零频率及满足 \(\|h/N-v/q\|\le Q_0/N,\ (v,q)=1,\ q\le Q_0\) 的频率，两列傅里叶系数乘积按原归一化取绝对值合计为 \(O(A^{1-c})\)，\(c>0\)。此外每对 \(p,b\) 可另删一段分母光滑且非平方自由的有理频率窗。余项是 246 式 (4) 中两份真实系数在其余频率上的带符号相关，逐例外偶数的 \(o(A)\) 仍待证明。书面推导未作 Lean 形式化。有限复算逐项检查了 295 对真素数、291,583 个进程位置以及 168 次单位均值分解。[245 式 (2)、(3)](../collab/codex/245-rational-frequencies-on-the-joint-prime-progression.md) · [246 的频率估计及余项](../collab/codex/246-the-remaining-joint-prime-frequencies.md) · [复算脚本](../collab/codex/check_243_246.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
