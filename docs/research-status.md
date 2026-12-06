@@ -169,6 +169,12 @@ $$
 
 238 直接回到第 232 篇的原配对，取整个平方自由的未命中左商 \(Q=v+j\) 作模数。中央区间内的命中不能与 \(Q\) 共享两枚素因子。对唯一可能共享的素因子估计一个短区间内的模逆元，舍去 \(O(A^{.97})\) 的非负质量后得到只含导子恰为 \(Q\) 的精确公式。另在全部原配对上，设 \(M=\lfloor L/\ell^{2J+12}\rfloor\)，固定 \(0<\epsilon<1\)。利用命中在 \(0<|h|\le M\) 的孤立性，每条边可把中心指标转入任意中心、长度 \(O(Q/M^{1-\epsilon})\) 的满导子频率窗，误差为任意固定负对数幂。归一化窗内的两族质量差在每个例外偶数上为 \(o(A)\) 仍待证明，确切余项为 238 式 (5)。本组书面推导尚未 Lean 形式化。[238 的精确式 (2) 和余项 (5)](../collab/codex/238-the-entire-missed-quotient-as-an-additive-conductor.md) · [有限复算](../collab/codex/check_233_238.py)
 
+## 2026-12-06 第 238 篇满导子短窗中的素数与双素数标记
+
+仍用原 Dirichlet GRH，在每个充分大的偶数 \(A\) 上保留 238 式 (5) 的归一化窗 \(T_E\)。令 \(x_+,x_-\) 为两个真实右母整数，\(p_0\mid x_+\) 为素数标记，\(f=rs\mid x_-\) 为双素数标记。239–240 证明三个交叉余数 \((x_-/p_0,x_+/r,x_+/s)\bmod1\) 的每个非零混合谐波，在 \(\|(k,m,n)\|_\infty\le A^{.001}\) 内对每族分别为 \(o(A)\)。在恢复位移与孤立性删项前有 \(O(A^{.999})\) 的界。三个标记差因子的乘积可以代替原符号，展开后仍有一个常数项。[239 的单端估计](../collab/codex/239-testing-the-opposite-integer-at-its-actual-marker.md) · [240 式 (1)、(4)](../collab/codex/240-mixed-harmonics-of-the-prime-and-semiprime-markers.md)
+
+241 在标记轴将 \(p_0\) 与距离至多一个固定对数幂的 \(f\) 配对，保留完全相同的右余因子 \(bt=bhu\)。对两端 \(n_\pm=A-e_\pm bt\)，242 比较固定标记对、左素数 \(a\)、右半素数 \(t\) 和对端最小素因子 \(\lambda\) 时的两份候选质量。候选要求 \(\lambda\le\exp(\ell^{J+8})\)，且 \(a\mid n_\pm,\ P^-(n_\pm/a)>A^{.001/(\lceil C_D\ell\rceil+1)}\)。由模单位类的对合，任意固定 \(D>0\) 均有 \(\sum_i|R_i^+-R_i^-|\ll_D AL^{-D}\)。余项为 242 式 (4) 中 \(\sum_i\min(R_i^+,R_i^-)(h_i^+-h_i^-)\)，其中 \(h_i^\pm\) 是原两大素因子条件的加权命中率。此余项在每个例外偶数上的 \(o(A)\) 仍待证明。书面推导未作 Lean 形式化。有限复算核对了 3,200 个混合相位恒等式、17,952 个单位类换根，以及 237 组真实素数候选的质量分解。[241 式 (4)](../collab/codex/241-matching-the-markers-with-a-common-right-cofactor.md) · [242 的候选界、余项与整数例子](../collab/codex/242-the-left-hit-rates-at-the-same-least-prime.md) · [复算脚本](../collab/codex/check_239_242.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
