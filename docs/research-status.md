@@ -189,6 +189,10 @@ $$
 
 249 利用各 \(p\) 在模 \(b\) 上的取样相位 \(\chi(p)\) 及对侧的 \(\eta(b)\)，得到两个平方和界。任给固定小量 \(\delta>0\)，可在两侧同时删去外层乘法阶 \(\le A^{.4445-\delta}\) 的特征。250 对共同分子的求和给出三个 Gauss 和，只留下 \(\psi,\omega,\psi\omega\bmod q\) 都本原的项。还可删去满足 \(\psi^i=\omega^j,\ 1\le |i|,|j|\le q^{1/4-\delta}\) 的全部特征对。第 250 篇式 (4) 中其余特征对与真实两侧系数的带符号总和，在每个例外偶数上达到 \(o(A)\) 仍待证明。这组推导未作 Lean 形式化。有限复算在 295 对真素数上检查了进程位移，逐项核对了 17,496 个共同网格相位和 13,104 个特征矩阵元素。[249 式 (2)–(5)](../collab/codex/249-sampling-characters-across-the-actual-prime-pairs.md) · [250 式 (1)–(4)](../collab/codex/250-the-dense-primitive-character-correlation.md) · [有限复算](../collab/codex/check_247_250.py)
 
+## 2026-12-06 第 250 篇余项与公开的二元相关问题
+
+251 把第 250 篇式 (4) 的显式余项在同一偶数集合上的 \(o(A)\)，双向化为 \(\sum_n u_A(n)v_A(A-n)\lambda(n)\lambda(A-n)=o(A/\log^2(2A))\)。其中 \(\lambda\) 为 Liouville 函数，两个非负权保留原素因子窗口和对数权。其共同支撑只有 \(O(A\log\log(2A)/\log^2(2A))\) 项，全部删去也不改变无权 Corrádi–Kátai 猜想的 \(o(A)\) 断言。另一方面，250 的局部核确为素数幂剩余环上的 Jacobi 和，对分离的单位相位测试系数可以精确取值 1，删去低度数的特征对后仍为 \(1+O(q^{-\epsilon})\)。因此可以报告与上述加权算术命题的严格等价，尚未建立与标准 Corrádi–Kátai、固定移位二点 Chowla 或某个公开的二元特征猜想的双向归约。有限复算核对了 21 次真实命中的符号、33 个整数切片及 6,728 个 Gauss–Jacobi 核恒等式。该书面归约未作 Lean 形式化。[251 式 (1)–(5)](../collab/codex/251-the-weighted-reflected-liouville-correlation.md) · [有限复算](../collab/codex/check_251.py) · [Corrádi–Kátai 猜想的陈述](https://arxiv.org/pdf/2404.12117#page=1)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
