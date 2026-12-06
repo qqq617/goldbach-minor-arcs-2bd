@@ -139,6 +139,14 @@ $$
 
 在 \(A^{.06}<h\le A^{.40},\ 0<\lambda<.02\) 内，218 进一步合计全部剩余类。在恢复已估计的频率后，\(e\nmid y\) 的整数行相位和严格为零。用正负标记的调和前缀扣除 \(1/e\) 中心，再删去含足够多完整周期的进程，剩余式 (5) 中只含短进程的 \({\bf1}_{e\mid y}-1/e\) 与两侧 Möbius 权的相关。该相关在每个例外偶数上的 \(o(A)\) 仍待证明。本组为书面推导，尚未 Lean 形式化。有限复算核对了 640 个保留硬截点的剩余类投影、9,240 个区间傅里叶重构值和 3,435 个中心化进程谐波。[218 的整除偏差](../collab/codex/218-resonant-divisibility-in-the-central-right-divisor-range.md) · [复算脚本](../collab/codex/check_215_218.py)
 
+## 2026-12-06 第 218 篇短进程整除偏差的双侧 Möbius 抵消
+
+在 218 式 (5) 的完整 \(A^{.06}<h\le A^{.40}\) 条带及原 Dirichlet GRH 下，固定每个充分大的原偶数 \(A\)。219 用两侧真实特征和处理 \(U_1\le K\) 或 \(eU_2\le K\) 的短进程。220 在其余进程中合并两侧的容斥槽，证明全部 \(R_1R_2>1\) 的带符号贡献为 \(O_B(A\log^{-B}(2A))\)。只余 \(R_1=R_2=1\)，其中 \(T/(eU_1U_2)<A^{-.0845}/k\)。[219 的小模数估计](../collab/codex/219-small-physical-moduli-in-the-short-divisibility-progressions.md) · [220 的槽配对与原整数式 (4)](../collab/codex/220-cancelling-the-extracted-mobius-divisors-on-the-short-progressions.md)
+
+221 在整条 \(h\) 带上逐偶数删去 \(ad\le A^{.5208}\) 的真整数项，两种 \(e\) 各自成立。负族另可覆盖全部 \(d\le A^{.4665}\)。对两侧除数分别有 \((A^{.035},A^{.037}]\)、\((A^{.001},A^{.002}]\) 中素因子的子族，正负合计可到 \(d\le A^{.480}\)。222 另从整盒的 \(\mu(d)\) 作卷积反演；在 \(d\asymp A^{.80},h\asymp A^{.36}\) 的困难盒中，可用 \(d=rsu,\ r,s>A^{.160}\) 的 \(\mu(r)\mu(s)\) 和代替 \(\mu(d)\)，右侧仍取 \(\mu(h)\)。[221 的三个色散范围](../collab/codex/221-dispersion-on-the-unsampled-middle-divisor-sum.md) · [222 的替换条件和剩余式 (6)](../collab/codex/222-two-long-mobius-factors-on-the-remaining-integer-lines.md)
+
+223 对分盒前的原权取 \(v=dx,\ t=hz,\ \ell=\log\log(2A),\ z_0=A^{1/\ell^{J+100}}\)。用左侧 Möbius 反演和右侧除数的四项、两项配对，在 \(O_J(A\ell^{-J})\) 误差内可要求 \(P^-(v)>z_0\)。取 \(w=A^{.01}\) 后，留下的 \(A^{.08}<h\le A^{.38}\) 行还满足 \(P^-(t)>z_0\)，且 \(t\) 至多有一枚不同的 \(\le A^{.01}\) 素因子。原两端截开的除数组及通过筛选的中间行仍见 223 式 (7)，其逐例外偶数 \(o(A)\) 尚未证明。书面推导未作 Lean 形式化。有限复算核对了 1,068 个容斥槽组合、3,000 个 Möbius 卷积、2,430 个右除数配对实例及两个原硬端点。[223 的逐偶数删项与式 (7)](../collab/codex/223-pairing-small-prime-divisors-in-the-middle-range.md) · [复算脚本](../collab/codex/check_219_223.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
