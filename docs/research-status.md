@@ -161,6 +161,14 @@ $$
 
 232 沿每对自身的位移 \(j\) 考察 \(v+h j\)。令 \(M=\lfloor L/\ell^{2J+12}\rfloor\)。逐个 \(A\) 舍去 \(O_{J,B}(A\ell^{-J})\) 的非负质量后，\(-M\le h\le M\) 中只有 \(h=0,1\) 的左商没有 \(\le A^{\delta_*}\) 的素因子，\(\delta_*>0\) 固定。其余各处的左商和对应右整数各有小素因子。沿该方向作一阶差分，\(h=-1\) 恰好返回原命中端，其贡献是 \(h=0\) 项的相反数。余下的逐例外偶数 \(o(A)\) 估计见 232 式 (6)，仍待证明。这组书面推导尚未 Lean 形式化。[232 式 (1)、(5)、(6)](../collab/codex/232-translates-along-the-actual-pair-displacement.md) · [有限复算](../collab/codex/check_228_232.py)
 
+## 2026-12-06 第 232 篇孤立命中与未命中商的因子
+
+在原 Dirichlet GRH 下固定每个充分大的偶数 \(A\)。233 在第 232 篇的原配对上证明，未命中端可用自己的因子选择模数 \(q\le W_a A^{-\varepsilon}\)。按该端模 \(q\) 的均值中心化后，位移测试 \(F(v'-v)\) 的加权和在每族都是 \(o(A)\)。234 在同一 \(A,a\) 的格内重新选对端，使正负源共用同一组三枚真实素因子 \(r,s,t\) 的分配权。235 随即得到真实标记 \(e\)、命中端素因子与这些标签的联合剩余类估计，其中心化误差在每个 \(A\) 上也是 \(o(A)\)。[233 的原配对估计](../collab/codex/233-displacement-residues-at-the-actual-marked-partner.md) · [234 的三因子权](../collab/codex/234-three-prime-labels-with-the-same-weights-for-both-signs.md) · [235 式 (2)](../collab/codex/235-joint-residues-of-the-hit-primes-and-the-signed-marker.md)
+
+236 在物理块内保留三个短频率窗。237 沿实际步长 \(j\) 检验 \(v+hj\)，只要 \(h\equiv1\) 模任何一个标签素数就严格不能命中，据此得到了只含满导子的三重差分。[236 式 (5)–(7)](../collab/codex/236-three-short-frequency-intervals-for-the-isolated-hit-difference.md) · [237 式 (1)–(6)](../collab/codex/237-the-full-conductor-sum-along-each-isolated-pair.md)
+
+238 直接回到第 232 篇的原配对，取整个平方自由的未命中左商 \(Q=v+j\) 作模数。中央区间内的命中不能与 \(Q\) 共享两枚素因子。对唯一可能共享的素因子估计一个短区间内的模逆元，舍去 \(O(A^{.97})\) 的非负质量后得到只含导子恰为 \(Q\) 的精确公式。另在全部原配对上，设 \(M=\lfloor L/\ell^{2J+12}\rfloor\)，固定 \(0<\epsilon<1\)。利用命中在 \(0<|h|\le M\) 的孤立性，每条边可把中心指标转入任意中心、长度 \(O(Q/M^{1-\epsilon})\) 的满导子频率窗，误差为任意固定负对数幂。归一化窗内的两族质量差在每个例外偶数上为 \(o(A)\) 仍待证明，确切余项为 238 式 (5)。本组书面推导尚未 Lean 形式化。[238 的精确式 (2) 和余项 (5)](../collab/codex/238-the-entire-missed-quotient-as-an-additive-conductor.md) · [有限复算](../collab/codex/check_233_238.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
