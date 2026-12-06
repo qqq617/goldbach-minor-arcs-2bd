@@ -147,6 +147,12 @@ $$
 
 223 对分盒前的原权取 \(v=dx,\ t=hz,\ \ell=\log\log(2A),\ z_0=A^{1/\ell^{J+100}}\)。用左侧 Möbius 反演和右侧除数的四项、两项配对，在 \(O_J(A\ell^{-J})\) 误差内可要求 \(P^-(v)>z_0\)。取 \(w=A^{.01}\) 后，留下的 \(A^{.08}<h\le A^{.38}\) 行还满足 \(P^-(t)>z_0\)，且 \(t\) 至多有一枚不同的 \(\le A^{.01}\) 素因子。原两端截开的除数组及通过筛选的中间行仍见 223 式 (7)，其逐例外偶数 \(o(A)\) 尚未证明。书面推导未作 Lean 形式化。有限复算核对了 1,068 个容斥槽组合、3,000 个 Möbius 卷积、2,430 个右除数配对实例及两个原硬端点。[223 的逐偶数删项与式 (7)](../collab/codex/223-pairing-small-prime-divisors-in-the-middle-range.md) · [复算脚本](../collab/codex/check_219_223.py)
 
+## 2026-12-06 第 223 篇双半素数中间行的异号配对
+
+在 223 式 (7) 中取 \(v=pP,\ t=hu\) 各为两个素数的乘积，保留原 Dirichlet GRH。224 算出每个右母整数 \(m=behu\) 只容许一种 \(e\) 的符号，两种标记的连续乘积密度却逐点相等。225 对每个充分大的偶数 \(A\) 证明，按长度 \(\lceil L^{C_B}\rceil\) 分格后，所有格中真实正负右质量差的绝对值之和为 \(O_B(AL^{-B})\)，其中 \(L=\log(2A)\)。保留 \(m\equiv A\bmod a\) 时，对各左标记 \(a\) 用长度 \(\lceil a^2L^{C_B}\rceil\) 的格，误差还可对全部 \(a\) 合计。[224 的整数系数与连续密度](../collab/codex/224-the-two-semiprime-quotients-on-the-middle-rows.md) · [225 式 (1) 的短区间估计](../collab/codex/225-local-balance-of-the-two-marker-families.md)
+
+226 在同一 \(A,a\) 上按真实右权配对。两端左商都分解为两枚大于 \(D_0=A^{.4445}\) 的素数时，格内对数的变动可用固定幂节省支付。227 还逐点删去两侧素因子之比至多 \(A^{1/\ell^{J+6}}\) 的近对角子族，其中 \(\ell=\log L\)，右侧删项在双大左因子子族上使用。重新配对后，两个左商都无 \(\le A^{.001/\lceil C_B\ell\rceil}\) 的素因子，且二者相差至多 \(O(aA^{.002}L^{C'_B})\)。尚缺 227 式 (5) 中仅正端命中与仅负端命中的加权质量差在每个例外 \(A\) 上为 \(o(A)\)。书面推导未作 Lean 形式化。有限复算核对了 3,040 个素数对数系数、611 段异号配对及 1,338 个粗糙筛与进程恒等式。[226 的配对与左权](../collab/codex/226-pairing-nearby-right-integers-at-the-original-shift.md) · [227 式 (4)、(5) 的剩余质量](../collab/codex/227-rough-partners-and-the-diagonals-of-the-semiprime-rows.md) · [复算脚本](../collab/codex/check_224_227.py)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
