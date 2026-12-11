@@ -193,6 +193,52 @@ $$
 
 251 把第 250 篇式 (4) 的显式余项在同一偶数集合上的 \(o(A)\)，双向化为 \(\sum_n u_A(n)v_A(A-n)\lambda(n)\lambda(A-n)=o(A/\log^2(2A))\)。其中 \(\lambda\) 为 Liouville 函数，两个非负权保留原素因子窗口和对数权。其共同支撑只有 \(O(A\log\log(2A)/\log^2(2A))\) 项，全部删去也不改变无权 Corrádi–Kátai 猜想的 \(o(A)\) 断言。另一方面，250 的局部核确为素数幂剩余环上的 Jacobi 和，对分离的单位相位测试系数可以精确取值 1，删去低度数的特征对后仍为 \(1+O(q^{-\epsilon})\)。因此可以报告与上述加权算术命题的严格等价，尚未建立与标准 Corrádi–Kátai、固定移位二点 Chowla 或某个公开的二元特征猜想的双向归约。有限复算核对了 21 次真实命中的符号、33 个整数切片及 6,728 个 Gauss–Jacobi 核恒等式。该书面归约未作 Lean 形式化。[251 式 (1)–(5)](../collab/codex/251-the-weighted-reflected-liouville-correlation.md) · [有限复算](../collab/codex/check_251.py) · [Corrádi–Kátai 猜想的陈述](https://arxiv.org/pdf/2404.12117#page=1)
 
+## 2026-12-11 逐偶数合计一个因子尺度的全范围
+
+第 258 篇在研究台子引理 a19f 的原权重上证明，对每个充分大的偶数 \(A\)，取 \(A^{.46}<b\le 2A^{.46}\) 时，原范围内全部左余因子、左素数幂及右短除数合计为 \(O(A/(\log A)^{1/25})\)。也可固定左余因子的一个二进区间，并合计右素数至 \(A^{15/32-\eta}\)。若该左余因子的最小素因子大于 \(A^\sigma\)，右素数可合计到 \(\sqrt A\)。这里 \(\eta,\sigma>0\) 固定。这些局部界无条件。两个尺度同时遍历完整范围时的逐偶数 \(o(A)\) 总界仍待证明。[258 的原和与加总定理](../collab/codex/258-summing-rough-cofactor-and-prime-windows.md) · [局部 Lean 引理](../collab/codex/RoughCofactorWindows.lean) · [有限复算](../collab/codex/check_258.py)
+
+## 2026-12-11 平方根端点的完整短窗与全原和的 Mellin 截断
+
+第 259 篇对研究台子引理 a19f 取 \(L=\log(2A),\ C_A=\lfloor\sqrt A\rfloor\)。在 \(C_A(1-L^{-15/16})<b\le C_A\) 上，把全部 \(a,v,c\) 和两份短 Möbius 权合计后，绝对质量为 \(O(A L^{-1/50})\)。在更宽的 \(C_Ae^{-L^{1/60}}<b\le C_A\) 上，除去 \(O(A L^{-1/60})\) 后，左右余因子各有至少 \(\lfloor\log(2L)/2000\rfloor+1\) 枚不同素因子落在 \((\exp(L^{1/2000}),\exp(L^{1-1/2000})]\)。式 (2) 还给出在整个右素数范围内可去掉的一族。[259 式 (1)–(3)](../collab/codex/259-sparse-prime-factors-at-the-square-root-endpoint.md)
+
+对所有原尺度，可同时把两份锐截断换为高度 \(L^2\) 的 Mellin 积分，逐偶数总绝对误差为 \(O(A L^{-1/25})\)。因此原引理等价于这两个有限高度权的带符号相关为 \(o(A)\)，该相关仍待证明。上述较宽端点带的两个频率还可同时限于 \(L^{-1+1/4000}<|t|\le L\)。推导使用无条件的均值与双素数上界筛。[259 式 (10)–(14)](../collab/codex/259-sparse-prime-factors-at-the-square-root-endpoint.md) · [局部 Lean 引理](../collab/codex/CofactorCutoffDifferences.lean) · [有限复算](../collab/codex/check_259.py)
+
+## 2026-12-11 平方根端点带内两侧均有许多素因子的行
+
+第 260 篇累计 259 的整个端点带。记 \(k=\omega_{\mathcal P}(a)+\omega_{\mathcal P}(c)\)，\(L=\log(2A),\ \ell=\log(2L)\)。对每个充分大的偶数 \(A\)，\(k\le\ell/4\) 或 \(k\ge11\ell/2\) 的全部原行，即使逐项取绝对值也仅有 \(O(A L^{-1/100})\)。原素数和里两种低频区域还可整体删去，逐偶数误差为 \(O(A L^{-1/200})\)。[260 式 (A)、(8)](../collab/codex/260-two-prime-residuals-in-the-square-root-band.md)
+
+对两侧均有标记且 \(\ell/4<k<11\ell/2\) 的部分，取 \(Q=A^{.51}\)。两枚素数权可同时换成合数上的 \((\log v)M_{Q/a}(v)\) 和 \((\log b)M_{Q/c}(b)\)，乘积取正号，误差为 \(O_J(A L^{-J})\)。两母整数 \(av,bc=A-av\) 的素因子均不超过 \(A^{.49}\)。四份短 Möbius 权在这批合数上的逐偶数带符号 \(o(A)\) 仍待证明。六条局部代数与参数引理已经 Lean 核验，解析估计为书面证明。[260 式 (1)–(7)](../collab/codex/260-two-prime-residuals-in-the-square-root-band.md) · [有限复算](../collab/codex/check_260.py) · [Lean 引理](../collab/codex/EndpointPrimeResiduals.lean)
+
+## 2026-12-11 中间标记数上四份短 Möbius 权的逐偶数抵消
+
+第 261 篇直接估计 260 式 (1) 的合数和，保留 \(\ell/4<k<11\ell/2\)、整个平方根端点带及全部 \(a,c\) 尺度。对每个充分大的偶数 \(A\) 及任意固定 \(J>0\)，若 \(P^+(b)\le A^\delta\)（固定 \(\delta<9/320,\ \delta>0\)），该子和为 \(O_J(A(\log A)^{-J})\)，常数也可依 \(\delta\)。还可令 \(b\) 中所有 \(>A^{1/100}\) 的素因子连同重数之积至多为 \(A^{1/5}\)，得到同样的界，两条都容许左商 \(v\) 的素因子达到原来的 \(A^{.49}\)。证明从 \(a\) 中取粗糙因子作短列，把 \(b\) 切成三组，并在单位中心合回 \(M_U(c)\) 的完整截止。[261 式 (2)、(2a)、(2b)](../collab/codex/261-three-modulus-factors-on-the-smooth-composite-rows.md)
+
+在另一族中，右商含 \(A^{.378}<R\le A^{.386}\) 的素因子，左商含 \(A^{.394}<p\le A^{.402}\) 的素因子，也有任意负对数幂节省；可移动的指数区间见 261 式 (2c)。整体的逐偶数 \(o(A)\) 仍待证明。示例中右商的两个素因子指数为 \(.02,.48\)，两个商上的短权都可取 1，临界模数中的大素数超出当前三列判据。九条局部引理通过 Lean 核验，解析部分为书面证明。[剩余尺度与补除数式](../collab/codex/261-three-modulus-factors-on-the-smooth-composite-rows.md) · [有限复算](../collab/codex/check_261.py) · [Lean 引理](../collab/codex/FactoredCompositeRows.lean)
+
+## 2026-12-11 从平方根端点半素数项移出最大的右素数
+
+第 262 篇研究 \(a p q+c r w=A\)，其中 \(a,p,q,r,w\) 的指数分别约为 \(.20,.40,.40,.02,.48\)，保留原两侧标记及两枚对数。若 \(a,r,w\) 都限于相应中心尺度的固定倍数，原真素数项的绝对质量对每个充分大的偶数为 \(O(A(\log A)^{-13/12})\)。仅限制 \(a\) 或 \(r\) 中一个的自然对数宽度为 \(O((\log A)^{1/16})\)，另一个可取完整的正宽指数窗，整个平方根端点带给 \(O(A(\log A)^{-1/200})\)。[262 式 (1)](../collab/codex/262-switching-out-the-large-prime-at-the-square-root-endpoint.md)
+
+若五个指数都独立取中心上下 \(1/1000\)，令 \(0<\varepsilon\le1/1000\) 固定，\(D_r=\lfloor A^{7/128-\varepsilon}/r\rfloor\)。原真素数项等于将 \(w\) 换成粗糙合数、加上 \(M_{D_r}(w)\) 后的和的负值，逐偶数误差为 \(O_{\varepsilon,J}(A(\log A)^{-J})\)。该合数的最大素因子严格小于 \(A^{57/128+\varepsilon}\)。证明把 \(w\) 换出模数，用右余因子的粗糙部分提供一个约 \(A^{7/16}\) 的模数因子，用左余因子中的标记素数作色散短列。对整个正宽窗口，所余合数和的逐偶数 \(o(A)\) 仍待证明。八条局部引理已通过 Lean 编译，解析估计见书面推导。[262 式 (2a)、(6)、(7)](../collab/codex/262-switching-out-the-large-prime-at-the-square-root-endpoint.md) · [有限复算](../collab/codex/check_262.py) · [Lean 引理](../collab/codex/SwitchedEndpointSemiprime.lean)
+
+## 2026-12-11 正宽指数窗的 \(7/16\) 临界带和双素数余项
+
+第 263 篇对 262 的整个指数窗应用 Lichtman 定理 1.8，在两次 Cauchy 后同时对两个光滑整数变量求和。这样能把短除数截止提高至 \(\lfloor A^{1/16-\varepsilon}/r\rfloor\)，剩余合数 \(w\) 的最大素因子严格小于 \(A^{7/16+\varepsilon}\)，其中 \(0<\varepsilon\le1/1000\) 任意固定。在直接模数里，再按 \(b\) 的因子大小决定哪一列承担整段 Möbius 截止。对每个充分大的偶数，原真素数和等于三类合数余项之和的负值，误差为 \(O_{\varepsilon,J}(A(\log A)^{-J})\)。包括一枚大素数在 \(7/16\) 附近、两枚大素数都在 \(7/32\) 附近，以及 \(w\) 本身恰为两枚素数之积的情形。[263 式 (1) 及剩余范围表](../collab/codex/263-spectral-dispersion-for-the-endpoint-semiprime-remainder.md) · [Lichtman，定理 1.8](https://arxiv.org/html/2309.08522v1#S1.SS2)
+
+记 \(B_0=b_{\le A^{1/8}},\ L=\log(2A)\)。当 \(|\log(B_0/A^{1/16})|\le L^{1/16}\)，或两枚大素数满足 \(T_1<T_2\le T_1\exp(L^{1/16})\)，这些剩余行的并集绝对质量为 \(O(A L^{-1/200})\)。其余过渡区与分开的双素数项之和仍缺逐偶数 \(o(A)\)。例如双素数指数 \(.23,.25\) 时，临界模数不满足当前两列或三列的必要条件。十条局部引理已通过 Lean 编译。[263 式 (2) 及其证明](../collab/codex/263-spectral-dispersion-for-the-endpoint-semiprime-remainder.md) · [整数复算](../collab/codex/check_263.py) · [Lean 引理](../collab/codex/SpectralEndpointRemainder.lean)
+
+## 2026-12-11 平方根端点带内两枚大右素数
+
+第 264 篇在 \(w=T_1T_2\)、\(T_1\in[A^{.229},A^{.231}]\)、\(T_2\in[A^{.249},A^{.251}]\) 的整个窗口内，得到每个充分大偶数 \(A\) 上 \(O_J(A(\log A)^{-J})\) 的带符号上界，任意固定 \(J>0\)。保留 \(M_U(a)M_U(c)\)、两枚对数、平方根端点带和两侧标记条件。证明在色散平方中固定两枚模数素数，对另一变量作 Poisson，把大平移转到 Kuznetsov 公式的固定指标。两枚模数素数不同时，其差值系数的稀疏性控制低频。最紧的谱项在窗口上端仍有 \(19/2000\) 的指数余量。[264 式 (1)、(7)–(10)](../collab/codex/264-fixed-index-dispersion-for-two-endpoint-primes.md) · [固定指标谱矩，引理 2.9](https://arxiv.org/html/1506.02608v1#S2)
+
+同一估计覆盖 263 表中含两枚大素数的两类。在该表内，还需估计 \(b=B_0T\)、\(B_0\) 的指数约为 \(1/16\)、唯一大素数 \(T\) 的指数约为 \(7/16\) 的带符号和。八条局部引理已通过 Lean 编译，解析估计有书面推导。[264 的适用范围](../collab/codex/264-fixed-index-dispersion-for-two-endpoint-primes.md) · [整数复算](../collab/codex/check_264.py) · [Lean 引理](../collab/codex/FixedIndexEndpointPrimes.lean)
+
+## 2026-12-11 单大素数余项与右侧两个四次方根尺度的素数
+
+第 265 篇在同余方差的第一份模数中保留 \(\sigma l\) 的短除数，在第二份中保留余下的小因子。按素因子红蓝分配分离它们的互素条件，使四份因子的逆元可以合并。对角的指数门槛降为 \(\rho<1/2\)，Lichtman 定理 1.8 控制的非对角要求 \(\rho>13/32\)，其中 \(A^\rho\) 是第二份模数中独立大因子的尺度。于是 263 表的单大素数余项、以及 262 原来的 \(r,w\) 指数分别在 \(.02,.48\) 上下 \(.001\) 的真素数项，均为逐偶数的 \(O_J(A(\log A)^{-J})\)（前者的常数可另依赖固定的 \(\varepsilon\)）。这完成了 263 表的三类局部估计。[265 式 (1)、(9)–(11)](../collab/codex/265-two-short-divisors-in-the-endpoint-dispersion.md) · [Lichtman，定理 1.8](https://arxiv.org/html/2309.08522v1#S1.SS2)
+
+对 261 的整个平方根端点带、中间标记数和全部原左商，这一方法与 263、264 的区间合用后，任取固定 \(0<\gamma\le .001\)，只需继续证明 \(b=T_1T_2,\ A^{1/4-\gamma}<T_1<T_2<A^{1/4+\gamma}\) 的带符号和为逐偶数 \(o(A)\)。若两个大素数还带一个 \(1<D_s<A^\gamma\) 的小因子，原 \(M_{A^{.51}/c}(b)\) 恰等于零。删去其余行的带符号误差为 \(O_{\gamma,J}(A(\log A)^{-J})\)。九条局部引理已由 Lean 编译，渐近界有书面证明。[265 式 (12)、(13)](../collab/codex/265-two-short-divisors-in-the-endpoint-dispersion.md) · [精确复算](../collab/codex/check_265.py) · [Lean 引理](../collab/codex/TwoShortDivisors.lean)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
