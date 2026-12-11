@@ -124,4 +124,4 @@ GRH 只给到 $\theta<1/2$；EH($\theta$) 对 $\theta>1/2$ 是公开问题。
   这两条都需要现有文献之外的新估计，成败未知。
 * **F1.** T2、O1′、O1gen 的误差项。这是已覆盖部分的严格化，无论硬核结果如何都用得上。
 * **G-C9.** 刚性 $e$ 的质量。
-* **§4 的核对.** 余项 longPrimeShiftWideRemainingRows 的精确定义是否是二元卷积按 $b$ 截出的子和；若是，§4 可以写成「EH(3/4) 推出余项界」的条件定理。
+* **§4 的核对.** docs/research-status.md 的「余项的具体形状」一节写道：余项对 $(b,d)$、$a$、$c$、$j$ 求和，核是中心化的同余核 $K_{b,d}(x)=\mathbf 1_{d\mid x}(\mathbf 1_{b\mid x}-1/b)$，$x=n-acj$，模数 $v=db$ 可到 $n^{9/16}$；已有加性大筛的上界含 $\sqrt n\,v$，$v=n^{9/16}$ 时为 $n^{17/16}$。这正是 §4 的水平问题：余项就是模数 $db\le n^{9/16}$ 上的中心化分布。下一步把 §4 按余项自己的权重（itemCoefficient、leftDivisorWeight、typeIIFixedConvolutionCoefficient）重写成「EH(3/4) 推出余项界」的条件定理，并核对 $\gcd(d,n)\mid a$、$\gcd(b,ac)=1$ 等过滤条件不破坏论证（待核）。
