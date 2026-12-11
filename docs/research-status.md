@@ -239,6 +239,12 @@ $$
 
 对 261 的整个平方根端点带、中间标记数和全部原左商，这一方法与 263、264 的区间合用后，任取固定 \(0<\gamma\le .001\)，只需继续证明 \(b=T_1T_2,\ A^{1/4-\gamma}<T_1<T_2<A^{1/4+\gamma}\) 的带符号和为逐偶数 \(o(A)\)。若两个大素数还带一个 \(1<D_s<A^\gamma\) 的小因子，原 \(M_{A^{.51}/c}(b)\) 恰等于零。删去其余行的带符号误差为 \(O_{\gamma,J}(A(\log A)^{-J})\)。九条局部引理已由 Lean 编译，渐近界有书面证明。[265 式 (12)、(13)](../collab/codex/265-two-short-divisors-in-the-endpoint-dispersion.md) · [精确复算](../collab/codex/check_265.py) · [Lean 引理](../collab/codex/TwoShortDivisors.lean)
 
+## 2026-12-11 平方根端点整带及 a19f 的粗糙左余因子
+
+第 266 篇把左标记的两份素数都保留到第二次 Cauchy。将差商约分时，两枚不同的素数都整除剩下的分母，使对角相对量取得短标记长度的节省。非对角用 Lichtman 定理 1.8。于是 265 留下的 \(b=T_1T_2\) 四次方根窗口以及 261 整个中间标记数的四权和，对每个充分大的偶数均为 \(O_J(A(\log A)^{-J})\)，对所有固定 \(J>0\) 成立。合入 259、260 中已经估计的标记数范围，a19f 原素数和在 \(\lfloor\sqrt A\rfloor e^{-L^{1/60}}<b\le\lfloor\sqrt A\rfloor\) 的全部贡献为 \(O(A L^{-1/100})\)，其中 \(L=\log(2A)\)。[266 式 (1)、(8)、(11)](../collab/codex/266-both-marked-primes-in-the-endpoint-dispersion.md)
+
+在 a19f 的整个原右素数区间，如 \(a\) 含一枚介于 \(\exp(L^{1/2000})\)（开）与 \(A^{1/32}\)（闭）之间的素数，原和亦有任意负对数幂节省。结合 259 的全窗绝对界，待估计的原和可限于端点带以下且 \(P^-(a)>A^{1/32}\)，规约误差为 \(O(A L^{-1/100})\)。此时 \(a\) 至多有七枚素因子（计重），且 \(M_U(a)=1-\#\{p\mid a:p\text{ 为素数},\,p\le U\}\)。这个剩余和的逐偶数 \(o(A)\) 仍待证明。八条局部 Lean 引理已编译通过，渐近色散界为书面证明。[266 式 (12)–(15)](../collab/codex/266-both-marked-primes-in-the-endpoint-dispersion.md) · [整数复算](../collab/codex/check_266.py) · [Lean 引理](../collab/codex/BothMarkedPrimes.lean)
+
 ## 文献线索
 
 - Maynard 的三重可分解权估计处理固定剩余类中、模数按权重求和的素数分布，模数范围可达 $x^{3/5-\varepsilon}$。试用时需要核对本题的带符号权重可否分解，以及剩余类随 $n,w,j$ 变化时能否取得所需一致性。[Maynard，定理 1.1 与命题 5.1](https://arxiv.org/abs/2006.07088)
