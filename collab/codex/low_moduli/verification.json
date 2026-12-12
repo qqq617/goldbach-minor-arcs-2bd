@@ -1,0 +1,487 @@
+{
+  "axioms": {
+    "GoldbachB13Mid.Low.c_geometry": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.c_sieve_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.coeff_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.collision_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.completed_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.cut_eq_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.dividing_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.early_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.effective_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.exact_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.free_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.free_l1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.frozen_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.highWave_arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.highWave_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.high_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.interval_expand": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.late_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.major_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.middle_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.model_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.prime_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.projection_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.ram_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.remaining_high_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.short_column_sieve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.short_reindex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.single_row": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.solvable_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.spectral_arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.tail_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.tail_correction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.tail_prime_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.tail_reindex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.total_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.triple_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.wave_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.wave_sieve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.weighted_point_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.Low.weighted_sieve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.arithmeticItem_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.arithmeticOn_singletons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.arithmeticRows_eq_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.highFrequencyRows_eq_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.highRowsAt_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.large_gcd_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.longPrimeShiftSieveFrozenRows_eq_weighted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.longPrimeShiftSieveRows_norm_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.longPrimeShiftSieveRows_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.lowModulusRows_norm_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.lowSieveWideRows_norm_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.modeCap_dominates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.movingCap_dominates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.movingHighRows_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.movingHighRows_sub_frequency_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.movingHighRows_sub_frequency_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.norm_longPrimeShiftPrefixDispersion_sq_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.norm_longPrimeShiftRoundedPrefixDispersion_sq_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.receipt_of_afterLowSieve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.receipt_of_arithmetic_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.receipt_of_high_frequency_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.receipt_of_moving_high_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.remainingOn_sub_arithmetic_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.remainingOn_wide_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.rowMass_moving_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.rowMass_moving_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.rowMass_power_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.row_replacement_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.row_replacement_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.sum_norm_remainingOn_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.weighted_gcd_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.weighted_replacement_saving": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_afterLowSieve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_arithmetic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_highFrequency": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_highModulus": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_movingHigh": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_small_iff_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_split_at": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_split_low": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GoldbachB13Mid.wideRemainingRows_sub_arithmetic_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "goldbachCut2BDFromArithmeticRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "goldbachCut2BDFromHighFrequencyRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "goldbachCut2BDFromMovingHighRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "goldbachCut2BDFromWideRemainingLargeRows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "base": "beaf16a809f239bb37740faab19ac3a0b3a702dcbc71289d455820660f147258",
+  "bundle_sha256": "d9751d177521a9f411882e77e5ed612f84dce4df51df04ef664127df8fcc8d06",
+  "frozen_sha256": "3ec14b8982fffac262e2a4881fb61eafe37b483f5cbd72d8da82f6041e637ade",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modes_checked": [
+    "bundle",
+    "separate"
+  ],
+  "source_sha256_lf": {
+    "LowAbsolute": "2ec812d617506dd43fbe260422f7a6d9015232021a5c5eb24c13f91113ae7989",
+    "LowArithmetic": "ac25bb7eaf9c9c3b67494a09c1a3bc4bb61b1ded532090fc12ae15871e368f6c",
+    "LowBase": "beaf16a809f239bb37740faab19ac3a0b3a702dcbc71289d455820660f147258",
+    "LowBounds": "68bbebce1125195ea452cc44153ed8595e9a8e7f1180cfa512ade7a2f5d1f5f5",
+    "LowCollision": "89037c20a999e03afe314ee0df61abf2508b9b035e8bf36281dc20d6bd2a09dd",
+    "LowCombined": "72549efd607173c9e4f27ed149532dbdb04ed27752a2df7f2a88f921e407236e",
+    "LowCompletion": "b2ea6174ec60d79483d38e5c63edda2218137511a118a939c0d3ea958d7e29e3",
+    "LowConclusion": "e6b155f11c917a4183297ee90660d60dc6a9505bd413ac255d7041e6fccda79e",
+    "LowDual": "95e63ae7b1560cdabb228956256cca08fce583aa5ecc2328c91df99082d028ec",
+    "LowEnergy": "29b8cb8ccf9d6f0f1b533785a9bf979c6de9ece3ad80bbe3356d96cb77c0ca86",
+    "LowFree": "505eb8781887311c30d7e1b79dca939f0384f6657a899c4e732c8c1e84ac2338",
+    "LowFrequency": "6f0e822c1f11ae05a5e4a4c21222c786dda2a2dd7b8a53e8917e020a257b55dc",
+    "LowFrozen": "66eaf45fe5fc12876e6f6630e77ea1edf296091f569ef0eaa7e4723b474eba35",
+    "LowGrowth": "98bce9bfa7a87eafab7e1a078530a4f635a59257f24c25b53e8b51bc8134c7c6",
+    "LowInterval": "eb6f62bc1a82d55566fae12194b01c76687e9511b1ca5910c1cd2b0b4b508e24",
+    "LowItem": "22dbe6f4f40ff16da8bd2b2ba7102ac021fbf81ff6a15a679cab54e49526c4ae",
+    "LowModes": "a18dd6d619b36a6694a57126c5afc08b81fcbe73c8052507d586c26289cc23be",
+    "LowProjection": "64621ab2f9e6cb2c662ffec0e480dbdda23466681cbc6c319461faedfeccc566",
+    "LowRamanujan": "7a8588e3ae224339570c95818a36b37271010201e39f1295087987604f87c4a2",
+    "LowReduction": "0316df09fc659625baadce4944c0e180b25684e06aa0c8cf613818ca9cd8cb83",
+    "LowRows": "a1eefa16cf7990b534b419018dae1257a4170e25f6e898bce832f7c5bb0e8d9b",
+    "LowScales": "18bcf86c2295ebebf5f142f0b0e36462215d0b153abd7e6c90ce1f0097ce826a",
+    "LowShortBound": "990bdca0350ee02970c1310a4b95df6486a384c0e50f41c848e6156a46fbb365",
+    "LowShortRows": "0689ef66dc0fba739aeaeb1d3d99550092cd863dc6855d59128833fbe00423ed",
+    "LowSparse": "170be168f987302787230df62c65178f29defe023923484787bcbca302ba73b8",
+    "LowSpectral": "0e88386973e8bd53bb3b13f1b477cd9a1aac09ae9afbbf10968a590175dd5d55",
+    "LowSupport": "363a80066ffc95e40508656c4e0ffb275c3d7b0cf5ea7689d761da1fbf46089c",
+    "LowTailBlock": "3e4638e07a45ddfca29b07a221161a907adc1abbe3606589145b684448950a4d",
+    "LowTailFinal": "0d72e8dcbf894e82e281725e9be8136b8f7cd86c6af0deeab49474d430f0f4b5",
+    "LowTailGeometry": "0094c16450b481efa38f17dd5198de9f915a7c1e02c60d4657ad8bf6a592d129",
+    "LowTailReindex": "69fb507947ff305224a6ec7043b959865ee051f134a21519177bbaff3370bea5",
+    "LowTailSieve": "158d8de65c98bfad40e62d354aefb575ee7a05616fbbf4f0bb5bf2a183482fc9",
+    "LowTransfer": "ea310f0ad1f564cfcfdb130880cb9a62f6bd77c84e4cb5a84cbb73dcb5478dc9",
+    "LowUniform": "7cae1c27da6390541403f18b868fd2528b8bd91227bb151fe998d1c89cfb3c20",
+    "LowWindows": "b0e841c1a9d4d91ae7dbb2955962287577c985fc2efd7243d89ea8dc135faa33"
+  },
+  "task": "Conjectures.Cuts.Task2bd15430729e9a2871658f33",
+  "upstream_sources": {
+    "Conjectures.Cuts.Cut86f49f6d2523405f309224f2": "502025792fcfa16e5d1774d8680d3bab3e99cf1479d474efe6e53e100047d7e1",
+    "Conjectures.Cuts.Cutdf64ac1192357c235dec10ec": "8c7929f8782443bb93b32a18d5553c723d67d928e7e7064fe9c6dee69cbb43c6",
+    "Conjectures.Cuts.Task4719470d11b6443738146164": "b52b8f70c2e7868e381f9bac33e962c81b0ae80533245988943c17d5198e93cb",
+    "Conjectures.Cuts.Taske5498fb76d7a4e3cfb06adc4": "692420709a66f53c40c6ed6726a09e2fcd276dd9d9b09e3e48f2321f9a460f7b",
+    "Conjectures.Goldbach.AnalyticLargeSieve": "41463a4e10c3a5fb97ad422fda2c76d69ab6fa1bf1e2ba219b2f104fc91e7f5a",
+    "Conjectures.Goldbach.B13BilateralVaughanReduction": "d4e74469dc8b754ef263284db6d8902023de0cd60aecf082ff759c599ee91b2f",
+    "Conjectures.Goldbach.B13BoundedStepProductSaving": "05777a85bf6a67880f7d970857f803e39e0c72c94f4281db17c1fca1471cc7a6",
+    "Conjectures.Goldbach.B13InnerLowFarShortLeftSaving": "f21d66c7b625d2b6268ee5b65e450d655d70b8f9622aff35d3435db0532ec12c",
+    "Conjectures.Goldbach.FrontierGrhMediumZones": "c1672f00730f7fe194dda0e9a11dcc0e23cea60488902daa4ed3f9b0047ca852"
+  },
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

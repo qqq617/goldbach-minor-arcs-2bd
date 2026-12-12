@@ -1,6 +1,62 @@
 # 已有规约与待证明的余项
 
-## 规约的输入
+## 2026-12-12 当前主线
+
+[第 333 篇式 (9)](../collab/codex/333-the-middle-pair-with-one-congruence.md) 在第 329 篇的基础上，对四素数部分先用真素数估计。按所引的书面推导，令 $L=\log(2A)$，在每个充分大的偶数上有
+$$
+ I(A)=2\mathcal H_4(A)+2\mathcal C'_4(A)+\mathcal V_6(A)/60+O(A L^{-1/2}).
+$$
+$\mathcal H_4$ 和 $\mathcal V_6$ 分别见 325 和 329。$\mathcal C'_4$ 从 322 的 $\mathcal C_4$ 再删去 303 式 (2) 和 333 式 (1) 可处理的整格。设左指数按 $\log n$ 归一为 $x\le y\le z\le w$，$q=\log_A(be)$。在 $.545\le q\le9/16$ 时，新估计可消去 $2(y+z)+3y-2\le .0103+(7/16)(q-9/16)$ 的格。例如在 $q$ 趋近上端的极限，$x\ge.1385$ 便足够。$x=.134,\ y=.288,\ z=.2885,\ w=.2895,\ q=.5625$ 附近仍有缺口。
+
+[330](../collab/codex/330-a-matrix-form-of-the-spectral-sieve.md) 把矩阵秩的损失限制在谱高项，[331](../collab/codex/331-the-cost-of-one-residue-prime.md) 按辅助素数的导子核算两次变换，[332](../collab/codex/332-the-translation-sum-at-the-second-cusp.md) 对第二尖点的下三角平移作加法 Fourier 分解。运行 `python -B -X utf8 collab/codex/check_333.py` 可复验有限计算及 `MatrixSieve.lean`、`PrimeResidue.lean` 的 16 条局部引理。三项合计对每个充分大偶数的 $o(A)$ 界仍待证明，无穷谱论仍待独立审查。冻结任务 `L-goldbach-cut-2bd15430729e9a2871658f33` 尚未完成。
+
+[第 329 篇第 7 节](../collab/codex/329-the-entire-low-end-of-the-six-prime-range.md) 给出真素数版本
+$$
+ I(A)=2\mathcal H_4(A)+\mathcal G_4(A)/3+\mathcal V_6(A)/60
+                                         +O(A L^{-1/2}).
+$$
+$\mathcal V_6$ 保留 318 的两种权与 319 的原 $\mu(e)$，只取 329 式 (1)、(3) 中的整格。设 $w$ 是最大左素数对 $n$ 的指数，$\pi,\eta$ 为 $b,e$ 对 $A$ 的指数。按所引用的书面推导，余下 $w>.2495$，且 $w>.265$ 或 $2.6w+2\pi-\eta>1.5993$。[326](../collab/codex/326-the-complementary-right-factor.md) 用右侧的补因子，[327](../collab/codex/327-switching-only-the-inverse-twist.md) 在换层时只变换一个带逆元的变量，[328](../collab/codex/328-the-crossed-right-factor.md) 保留右因子的标签，[329](../collab/codex/329-the-entire-low-end-of-the-six-prime-range.md) 合并两种估计。`check_326.py` 至 `check_329.py` 所涉及的新增 45 条局部 Lean 声明已复编。仍须审查解析输入并估计三项合计，冻结命题未完成。
+
+[第 325 篇式 (1)](../collab/codex/325-two-rectangles-and-one-half-weight.md) 给出另一种书面余式
+$$
+ I(A)=2\mathcal H_4(A)+\mathcal G_4(A)/3+
+        \mathcal U_{6,\mathrm{free}}(A)/60+O(A L^{-1/2}).
+$$
+$\mathcal H_4$ 用固定截点 $A^{.021}$ 的半权，右边 $e=Di$，$D<A^{.0415}$，$i$ 是自由整数。$\mathcal G_4$ 用原 $\mu(e)$，左边三枚大于 $A^{.2774}$ 的素数和指定素数改为有序粗糙整数。$\mathcal U_{6,\mathrm{free}}$ 保持第 320 篇的定义。三项的合计仍需逐偶数估计。解析论证尚待独立核查，冻结任务没有完成。
+
+[321](../collab/codex/321-inverting-the-short-prefix.md) 的有限卷积逆与 [322](../collab/codex/322-the-four-prime-intervals.md) 的区间估计先给出分段截点。[323](../collab/codex/323-five-primes-with-a-large-factor.md) 处理五枚中有两枚较大的格，[324](../collab/codex/324-six-primes-and-the-simultaneous-thin-bound.md) 对六枚的薄段在两组同时集中的条件下直接计数。仓库根的 `python -B -X utf8 collab/codex/check_322.py` 及同目录 `check_323.py`、`check_324.py`、`check_325.py` 共复编这五篇新增 54 条局部引理，323 和 324 的 `--smt` 另检查连续指数范围。
+
+[第 319 篇](../collab/codex/319-the-right-divisor-in-the-lower-six-prime-range.md) 用最大一枚素数作内列，筛出右边有可用除数的格。[第 320 篇](../collab/codex/320-a-fixed-half-weight-for-the-six-factors.md) 在余下整数上证明固定半权恒等式，并在整个六因子矩形上处理两权之差。在所引书面估计下，式 (3) 将六因子项的 $\mu(e)$ 换成 $-\sum_{di=e,\ i>Z}\lambda_Z(d)(\mu*\mu)(d)$，其中 $Z=\lfloor A^{.0305}\rfloor,\ d<A^{.032}$。四因子和六因子余项均待估计。`check_320.py` 已复编两篇共 34 条局部引理，未形式化无穷估计。
+
+[第 315 篇](../collab/codex/315-switched-level-with-residue-weights.md) 和 [第 316 篇](../collab/codex/316-level-in-a-residue-class.md) 在换层时保留一个小素数模的余类。[第 317 篇](../collab/codex/317-the-paired-column.md) 对两个半素数作差值估计。[第 318 篇](../collab/codex/318-removing-the-upper-six-prime-range.md) 在所引书面输入下从 310 的六因子余项中消去 $W>A^{.296}$ 的整段，式 (1) 只留四因子项和六因子项的 $A^{.212}<W\le A^{.272}$ 两种权。`check_318.py` 已复编这四篇的 38 条局部 Lean 引理。全窗和谱估计仍需独立核查。
+
+[第 314 篇](../collab/codex/314-short-variance.md) 给出 313 第 5 节所需方差的书面推导，并将素数上界延伸到 $A^{.1276}$。若这条解析推导成立，便有 $M_A(S_A,k)\ll A^2 L^{-53}$，对任意整数 $k$ 一致，从而消去 $C^\circ$。按 314 式 (15)，此时只剩 $P^\circ$ 中 $p>A^{.1276}$ 的实部。也可与 [310 式 (9)](../collab/codex/310-seven-primes-and-the-two-six-prime-ranges.md) 前后的书面推导合用，继续估计四因子及六因子余项。`check_314.py` 复编 11 条局部 Lean 引理并核对有限算例。方差与全窗结论均未形式化。
+
+[第 311 篇](../collab/codex/311-exact-prime-windows.md) 将两行准确写成素数区间和。[第 312 篇](../collab/codex/312-two-weighted-moments.md) 和 [第 313 篇](../collab/codex/313-common-endpoints.md) 给出另一条充分条件。记 $M_A(S,k)=\sum_{1\le m\le A}m|\sum_{p\in S,\ p\le k,\ pm\in I_A}R_A^\circ(pm)|^2$，集合 $S_A,T_A$ 见 311，$L=1+\log(A+2)$。在每个充分大偶数上，若对 313 的至多 $12L^{29}$ 个公共端点均有 $L^{50}M_A(S_A,k)\le A^2$，则可消去余因子行，原命题等价于 $|\Re P^\circ(A)|=o(A)$。若同时有 $L^5 M_A(T_A,A)\le A^2$ 则原命题成立。[MarkedFixed.lean](../collab/codex/MarkedFixed.lean) 中 `GoldbachCollab.MajorBridge.two_bd_iff_prime_of_fixed` 与 `two_bd_of_fixed_long` 明列前提。两项平方和界在 Lean 中仍为前提。313 第 5 节在 [shift_gram/013 式 (6)](../collab/codex/shift_gram/013-all-log-prime-reduction.md) 对指定参数一致成立的条件下推导第一项。第一项的书面输入见上段，长素数行的平方和仍待证。
+
+在仓库根运行 `python -B -X utf8 collab/codex/check_313.py`，已核对两份冻结类型并复编通过 523 条本地定理，含第 311–313 篇新增的 49 条。依赖限于三项标准公理，无警告。冻结任务文件中的证明仍未完成。
+
+[第 294 篇](../collab/codex/294-centered-cut.md) 已在 Lean 中将原积分化成两行共用的单位类差。对每个固定自然数 $J$ 和所有充分大的整数 $A$，有 $|I(A)-P^\circ(A)-C^\circ(A)|\,L(A)^J\le 26A$。[完整均值界](../collab/codex/293-totient-center.md) 先处理 $D\le A^2$，随后按真实的 $(e,A)$ 分解。[CenteredCut.lean](../collab/codex/CenteredCut.lean) 的 `GoldbachCollab.MajorBridge.two_bd_iff_centered` 表明仍需证明每个充分大偶数上的 $|\Re(P^\circ+C^\circ)|=o(A)$。在仓库根执行 `python -B -X utf8 collab/codex/check_294.py` 已从冻结定义复编通过 474 条本地定理。此后分段时要保留单位类中心。
+
+先读 [阶段总结与研究计划](../collab/codex/288-full-window-roadmap.md)。[主弧比较](../collab/codex/major_bridge/BridgeFinal.lean) 的 `GoldbachCollab.MajorBridge.two_bd_iff_a19f` 已在 Lean 中证明两个冻结命题无条件等价。[逐行误差](../collab/codex/major_bridge/LogRows.lean) 可省任意固定对数幂。a19f 的全窗逐偶数估计仍待证。
+
+[第 289 篇](../collab/codex/289-unmarked-rows.md) 将原积分化成素数行 $P(A)$ 与有标记行 $B(A)$ 之和，误差可省任意固定对数幂。[第 291 篇](../collab/codex/291-marked-cofactor.md) 进一步展开 $B$ 的[余因子权](../collab/codex/MarkedCofactor.lean)，截去过大的 $(e,A)$，得到式 (1) 的 $C(A)$。[Lean 定理](../collab/codex/GcdTail.lean) `GoldbachCollab.MajorBridge.integral_prime_cut_all_log` 和 `two_bd_iff_prime_plus_cut` 分别给出复数误差界和无条件等价。单独消去 $C^\circ$ 的解析推导见 313–314，输入包括 [shift_gram/013 式 (6)](../collab/codex/shift_gram/013-all-log-prime-reduction.md) 的一致方差界及分格误差控制。即使消去 $C^\circ$，仍需证明 $P^\circ$ 的全窗逐偶数估计。
+
+[第 290 篇](../collab/codex/290-centered-prime-windows.md) 给出 288 三个难例的条件推导。[第 292 篇](../collab/codex/292-inner-divisor.md) 处理 $w=.658$ 检验窗，式 (7) 和 (8) 分别记录完整 $e$ 窗与保留中心项时第三段的剩余范围。这些窗口的后续推导见下段。[290 的 11 条](../collab/codex/CenteredWindows.lean) 和 [292 的 7 条](../collab/codex/InnerDivisor.lean) Lean 引理只检查公因子分解、指数和集合关系。色散估计、谱四阶矩和跨层混合矩仍按书面草稿管理。全窗三因子和五因子的部分估计另见 [moments/012](../collab/codex/moments/012-splitting-the-centered-mobius-weight.md) 和 [013](../collab/codex/moments/013-the-smallest-left-product-above-the-midpoint.md)。
+
+[第 295 篇](../collab/codex/295-two-cusp-product.md) 用两尖点的乘积估计处理了 292 的第三段。[第 296 篇](../collab/codex/296-short-dual-column.md) 给出较短补全列的逐层谱估计。[第 297 篇](../collab/codex/297-the-two-remaining-bands.md) 在所列谱与色散输入下得到 268 三个完整闭窗的逐偶数推导。仅覆盖 $\log_A a\in[.199,.201],\ \log_A b\in[.479,.481],\ \log_A e\in[.059,.061]$。295 的 8 条与 296–297 的 17 条新增局部 Lean 引理复编通过，无穷估计仍待独立审阅。全窗量词仍按第 294 篇。
+
+[第 298 篇](../collab/codex/298-the-lower-half-products.md) 与 [第 304 篇](../collab/codex/304-four-slots-through-21-over-40.md) 在所列书面输入下把素数行的两个全窗和都缩到 $A^{21/40}<be\le A^{9/16}$。第 304 篇式 (8) 保留了两个和的系数、单位类中心和严格下端。主要新步骤是 [含权二的六阶矩](../collab/codex/299-sixth-moment-including-weight-two.md)、[同时合计两枚层素数](../collab/codex/300-two-averages-and-the-inverse-twist.md)、[变化的 Hecke 除数](../collab/codex/301-the-difference-with-variable-hecke-divisor.md)、[平方根窄带](../collab/codex/302-a-thin-left-product-and-the-endpoint-prime.md) 和 [中间两枚的判据](../collab/codex/303-the-short-prime-and-the-middle-pair.md)。298–304 的 64 条新增 Lean 引理只检查有限恒等式及尺度不等式。高模数两和、余因子行及书面输入的完整审查仍是缺口。
+
+[第 307 篇](../collab/codex/307-triples-through-17-over-32.md) 的合数差值计数和三枚左素数判据将六枚素数和推进到 $be\le A^{17/32}$。[第 308 篇式 (8)](../collab/codex/308-four-slots-through-529.md) 的四枚素数和推进到 $be\le A^{529/1000}$，并重新写出两项余式。另有 [305 的差商高次矩](../collab/codex/305-the-free-quotient-in-the-second-square.md) 与 [306 的三组右因子](../collab/codex/306-three-right-groups-in-the-high-range.md)，用于六枚素数和的一个更高区间。复验 `check_305.py` 至 `check_308.py` 已通过 50 条新增局部 Lean 引理，未验证无限谱估计。总体仍须得到 $|2\mathcal T_3+2\mathcal T_5+C^\circ|=o(A)$ 的逐偶数结论。
+
+[第 309 篇](../collab/codex/309-six-slots-through-1099-over-2000.md) 以可调整长度的辅助素数和互补三元组，把六枚左素数的范围推进至 $be\le A^{1099/2000}$。[第 310 篇式 (9)](../collab/codex/310-seven-primes-and-the-two-six-prime-ranges.md) 在所列书面输入下进一步得到
+$$
+ I(A)=2\mathcal T_3(A)+\mathcal U_6(A)/60+C^\circ(A)+O(A L^{-1/2}).
+$$
+其中 $\mathcal T_3$ 的严格下端仍是 $be>A^{.529}$。$\mathcal U_6$ 保留 $be>A^{.5495}$，左侧变成五个较短的粗糙整数和一个分三段取权的粗糙整数。七枚素数修正项只需在三组四因子乘积中选取一组。[第 309 篇的 15 条](../collab/codex/SixComplementary.lean) 及[第 310 篇的 18 条](../collab/codex/SevenAndSix.lean) 新增局部引理均已复编，解析估计未形式化。仍须处理以上三项并审查无穷估计。
+
+## 归档路线的输入
 
 [原始综合草稿](../handoff/verified/Task2BDMidIntegratedReceipt.lean) 近 2.6 万行，按声明名查阅即可。`GoldbachB13Mid.receipt_of_wide_remaining_large_prime_shift_bound` 把冻结命题归约到 `Goldbach.GRH` 和以下逐偶数估计。
 
@@ -25,7 +81,9 @@ $$
 
 在原分析的典型块 $WJ\asymp n$ 上，已有加性大筛估计的上界含 $\sqrt{n}\,v$。当 $v$ 达到 $n^{9/16}$，这一项为 $n^{17/16}$，还需要额外抵消才能得到 $o(n)$。在 $v\le n^{511/1024}$ 时，该项的幂次为 $1023/1024$。低模数草稿还须完成权重和窗口转移。高模数块需要覆盖剩余模数的逐偶数估计。
 
-## 从哪里续做
+## 归档时的进度
+
+下表保留 12 月 3 日的检查状态。后续 [低模数规约](../collab/codex/low_moduli/README.md) 已完成低段与逐行转移，现缺高分母算术和的逐偶数界。这条路线转回冻结命题时仍使用 GRH。
 
 | 内容 | 状态与定位 |
 | --- | --- |
@@ -244,6 +302,65 @@ $$
 第 266 篇把左标记的两份素数都保留到第二次 Cauchy。将差商约分时，两枚不同的素数都整除剩下的分母，使对角相对量取得短标记长度的节省。非对角用 Lichtman 定理 1.8。于是 265 留下的 \(b=T_1T_2\) 四次方根窗口以及 261 整个中间标记数的四权和，对每个充分大的偶数均为 \(O_J(A(\log A)^{-J})\)，对所有固定 \(J>0\) 成立。合入 259、260 中已经估计的标记数范围，a19f 原素数和在 \(\lfloor\sqrt A\rfloor e^{-L^{1/60}}<b\le\lfloor\sqrt A\rfloor\) 的全部贡献为 \(O(A L^{-1/100})\)，其中 \(L=\log(2A)\)。[266 式 (1)、(8)、(11)](../collab/codex/266-both-marked-primes-in-the-endpoint-dispersion.md)
 
 在 a19f 的整个原右素数区间，如 \(a\) 含一枚介于 \(\exp(L^{1/2000})\)（开）与 \(A^{1/32}\)（闭）之间的素数，原和亦有任意负对数幂节省。结合 259 的全窗绝对界，待估计的原和可限于端点带以下且 \(P^-(a)>A^{1/32}\)，规约误差为 \(O(A L^{-1/100})\)。此时 \(a\) 至多有七枚素因子（计重），且 \(M_U(a)=1-\#\{p\mid a:p\text{ 为素数},\,p\le U\}\)。这个剩余和的逐偶数 \(o(A)\) 仍待证明。八条局部 Lean 引理已编译通过，渐近色散界为书面证明。[266 式 (12)–(15)](../collab/codex/266-both-marked-primes-in-the-endpoint-dispersion.md) · [整数复算](../collab/codex/check_266.py) · [Lean 引理](../collab/codex/BothMarkedPrimes.lean)
+
+## 2026-12-11 a19f 端点带以下的粗糙左余因子
+
+第 267 篇处理 266 式 (14) 留下的原和。令 \(L=\log(2A)\)。对每个充分大的偶数，\(b\le A^{7/16}\exp(L^{1/60})\) 的全部粗糙 \(a\) 合计为 \(O(AL^{-1/50})\)。在整个端点带以下，若 \(a\) 含 \((A^{1/32},A^{5/108}]\) 或 \((U,A^{1/15}]\) 中的素因子，相应原和有任意负对数幂节省；若 \(b\le A^{49/100}\)，全部负左权行也有同一精度。证明按原差商的约分分母估计非零频率的重数，并在第二种分组中把一份右短除数并入外列。[267 式 (1)、(5)–(9)](../collab/codex/267-rough-left-cofactors-below-the-square-root-band.md)
+
+尚待估计的两项精确写在 267 式 (3)。正左权一项中 \(a\) 至多有三枚素因子，\(b\le A^{15/32}\) 时至多两枚。负左权一项只需 \(b>A^{49/100}\)，且 \(a\) 至多有五枚素因子。两项均只剩 \(e\mid c\) 的上段带符号和，下限由 \(b\) 的尺度以及负权行上最大的短素因子决定。原余项整体的逐偶数 \(o(A)\) 仍待证明。八条局部 Lean 引理及四个 Python 复算脚本已通过。[267 式 (2)、(3)](../collab/codex/267-rough-left-cofactors-below-the-square-root-band.md) · [复算脚本](../collab/codex/check_267.py) · [Lean 引理](../collab/codex/RoughCofactorDispersion.lean)
+
+## 2026-12-11 a19f 中两个素数余因子和一个短 Möbius 除数
+
+第 268 篇处理 267 正左权项中 \(a\asymp A^{.20},\ b\asymp A^{.48}\) 同为素数且 \(e\mid c,\ e\asymp A^{.06}\) 的例子。三个 \(\asymp\) 表示固定倍数。对每个充分大的偶数，保留两枚对数并逐除数取绝对值，总和为 \(O(A/\log A)\)。保持两个素数的倍数窗口并先合并同一个 \(c\) 的 Möbius 权，整个 \(A^{.059}\le e\le A^{.061}\) 及原来的整段 \(F_0(D(b))<e\le U\) 均有 \(O(A/(\log A)^{26/25})\)。若仅保持一个素数的倍数窗口，另一枚素数及 \(e\) 都可将指数上下放宽 \(.001\)，仍有 \(O(A/(\log A)^{1/25})\)。这些局部估计均无条件。[268 式 (2)、(3)](../collab/codex/268-the-prime-pair-and-the-short-mobius-divisor.md)
+
+三个指数同时取正宽窗口时，写 \((R_-,R_+]\) 为真实整数除数范围。对任意固定 \(J>0\)，可将原和化成两个端点的本原特征和之差，逐偶数误差为 \(O_J(A(\log A)^{-J})\)。在端点 \(R\) 只留合成导子 \(bd\)，其中 \(R\exp(-C_J(\log\log(2A))^2)<d\le R\)（常数可调）。这两个和之差在全窗上的逐偶数 \(o(A)\) 仍待证明。[268 式 (7)、(8)](../collab/codex/268-the-prime-pair-and-the-short-mobius-divisor.md) · [整数复算](../collab/codex/check_268.py) · [Lean 引理](../collab/codex/PrimePairMobiusWindow.lean)
+
+## 2026-12-12 三个完整指数窗上两个本原端点之差
+
+第 269 篇保留 \(a,b,e\) 的独立闭指数窗 \([.199,.201]\)、\([.479,.481]\)、\([.059,.061]\)。对每个充分大的偶数，先在 \(t=c/e\) 上求和，再合并所有 \(q\mid e\) 的 Ramanujan 和，分母 \(q\le Q=A^{.458}/(\log(2A))^{C_J}\)、半宽 \(Q/(qA)\) 的加法有理数邻域合计为 \(O_J(A(\log A)^{-J})\)。对任意固定 \(J,\varepsilon>0\)，\([X,2X]\) 内满足 \(|T(R_+)-T(R_-)|>X(\log(2X))^{-J}\) 的偶数至多有 \(O_{J,\varepsilon}(X^{.084+\varepsilon})\) 个。三个窗口及中央开区间仍随原偶数移动。[269 式 (2)–(7)](../collab/codex/269-the-full-prime-windows-and-the-two-divisor-endpoints.md)
+
+对每个充分大的偶数，大素数 \(v\) 还可换成带负号的合数和。固定 \(0<\eta\le .001\)，设 \(B=2^{\lfloor\log_2 b\rfloor},\ D=\lfloor A^{1-\eta}/(aB)\rfloor\)。所余 \(v\) 的每枚素因子都大于 \(\exp(\log(2A)/(\log(2\log(2A)))^2)\)，最大素因子小于 \(v/D\le2bA^\eta\)，左权为 \((\log v)M_D(v)\)，右权保留 \((\log b)W(c)\)。这项规约的逐偶数误差为任意负对数幂乘 \(A\)。合数和在可能的例外偶数上仍缺 \(o(A)\)。[269 式 (1)、(8)–(11)](../collab/codex/269-the-full-prime-windows-and-the-two-divisor-endpoints.md) · [有限复算](../collab/codex/check_269.py) · [Lean 引理](../collab/codex/FullPrimeWindowEndpoints.lean)
+
+第 270 篇在同一组完整指数窗上给出右侧替换。设 \(F=\lfloor A^{.115}\rfloor\)，将 \(b\) 的素数指标换成 \(-M_F(b)\) 乘平方自由合数条件 \(P^-(b)>z,\ P^+(b)<b/F\)，其中 \(z=\exp(L/(\log(2L))^2),\ L=\log(2A)\)。保留 \(W(c)=\sum_{e\mid c,\ e\in J_e}\mu(e)\)，对 \(v\) 允许任意约数有界权。合计误差为逐偶数 \(O_J(AL^{-J})\)。新支撑满足 \(P^+(b)<A^{.366}\)。[270 式 (1)、(4)、(8)](../collab/codex/270-the-common-modulus-and-the-right-prime.md) · [复算](../collab/codex/check_270.py) · [Lean](../collab/codex/SmoothRightModulus.lean)
+
+第 271 篇将左边截断推进到 \(\lfloor\sqrt v\rfloor\)。保留短素数 \(a\) 在平方里面，对 \(d,w=be\) 两列使用 Cauchy。在两枚不同的 \(a\) 上，差 \(h_1a_2-h_2a_1\) 和有序素数对确定两份频率，因为 \(2H<\min a_i\)。同一素数时先约去重复因子。由此可把 \(v\) 的素数指标换成 \(-M_{\lfloor\sqrt v\rfloor}(v)\) 乘平方自由粗糙合数条件。新权在偶数个素因子的合数上恰为零。这是整个和的等价规约，旧截断中的半素数项没有单独得到估计。[271 式 (1)、(2)、(4)、(8)](../collab/codex/271-the-square-root-cutoff-for-the-long-variable.md) · [复算](../collab/codex/check_271.py) · [Lean](../collab/codex/LongVariableSquareRoot.lean)
+
+第 272 篇再删除短素因子和短素数对。记平方自由 \(v=p_1\cdots p_k,\ p_1<\cdots<p_k\)。目前对每个充分大的偶数，\(T(R_+)-T(R_-)\) 等于下式加 \(O_J(AL^{-J})\)，沿用 268 式 (7) 对 \(Y\) 的选取。
+\[
+ -\!\!\sum_{\substack{av+bc=A,\ av\in I_A,\ v>U,\ c\ge1,\ (av,A)=1\\
+ a\in[A^{.199},A^{.201}],\ b\in[A^{.479},A^{.481}]\ \text{均为素数},\ b\nmid A\\
+ v\ {\rm squarefree},\ k\in\{3,5,7,9,11\},\ p_k<\sqrt v\\
+ p_1>A^{.055},\ p_1p_2>A^{.116},\ p_i\notin[A^{.0612},A^{.116}]\ (\forall i)}}
+ (\log v)(\log b)\,M_{\lfloor\sqrt v\rfloor}(v)
+         \sum_{\substack{e\mid c\\ A^{.059}\le e\le A^{.061}}}\mu(e).
+\]
+还可用 270 将 \(b\) 换成合数，总和前的负号改为正号。此式仍缺逐偶数 \(o(A)\)，包括 \(k=3\)、三枚素数的指数都在 \([.265,.268]\)、左短权为 \(-2\) 的情形。全部新结果限于上述窗口，未完成冻结命题。[272 式 (1)、(6)–(8)](../collab/codex/272-short-primes-and-pairs-in-the-odd-remainder.md) · [复算](../collab/codex/check_272.py) · [Lean](../collab/codex/OddRemainderPairs.lean)
+
+第 273 篇进一步处理右侧合数 \(b=T_1T_2\)，两枚素数的指数在 \([.229,.231],[.249,.251]\)，仍保留 \(b\) 的原父窗。在 \(k=3\) 中，若有一枚左素数的指数在 \([.252,.254]\cup[.313,.315]\)，可对完整 \(e\) 窗得到逐偶数 \(O_J(AL^{-J})\)。三枚指数均在 \([.265,.268]\) 时，已能合计删去两类的并集，即 \(e\) 有一枚指数在 \([.0136,.0147]\) 的素因子，或至少两枚不同的素因子指数在 \([.0068,.00735]\)。从 \(e\) 取这部分因子并入 \(T_2\)，按其大小选最小或最大左素数，容斥后保留至少 \(A^{.0002}\) 尺度的 Möbius 余变量。无上述标记的 \(e\) 仍在余项中。四份草稿的 37 条 Lean 局部引理已编译，解析估计尚未形式化。[273 式 (1)–(7)](../collab/codex/273-a-divisor-of-e-in-the-three-prime-term.md) · [复算](../collab/codex/check_273.py) · [Lean](../collab/codex/ThreePrimeDivisorSplit.lean)
+
+第 274 篇使用并行草稿 [moments/001 的谱四阶矩](../collab/codex/moments/001-a-fixed-index-and-the-fourth-moment-of-the-short-sum.md)，将左侧最小素因子的下限提高到 \(A^{.134}\)。在 272 的原素数 \(b\) 表示中，令 \(\Sigma_k\) 只取平方自由 \(v\) 有 \(k\) 枚素因子、\(A^{.134}<P^-(v),\ P^+(v)<\sqrt v\)，去掉短权和外部负号，保留 \((\log v)(\log b)W(c)\)。则逐偶数有
+\[
+          T(R_+)-T(R_-)=2(\Sigma_3-3\Sigma_5)+O_J(AL^{-J}).
+\]
+因为 \(6(.134)>.801\)，只剩三枚或五枚。短权分别为 \(-2\) 和 \(6\)。该加强依赖谱四阶矩的书面推导，独立于它的版本仍见 272。[274 式 (1)–(8)](../collab/codex/274-the-third-and-fifth-orders-after-the-fourth-moment.md) · [复算](../collab/codex/check_274.py) · [Lean](../collab/codex/ThirdAndFifthOrders.lean)
+
+第 275 篇在同一谱输入下进一步处理 274 的右侧合数表示。对 \(b=T_1T_2\)，两枚素数的指数分别在 \([.229,.231],[.249,.251]\)，\(b\) 仍在原窗，五素数项全部可删。三素数项若最大指数不超过 .384 或最小指数不超过 .183，也可合计删去。两项逐偶数误差为 \(O_J(AL^{-J})\)，均保留整个 \(e\) 窗，覆盖第 273 篇三枚近等大素数下未选中的 \(e\)。本族剩下 \(p_1>A^{.183},\ p_3>A^{.384}\) 的三素数项。其他 \(b\) 的形状仍须另处理，整个 \(\Sigma_3-3\Sigma_5=o(A)\) 尚未证明。第 270–275 篇共 53 条 Lean 局部引理，未形式化解析证明。[275 式 (1)、(5)–(10)](../collab/codex/275-the-full-e-window-with-two-right-primes.md) · [复算](../collab/codex/check_275.py) · [Lean](../collab/codex/FullWindowTwoRightPrimes.lean)
+
+第 276 篇去掉右侧分组除数为素数的要求。按文中七行的优先顺序从 \(b\) 选 \(d\)，五素数项可处理的集合涵盖 \(d\) 指数在 \([.210,.245]\) 或 \([.151,.154]\) 的情形。三素数项按 \(p_1,p_3\) 的尺度选择另外五行。例如当 \(p_3>A^{.384}\)，可用的 \(d\) 指数窗为 \([.159,.198]\)。合计估计保留 \(e\) 的完整区间。仍有未落入七行的余项，包括 \(b\) 的两枚素数指数约为 .23 和 .25，\(v\) 的三枚素数指数约为 .200、.205 和 .395。第 270–276 篇的 65 条局部 Lean 引理均已编译，谱输入及解析证明仍需独立复核。[276 的选择与式 (1)–(4)](../collab/codex/276-using-composite-divisors-of-the-right-variable.md) · [复算](../collab/codex/check_276.py) · [Lean](../collab/codex/CompositeRightDivisors.lean)
+
+第 277 篇处理上述具体四素数项。取 \(m=p_1p_2,\ d=p_3,\ s=a\)，第一次平方固定完整的 \(be\)。换互补除数后，把左素数 \(s\) 留在第二次平方内，保留 \(ds\equiv c\bmod g\)，这里 \(c\) 表示另一份左乘积。对于 \(a,p_1,p_2,p_3\) 的指数分别在 \(.200,.200,.205,.395\) 的独立 \(\pm.001\) 窗，完整 \(e\) 窗的和逐偶数为 \(O_J(AL^{-J})\)。右边可取任意带约数幂权的 \(b\) 支于 \([A^{.478},A^{.482}]\)。此处只用二阶谱大筛与 \(7/64\) 界。式 (13) 允许先对每组 \((p_1,p_2,b)\) 在 \(a,p_3,e,t,av\) 的各自区间上取内和最大绝对值，再把各组相加。13 条局部 Lean 引理及有限补全检查通过。解析估计为书面推导。[277 式 (1)–(14)](../collab/codex/277-the-full-modulus-and-a-left-prime-in-the-second-square.md) · [复算](../collab/codex/check_277.py) · [Lean](../collab/codex/LeftPrimeFullModulus.lean)
+
+第 278 篇把辅助素数与左素数都留在第二次平方内，处理 \(D\) 与 \(M\) 几乎等长的端点。对任意上述 \(b\) 权，三素数的 \(p_3\ge A^{.348}\) 及五素数的 \(p_4p_5\ge A^{.348}\) 都有任意对数节省。与 275 合用，已覆盖 \(b=T_1T_2\in\mathcal B\) 上的全部 \(\mathcal R_3,\mathcal R_5\)，含 275 式 (10) 的原余项。对于真素数 \(b\)，274 式 (2) 中较小的 \(p_3\) 或 \(p_4p_5\) 仍需处理。10 条局部 Lean 引理及同余、频率检查通过。[278 式 (1)–(8)](../collab/codex/278-the-whole-large-third-prime-range.md) · [复算](../collab/codex/check_278.py) · [Lean](../collab/codex/AuxiliaryPrimeInSecondSquare.lean)
+
+第 279–280 篇使用 274 的谱四阶矩，第 279 篇在原同余中逐步约去平移素因子，保持新平移与谱层互素，将 270 的右侧截断从 \(A^{.115}\) 推到 \(A^{.135}\)。第 280 篇据此给每个余下的粗糙合数 \(b\) 选择一个指数在 \([.135,.241]\) 的除数，分四段处理，得到真素数 \(b\) 下的 \(\Sigma_5\ll_J AL^{-J}\)。对三个闭窗，结合 278，端点差现为 \(2\Sigma_3(p_3<A^{.348})+O_J(AL^{-J})\)。三素数的这个余项尚未解决，尤其是三枚指数均接近 \(4/15\) 时。两篇共 18 条局部 Lean 引理及 Python 复算通过，解析结论仍为书面证明。[279 式 (1)–(9)](../collab/codex/279-removing-the-shift-primes-before-completion.md) · [复算](../collab/codex/check_279.py) · [Lean](../collab/codex/ShiftPrimeRemoval.lean) · [280 式 (1)–(3)](../collab/codex/280-removing-the-fifth-order-on-the-prime-window.md) · [复算](../collab/codex/check_280.py) · [Lean](../collab/codex/FifthOrderPrimeWindow.lean)
+
+第 281 篇只固定 \(b\)，保留两份独立的 \(e\)。换互补除数后，以所有余类的平方和控制一个指定余类的平方，得到 280 式 (2) 中任一 \(p_i\) 的指数落在 \([.283,.316]\) 时的估计。7 条局部 Lean 引理及数值检查通过。尚有三枚素数指数都小于 .283，或最大一枚大于 .316 的情形。[281 式 (1)–(9)](../collab/codex/281-a-left-prime-in-a-single-residue-class.md) · [复算](../collab/codex/check_281.py) · [Lean](../collab/codex/LeftPrimeResidues.lean)
+
+第 282 篇给出三个原窗的精确剩余式。记 \(y=\log_A p_2,\ z_3=\log_A p_3\)，保留 281 的排除区间。现在只需 \(.256<y<z_3<.344\) 且 \(y+z_3\notin[.586,.590]\cup[.606,.652]\) 的真素数 \(b\) 和。这里仅列出需要继续估计的支撑，尚未证明它在所有充分大偶数上是 \(o(A)\)。第 277–282 篇的 59 条局部 Lean 引理均通过，谱输入与解析估计仍为书面证明。[282 式 (1)–(2) 及分段](../collab/codex/282-the-remaining-three-prime-windows.md) · [复算](../collab/codex/check_282.py) · [Lean](../collab/codex/ThreePrimeWindows.lean)
+
+第 283–287 篇处理三枚素数指数分别为 \(4/15\pm.001\) 的整段，\(a,b\) 为原窗素数，\(e\) 遍历完整的 \([A^{.059},A^{.061}]\) 整数窗。第 284 篇式 (1) 给出逐充分大偶数 \(O_J(A\log^{-J}(2A))\) 的书面证明，可推广至 \(.134<x<y<z<.283\)。这里不使用 GRH，也不依赖第 274 篇的四阶矩。用此结论回代 282 后，原三素数余项还须保留 \(z>.316\) 且 \(y+z\in(.572,.586)\cup(.590,.606)\cup(.652,.667)\) 的部分，其余条件见 284 式 (11)。这一步回代保留了 282 的上游依赖。[结论、证明及余项](../collab/codex/284-the-balanced-three-prime-window.md) · [复算](../collab/codex/check_284.py) · [Lean](../collab/codex/BalancedThreePrimes.lean)
+
+第 283 篇修正初稿中非零 Fourier 模式的对偶长度为 \(s q/Y\)，证明相位中消去了 \(s'\)。第 285 篇在交换后的层上同时处理光滑列和逆元扭转列。第 286 篇固定 \(s\) 交换 \(stl\) 中 \(t,l\) 的次序，采用 [005a](../collab/codex/moments/005a-principal-eisenstein-mean.md) 的局部 Gram 矩阵及 [005c](../collab/codex/moments/005c-a-test-function-for-switching.md) 的反演，扣除相同的连续谱主项。第 287 篇合计变化的 \(v\mid Af\) 后得到式 (12)。第 284 篇式 (10) 对第二次平方的非零异素数项给出最坏相对指数 \(-19/8000+o(1)\)。第 283–287 篇的五个脚本与 59 条局部 Lean 引理均通过，解析证明未整体形式化。[尖点变换](../collab/codex/283-voronoi-on-the-difference-of-two-frequencies.md) · [逐层平方和](../collab/codex/285-a-smooth-factor-and-an-inverse-twist-at-the-switched-level.md) · [固定一枚素数的层平均](../collab/codex/286-averaging-over-one-prime-of-the-level.md) · [差值谱界](../collab/codex/287-the-spectral-bound-for-the-balanced-difference.md)
 
 ## 文献线索
 
