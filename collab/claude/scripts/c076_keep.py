@@ -147,6 +147,53 @@ def report_keep(pts, maxk):
     print('  what-if, j=e with the 011 branch (not available):', c, 'of', len(pts), round(c / len(pts), 4))
 
 
+# ---------- codex 333 (3)-(4) used as a cell criterion (claude 076 sec 6) ----------
+def conds333(nu, sig, q, al):
+    f = nu - q
+    h = nu + q - 1
+    r = sig - h
+    c = [.0002 - al, al + .001 - f, nu + 1.5 * sig - 1 - al / 2 + .00005,
+         .4 * sig - r, r - .6 * sig, al - .06 * sig, 7 * al - .4 * sig,
+         al + 2 * TH * (h + sig) - h, 3 * al + 2 * TH * sig - (1 - 2 * TH) * r,
+         al + (1 + f) / 2 - 2 * sig, al - (1 - 2 * TH) * h,
+         TH * (al + h) + (1 - TH) * ((17 / 4 + TH) * al + sig / 4 - h) + (1 - 3 * TH) * (f - al)]
+    return max(c)
+
+
+def ok333(ex, pi, eta, steps=60):
+    q = pi + eta
+    for i, j in itertools.combinations(range(len(ex)), 2):
+        nu = ex[i] + ex[j]
+        for s in (i, j):
+            sig = ex[s]
+            lo = max(.0002, 2 * nu + 3 * sig - 2 + .0001)
+            hi = nu - q - .001
+            if lo > hi:
+                continue
+            for t in range(steps + 1):
+                if conds333(nu, sig, q, lo + (hi - lo) * t / steps) < -M:
+                    return True
+    return False
+
+
+def report_union(pts):
+    orig = H.which
+
+    def which_plus(ex, pi, eta, maxk=3):
+        r = orig(ex, pi, eta, maxk)
+        if r is None and keep_ok(ex, pi, eta, (1.0, 0.0), maxk):
+            r = 'K'
+        return r
+    a = [keep_ok(p[0], p[1], p[2], (1.0, 0.0), 3) for p in pts]
+    c = [ok333(p[0], p[1], p[2]) for p in pts]
+    H.which = which_plus
+    b = [(not x) and H.route_L(p[0], p[1], p[2]) for x, p in zip(a, pts)]
+    H.which = orig
+    u = sum(1 for x, y, z in zip(a, b, c) if x or y or z)
+    print('  keep inside the L corrections adds', sum(b), '; codex 333 criterion alone', sum(c))
+    print('  union of keep, keep via L, 333:', u, 'of', len(pts), round(u / len(pts), 4))
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else 'h4'
     seed = int(sys.argv[2]) if len(sys.argv) > 2 else 5
@@ -174,6 +221,8 @@ def main():
         return
     report_slack(core, maxk)
     report_keep(core, maxk)
+    if mode == 'h4':
+        report_union(core)
 
 
 if __name__ == '__main__':
