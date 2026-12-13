@@ -207,3 +207,11 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [411](411-short-integer-translates-of-positive-hits.md) 第 2–4 节 | 未核 | 点列摊开、(7) 的依赖 $s$ 的帽、比较积分的局部密度、(12) 的短差商单侧比较。 |
 | [411](411-short-integer-translates-of-positive-hits.md) 式 (10)、(13) | 已核，局部代数和复算 | [ShortHitTranslate](ShortHitTranslate.lean) 及[程序](check_411.py) 核查平移符号、有理积分样本和指数。 |
 | [411](411-short-integer-translates-of-positive-hits.md) 式 (3) | **待证** | 或证明 (12) 的某一种平移选法满足单侧上界。这与 410 的上界各自充分。 |
+| [412](412-even-characters-of-a-second-marked-prime.md) 第 2–5 节 | 未核 | 保留一次命中、固定第二实权的相对误差、主特征恢复比较量、逐位置单列界与非主特征十四次矩。 |
+| [412](412-even-characters-of-a-second-marked-prime.md) 式 (4)、(8)、(12) | 已核，局部代数和复算 | [SecondPrimeCharacters](SecondPrimeCharacters.lean) 及[程序](check_412.py) 核查代回、奇偶、共轭、数值特征表及尺度。 |
+| [412](412-even-characters-of-a-second-marked-prime.md) 式 (2) 或 (3) | **待证** | 第二枚素数上的非主偶特征。式 (3) 的一次命中平方和只是充分条件，式 (2) 可保留短权的符号。 |
+| [413](413-localizing-the-left-product-before-dispersion.md) 第 2–5 节 | 未核 | 只改最大左槽，长度 $B\Omega$ 的素数乘粗糙整数的完整周期，大公因子及混合项，最后的短区间最大值。 |
+| [413](413-localizing-the-left-product-before-dispersion.md) 式 (3)–(6) | 已核，局部代数和复算 | [LocalProductBlocks](LocalProductBlocks.lean) 和[程序](check_413.py) 核查方差与诱导展开样本、短区间和尺度。 |
+| [413](413-localizing-the-left-product-before-dispersion.md) 式 (2) | **待证** | 与 409–412 独立的充分条件。$r\ll\exp(\sqrt L)$，两份右因子已合并，区间起点可随剩下的两个整数而变。 |
+| [414](414-second-moments-on-short-prime-intervals.md) 第 2–4 节 | 未核 | 固定素数表的二次矩。核 286 的共用权、301 的短列、层平均只放宽第二枚素数及不同素数的固定指标。 |
+| [414](414-second-moments-on-short-prime-intervals.md) 式 (4)–(6) | 已核，局部代数和复算 | [ShortPrimeTable](ShortPrimeTable.lean) 和[程序](check_414.py) 核查相位、树分解与各尺度。 |

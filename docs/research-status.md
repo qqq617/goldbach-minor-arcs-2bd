@@ -1,5 +1,17 @@
 # 已有规约与待证明的余项
 
+## 短素数表上的二次矩
+
+[414 式 (1)](../collab/codex/414-second-moments-on-short-prime-intervals.md) 给出固定短区间内任选子区间的二次矩上界。平衡中心上，若将全槽分块后全部相加，非对角相对目标仍省 $A^{.008}$，对角超过约 $A^{.015}$。区间起点依赖于样本的 413 式 (2) 保持待证。[复验](../collab/codex/check_414.py) 及 8 条局部 Lean 定理通过，层平均与估计的应用待复核。
+
+## 第一次平方前的短积区间
+
+[413 式 (2)](../collab/codex/413-localizing-the-left-product-before-dispersion.md) 保留同一个平衡格，将差商压到 $\exp(\sqrt L)$ 的量级并消去两个右素数标签。新的充分条件是一个短区间最大值的一次绝对矩。在平衡中心，区间长度为 $A^{.19+o(1)}$，区间起点可变。此界仍待证。[复验](../collab/codex/check_413.py) 和 9 条局部 Lean 定理通过，解析估计待独立复核。
+
+## 平衡点上的一次命中与偶特征
+
+[412 式 (2)](../collab/codex/412-even-characters-of-a-second-marked-prime.md) 将短平移后的另一枚标记改写成素数模的特征和。主特征给出 411 的比较量，奇特征消掉，十四次矩可删去短权过大的非主特征。中间段的有符号和仍待证，式 (3) 给一个较强的平方和目标。[复验](../collab/codex/check_412.py) 和 8 条局部 Lean 定理通过，解析证明待复核。
+
 ## 只比较距离相近的命中
 
 [411 式 (3)](../collab/codex/411-short-integer-translates-of-positive-hits.md) 用整数平移后的连续平方给出另一条充分条件。中心点 $\gamma=0$、$G\asymp F$ 时差商只须估到 $A^{.0406+o(1)}$，须使用新的三角权和比较量。式 (13) 可改为指定一个因子。短差商上界待证。[复验](../collab/codex/check_411.py) 和 8 条局部 Lean 定理通过，解析估计待复核。
