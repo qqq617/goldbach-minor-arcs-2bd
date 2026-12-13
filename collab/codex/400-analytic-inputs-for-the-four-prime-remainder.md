@@ -344,3 +344,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 式 (2)、(6) | 未核 | 447 对两组都可拆的版本，I、II 的左修正、带粗糙 $b$ 的 402 及有限容斥尾。 |
 | [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 第 2 节两类判据与第 4 节短权 | 已核，局部代数和复算 | [IntegerRectangleBoxes](IntegerRectangleBoxes.lean) 和[程序](check_448.py)。 |
 | [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 式 (2) 的有符号整数和 | **待证** | 每个充分大偶数的余式仍是 [445](445-the-union-of-right-divisor-intervals.md)，本地两盒改写未消去原格。 |
+| [449](449-multiplicative-energy-of-rounded-inverses.md) 式 (2)–(8) | 未核 | 有理数乘法等式、面积间隔与例外分母。 |
+| [450](450-completion-on-a-hyperbola-with-a-sparse-determinant.md) 式 (2) | 未核 | 依赖 449，特别是实 Fourier 分离 (4) 及共振项的加法大筛。 |
+| [451](451-zero-determinants-with-inverse-twists.md) 式 (1) | 未核 | 单位提升、较长因子逆元命中及零行列式的步长合计。 |
+| [452](452-nonzero-determinants-at-sparse-levels.md) 式 (2) | 未核 | 两次本原反演、轴、位置权分离与实际倍数个数。 |
+| [453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 式 (1) | 未核 | 依赖 449–452、354 式 (5)、005c、Pascadi 命题 E 和引理 H。保留原有稀疏层集。 |
+| [449](449-multiplicative-energy-of-rounded-inverses.md)–[453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 局部恒等式 | 已核，局部代数和复算 | 见各篇末节，26 条 Lean 局部定理与五份整数及有理复算。 |
+| [453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 至短素数余项的传递 | **待证** | 仍需合计有符号的变换、大 Hecke 除数及完整周期。 |
