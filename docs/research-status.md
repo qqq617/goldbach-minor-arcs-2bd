@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+### 平衡盒的左积平移
+
+[430](../collab/codex/430-small-translates-of-the-right-cofactor.md)、[431](../collab/codex/431-a-translate-that-removes-the-outer-modulus-from-the-phase.md) 在整数差商列上用短平移平均恢复原权。取辅助素数规模 $A^{.016}$，平移 $m\mapsto m+l z$ 只用在共同模数的同余。[432](../collab/codex/432-the-dispersion-after-translating-the-left-factor.md) 在 417 所列解析输入下将所需方差归到式 (3) 的单侧上界，可扣去零平移。式 (8) 的相位消掉辅助素数整除频率的一支。其余频率与左积差的因子条件仍耦合，待证。三篇共 27 条 Lean 局部定理，解析输入状态见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
+
 **第 426–429 篇的单个反射。** [426](../collab/codex/426-a-centered-divisor-sum-on-the-residue-classes-of-the-shift.md) 估计放大后模 $Aq$ 的全部剩余类上的一个中心化除数和，[427](../collab/codex/427-reflected-correlations-at-products-of-two-dilations.md) 用它控制两个乘子平均的反射相关。[428](../collab/codex/428-dilation-graphs-at-an-arbitrary-coprime-step.md) 在所列外部图定理下处理任意与标签互素的非零步长，并在构造后剔除整除步长的素数。[429](../collab/codex/429-the-reflection-with-prescribed-prime-records.md) 将放大倍数约回 1，得到两端在指定的每个小素数组中各有一枚不同素因子的反射界。原四素数在这些组中的记录全部为空，因此没有从 [418](../collab/codex/418-direct-choices-and-divisor-windows-for-four-primes.md) 的余式中删格。外部输入及局部检查分列在 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
 
 ## 平衡格中逐对的差商与短向量

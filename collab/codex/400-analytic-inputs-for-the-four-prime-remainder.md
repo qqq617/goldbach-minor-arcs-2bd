@@ -263,3 +263,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [429](429-the-reflection-with-prescribed-prime-records.md) 式 (3) | 未核 | 负目标支撑、矩界与槽数的次序、共享标签的约分和碰撞费用、比较项进入 427 的记录。 |
 | [429](429-the-reflection-with-prescribed-prime-records.md) 式 (5)–(7) 的局部计算 | 已核，局部代数和复算 | [ReflectedRecords](ReflectedRecords.lean) 和[程序](check_429.py)。 |
 | [429](429-the-reflection-with-prescribed-prime-records.md) 与原四素数的接口 | **待证** | 原左积在各个所选组均无素因子。不能将每组一枚的结论用于空记录，或直接把 426 的短中心搬入带记录的和。 |
+| [430](430-small-translates-of-the-right-cofactor.md) 式 (2)、(4) 的恢复步骤 | 未核 | 检查短平移除数计数的二次矩、除数权集中及中心变换。 |
+| [430](430-small-translates-of-the-right-cofactor.md) 的周期、密度、校正 | 已核，局部代数和复算 | [TranslatedCofactor](TranslatedCofactor.lean) 和[程序](check_430.py)。 |
+| [431](431-a-translate-that-removes-the-outer-modulus-from-the-phase.md) 式 (3)、(5) | 未核 | 在每个 $l,m$ 上对所有差商先算，随后只在原标签上恢复。需核缺值、中心例外和全标签除数矩。 |
+| [431](431-a-translate-that-removes-the-outer-modulus-from-the-phase.md) 的分式变换和真、混合相位 | 已核，局部代数和复算 | [MovingCofactor](MovingCofactor.lean) 和[程序](check_431.py)。 |
+| [432](432-the-dispersion-after-translating-the-left-factor.md) 式 (7) 和第 5 节零平移 | 未核 | 完整周期大筛、混合积补全、真项 Poisson、417 的全平方及补入 $p$ 整除共同模数的费用。 |
+| [432](432-the-dispersion-after-translating-the-left-factor.md) 的尺度、重素数与差频率 | 已核，局部代数和复算 | [ShiftedDispersion](ShiftedDispersion.lean) 和[程序](check_432.py)。 |
+| [432](432-the-dispersion-after-translating-the-left-factor.md) 式 (3) 换入 (8) | **待证** | 平衡盒内另一条充分路线。平移相位不含外列和左积，但辅助素数必须整除左差。 |
