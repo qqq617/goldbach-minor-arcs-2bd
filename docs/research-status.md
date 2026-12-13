@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+### 合并放大素数，允许右列是合数
+
+[438](../collab/codex/438-a-smooth-first-column-and-arbitrary-second-coefficients.md) 在换层后只变换第一列，第二列允许对各层共用的任意系数。[439](../collab/codex/439-keeping-both-dilation-primes-inside-the-spectral-square.md) 把两枚不同放大素数保留在谱平方内。[440](../collab/codex/440-projecting-at-the-entire-right-modulus-before-dilation.md) 改在整个右模数上投影，允许右内列有重因子并与外模数有公因子。[441](../collab/codex/441-a-dilated-criterion-for-the-four-prime-remainder.md) 在所列书面输入下得到整格判据。平衡点可直接使用原 $\mu(e)$。沿用第 418 篇的两份样本，新增通过 67 与 62 个点，不能按此推算余项的大小。四篇共 23 条 Lean 局部定理，解析输入见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。$\mathcal H_4^{(441)}=o(A)$ 待证。
+
 ### 同时放大目标和变量，处理平衡盒
 
 [433](../collab/codex/433-the-whole-translate-cycle-and-its-short-subsamples.md) 核算单用平移所留下的频率限制。[434](../collab/codex/434-dilating-the-target-and-the-outer-variable-together.md) 将原来的 $A,m,l$ 同乘辅助素数 $a\asymp A^{.016}$，在短导子投影后放宽模数，并在第二次平方前合并 $a$。[435](../collab/codex/435-an-inverse-phase-with-one-prime-outside-the-level.md) 和 [436](../collab/codex/436-the-difference-of-two-independently-dilated-frequencies.md) 处理差值中两枚放大素数不同的谱项。[437](../collab/codex/437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 在所列书面输入下得到平衡点 $(.23,.23,.23,.31;.5,.0625)$ 及式 (1) 整盒的任意对数精度，最紧的对角与交叉项指数分别为 $-.00092$ 和 $-.0024775$。五篇共 37 条 Lean 局部定理。解析输入尚待独立复核，见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。当前余式 $\mathcal H_4^{(437)}=o(A)$ 待证。

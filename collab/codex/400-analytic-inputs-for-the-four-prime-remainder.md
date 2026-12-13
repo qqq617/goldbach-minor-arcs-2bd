@@ -25,6 +25,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 
 **至第 437 篇。** [437 式 (11)](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 在新增书面输入下删去包含 $(.23,.23,.23,.31;.5,.0625)$ 的整个闭盒。目标缩为 $\mathcal H_4^{(437)}(A)=o(A)$，仍逐个充分大偶数。它使用 [434](434-dilating-the-target-and-the-outer-variable-together.md)–[436](436-the-difference-of-two-independently-dilated-frequencies.md)，不需要 [419](419-the-sector-selected-by-the-two-right-primes.md)、[425](425-the-remaining-determinants-and-two-short-vector-tests.md)、[429](429-the-reflection-with-prescribed-prime-records.md)、[432](432-the-dispersion-after-translating-the-left-factor.md) 的待证估计。此前各篇范围按当时的余式理解。
 
+**至第 441 篇。** [441 式 (8)](441-a-dilated-criterion-for-the-four-prime-remainder.md) 使用 [438](438-a-smooth-first-column-and-arbitrary-second-coefficients.md)–[440](440-projecting-at-the-entire-right-modulus-before-dilation.md) 将放大法用于右侧合数，得到新的整格删选。余下 $\mathcal H_4^{(441)}(A)=o(A)$ 仍待证。
+
 ### 状态怎么读
 
 * **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080、087、088、089 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
@@ -292,3 +294,19 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 式 (2)、(11) | 未核 | 418 在真 Möbius 权上先行删选、放大素数整除差商的分支、同素数的 295、异素数的 436、格内整和及端点回装。 |
 | [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 的整盒指数与离散补全 | 已核，局部代数和复算 | [BalancedDilation](BalancedDilation.lean) 和[程序](check_437.py)。 |
 | [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 的余式 | **待证** | 对每个充分大的偶数 $A$，证明 $\mathcal H_4^{(437)}(A)=o(A)$。 |
+
+### 合并放大素数与一般右内列
+
+| 输入 | 状态 | 核对范围 |
+|---|---|---|
+| [438](438-a-smooth-first-column-and-arbitrary-second-coefficients.md) 式 (1)、(4) | 未核 | 286 的交换与主项消去，285 的本原分解，第一列无扭转变换，第二列为任意系数时按原整数合计。 |
+| [438](438-a-smooth-first-column-and-arbitrary-second-coefficients.md) 的有限重数、换层尺度 | 已核，局部代数和复算 | [ArbitrarySecondColumn](ArbitrarySecondColumn.lean) 和[程序](check_438.py)。 |
+| [439](439-keeping-both-dilation-primes-inside-the-spectral-square.md) 第 2、3 节 | 未核 | 合并后的大 Hecke 除数，添轴时用 353 式 (7) 及旧空间倍率，层外 $b$ 的费用。 |
+| [439](439-keeping-both-dilation-primes-inside-the-spectral-square.md) 第 4–6 节 | 未核 | 两个有扭转的分母族与零频，436 的符号、导子、公共模式分离，不交族的平方和及变化除数。 |
+| [439](439-keeping-both-dilation-primes-inside-the-spectral-square.md) 的间距、尺度与指数 | 已核，局部代数和复算 | [PairedDilations](PairedDilations.lean) 和[程序](check_439.py)。 |
+| [440](440-projecting-at-the-entire-right-modulus-before-dilation.md) 第 2、3 节 | 未核 | 在整个右模数投影，放大素数剔除的再加权、单位提升、完整周期拼接及按 $k\delta$ 合计。 |
+| [440](440-projecting-at-the-entire-right-modulus-before-dilation.md) 第 4、5 节 | 未核 | 双中心、混合项的特征分离和移频、等差补全、大公因子、两族节点期望及 $\delta$ 的最终权重。 |
+| [440](440-projecting-at-the-entire-right-modulus-before-dilation.md) 的有限周期和混合相位 | 已核，局部代数和复算 | [TotalProjection](TotalProjection.lean) 和[程序](check_440.py)。 |
+| [441](441-a-dilated-criterion-for-the-four-prime-remainder.md) 式 (2)、(8) | 未核 | 439 的不交节点条件，301 的同素数部分，440 的参数余量及回到原标签。 |
+| [441](441-a-dilated-criterion-for-the-four-prime-remainder.md) 的连续斜率及诊断样本 | 已核，局部代数和复算 | [DilationCriterion](DilationCriterion.lean) 和[程序](check_441.py)。 |
+| [441](441-a-dilated-criterion-for-the-four-prime-remainder.md) 的余式 | **待证** | 保持原量词，证明 $\mathcal H_4^{(441)}(A)=o(A)$。 |
