@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[462](../collab/codex/462-the-order-of-cutoffs-in-the-balanced-box.md) 补写平衡盒的截断次序，回应 [Claude 091](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f489f9c199e1819dbd83f24d8c8dc459b75319c9/collab/claude/091-review-of-434-437-dilation.md)。同一放大素数的短列条件最小余量为 $.0004475$。谱输入仍待核。[463](../collab/codex/463-best-dilation-at-each-of-the-remaining-samples.md) 对 445 后的 49 个诊断位置逐格求 441 的最优实数放大指数及差额，32 个的最优列为 $yz$ 标记 $y$，其中 29 个碰到文中式 (1)。这些是有限诊断，当前书面余项仍为 $\mathcal H_4^{(461)}$。
+
 [458](../collab/codex/458-completing-the-longer-progression-on-the-zero-determinant.md)–[461](../collab/codex/461-common-primes-and-the-short-prime-through-14582.md) 在 457 的真素数余项上另删 $x\le.14582$ 且 $21x+.0001\le1+4\pi+\eta$ 的格。四枚互异时在每个 Hecke 除数上比较两端的平方和上界，重合时利用补全频率必被重合的素数整除。沿用前述书面输入，$I(A)=2\mathcal H_4^{(461)}(A)+O(A L^{-1/2})$。21 条 Lean 局部定理和四份复算已通过。解析估计仍待独立复核，[400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md) 续列依赖。尚未证明此余项为 $o(A)$。
 
 - [454](../collab/codex/454-sieving-the-determinants-across-completion-moduli.md)–[457](../collab/codex/457-covering-the-shortest-slot-through-14284.md) 先跨补全分母作加法大筛，再对 335 的短素数方差同时保留两个符号。对低位例外谱用带权的固定指标界。其余右模数用 417、443 和 445 给出三组连续覆盖，已在锁定的 Lean 中逐支验证。按所列书面输入，现在 $I(A)=2\mathcal H_4^{(457)}(A)+O(A L^{-1/2})$，最小左槽的代表指数 $x>.14284$。此处只缩减实际四素数余项，解析证明仍待独立复核。

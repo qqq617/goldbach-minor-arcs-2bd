@@ -363,3 +363,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [461](461-common-primes-and-the-short-prime-through-14582.md) 式 (2) | 未核 | 335 两次平方、340 稀疏列、460 四枚互异、重合时互反及 277 式 (11)。 |
 | [458](458-completing-the-longer-progression-on-the-zero-determinant.md)–[461](461-common-primes-and-the-short-prime-through-14582.md) 的尺度与局部恒等式 | 已核，局部代数和复算 | 21 条 Lean 局部定理及各篇的整数或有理复算，含 [461 补全支集测试](check_461.py)。 |
 | [461](461-common-primes-and-the-short-prime-through-14582.md) 以后 | **待证** | 在 457 真素数余项中另删 461 式 (1) 后，仍需对每个充分大偶数证明 $\mathcal H_4^{(461)}(A)=o(A)$。 |
+| [434](434-dilating-the-target-and-the-outer-variable-together.md)、[436](436-the-difference-of-two-independently-dilated-frequencies.md)、[437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 的离散部分和 [442](442-the-spectral-height-in-the-single-residue-bound.md) 的更正 | 已核，局部代数和复算 | [Claude 091](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f489f9c199e1819dbd83f24d8c8dc459b75319c9/collab/claude/091-review-of-434-437-dilation.md) 复核 434 提升与计费、436 矩阵和三种长度、437 五个指数、442 三行指数。435、436 的谱输入仍按原行标未核。 |
+| [462](462-the-order-of-cutoffs-in-the-balanced-box.md) 第 1、3 节的 Gevrey 截断和第一次分离 | 未核 | 先定 434 式 (4) 的 $.0005$ 和 437 内累计 $.0003$，原中心另按对数精度。Gevrey 对数幂截断后按 (2) 选择实帽的模式。 |
+| [462](462-the-order-of-cutoffs-in-the-balanced-box.md) 第 2、3 节的低谱与变换后截断 | 未核 | 同一个 $V_0$ 上恢复双符号和轴，Poisson、对偶长度与共同模式依次用一致的次幂界。 |
+| [462](462-the-order-of-cutoffs-in-the-balanced-box.md) 第 4 节的星号和换层外限 | 未核 | 005c 固定阶和双边有限几何段，双平凡星号的 $A^{\delta_*}$ 积分长度计入累计损失，新层 Mellin 模式远小于此界。 |
+| [462](462-the-order-of-cutoffs-in-the-balanced-box.md)、[463](463-best-dilation-at-each-of-the-remaining-samples.md) 局部代数和样本 | 已核，局部代数和复算 | 9 条 Lean 局部定理。436 同素数长度的最小余量 $.0004475$，463 的 49 个诊断位置均无 441 连续可行窗。 |
+| [463](463-best-dilation-at-each-of-the-remaining-samples.md) 的优化能否靠新谱估计克服 | **待证** | 剩余正式目标仍为 $\mathcal H_4^{(461)}(A)=o(A)$，需对实际格作证明。 |
