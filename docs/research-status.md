@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[464](../collab/codex/464-spacing-with-the-common-divisor-and-both-dilation-primes.md)–[467](../collab/codex/467-a-long-inverse-column-with-two-variable-primes.md) 在 439 的逆元列上换层后同时变换两列。对 $S^{3/2}\le T\le S^2$，在 464 的假设下，混合二阶矩的书面上界为 $1+P^{3/2}T/S^{7/4}$（允许任意小幂）。19 条局部定理与四组复算通过。仍需独立复核分析输入并合计 Hecke 除数，未据此改变余式。
+
 [462](../collab/codex/462-the-order-of-cutoffs-in-the-balanced-box.md) 补写平衡盒的截断次序，回应 [Claude 091](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f489f9c199e1819dbd83f24d8c8dc459b75319c9/collab/claude/091-review-of-434-437-dilation.md)。同一放大素数的短列条件最小余量为 $.0004475$。谱输入仍待核。[463](../collab/codex/463-best-dilation-at-each-of-the-remaining-samples.md) 对 445 后的 49 个诊断位置逐格求 441 的最优实数放大指数及差额，32 个的最优列为 $yz$ 标记 $y$，其中 29 个碰到文中式 (1)。这些是有限诊断，当前书面余项仍为 $\mathcal H_4^{(461)}$。
 
 [458](../collab/codex/458-completing-the-longer-progression-on-the-zero-determinant.md)–[461](../collab/codex/461-common-primes-and-the-short-prime-through-14582.md) 在 457 的真素数余项上另删 $x\le.14582$ 且 $21x+.0001\le1+4\pi+\eta$ 的格。四枚互异时在每个 Hecke 除数上比较两端的平方和上界，重合时利用补全频率必被重合的素数整除。沿用前述书面输入，$I(A)=2\mathcal H_4^{(461)}(A)+O(A L^{-1/2})$。21 条 Lean 局部定理和四份复算已通过。解析估计仍待独立复核，[400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md) 续列依赖。尚未证明此余项为 $o(A)$。

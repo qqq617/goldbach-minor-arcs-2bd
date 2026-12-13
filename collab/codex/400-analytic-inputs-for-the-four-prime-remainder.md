@@ -369,3 +369,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [462](462-the-order-of-cutoffs-in-the-balanced-box.md) 第 4 节的星号和换层外限 | 未核 | 005c 固定阶和双边有限几何段，双平凡星号的 $A^{\delta_*}$ 积分长度计入累计损失，新层 Mellin 模式远小于此界。 |
 | [462](462-the-order-of-cutoffs-in-the-balanced-box.md)、[463](463-best-dilation-at-each-of-the-remaining-samples.md) 局部代数和样本 | 已核，局部代数和复算 | 9 条 Lean 局部定理。436 同素数长度的最小余量 $.0004475$，463 的 49 个诊断位置均无 441 连续可行窗。 |
 | [463](463-best-dilation-at-each-of-the-remaining-samples.md) 的优化能否靠新谱估计克服 | **待证** | 剩余正式目标仍为 $\mathcal H_4^{(461)}(A)=o(A)$，需对实际格作证明。 |
+| [464](464-spacing-with-the-common-divisor-and-both-dilation-primes.md) 式 (4)–(7) | 未核 | 同时数两种方向的相位碰撞，区分 $b\mid d_0$ 与 $b\mid u$。 |
+| [465](465-transforming-both-columns-with-variable-external-primes.md) 式 (1) | 未核 | 285 本原大筛、旧空间和新层上两列变换，第二列保留两枚放大素数与公因子。 |
+| [466](466-the-external-prime-squared-in-the-switched-level.md) 式 (1) | 未核 | 在 327 的局部扭转外还需导子反向下界，保留缩放和最短块，另计有极点的特征。 |
+| [467](467-a-long-inverse-column-with-two-variable-primes.md) 式 (1) | 未核 | 依赖 464–466，286 换层、438 非单位与大公因子处理、462 的截断次序。 |
+| [464](464-spacing-with-the-common-divisor-and-both-dilation-primes.md)–[467](467-a-long-inverse-column-with-two-variable-primes.md) 局部代数和复算 | 已核，局部代数和复算 | 19 条 Lean 局部定理与四份复算。未验证谱输入。 |
+| [467](467-a-long-inverse-column-with-two-variable-primes.md) 回到真素数余项 | **待证** | 需先合计 439 中变化的 Hecke 除数，再处理相同放大素数。 |
