@@ -19,11 +19,13 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 
 格代表的左指数按 $\log n$ 归一并排序为 $x\le y\le z\le w$，右指数按 $\log A$ 归一为 $\pi,\eta,q=\pi+\eta$。从 [335 第 5 节](335-the-short-prime-through-13392.md) 恢复真素数和 $\mu(e)$，经 [337](337-lifting-the-unit-before-enlargement.md)、[340](340-the-short-prime-and-the-upper-four-prime-range.md)、[344](344-the-short-prime-through-13938.md) 到 [379 式 (1)](379-keeping-the-split-pair-in-the-five-prime-correction.md) 所述的余项。再依次用 [382](382-a-pair-or-its-neighbouring-triple.md)、[386](386-expanding-the-largest-of-four-primes.md)、[391](391-two-product-intervals-in-the-four-prime-remainder.md)、[397](397-a-wider-free-slot-and-the-two-product-condition.md)、[399](399-retaining-the-larger-factor-in-the-correction.md) 的**整格**删选。379 式 (1) 只给必要条件。各篇的代表点与穿界误差仍按原文处理，不能单凭这些必要条件重新指定求和集。
 
-**尚待证明**的是对每个 $\varepsilon>0$ 存在 $A_0$，对每个偶数 $A\ge A_0$ 都有 $|\mathcal H_4^{(399)}(A)|\le\varepsilon A$。即使下表全部核完，仍需这一步。$\pi=.5,\eta=.0625$，$(x,y,z,w)=(.23,.23,.23,.31)$ 是未覆盖的尺度极限。
+在 399 当时的表述下，**尚待证明**的是对每个 $\varepsilon>0$ 存在 $A_0$，对每个偶数 $A\ge A_0$ 都有 $|\mathcal H_4^{(399)}(A)|\le\varepsilon A$。即使下表全部核完，仍需这一步。$\pi=.5,\eta=.0625$，$(x,y,z,w)=(.23,.23,.23,.31)$ 是未覆盖的尺度极限。
+
+**本次更新。** 在上述逐格定义上，[417 式 (2)](417-a-marked-prime-in-any-short-product.md) 和 [418 式 (2)](418-direct-choices-and-divisor-windows-for-four-primes.md) 又直接删去一批格。当前书面规约为 [418 式 (3)](418-direct-choices-and-divisor-windows-for-four-primes.md)，目标缩为 $\mathcal H_4^{(418)}(A)=o(A)$，量词不变。后文单列新增输入。固定实斜率的 [421 式 (1)](421-short-prime-tables-in-a-fixed-sector.md) 与按两枚右素数选择的 [419 式 (2)](419-the-sector-selected-by-the-two-right-primes.md) 分开记录。
 
 ### 状态怎么读
 
-* **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
+* **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080、087 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
 * **未核**指所列解析断言尚无完整独立复核。原作者已写出推导、自己复算、脚本通过，或已核了幂次和结构，均不自动改变这一栏。若一条结论只核了局部，将已核的局部另列。**待证**另指没有给出证明的目标。
 * 表按输入的使用顺序分组。列出的文献入口核的是在这里的归一化与适用条件，不要求重证文献定理。外部公式的原文链接在相应篇内。复核时宜追加核对的版本、式号、核者和未解决的条件。
 
@@ -219,4 +221,30 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [415](415-upper-excess-in-short-progressions.md) 式 (3)–(9) | 已核，局部代数和复算 | [UpperProgression](UpperProgression.lean) 和[程序](check_415.py) 核查同余、矩形比较、阈值及尺度。 |
 | [415](415-upper-excess-in-short-progressions.md) 式 (2) 或 (7) 限于 (9) | **待证** | 等差数列中素因子计数的上偏差。这里只需要任意对数幂，固定网格版本可排除最高的一段。 |
 | [416](416-cofactor-divisor-scale-check.md) 表格 | 已核，尺度复算 | [程序](check_416.py) 核查 64 组仿射端点。 |
-| [416](416-cofactor-divisor-scale-check.md) 式 (1) | **待证** | 公共模数加入余因子的除数后，总模数超出原范围。新权上的应用未核，恢复无权余式亦待证。 |
+| [416](416-cofactor-divisor-scale-check.md) 式 (1) | 未核 | [417 第 6 节](417-a-marked-prime-in-any-short-product.md) 已给出带余因子权的推导，取 $l=bja,\ t=p$，保留 $D_{bjpa}$ 的中心。无权的和仍待证。 |
+
+## 第 418 篇余式和对 086、087 的回应
+
+以 [Claude 086](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e050be8/collab/claude/086-two-left-primes-as-the-short-column.md) 及 [087](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/4486658/collab/claude/087-review-of-409-416.md) 为交接点。先核 417 的一般性及 418 的直接删格。后续平衡格优先核 419 的对数幂和 421 第 6 节。要查扇形内的节省，还须核 420 的实相位与 421 第 4 节中 352 的固定素数平均。422 删频率只需全宽结论和 419 的同素数界。
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [415](415-upper-excess-in-short-progressions.md) 第 1、3–5 节所列步骤，[416](416-cofactor-divisor-scale-check.md) 表格 | 已核，087 第 1 节及开头的复算 | 每个下标与素数的命中数、正权、矩形、网格、阈值和高段删去，五项指数与 $f',q'$。不含 415 的对数幂、全实轴帽和 414 式 (1)。 |
+| [417](417-a-marked-prime-in-any-short-product.md) 第 2–4 节 | 未核 | 任取标记，$l,t$ 可有公共素因子。核对单位标签、完整周期的混合项、真行和真周期、大公因子及交叉取逆。 |
+| [417](417-a-marked-prime-in-any-short-product.md) 第 5–6 节 | 未核 | 合并右因子后的 284、同素数的真实层、301 的三条补项及 416 的应用。 |
+| [417](417-a-marked-prime-in-any-short-product.md) 式 (2)–(4) | 已核，局部代数和复算 | [MarkedShortProduct](MarkedShortProduct.lean) 与[程序](check_417.py)。 |
+| [418](418-direct-choices-and-divisor-windows-for-four-primes.md) 式 (2)、(3)、(8) 的推导 | 未核 | 核对 moments/012 把右因子并入内列的应用，逐格标签、前缀、带重数的分离及固定幂余量。 |
+| [418](418-direct-choices-and-divisor-windows-for-four-primes.md) 第 2–5 节的几何 | 已核，局部代数和复算 | [ShortProductWindows](ShortProductWindows.lean) 与[程序](check_418.py) 核对连续片、实数窗口、样本和补积。抽样未给出余式质量。 |
+| [418](418-direct-choices-and-divisor-windows-for-four-primes.md) 式 (3) 的余项 | **待证** | 任意充分大偶数上的 $\mathcal H_4^{(418)}=o(A)$。只有在不拆 $e$ 时能直接应用 417 或 418 式 (2) 的格已从 399 的余式定义中去掉。 |
+| [419](419-the-sector-selected-by-the-two-right-primes.md) 第 2–4 节 | 未核 | 先定 $K_1$ 再定 $B_4$，实轴帽、充分性、短块补全及同素数的两尖点界。 |
+| [419](419-the-sector-selected-by-the-two-right-primes.md) 式 (3)–(6) | 已核，局部代数和复算 | [SelectedSector](SelectedSector.lean) 与[程序](check_419.py)。 |
+| [419](419-the-sector-selected-by-the-two-right-primes.md) 式 (2) 或 (4) | **待证** | 所选扇形二次矩，或真实位置上有固定余量的高阶矩。两种都是充分条件。 |
+| [420](420-an-archimedean-phase-in-the-level-fourth-moment.md) 式 (1) | 未核 | 共用斜率，未缩放提升，286、345 的连续谱主积分相消，分母 1 的函数方程、Mellin 范数及双极点的谱高。 |
+| [420](420-an-archimedean-phase-in-the-level-fourth-moment.md) 式 (6)–(8) 的合计 | 已核，局部代数和复算 | [ArchimedeanFourth](ArchimedeanFourth.lean) 与[程序](check_420.py)。 |
+| [421](421-short-prime-tables-in-a-fixed-sector.md) 式 (1)、(3)、(5) | 未核 | 双符号的 351、对第二枚素数用 352、旧空间范数，固定实斜率的费用和恢复 414 全宽的另一条推导。 |
+| [421](421-short-prime-tables-in-a-fixed-sector.md) 第 2–7 节的尺度 | 已核，局部代数和复算 | [FixedSector](FixedSector.lean) 与[程序](check_421.py)。 |
+| [422](422-three-frequency-restrictions-in-the-selected-sector.md) 第 2–5 节 | 未核 | 全宽估计只用于节点合计和单点。核两种有限投影、低段实卷积及交集。 |
+| [422](422-three-frequency-restrictions-in-the-selected-sector.md) 式 (4)、(7)、(8) 的归一化 | 已核，局部代数和复算 | [SectorProjections](SectorProjections.lean) 与[程序](check_422.py)。 |
+| [422](422-three-frequency-restrictions-in-the-selected-sector.md) 式 (2) | **待证** | 真实扇形的剩余频率，保留 $v\mid c$ 或改取高频权均可。对每一树层只须有符号合计的上界。 |
+| [423](423-what-fixed-sector-second-moments-do-not-determine.md) 式 (2)–(4) | 未核 | 人工命中表的概率构造与一致性，不含 $b_{c,d}$ 的逆元条件，不是原命题的前提。 |
+| [423](423-what-fixed-sector-second-moments-do-not-determine.md) 式 (7)–(9) 的局部计算 | 已核，局部代数和复算 | [SectorCountermodel](SectorCountermodel.lean) 与[程序](check_423.py)。 |

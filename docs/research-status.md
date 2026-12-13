@@ -1,5 +1,13 @@
 # 已有规约与待证明的余项
 
+## 短积重新选列与平衡点的真实扇形
+
+按 [417 式 (2)](../collab/codex/417-a-marked-prime-in-any-short-product.md) 和 [418 式 (2)–(3)](../collab/codex/418-direct-choices-and-divisor-windows-for-four-primes.md) 直接删格后，当前书面目标为对所有充分大偶数证明 $\mathcal H_4^{(418)}(A)=o(A)$。短积中可标记任一枚真素数。在原有余区内，$y\ge.245,\ y+w\ge q+.00015$ 整片可删。只有实数分拆窗口、仍需找到实际除数的格保留。416 式 (1) 有了带权推导，不能直接恢复无权和。
+
+平衡中心仍待证。[419](../collab/codex/419-the-sector-selected-by-the-two-right-primes.md) 核对对数幂次序，区分实际样本与补齐的剩余类。[420](../collab/codex/420-an-archimedean-phase-in-the-level-fourth-moment.md) 和 [421](../collab/codex/421-short-prime-tables-in-a-fixed-sector.md) 给出固定斜率扇形内随宽度成比例的二次矩及 414 全宽界的另一条推导。实际斜率含 $u/v$，两枚右素数分别要整除 $d,c$。[422 式 (2)](../collab/codex/422-three-frequency-restrictions-in-the-selected-sector.md) 的剩余频率上界是新的充分条件。取 $\gamma=0,\ \delta=.0001$，只须处理 $|j|$ 的指数约 $.3174$ 至 $.3325$，还可删去模 $u$ 的低剩余类。[423](../collab/codex/423-what-fixed-sector-second-moments-do-not-determine.md) 的人工命中表表明，仅有固定扇形二次矩及命中次数不足以完成此步。该表不满足原问题的同余要求。
+
+新增的书面输入和待证式分列在 [400 的末节](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。417–423 的 69 条 Lean 局部定理及有限复验不含解析证明，后者仍待独立复核。
+
 ## 短等差数列的计数上偏差
 
 [415 式 (2)](../collab/codex/415-upper-excess-in-short-progressions.md) 直接保留第一次方差的正内权。只需大素因子计数的一次上偏差，比较量取实际素数表的倒数和。固定网格的充分条件 (7) 在中心点只剩上偏差指数约 $.025$ 至 $.0402$ 的一段待证。[复算](../collab/codex/check_415.py) 和 10 条局部 Lean 定理通过，解析推导待复核。
