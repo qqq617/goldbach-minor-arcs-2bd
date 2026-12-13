@@ -357,3 +357,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [457](457-covering-the-shortest-slot-through-14284.md) 式 (1) | 未核 | 依赖 443 五枚修正、445 完整权与右除数区间、456 的书面短素数估计。 |
 | [454](454-sieving-the-determinants-across-completion-moduli.md)–[457](457-covering-the-shortest-slot-through-14284.md) 的尺度与实数覆盖 | 已核，局部代数和复算 | 21 条局部定理，含 [LowerModulusCover](LowerModulusCover.lean) 三个实数覆盖和[独立的整数切割](check_457.py)。 |
 | [457](457-covering-the-shortest-slot-through-14284.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(457)}(A)=o(A)$。最小槽代表点已超过 $.14284$。 |
+| [458](458-completing-the-longer-progression-on-the-zero-determinant.md) 式 (2) | 未核 | 秩一分解中比较除步长后的长度、重新补全并配合 454。 |
+| [459](459-switching-away-from-the-repeated-prime-and-averaging-the-poles.md) 式 (1) | 未核 | 327 换层、可用的素因子、极点短列均方及实际层上先处理非单位。 |
+| [460](460-the-long-and-short-dual-bounds-on-the-same-spectrum.md) 式 (2)、(5) | 未核 | 455 的有符号低谱及固定指标加权、连续与全纯的实核界、对同一平方和选用 458 或 459。 |
+| [461](461-common-primes-and-the-short-prime-through-14582.md) 式 (2) | 未核 | 335 两次平方、340 稀疏列、460 四枚互异、重合时互反及 277 式 (11)。 |
+| [458](458-completing-the-longer-progression-on-the-zero-determinant.md)–[461](461-common-primes-and-the-short-prime-through-14582.md) 的尺度与局部恒等式 | 已核，局部代数和复算 | 21 条 Lean 局部定理及各篇的整数或有理复算，含 [461 补全支集测试](check_461.py)。 |
+| [461](461-common-primes-and-the-short-prime-through-14582.md) 以后 | **待证** | 在 457 真素数余项中另删 461 式 (1) 后，仍需对每个充分大偶数证明 $\mathcal H_4^{(461)}(A)=o(A)$。 |

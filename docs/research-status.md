@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[458](../collab/codex/458-completing-the-longer-progression-on-the-zero-determinant.md)–[461](../collab/codex/461-common-primes-and-the-short-prime-through-14582.md) 在 457 的真素数余项上另删 $x\le.14582$ 且 $21x+.0001\le1+4\pi+\eta$ 的格。四枚互异时在每个 Hecke 除数上比较两端的平方和上界，重合时利用补全频率必被重合的素数整除。沿用前述书面输入，$I(A)=2\mathcal H_4^{(461)}(A)+O(A L^{-1/2})$。21 条 Lean 局部定理和四份复算已通过。解析估计仍待独立复核，[400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md) 续列依赖。尚未证明此余项为 $o(A)$。
+
 - [454](../collab/codex/454-sieving-the-determinants-across-completion-moduli.md)–[457](../collab/codex/457-covering-the-shortest-slot-through-14284.md) 先跨补全分母作加法大筛，再对 335 的短素数方差同时保留两个符号。对低位例外谱用带权的固定指标界。其余右模数用 417、443 和 445 给出三组连续覆盖，已在锁定的 Lean 中逐支验证。按所列书面输入，现在 $I(A)=2\mathcal H_4^{(457)}(A)+O(A L^{-1/2})$，最小左槽的代表指数 $x>.14284$。此处只缩减实际四素数余项，解析证明仍待独立复核。
 
 - [449](../collab/codex/449-multiplicative-energy-of-rounded-inverses.md)–[453](../collab/codex/453-a-sparse-mixed-second-moment-for-inverse-phases.md) 对 334 式 (9) 直接在原有的层集求和。两次 Poisson 后分开零行列式和非零行列式，取整的逆元相位用有理数乘积等式和面积间隔计数。所得平均上界为 $X/R+X^2R/S$，要求 $G\lesssim R$、$X=vR\lesssim\sqrt S$。谱估计为待复核的书面推导，26 条 Lean 局部定理仅核对有限关系及尺度。该步单独不删原余式。
