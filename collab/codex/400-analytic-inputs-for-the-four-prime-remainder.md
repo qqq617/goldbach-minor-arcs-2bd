@@ -380,3 +380,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [470](470-the-refined-dilation-window-for-four-prime-cells.md) 式 (4) | 未核 | 依赖 440、462、468、469 和 295 的解析输入。取两槽或三槽左积，在全部小公因子上用同一个放大指数。 |
 | [468](468-summing-the-hecke-divisors-after-two-transforms.md)–[470](470-the-refined-dilation-window-for-four-prime-cells.md) 的指数、恒等式和窗口 | 已核，局部代数和复算 | 14 条 Lean 局部定理。45 个诊断位置中有 22 个满足新窗，两个中心仍未通过。 |
 | [470](470-the-refined-dilation-window-for-four-prime-cells.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(470)}(A)=o(A)$。 |
+| [471](471-two-restricted-projections-for-a-long-right-column.md) 式 (2)–(4) | 未核 | 以分别删单位标签的两份正交投影修正完整周期，右内列允许大于最短左槽。混合相位可保留 $(U,t')>1$。 |
+| [472](472-the-long-column-on-the-right-divisor-axis.md) 式 (2)–(4) | 未核 | 将长内列的可行区间加入 445，在盒 I 用 $XY$ 标记 $Y$，放大指数 $.018$。 |
+| [471](471-two-restricted-projections-for-a-long-right-column.md)、[472](472-the-long-column-on-the-right-divisor-axis.md) 的局部计数与不等式 | 已核，局部代数和复算 | 11 条 Lean 局部定理。1,440 个完整周期、4,680 个可行性比较及 32 个端点组合。 |
+| [472](472-the-long-column-on-the-right-divisor-axis.md) 以后 | **待证** | 逐个充分大偶数 $A$ 的 $\mathcal H_4^{(472)}(A)=o(A)$。 |

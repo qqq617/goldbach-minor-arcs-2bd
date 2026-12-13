@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[471](../collab/codex/471-two-restricted-projections-for-a-long-right-column.md)–[472](../collab/codex/472-the-long-column-on-the-right-divisor-axis.md) 在完整周期分别投影两份标签，放宽了右内列的长度限制。按所列书面输入，$(.15,.26,.289,.301;.5,.0625)$ 附近有新通过的整格。446 的盒 I 中心仍余 $(.1999,.20015)$，盒 II 中心不变。$\mathcal H_4^{(472)}=o(A)$ 待证。
+
 [468](../collab/codex/468-summing-the-hecke-divisors-after-two-transforms.md)–[470](../collab/codex/470-the-refined-dilation-window-for-four-prime-cells.md) 合计两列变换后的 Hecke 除数，在相同放大素数上先提出本征值。依赖清单所列书面输入，得到 $\mathcal H_4^{(470)}$。原 45 个诊断位置中有 22 个满足新判据，剩下的 23 个包括 446 的两个中心，最小费用仍为 $1/400$ 和 $3/400$。解析步骤仍待复核，$\mathcal H_4^{(470)}=o(A)$ 待证。
 
 [464](../collab/codex/464-spacing-with-the-common-divisor-and-both-dilation-primes.md)–[467](../collab/codex/467-a-long-inverse-column-with-two-variable-primes.md) 在 439 的逆元列上换层后同时变换两列。对 $S^{3/2}\le T\le S^2$，在 464 的假设下，混合二阶矩的书面上界为 $1+P^{3/2}T/S^{7/4}$（允许任意小幂）。19 条局部定理与四组复算通过。仍需独立复核分析输入并合计 Hecke 除数，未据此改变余式。
