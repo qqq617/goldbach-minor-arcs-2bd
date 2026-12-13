@@ -1,5 +1,13 @@
 # 已有规约与待证明的余项
 
+## 只比较距离相近的命中
+
+[411 式 (3)](../collab/codex/411-short-integer-translates-of-positive-hits.md) 用整数平移后的连续平方给出另一条充分条件。中心点 $\gamma=0$、$G\asymp F$ 时差商只须估到 $A^{.0406+o(1)}$，须使用新的三角权和比较量。式 (13) 可改为指定一个因子。短差商上界待证。[复验](../collab/codex/check_411.py) 和 8 条局部 Lean 定理通过，解析估计待复核。
+
+## 平衡格上的正整数行列式
+
+[409](../collab/codex/409-lifting-the-common-residue-before-the-square.md) 在第一次平方中对公共模数的每个单位解分别保留一份平方，可直接使用正差商 $r$。两次整除都换成正整数等式。[410 式 (3)](../collab/codex/410-positive-determinant-and-a-local-density.md) 按书面估计把方差化成正行列式计数减去给定比较量，逐个 $r$ 的局部因子为 $\prod_{p\mid r}p/(p+1)$。$G^2H>S A^{-.0005}$ 时的**单侧上界仍待证**。未在左指数空间删格。[409](../collab/codex/check_409.py)、[410](../collab/codex/check_410.py) 的整数检查和两个模块共 16 条局部 Lean 定理通过。解析输入列在 [400 附录](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)，待独立复核。
+
 ## 小截断的余因子切换与原方向
 
 [408](../collab/codex/408-cofactor-switch-at-small-t.md) 逐项复核 Claude 084。$q'\le.525$ 时在该文 (1) 的条件下用 Weil 界完成第二次平方，允许非平方自由的 $m,l_0e_2$，保留全部小公因子。Mellin 频率截在对数幂，中心用卷积直接比较。按 279 式 (9) 的证明，原方向在 $.13938\le x\le.25,\ 0\le t\le.07$ 也可用。实数拆分窗口不保证整数 $e$ 有所需除数。[复验](../collab/codex/check_408.py) 和 10 条局部 Lean 定理通过，解析估计待独立复核。平衡点的较大右除数段仍待估。

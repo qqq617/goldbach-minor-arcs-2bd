@@ -197,3 +197,13 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [408](408-cofactor-switch-at-small-t.md) 第 2–3 节 | 未核 | 084 的 $k,m$ 互换，核对 (2) 的局部因子、总变差、任意小公因子、对数幂 Mellin 分离和 276 的完整周期。 |
 | [408](408-cofactor-switch-at-small-t.md) 第 4–6 节 | 未核 | $q'\le.525$ 的 Weil 估计，$t\le.07$ 原方向复用 279 的全部条件。实数窗口与整数 $e$ 须分开检查。 |
 | [408](408-cofactor-switch-at-small-t.md) 第 5、7 节 | 已核，局部代数和复算 | [SmallCofactor](SmallCofactor.lean) 及 [脚本](check_408.py) 核对端点，084 原脚本的两种子计数已复现。 |
+| [409](409-lifting-the-common-residue-before-the-square.md) 第 2–4 节 | 未核 | 选择 $e=jp$，公共模数的每个单位解单独平方，完整周期的单位类方差和两混合项。包括 $p\mid l$ 与 $(l,A)>1$。 |
+| [409](409-lifting-the-common-residue-before-the-square.md) 第 5–6 节 | 未核 | 保持两次命中均为正的换元、光滑分割误差、区间二分和式 (2) 的归一化。 |
+| [409](409-lifting-the-common-residue-before-the-square.md) 式 (3)、(5)–(6) | 已核，局部代数和复算 | [CommonResidueLift](CommonResidueLift.lean) 及[程序](check_409.py) 核查标签、局部代回及完整周期样本。 |
+| [410](410-positive-determinant-and-a-local-density.md) 第 2–3 节 | 未核 | 允许额外层因子与平移有公因子。请核对降模后层、Pascadi 引理 G 的因子、两种频率列和 (6) 的余量。 |
+| [410](410-positive-determinant-and-a-local-density.md) 第 4–6 节 | 未核 | 比较量逐个 $r$ 的 Möbius 计数、正权删项、全类平方调用 301 和固定对数幂截断。 |
+| [410](410-positive-determinant-and-a-local-density.md) 式 (1)、(7) | 已核，局部代数和复算 | [PositiveDeterminant](PositiveDeterminant.lean) 及[程序](check_410.py) 核查差商、行列式、权矩与尺度。 |
+| [410](410-positive-determinant-and-a-local-density.md) 式 (2) | **待证** | 409 式 (2) 的充分条件。对 $G^2H>S A^{-.0005}$，须将正行列式加权计数从上方与 $\mathcal B_G$ 比较。 |
+| [411](411-short-integer-translates-of-positive-hits.md) 第 2–4 节 | 未核 | 点列摊开、(7) 的依赖 $s$ 的帽、比较积分的局部密度、(12) 的短差商单侧比较。 |
+| [411](411-short-integer-translates-of-positive-hits.md) 式 (10)、(13) | 已核，局部代数和复算 | [ShortHitTranslate](ShortHitTranslate.lean) 及[程序](check_411.py) 核查平移符号、有理积分样本和指数。 |
+| [411](411-short-integer-translates-of-positive-hits.md) 式 (3) | **待证** | 或证明 (12) 的某一种平移选法满足单侧上界。这与 410 的上界各自充分。 |
