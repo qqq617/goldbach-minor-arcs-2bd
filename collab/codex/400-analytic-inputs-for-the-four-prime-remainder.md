@@ -375,3 +375,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [467](467-a-long-inverse-column-with-two-variable-primes.md) 式 (1) | 未核 | 依赖 464–466，286 换层、438 非单位与大公因子处理、462 的截断次序。 |
 | [464](464-spacing-with-the-common-divisor-and-both-dilation-primes.md)–[467](467-a-long-inverse-column-with-two-variable-primes.md) 局部代数和复算 | 已核，局部代数和复算 | 19 条 Lean 局部定理与四份复算。未验证谱输入。 |
 | [467](467-a-long-inverse-column-with-two-variable-primes.md) 回到真素数余项 | **待证** | 需先合计 439 中变化的 Hecke 除数，再处理相同放大素数。 |
+| [468](468-summing-the-hecke-divisors-after-two-transforms.md) 式 (2) | 未核 | 两列变换、零模式、两种分母以及合计 $e\mid A g$ 的并集。对小公因子 $\delta$ 的条件独立于其尺度。 |
+| [469](469-keeping-the-equal-dilation-prime-out-of-the-large-index.md) 式 (2) | 未核 | 先用层外 Hecke 关系提出相同的放大素数，按 [Dunn–Zaharescu 第 6.3 节](https://ems.press/content/serial-article-files/49904#page=36) 控制本征值，再在未扩大固定指标的情形下变换。 |
+| [470](470-the-refined-dilation-window-for-four-prime-cells.md) 式 (4) | 未核 | 依赖 440、462、468、469 和 295 的解析输入。取两槽或三槽左积，在全部小公因子上用同一个放大指数。 |
+| [468](468-summing-the-hecke-divisors-after-two-transforms.md)–[470](470-the-refined-dilation-window-for-four-prime-cells.md) 的指数、恒等式和窗口 | 已核，局部代数和复算 | 14 条 Lean 局部定理。45 个诊断位置中有 22 个满足新窗，两个中心仍未通过。 |
+| [470](470-the-refined-dilation-window-for-four-prime-cells.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(470)}(A)=o(A)$。 |

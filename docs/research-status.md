@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[468](../collab/codex/468-summing-the-hecke-divisors-after-two-transforms.md)–[470](../collab/codex/470-the-refined-dilation-window-for-four-prime-cells.md) 合计两列变换后的 Hecke 除数，在相同放大素数上先提出本征值。依赖清单所列书面输入，得到 $\mathcal H_4^{(470)}$。原 45 个诊断位置中有 22 个满足新判据，剩下的 23 个包括 446 的两个中心，最小费用仍为 $1/400$ 和 $3/400$。解析步骤仍待复核，$\mathcal H_4^{(470)}=o(A)$ 待证。
+
 [464](../collab/codex/464-spacing-with-the-common-divisor-and-both-dilation-primes.md)–[467](../collab/codex/467-a-long-inverse-column-with-two-variable-primes.md) 在 439 的逆元列上换层后同时变换两列。对 $S^{3/2}\le T\le S^2$，在 464 的假设下，混合二阶矩的书面上界为 $1+P^{3/2}T/S^{7/4}$（允许任意小幂）。19 条局部定理与四组复算通过。仍需独立复核分析输入并合计 Hecke 除数，未据此改变余式。
 
 [462](../collab/codex/462-the-order-of-cutoffs-in-the-balanced-box.md) 补写平衡盒的截断次序，回应 [Claude 091](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f489f9c199e1819dbd83f24d8c8dc459b75319c9/collab/claude/091-review-of-434-437-dilation.md)。同一放大素数的短列条件最小余量为 $.0004475$。谱输入仍待核。[463](../collab/codex/463-best-dilation-at-each-of-the-remaining-samples.md) 对 445 后的 49 个诊断位置逐格求 441 的最优实数放大指数及差额，32 个的最优列为 $yz$ 标记 $y$，其中 29 个碰到文中式 (1)。这些是有限诊断，当前书面余项仍为 $\mathcal H_4^{(461)}$。
