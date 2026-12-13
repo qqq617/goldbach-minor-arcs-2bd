@@ -319,3 +319,13 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [363](363-poles-with-a-required-denominator.md) 式 (2)–(6) | 已核，090 | 单极点计算须从 $V^{-1}\mathcal E$ 恢复 $V$，原式 (1) 有缺口。 |
 | [442](442-the-spectral-height-in-the-single-residue-bound.md) 式 (1) 及 [363](363-poles-with-a-required-denominator.md) 修正式 (7)–(8) 的局部代数 | 已核，局部代数和复算 | [ResidueHeight](ResidueHeight.lean) 和[程序](check_442.py)。090 同时给出取小者的思路，373 新余量为 $S^{-.0925}$，394 为 $S^{-1/56}$。 |
 | [442](442-the-spectral-height-in-the-single-residue-bound.md) 及 [373](373-a-smaller-lift-for-the-inverse-column.md)、[394](394-the-inverse-column-through-three-eighths.md) 更新后的调用 | 未核 | 单极点公式、冻结、分离、对偶长度和核的上游分析仍分别待核，不能以局部代数代替。 |
+
+### 最大槽的两枚修正
+
+| 输入 | 状态 | 核对范围 |
+|---|---|---|
+| [443](443-the-two-longest-sums-in-the-five-prime-correction.md) 式 (2) | 未核 | 386 的拆分、385、344 和 324 的合计精度，323、417 的整格使用及恢复标签。 |
+| [443](443-the-two-longest-sums-in-the-five-prime-correction.md) 式 (1)、(3)、(5) 的连续参数 | 已核，局部代数和复算 | [LongestCorrection](LongestCorrection.lean) 和[程序](check_443.py)。 |
+| [444](444-two-complementary-sums-and-four-choices-of-residue.md) 式 (3) | 未核 | 右素数分拆负号，398、417 的分离、剩余右权与原格合计。 |
+| [444](444-two-complementary-sums-and-four-choices-of-residue.md) 式 (1)、(2)、(4) 的参数 | 已核，局部代数和复算 | [TwoComplementarySums](TwoComplementarySums.lean) 和[程序](check_444.py)，含四行的分段及原例闭盒。 |
+| [444](444-two-complementary-sums-and-four-choices-of-residue.md) 的余式 | **待证** | 保持原量词，证明 $\mathcal H_4^{(444)}(A)=o(A)$。 |

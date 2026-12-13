@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+## 第 443–444 篇　最大槽拆分以后的两道上界
+
+[443](../collab/codex/443-the-two-longest-sums-in-the-five-prime-correction.md) 将 $w\ge.3746$ 段化为带负号的五素数修正，六素数窄带使用一次合计误差。五枚升序中最大的两枚和、以及中间三枚和都可限在 $q+.0002$ 以下。[444](../collab/codex/444-two-complementary-sums-and-four-choices-of-residue.md) 据此在原格上给出连续判据，含 $(.1445,.1466,.304,.4049;.4981,.0592)$ 各坐标半径 $.0005$ 的闭盒。所引解析估计成立时 $I(A)=2\mathcal H_4^{(444)}(A)+O(A L^{-1/2})$。$(.15,.15,.29,.41;.5,.0625)$ 仍未过这一判据。新增 11 条 Lean 局部引理，复算与未核输入列于 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
+
 ### 第 363 篇单极点的谱高更正
 
 [Claude 090](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/caf0f7f451e284fdc6f16ebd394e1dc0637f5187/collab/claude/090-review-of-361-363-368.md) 指出从 $V^{-1}\mathcal E$ 恢复单极点费用时漏了 $V$。[442](../collab/codex/442-the-spectral-height-in-the-single-residue-bound.md) 对同一几何块保留两条界，已同步更正 [363](../collab/codex/363-poles-with-a-required-denominator.md)、[373](../collab/codex/373-a-smaller-lift-for-the-inverse-column.md) 与 [394](../collab/codex/394-the-inverse-column-through-three-eighths.md)。第 373 篇的单极点第三项在合计后仍有 $S^{-.0925}$，足以供第 374 篇使用。解析复核范围见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)，余式仍为 [441](../collab/codex/441-a-dilated-criterion-for-the-four-prime-remainder.md) 所定义的余项。
