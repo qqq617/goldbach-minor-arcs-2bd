@@ -254,3 +254,12 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (6)–(9) | 未核 | 由短向量的零与非零差计数、424 对小集合的上界、真实扇形的单列及同素数估计推出。 |
 | [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (2)–(3) 的整数关系与第 3–4 节的尺度 | 已核，局部代数和复算 | [DeterminantTests](DeterminantTests.lean) 和[程序](check_425.py)。 |
 | [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (5) | **待证** | 原样本上通过两种短向量检验的行列式上界。与 422 式 (2) 是可分别攻克的充分条件。 |
+| [426](426-a-centered-divisor-sum-on-the-residue-classes-of-the-shift.md) 式 (2)、(9) 和第 7 节 | 未核 | 核 $Aq$ 的非单位类、例外特征的恢复、三阶 Burgess、记录截短及短中心的素数分布。式 (9) 的短中心应用未另加右记录。 |
+| [426](426-a-centered-divisor-sum-on-the-residue-classes-of-the-shift.md) 的约数与尺度代换 | 已核，局部代数和复算 | [ShiftClasses](ShiftClasses.lean) 和[程序](check_426.py)。 |
+| [427](427-reflected-correlations-at-products-of-two-dilations.md) 式 (1)、(5) | 未核 | 核 $A$ 倍频率的全部分子、两列的有序重数和截止。只对两个乘子平均。 |
+| [427](427-reflected-correlations-at-products-of-two-dilations.md) 的反射与弧宽 | 已核，局部代数和复算 | [ReflectedDilations](ReflectedDilations.lean) 和[程序](check_427.py)。 |
+| [428](428-dilation-graphs-at-an-arbitrary-coprime-step.md) 式 (1)–(3)、(6) | 未核 | 外部输入为文中 G 定理 3.5 的步长 1 版本和定理 4.1 的整段素数版本。另核矩的相对误差、先分模步长再分块、标签测度的等距压缩及辅助项的误差。 |
+| [428](428-dilation-graphs-at-an-arbitrary-coprime-step.md) 的剩余变换、分块与删后质量 | 已核，局部代数和复算 | [CoprimeStep](CoprimeStep.lean) 和[程序](check_428.py)。 |
+| [429](429-the-reflection-with-prescribed-prime-records.md) 式 (3) | 未核 | 负目标支撑、矩界与槽数的次序、共享标签的约分和碰撞费用、比较项进入 427 的记录。 |
+| [429](429-the-reflection-with-prescribed-prime-records.md) 式 (5)–(7) 的局部计算 | 已核，局部代数和复算 | [ReflectedRecords](ReflectedRecords.lean) 和[程序](check_429.py)。 |
+| [429](429-the-reflection-with-prescribed-prime-records.md) 与原四素数的接口 | **待证** | 原左积在各个所选组均无素因子。不能将每组一枚的结论用于空记录，或直接把 426 的短中心搬入带记录的和。 |

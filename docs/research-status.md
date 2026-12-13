@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+**第 426–429 篇的单个反射。** [426](../collab/codex/426-a-centered-divisor-sum-on-the-residue-classes-of-the-shift.md) 估计放大后模 $Aq$ 的全部剩余类上的一个中心化除数和，[427](../collab/codex/427-reflected-correlations-at-products-of-two-dilations.md) 用它控制两个乘子平均的反射相关。[428](../collab/codex/428-dilation-graphs-at-an-arbitrary-coprime-step.md) 在所列外部图定理下处理任意与标签互素的非零步长，并在构造后剔除整除步长的素数。[429](../collab/codex/429-the-reflection-with-prescribed-prime-records.md) 将放大倍数约回 1，得到两端在指定的每个小素数组中各有一枚不同素因子的反射界。原四素数在这些组中的记录全部为空，因此没有从 [418](../collab/codex/418-direct-choices-and-divisor-windows-for-four-primes.md) 的余式中删格。外部输入及局部检查分列在 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
+
 ## 平衡格中逐对的差商与短向量
 
 沿用 419 的整盒。[424](../collab/codex/424-the-translation-variable-at-a-fixed-pair-of-primes.md) 在去掉扇形和两枚右素数标签的样本上，逐对固定 $s,t$，对两次命中的差商 $k$ 给出平方和估计。它允许把一批例外在真实样本上按正性删去。[425](../collab/codex/425-the-remaining-determinants-and-two-short-vector-tests.md) 保留 $u\mid d,\ v\mid c$ 和随标签转动的扇形，在每层去掉小差商及两种短向量，合计误差写到 $O(CD_*T^2 A^{-.0008})$。乘积条件内有些整数等式必须保留。两篇的有限恒等式与尺度已经局部复验，解析环节见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)，未独立复核。
