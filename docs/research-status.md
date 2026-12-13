@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+## 第 445–446 篇　右除数区间和两盒的合数权
+
+[445](../collab/codex/445-the-union-of-right-divisor-intervals.md) 用有限闭区间的并作整格判据。在所引书面输入下 $I(A)=2\mathcal H_4^{(445)}(A)+O(A L^{-1/2})$。[446](../collab/codex/446-six-remaining-right-factorizations-in-two-boxes.md) 将以 $(.15,.26,.29,.30)$ 及 $(.156,.267,.287,.290)$ 为中心的两个闭盒各化为三种带符号的合数权，右侧 $e$ 分别只需 $jP$ 中 $j<A^{.0029},A^{.0059}$ 的部分，$P$ 是素数。六项尚待估计。新增 14 条局部 Lean 引理，核查范围见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
+
 ## 第 443–444 篇　最大槽拆分以后的两道上界
 
 [443](../collab/codex/443-the-two-longest-sums-in-the-five-prime-correction.md) 将 $w\ge.3746$ 段化为带负号的五素数修正，六素数窄带使用一次合计误差。五枚升序中最大的两枚和、以及中间三枚和都可限在 $q+.0002$ 以下。[444](../collab/codex/444-two-complementary-sums-and-four-choices-of-residue.md) 据此在原格上给出连续判据，含 $(.1445,.1466,.304,.4049;.4981,.0592)$ 各坐标半径 $.0005$ 的闭盒。所引解析估计成立时 $I(A)=2\mathcal H_4^{(444)}(A)+O(A L^{-1/2})$。$(.15,.15,.29,.41;.5,.0625)$ 仍未过这一判据。新增 11 条 Lean 局部引理，复算与未核输入列于 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。

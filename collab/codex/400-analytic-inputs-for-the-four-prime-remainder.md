@@ -329,3 +329,13 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [444](444-two-complementary-sums-and-four-choices-of-residue.md) 式 (3) | 未核 | 右素数分拆负号，398、417 的分离、剩余右权与原格合计。 |
 | [444](444-two-complementary-sums-and-four-choices-of-residue.md) 式 (1)、(2)、(4) 的参数 | 已核，局部代数和复算 | [TwoComplementarySums](TwoComplementarySums.lean) 和[程序](check_444.py)，含四行的分段及原例闭盒。 |
 | [444](444-two-complementary-sums-and-four-choices-of-residue.md) 的余式 | **待证** | 保持原量词，证明 $\mathcal H_4^{(444)}(A)=o(A)$。 |
+
+### 右侧除数与合数权
+
+| 输入 | 状态 | 核对范围 |
+|---|---|---|
+| [445](445-the-union-of-right-divisor-intervals.md) 式 (1)–(2) | 未核 | 408、295 对完整权的应用，417、398、389、307 的各自支撑和原格估计。 |
+| [445](445-the-union-of-right-divisor-intervals.md) 第 2–4 节区间计算 | 已核，局部代数和复算 | [RightIntervalUnion](RightIntervalUnion.lean) 和[程序](check_445.py)。 |
+| [446](446-six-remaining-right-factorizations-in-two-boxes.md) 式 (2) | 未核 | 先限制 $e$、再截断右素数，最小因子的配对、所有子集的固定次分离和符号恢复。 |
+| [446](446-six-remaining-right-factorizations-in-two-boxes.md) 第 3–4 节的区间端点及分解 | 已核，局部代数和复算 | [SieveIntervalShapes](SieveIntervalShapes.lean) 和[程序](check_446.py)。 |
+| [445](445-the-union-of-right-divisor-intervals.md) 的余式，[446](446-six-remaining-right-factorizations-in-two-boxes.md) 两盒中的六个分量 | **待证** | 仍须逐个充分大偶数证明 $\mathcal H_4^{(445)}(A)=o(A)$。446 是局部改写，未删对应原格。 |
