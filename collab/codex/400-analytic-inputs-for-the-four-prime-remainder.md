@@ -351,3 +351,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 式 (1) | 未核 | 依赖 449–452、354 式 (5)、005c、Pascadi 命题 E 和引理 H。保留原有稀疏层集。 |
 | [449](449-multiplicative-energy-of-rounded-inverses.md)–[453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 局部恒等式 | 已核，局部代数和复算 | 见各篇末节，26 条 Lean 局部定理与五份整数及有理复算。 |
 | [453](453-a-sparse-mixed-second-moment-for-inverse-phases.md) 至短素数余项的传递 | **待证** | 仍需合计有符号的变换、大 Hecke 除数及完整周期。 |
+| [454](454-sieving-the-determinants-across-completion-moduli.md) 式 (1) | 未核 | 在 453 的小除数段对全部补全分母用加法大筛，含例外分母的 (4)–(5)。 |
+| [455](455-keeping-the-two-signs-in-the-short-prime-variance.md) 式 (2)、(4a) | 未核 | 上列 453 至短素数方差的传递已写出。低位谱固定指标带权、恢复符号后升层、351 变换和 327 处理较大的除数。 |
+| [456](456-the-short-prime-through-14284-at-the-upper-moduli.md) 式 (1)–(3) | 未核 | 335 完整周期、340 稀疏指标修正、455 加权合计以及 303 低段。 |
+| [457](457-covering-the-shortest-slot-through-14284.md) 式 (1) | 未核 | 依赖 443 五枚修正、445 完整权与右除数区间、456 的书面短素数估计。 |
+| [454](454-sieving-the-determinants-across-completion-moduli.md)–[457](457-covering-the-shortest-slot-through-14284.md) 的尺度与实数覆盖 | 已核，局部代数和复算 | 21 条局部定理，含 [LowerModulusCover](LowerModulusCover.lean) 三个实数覆盖和[独立的整数切割](check_457.py)。 |
+| [457](457-covering-the-shortest-slot-through-14284.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(457)}(A)=o(A)$。最小槽代表点已超过 $.14284$。 |

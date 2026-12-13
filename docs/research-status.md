@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+- [454](../collab/codex/454-sieving-the-determinants-across-completion-moduli.md)–[457](../collab/codex/457-covering-the-shortest-slot-through-14284.md) 先跨补全分母作加法大筛，再对 335 的短素数方差同时保留两个符号。对低位例外谱用带权的固定指标界。其余右模数用 417、443 和 445 给出三组连续覆盖，已在锁定的 Lean 中逐支验证。按所列书面输入，现在 $I(A)=2\mathcal H_4^{(457)}(A)+O(A L^{-1/2})$，最小左槽的代表指数 $x>.14284$。此处只缩减实际四素数余项，解析证明仍待独立复核。
+
 - [449](../collab/codex/449-multiplicative-energy-of-rounded-inverses.md)–[453](../collab/codex/453-a-sparse-mixed-second-moment-for-inverse-phases.md) 对 334 式 (9) 直接在原有的层集求和。两次 Poisson 后分开零行列式和非零行列式，取整的逆元相位用有理数乘积等式和面积间隔计数。所得平均上界为 $X/R+X^2R/S$，要求 $G\lesssim R$、$X=vR\lesssim\sqrt S$。谱估计为待复核的书面推导，26 条 Lean 局部定理仅核对有限关系及尺度。该步单独不删原余式。
 
 [447](../collab/codex/447-ordered-integer-slots-with-one-joint-cutoff.md)、[448](../collab/codex/448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 将 446 两个闭盒的剩余素数标签改为带短除数权的整数。右边各槽和 $e$ 的截断乘积至多为 $A^{.003}$ 或 $A^{.006}$。左边仅 I 保留一项修正，把 $.30$ 的槽拆成两列指数均在 $[.1484,.15165]+o(1)$ 的整数，并乘 $-1/2$。复验了有序放法、截断符号及左修正区间。448 式 (2) 右边有符号和待证，全局余项仍是 $\mathcal H_4^{(445)}$。
