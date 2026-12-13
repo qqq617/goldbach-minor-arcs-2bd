@@ -249,3 +249,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [422](422-three-frequency-restrictions-in-the-selected-sector.md) 式 (2) | **待证** | 真实扇形的剩余频率，保留 $v\mid c$ 或改取高频权均可。对每一树层只须有符号合计的上界。 |
 | [423](423-what-fixed-sector-second-moments-do-not-determine.md) 式 (2)–(4) | 未核 | 人工命中表的概率构造与一致性，不含 $b_{c,d}$ 的逆元条件，不是原命题的前提。 |
 | [423](423-what-fixed-sector-second-moments-do-not-determine.md) 式 (7)–(9) 的局部计算 | 已核，局部代数和复算 | [SectorCountermodel](SectorCountermodel.lean) 与[程序](check_423.py)。 |
+| [424](424-the-translation-variable-at-a-fixed-pair-of-primes.md) 式 (2) | 未核 | 固定两枚素数后的差商平方和。核零模、正负号在 351 中的合回、单个层的旧缩放和 (7) 的归一化。未加两枚右素数条件。 |
+| [424](424-the-translation-variable-at-a-fixed-pair-of-primes.md) 式 (3)–(4)、(6)、(10)–(12) 的局部项 | 已核，局部代数和复算 | [TranslationPairs](TranslationPairs.lean) 和[程序](check_424.py)。 |
+| [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (6)–(9) | 未核 | 由短向量的零与非零差计数、424 对小集合的上界、真实扇形的单列及同素数估计推出。 |
+| [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (2)–(3) 的整数关系与第 3–4 节的尺度 | 已核，局部代数和复算 | [DeterminantTests](DeterminantTests.lean) 和[程序](check_425.py)。 |
+| [425](425-the-remaining-determinants-and-two-short-vector-tests.md) 式 (5) | **待证** | 原样本上通过两种短向量检验的行列式上界。与 422 式 (2) 是可分别攻克的充分条件。 |

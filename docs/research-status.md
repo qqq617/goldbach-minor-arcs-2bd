@@ -1,5 +1,11 @@
 # 已有规约与待证明的余项
 
+## 平衡格中逐对的差商与短向量
+
+沿用 419 的整盒。[424](../collab/codex/424-the-translation-variable-at-a-fixed-pair-of-primes.md) 在去掉扇形和两枚右素数标签的样本上，逐对固定 $s,t$，对两次命中的差商 $k$ 给出平方和估计。它允许把一批例外在真实样本上按正性删去。[425](../collab/codex/425-the-remaining-determinants-and-two-short-vector-tests.md) 保留 $u\mid d,\ v\mid c$ 和随标签转动的扇形，在每层去掉小差商及两种短向量，合计误差写到 $O(CD_*T^2 A^{-.0008})$。乘积条件内有些整数等式必须保留。两篇的有限恒等式与尺度已经局部复验，解析环节见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)，未独立复核。
+
+425 式 (5) 的合格行列式单侧估计仍待证。它与 422 的振荡和条件二者任取其一就够。当前四素数余项和原命题都尚未解决。
+
 ## 短积重新选列与平衡点的真实扇形
 
 按 [417 式 (2)](../collab/codex/417-a-marked-prime-in-any-short-product.md) 和 [418 式 (2)–(3)](../collab/codex/418-direct-choices-and-divisor-windows-for-four-primes.md) 直接删格后，当前书面目标为对所有充分大偶数证明 $\mathcal H_4^{(418)}(A)=o(A)$。短积中可标记任一枚真素数。在原有余区内，$y\ge.245,\ y+w\ge q+.00015$ 整片可删。只有实数分拆窗口、仍需找到实际除数的格保留。416 式 (1) 有了带权推导，不能直接恢复无权和。
