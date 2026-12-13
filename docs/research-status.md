@@ -1,5 +1,128 @@
 # 已有规约与待证明的余项
 
+## 右除数与五素数修正中的较大因子
+
+[398](../collab/codex/398-three-criteria-for-a-split-of-the-right-prime.md) 扩大右侧完整权阈值，给出内除数指数至 $1/4$ 的判据，以及允许右侧余因子较长的单素数判据。[399 式 (7)](../collab/codex/399-retaining-the-larger-factor-in-the-correction.md) 在先前书面输入下得到 $I(A)=2\mathcal H_4^{(399)}+O(A L^{-1/2})$。新增删除的 (1)–(2) 包括原余项中 $.148\le x\le.152,\ .158\le y\le.162,\ .395\le w\le.402$ 的交。先用真素数右权处理三因子修正，再在两因子修正中按右侧除数选择左积或单一因子。$(.15,.15,.29,.41)$ 与 $(.23,.23,.23,.31)$ 在 $\pi=.5,\eta=.0625$ 的尺度仍待估。
+
+[复核](../collab/codex/check_399.py) 包括五个模块的 41 条局部 Lean 定理，其中 10 条为新增。冻结命题未改变。
+
+## 第 392–397 篇　逆元列、五素数修正及新的四素数余式
+
+[第 392 篇](../collab/codex/392-keeping-the-first-common-divisor-on-a-subsequence.md) 在任意倍数列上数缩放后的相同逆元频率。[第 393 篇](../collab/codex/393-one-transform-with-the-first-common-divisor-still-present.md) 保留第一次换层的公因子平均，在第二次换层的长度项中只变换较长的一列。[第 394 篇](../collab/codex/394-the-inverse-column-through-three-eighths.md) 由此在两层因子共同平均时取得 $W=\max(Sv^2,S^{1/4}X^2)$，使 $R_*$ 的上限从 $S^{6/17}$ 提到 $S^{3/8}$。
+
+[第 395 篇](../collab/codex/395-two-left-products-for-one-right-prime.md) 按右除数先决定 $e$ 的归属，再换左乘积。[第 396 篇](../collab/codex/396-five-left-primes-through-27475.md) 把五枚左素数修正项的最大指数放宽到 $.27475$，使用原真素数右端和 $\mu(e)$。[第 397 篇](../collab/codex/397-a-wider-free-slot-and-the-two-product-condition.md) 消去 $w\ge.3442,\ z\le.27475$ 的剩余格及该文式 (1) 所列其他格。逐个充分大偶数的书面余式为 $I(A)=2\mathcal H_4^{(397)}(A)+O(A L^{-1/2})$，其中仍有例如 $(.23,.23,.23,.31)$ 的位置。
+
+[394](../collab/codex/check_394.py)、[396](../collab/codex/check_396.py)、[397](../collab/codex/check_397.py) 的复验含整数频率及有理参数。四个新增 Lean 模块共 28 条局部定理在锁定工具链通过。谱估计与总余式是书面推导，冻结命题仍未完成。
+
+## 第 390–391 篇　四素数余项再去掉两个区间
+
+在 [第 386 篇](../collab/codex/386-expanding-the-largest-of-four-primes.md) 余下的四枚真素数中，[第 390 篇](../collab/codex/390-returning-to-the-right-prime-on-a-product-interval.md) 先对完整筛权用自由整数估计，再把剩余粗糙合数拆成两段。依较小段的长度将 $e$ 放在公共列或平方内列，使用 307 和 389。由 [第 391 篇](../collab/codex/391-two-product-intervals-in-the-four-prime-remainder.md)，若归一化左指数 $x+y$ 或 $w$ 属于 $[.3546,.3746]$，整格有任意对数节省。保留原真素数、$\mu(e)$、取整和中心，书面余式为 $I(A)=2\mathcal H_4^{(391)}(A)+O(A L^{-1/2})$。例如 $(.23,.23,.23,.31)$ 的极限位置仍未去掉。
+
+[复验](../collab/codex/check_391.py) 包括筛权、首个前缀和有理指数。锁定编译器下两个局部模块的 20 条定理通过，其中 [RightProduct.lean](../collab/codex/RightProduct.lean) 的 10 条为新增。谱估计、整格求和和冻结命题仍未形式化。
+
+## 右侧平方自由内组的非零谱估计（387–389）
+
+[387](../collab/codex/387-moving-the-quotient-before-completing-the-square.md) 在第二个非负平方和中先约去差商和几何模数的公因子，再对整数类换元。补全后差商进入光滑列。该列用六阶矩与十二阶矩，[388](../collab/codex/388-the-fourth-moment-with-a-shared-inner-divisor.md) 在最小公倍数层处理另一列，包含共有素因子及非单位频率。[389 式 (1)](../collab/codex/389-a-squarefree-inner-group-without-the-fixed-moment-loss.md) 在 $3f_*\le\sigma\le2h_*$ 时给出新的充分条件，附加项 $2(.25-\sigma)_++(11\sigma/17-h_*)_+$ 可为零。此处仍须完成右侧分组。原始余项保持 386 式 (6)。`check_389.py` 和 10 条 Lean 局部定理已过，谱估计是书面推导。
+
+## 最大素数的整数展开和五素数修正（383–386）
+
+[383](../collab/codex/383-the-repeated-prime-and-short-dual-blocks.md) 改进重复标记和短对偶块的估计。[384](../collab/codex/384-the-middle-of-five-primes.md) 覆盖五枚指数都在 $[.13938,.265]$ 的情形。[385](../collab/codex/385-a-free-left-slot-and-two-squarefree-factors.md) 在内列两边同时约去共有因子，保留实际的补全长度。由 [386 式 (6)](../collab/codex/386-expanding-the-largest-of-four-primes.md)，在所列书面输入下
+$$
+             I(A)=2\mathcal H_4^{(386)}(A)+O(A L^{-1/2}).
+$$
+在 382 的余项中再要求 $w<.3442$ 或 $z>.265$，仍须证明 $\mathcal H_4^{(386)}=o(A)$，逐个充分大偶数成立。[384 复算](../collab/codex/check_384.py) 和 [386 复算](../collab/codex/check_386.py) 包括 20 条局部 Lean 定理。谱估计仍属书面推导，冻结任务仍待证。
+
+## 四素数项中交替选两枚与三枚（379–382）
+
+[379](../collab/codex/379-keeping-the-split-pair-in-the-five-prime-correction.md) 记录最长槽展开时的临界尺度。[380](../collab/codex/380-two-fourth-moments-at-multiples-of-the-original-level.md) 在多出层因子时保留第四矩，[381](../collab/codex/381-auxiliary-primes-inside-the-signed-transform.md) 对辅助素数相同和不同的情况分别换元。[382 式 (1)](../collab/codex/382-a-pair-or-its-neighbouring-triple.md) 给出三段整格的书面估计，用原素数即可。记 $x\le y\le z\le w$ 为左列归一指数，$q=\log_A(be)$。在前述输入下，
+$$
+       I(A)=2\mathcal H_4^{(382)}(A)+O(A L^{-1/2}).
+$$
+现在可要求 $y+w<.60$。当 $w\ge.365$ 时还可要求 $y+w<q+.0005$，当 $w\ge.375$ 时再要求 $x+y<.355$。仍须逐个充分大偶数证明 $\mathcal H_4^{(382)}=o(A)$。[复验](../collab/codex/check_382.py) 含 14 条局部 Lean 定理，含实数范围上的 `aux_covered`。解析部分尚未形式化，冻结任务仍待证。
+
+## 书面余式只剩四素数项（370–378）
+
+[370](../collab/codex/370-an-absolute-estimate-in-a-shrinking-strip.md) 对 $\Delta\le L^{-9/20}$ 整体取绝对值。[371](../collab/codex/371-a-quantitative-trace-bound-at-the-original-level.md) 保留原层对角和固定指标的常数，并已在 355 补齐大模数尾和。[372](../collab/codex/372-the-cost-of-two-residues-with-a-squarefree-divisor.md) 在两份留数上同时保留 $v$ 的整除条件。[373](../collab/codex/373-a-smaller-lift-for-the-inverse-column.md) 缩小提升倍数，[374](../collab/codex/374-a-logarithmic-fourth-moment-of-the-inverse-column.md) 与 [375](../collab/codex/375-a-logarithmic-fourth-moment-of-the-periodic-column.md) 分别给出临界段逆元列和周期列第四矩的对数版本。
+
+[376](../collab/codex/376-two-divisor-sums-on-opposite-sides-of-cauchy.md) 在第二次平方前截短容斥，将位置重数只放入周期列。[377](../collab/codex/377-finite-derivative-bounds-for-both-cuspidal-spectra.md) 处理两种尖点谱的变换。由 [378 式 (1)](../collab/codex/378-removing-the-six-prime-remainder.md)，在前述书面估计下 $\mathcal V_6(.00002)\ll A L^{-7/10}$，因而
+$$
+                I(A)=2\mathcal H_4^{(344)}(A)+O(A L^{-1/2}).
+$$
+需对每个充分大偶数证明 $\mathcal H_4^{(344)}(A)=o(A)$。新增 8 条局部 Lean 定理，含依赖 47 条通过，另有 [374](../collab/codex/check_374.py)、[378](../collab/codex/check_378.py) 的精确及数值复验。解析估计尚未形式化。冻结的 `Conjectures.Cuts.Task2bd15430729e9a2871658f33` 仍待证。
+
+## 六素数只需五枚近等长且右侧同时靠近上端（364–369）
+
+[364](../collab/codex/364-a-level-switch-between-two-spectral-bands.md) 保留两次谱高，对权二消去首项。[365](../collab/codex/365-additive-frequencies-with-a-character.md) 用单位群及加性正交处理两次扭转。[366](../collab/codex/366-normalizing-a-pole-before-summing-characters.md) 先约掉连续谱权中的 $L$ 因子再计数。[367](../collab/codex/367-choosing-how-many-columns-to-transform.md) 由缩放后的两个长度决定变换一列或两列。[368](../collab/codex/368-averaging-the-inverse-column-over-both-level-factors.md) 给出 360 式 (7) 的书面推导，分母的 $s$ 与层因子抵消后可进行第二次层平均。
+
+由 [369 式 (3)–(5)](../collab/codex/369-five-nearly-equal-primes-and-two-upper-endpoints.md)，$\Delta=(z-x)+(t-x)+(u-x)+(.5-\pi)+8(.0625-\eta)+7\log_A j_0$ 在任意固定正截点以上均可估去。当前书面余式为 $I=2\mathcal H_4^{(344)}+\mathcal V_6(\delta)/60+O_\delta(A L^{-1/2})$。$\delta$ 取 $.00002$ 时必须有 $u-x<.00002,\ \pi>.49998,\ \eta>.0624975$。没有一致的变动带宽估计，不能把带宽直接送到零。新增 20 条局部 Lean 定理。两个余项和冻结目标仍未证完。
+
+## 逆元列在第一次换层后的三个区间（361–363）
+
+[361](../collab/codex/361-two-original-frequencies-at-a-large-common-divisor.md) 在 $U\ge S^{4/17}$ 同时数两列的原频率。[362](../collab/codex/362-counting-pairs-of-dual-frequencies.md) 在小 $U$ 保留每对对偶频率的重数，处理 $\min(T_1,T_2)\lesssim XR$。[363](../collab/codex/363-poles-with-a-required-denominator.md) 对极点分母同时用两个整除条件，并更正 339、343、349、352 中双极点的 $Z$ 因子，核合计仍成立。新检查含 13 条 Lean 局部定理。
+
+360 式 (7) 尚缺 $U\le S^{4/17}$、两条对偶列均长于 $XR$ 的估计。这几篇未改动 (6) 的余项及冻结端点。
+
+## 逐层周期列与六素数项中的 $x+2\rho$
+
+[357](../collab/codex/357-character-average-at-a-fixed-translated-cusp.md) 以特征平均保留固定平移尖点。[358](../collab/codex/358-keeping-the-unit-ratio-at-the-common-primes.md) 在共同素因子处计入全部单位比例，[359 式 (1)、(5)](../collab/codex/359-the-periodic-fourth-moment-at-one-level.md) 处理零项，得到周期列逐层第四矩 $\lesssim1+g^3Q^{-25/64}$ 的书面界，包含旧形式。这给出了 354 的 (T)。
+
+据 [360 式 (1)–(6)](../collab/codex/360-a-single-scale-for-the-six-prime-remainder.md)，余式缩为
+$$
+    I(A)=2\mathcal H_4^{(344)}(A)
+                +\mathcal V_6^{(360)}(A)/60+O(A L^{-1/2}).
+$$
+六素数项需 $x+2\rho>.269228$，从而 $\rho>.05997$，$j_0<A^{.00253}$，按格代表计。360 式 (7) 是进一步的目标。两项均未估完。复验见 358 第 6 节、359 第 6 节和 360 第 4 节，新增 22 条局部 Lean 定理，未将书面谱估计作为公理。
+
+## 周期列第四矩的互素几何模数
+
+[354](../collab/codex/354-a-determinant-after-two-fourier-transforms.md) 给出两次 Poisson 后的整数行列式和固定行列式上的光滑估计。[355](../collab/codex/355-averaging-the-translated-cusps.md) 对平移尖点作有限 Fourier 投影。[356 式 (1)](../collab/codex/356-the-coprime-geometric-moduli-of-the-periodic-fourth-moment.md) 由此在 $X\lesssim g\sqrt Q$ 下把与 $g$ 互素的几何模数合计到 $\lesssim g^3Q^{7/64-1/2}$，当 $g\lesssim Q^{1/8}$ 时节省 $Q^{1/64}$。这只估计了 354 的 (T) 的一部分。复验见 354 第 6 节及 356 第 5 节，新增 10 条局部 Lean 定理。原余式仍见下节。
+
+## 正负差值合并后，六素数项中的右素数至 $A^{.05625}$
+
+[351](../collab/codex/351-keeping-both-signs-through-the-cusp-transform.md) 在 Maaß 尖点谱中同时保留两种符号，逐个奇偶部核对 Mellin 极点，消去按微小差值分块的额外长度。[352](../collab/codex/352-the-common-factor-in-inverse-frequencies.md) 用逆元分母的最小公倍数，得到长度 $X=vR$ 时费用为 $\max(Sv^2,S^{3/7}X^2)+S^2 R/T$ 的第四矩。
+
+[353 式 (1)、(16)](../collab/codex/353-the-six-prime-range-after-the-signed-transform.md) 在书面估计下把余式改成
+$$
+       I(A)=2\mathcal H_4^{(344)}(A)+
+               \mathcal V_6^{(353)}(A)/60+O(A L^{-1/2}).
+$$
+六素数项仍保留原 $\mu(e)$ 及重数，$e=j_0 r$，代表点须有 $r>A^{.05625},\ j_0<A^{.00625}$ 及 $\mathcal C>-.0001$。共用一枚右素数、变换前两条轴、非单位逆元及短列均已分别估计。余下的两个原和仍须控制。复验见 [351 第 5 节](../collab/codex/351-keeping-both-signs-through-the-cusp-transform.md) 和 [353 第 6 节](../collab/codex/353-the-six-prime-range-after-the-signed-transform.md)。20 条新增局部定理已用锁定 Lean 复编，未改动冻结端点。
+
+## 2026-12-13 六素数中右素因子的下界提高到 $.0515$
+
+[350 式 (14)](../collab/codex/350-two-fourth-moments-for-the-six-prime-range.md) 给出书面规约
+$$
+  I(A)=2\mathcal H_4^{(344)}(A)+\mathcal V_6^{(350)}(A)/60
+            +O(A(\log(2A))^{-1/2}).
+$$
+在六素数项中，$e=j_0 r$ 的代表点满足 $\log_A r>.0515,\ \log_A j_0<.011$，$r$ 是唯一的大素因子。先在平方内消去差商，再用两种不同的层平均。[348](../collab/codex/348-fourth-moment-of-the-periodic-column.md) 保留两个极点的实际加性分母，[349](../collab/codex/349-inverse-twists-with-a-squarefree-modulus.md) 把缩放中的变动层因子固定后提升。[345](../collab/codex/345-a-periodic-column-and-an-arbitrary-column.md) 至 [347](../collab/codex/347-keeping-the-quotient-with-two-outer-factors.md) 另给两份右因子置于平方外的充分条件，其中外因子指数含 $2\rho$。根目录运行 `python -B -X utf8 collab/codex/check_347.py`、`python -B -X utf8 collab/codex/check_350.py`，有限复验及 29 条新增局部 Lean 定理通过。两项余和均未证明为 $o(A)$，谱估计尚为书面推导。
+
+## 2026-12-13 短素数至 $.13938$ 及六枚中的右素因子
+
+[344 式 (8)](../collab/codex/344-the-short-prime-through-13938.md) 的书面规约为
+$$
+ I(A)=2\mathcal H_4^{(344)}(A)+\mathcal V_6^{(344)}(A)/60
+       +O(A(\log(2A))^{-1/2}).
+$$
+最小左指数 $x>.13938$。[341](../collab/codex/341-two-right-factors-and-the-smallest-left-prime.md) 对六枚保留 319 第一种分解，剩余 $e$ 恰有一枚大于 $A^{.0305}$ 的素因子，且其代表指数 $\rho>.037$。在该文式 (6) 中只须再控制两份标签互素且两频率均非零的项。[342](../collab/codex/342-one-original-column-and-one-transformed-column.md) 保留两列对同一除数的依赖，[343](../collab/codex/343-the-fourth-moment-with-a-common-divisor.md) 用 $\Re z=1/4$ 的积分线和实际的旧形式周期。运行 `python -B -X utf8 collab/codex/check_341.py`、`python -B -X utf8 collab/codex/check_344.py`，有限复验及 25 条局部 Lean 定理通过。两份余项仍需对所有充分大的偶数合计到 $o(A)$，解析步骤未全部形式化。
+
+## 2026-12-13 短素数至 $.13835$
+
+按 [340 式 (10)](../collab/codex/340-the-short-prime-and-the-upper-four-prime-range.md) 的书面估计，337 的 $\mathcal C_4^\natural$ 可全部消去，得到
+$$
+ I(A)=2\mathcal H_4^{(340)}(A)+\mathcal V_6^{(340)}(A)/60
+         +O(A(\log(2A))^{-1/2}).
+$$
+两项最小左指数均可要求 $x>.13835$，$q\ge.547$ 时还可要求 $7x+\eta/2>.9997$。[338](../collab/codex/338-small-denominators-in-the-inverse-twist.md) 先互反再在小分母变换，按 Mellin 平方范数控制实相位。[339](../collab/codex/339-a-fourth-moment-after-raising-the-level.md) 仅在一个第四矩中升到倍数层再交换层。335 第 4 节已更正有共同素数时的固定指标估计，直接把 $g$ 留在稀疏列。`python -B -X utf8 collab/codex/check_340.py` 复验有限恒等式、数值例子及 21 条局部 Lean 定理。无穷谱估计和主规约尚未形式化，两项之和仍须在所有充分大的偶数上证明为 $o(A)$。
+
+## 2026-12-13 四素数中间一对
+
+按 [337 式 (6)](../collab/codex/337-lifting-the-unit-before-enlargement.md) 的书面推导，在 335 的三项中把 $\mathcal C_4^*$ 再缩成 $\mathcal C_4^\natural$。剩余代表点必须有 $q>.5505,\ .13392<x<.13763,\ y+z>.5749,\ y>.2869$。第二次 Cauchy 前先解 $g z_0\equiv d\bmod c$，扩大整数范围时在单位变量外分别取平方。由此产生 $S(Ak\overline{st},gj;c)$。[336 式 (7)](../collab/codex/336-a-variable-quotient-on-the-second-index.md) 给出可变除数的调和权，并用固定指标的加权估计吸收一段例外谱费用。运行 `python -B -X utf8 collab/codex/check_337.py` 核对相位、Hecke 乘积、尺度和 `LiftedColumn.lean` 的 14 条局部声明。无穷谱估计未形式化，$x=.134$ 的例子仍在余项内。
+
+## 2026-12-13 短素数范围
+
+[第 335 篇式 (10)](../collab/codex/335-the-short-prime-through-13392.md) 在下列三项的真素数整格上要求最小左指数 $x>.13392$。设 $\pi=\log_A b,\ \eta=\log_A e$。在 $.1336\le x\le .136,\ \pi+\eta\ge .555$ 时，新判据为 $7x+2\pi+\eta\le1.99995$。首次平方前对辅助素数 $a$ 按单位类分组。把短素数差写成 $p_1-p_2=eag$，第二次平方固定 $g$ 而让 $a$ 继续变化。[第 334 篇](../collab/codex/334-two-auxiliary-primes-in-the-difference.md) 处理两份 $a$ 不同的谱估计。`python -B -X utf8 collab/codex/check_335.py` 核对整数相位及尺度，复编 `QuotientPair.lean` 的 17 条局部引理。谱估计仍是书面论证，下面 $x=.134$ 的尺度例子仍需处理。
+
 ## 2026-12-12 当前主线
 
 [第 333 篇式 (9)](../collab/codex/333-the-middle-pair-with-one-congruence.md) 在第 329 篇的基础上，对四素数部分先用真素数估计。按所引的书面推导，令 $L=\log(2A)$，在每个充分大的偶数上有
