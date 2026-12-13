@@ -339,3 +339,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [446](446-six-remaining-right-factorizations-in-two-boxes.md) 式 (2) | 未核 | 先限制 $e$、再截断右素数，最小因子的配对、所有子集的固定次分离和符号恢复。 |
 | [446](446-six-remaining-right-factorizations-in-two-boxes.md) 第 3–4 节的区间端点及分解 | 已核，局部代数和复算 | [SieveIntervalShapes](SieveIntervalShapes.lean) 和[程序](check_446.py)。 |
 | [445](445-the-union-of-right-divisor-intervals.md) 的余式，[446](446-six-remaining-right-factorizations-in-two-boxes.md) 两盒中的六个分量 | **待证** | 仍须逐个充分大偶数证明 $\mathcal H_4^{(445)}(A)=o(A)$。446 是局部改写，未删对应原格。 |
+| [447](447-ordered-integer-slots-with-one-joint-cutoff.md) 式 (2) | 未核 | 418 在 $e$ 上换权，按槽首达和 417 删去两次截断的差。 |
+| [447](447-ordered-integer-slots-with-one-joint-cutoff.md) 式 (4)–(5) | 已核，局部代数和复算 | [OrderedWeightInversion](OrderedWeightInversion.lean) 和[程序](check_447.py)，整数槽按位置计数。 |
+| [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 式 (2)、(6) | 未核 | 447 对两组都可拆的版本，I、II 的左修正、带粗糙 $b$ 的 402 及有限容斥尾。 |
+| [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 第 2 节两类判据与第 4 节短权 | 已核，局部代数和复算 | [IntegerRectangleBoxes](IntegerRectangleBoxes.lean) 和[程序](check_448.py)。 |
+| [448](448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 式 (2) 的有符号整数和 | **待证** | 每个充分大偶数的余式仍是 [445](445-the-union-of-right-divisor-intervals.md)，本地两盒改写未消去原格。 |

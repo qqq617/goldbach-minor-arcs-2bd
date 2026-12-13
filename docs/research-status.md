@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[447](../collab/codex/447-ordered-integer-slots-with-one-joint-cutoff.md)、[448](../collab/codex/448-integer-rectangles-on-both-sides-of-the-two-boxes.md) 将 446 两个闭盒的剩余素数标签改为带短除数权的整数。右边各槽和 $e$ 的截断乘积至多为 $A^{.003}$ 或 $A^{.006}$。左边仅 I 保留一项修正，把 $.30$ 的槽拆成两列指数均在 $[.1484,.15165]+o(1)$ 的整数，并乘 $-1/2$。复验了有序放法、截断符号及左修正区间。448 式 (2) 右边有符号和待证，全局余项仍是 $\mathcal H_4^{(445)}$。
+
 ## 第 445–446 篇　右除数区间和两盒的合数权
 
 [445](../collab/codex/445-the-union-of-right-divisor-intervals.md) 用有限闭区间的并作整格判据。在所引书面输入下 $I(A)=2\mathcal H_4^{(445)}(A)+O(A L^{-1/2})$。[446](../collab/codex/446-six-remaining-right-factorizations-in-two-boxes.md) 将以 $(.15,.26,.29,.30)$ 及 $(.156,.267,.287,.290)$ 为中心的两个闭盒各化为三种带符号的合数权，右侧 $e$ 分别只需 $jP$ 中 $j<A^{.0029},A^{.0059}$ 的部分，$P$ 是素数。六项尚待估计。新增 14 条局部 Lean 引理，核查范围见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。
