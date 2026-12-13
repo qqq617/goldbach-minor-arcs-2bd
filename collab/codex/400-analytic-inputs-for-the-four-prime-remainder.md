@@ -215,3 +215,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [413](413-localizing-the-left-product-before-dispersion.md) 式 (2) | **待证** | 与 409–412 独立的充分条件。$r\ll\exp(\sqrt L)$，两份右因子已合并，区间起点可随剩下的两个整数而变。 |
 | [414](414-second-moments-on-short-prime-intervals.md) 第 2–4 节 | 未核 | 固定素数表的二次矩。核 286 的共用权、301 的短列、层平均只放宽第二枚素数及不同素数的固定指标。 |
 | [414](414-second-moments-on-short-prime-intervals.md) 式 (4)–(6) | 已核，局部代数和复算 | [ShortPrimeTable](ShortPrimeTable.lean) 和[程序](check_414.py) 核查相位、树分解与各尺度。 |
+| [415](415-upper-excess-in-short-progressions.md) 第 2–5 节 | 未核 | 保留正的两枚右素数指标，短块仅放大固定对数幂，真项上确界和比较项下确界，414 的全实轴光滑大权。 |
+| [415](415-upper-excess-in-short-progressions.md) 式 (3)–(9) | 已核，局部代数和复算 | [UpperProgression](UpperProgression.lean) 和[程序](check_415.py) 核查同余、矩形比较、阈值及尺度。 |
+| [415](415-upper-excess-in-short-progressions.md) 式 (2) 或 (7) 限于 (9) | **待证** | 等差数列中素因子计数的上偏差。这里只需要任意对数幂，固定网格版本可排除最高的一段。 |
+| [416](416-cofactor-divisor-scale-check.md) 表格 | 已核，尺度复算 | [程序](check_416.py) 核查 64 组仿射端点。 |
+| [416](416-cofactor-divisor-scale-check.md) 式 (1) | **待证** | 公共模数加入余因子的除数后，总模数超出原范围。新权上的应用未核，恢复无权余式亦待证。 |
