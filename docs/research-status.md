@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+### 同时放大目标和变量，处理平衡盒
+
+[433](../collab/codex/433-the-whole-translate-cycle-and-its-short-subsamples.md) 核算单用平移所留下的频率限制。[434](../collab/codex/434-dilating-the-target-and-the-outer-variable-together.md) 将原来的 $A,m,l$ 同乘辅助素数 $a\asymp A^{.016}$，在短导子投影后放宽模数，并在第二次平方前合并 $a$。[435](../collab/codex/435-an-inverse-phase-with-one-prime-outside-the-level.md) 和 [436](../collab/codex/436-the-difference-of-two-independently-dilated-frequencies.md) 处理差值中两枚放大素数不同的谱项。[437](../collab/codex/437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 在所列书面输入下得到平衡点 $(.23,.23,.23,.31;.5,.0625)$ 及式 (1) 整盒的任意对数精度，最紧的对角与交叉项指数分别为 $-.00092$ 和 $-.0024775$。五篇共 37 条 Lean 局部定理。解析输入尚待独立复核，见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。当前余式 $\mathcal H_4^{(437)}=o(A)$ 待证。
+
 ### 平衡盒的左积平移
 
 [430](../collab/codex/430-small-translates-of-the-right-cofactor.md)、[431](../collab/codex/431-a-translate-that-removes-the-outer-modulus-from-the-phase.md) 在整数差商列上用短平移平均恢复原权。取辅助素数规模 $A^{.016}$，平移 $m\mapsto m+l z$ 只用在共同模数的同余。[432](../collab/codex/432-the-dispersion-after-translating-the-left-factor.md) 在 417 所列解析输入下将所需方差归到式 (3) 的单侧上界，可扣去零平移。式 (8) 的相位消掉辅助素数整除频率的一支。其余频率与左积差的因子条件仍耦合，待证。三篇共 27 条 Lean 局部定理，解析输入状态见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。

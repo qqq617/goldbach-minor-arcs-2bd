@@ -21,7 +21,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 
 在 399 当时的表述下，**尚待证明**的是对每个 $\varepsilon>0$ 存在 $A_0$，对每个偶数 $A\ge A_0$ 都有 $|\mathcal H_4^{(399)}(A)|\le\varepsilon A$。即使下表全部核完，仍需这一步。$\pi=.5,\eta=.0625$，$(x,y,z,w)=(.23,.23,.23,.31)$ 是未覆盖的尺度极限。
 
-**本次更新。** 在上述逐格定义上，[417 式 (2)](417-a-marked-prime-in-any-short-product.md) 和 [418 式 (2)](418-direct-choices-and-divisor-windows-for-four-primes.md) 又直接删去一批格。当前书面规约为 [418 式 (3)](418-direct-choices-and-divisor-windows-for-four-primes.md)，目标缩为 $\mathcal H_4^{(418)}(A)=o(A)$，量词不变。后文单列新增输入。固定实斜率的 [421 式 (1)](421-short-prime-tables-in-a-fixed-sector.md) 与按两枚右素数选择的 [419 式 (2)](419-the-sector-selected-by-the-two-right-primes.md) 分开记录。
+**至第 418 篇。** 在上述逐格定义上，[417 式 (2)](417-a-marked-prime-in-any-short-product.md) 和 [418 式 (2)](418-direct-choices-and-divisor-windows-for-four-primes.md) 又直接删去一批格。当时的书面规约为 [418 式 (3)](418-direct-choices-and-divisor-windows-for-four-primes.md)，目标缩为 $\mathcal H_4^{(418)}(A)=o(A)$，量词不变。后文单列新增输入。固定实斜率的 [421 式 (1)](421-short-prime-tables-in-a-fixed-sector.md) 与按两枚右素数选择的 [419 式 (2)](419-the-sector-selected-by-the-two-right-primes.md) 分开记录。
+
+**至第 437 篇。** [437 式 (11)](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 在新增书面输入下删去包含 $(.23,.23,.23,.31;.5,.0625)$ 的整个闭盒。目标缩为 $\mathcal H_4^{(437)}(A)=o(A)$，仍逐个充分大偶数。它使用 [434](434-dilating-the-target-and-the-outer-variable-together.md)–[436](436-the-difference-of-two-independently-dilated-frequencies.md)，不需要 [419](419-the-sector-selected-by-the-two-right-primes.md)、[425](425-the-remaining-determinants-and-two-short-vector-tests.md)、[429](429-the-reflection-with-prescribed-prime-records.md)、[432](432-the-dispersion-after-translating-the-left-factor.md) 的待证估计。此前各篇范围按当时的余式理解。
 
 ### 状态怎么读
 
@@ -270,3 +272,23 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [432](432-the-dispersion-after-translating-the-left-factor.md) 式 (7) 和第 5 节零平移 | 未核 | 完整周期大筛、混合积补全、真项 Poisson、417 的全平方及补入 $p$ 整除共同模数的费用。 |
 | [432](432-the-dispersion-after-translating-the-left-factor.md) 的尺度、重素数与差频率 | 已核，局部代数和复算 | [ShiftedDispersion](ShiftedDispersion.lean) 和[程序](check_432.py)。 |
 | [432](432-the-dispersion-after-translating-the-left-factor.md) 式 (3) 换入 (8) | **待证** | 平衡盒内另一条充分路线。平移相位不含外列和左积，但辅助素数必须整除左差。 |
+
+### 同时放大目标与变量
+
+| 输入 | 状态 | 核对范围 |
+|---|---|---|
+| [433](433-the-whole-translate-cycle-and-its-short-subsamples.md) 式 (2)–(4) | 未核 | 全部平移的平方和、缺值、与原方差的误差级及任意子样本。不是 437 的依赖。 |
+| [433](433-the-whole-translate-cycle-and-its-short-subsamples.md) 的提升与二阶恒等式 | 已核，局部代数和复算 | [TranslationCycle](TranslationCycle.lean) 和[程序](check_433.py)。 |
+| [434](434-dilating-the-target-and-the-outer-variable-together.md) 第 2、3 节 | 未核 | 原位置对小导子的 Siegel–Walfisz、两槽大筛及带共同因子的单位提升。核 $a$ 平均与正性放宽的次序。 |
+| [434](434-dilating-the-target-and-the-outer-variable-together.md) 第 4、5 节 | 未核 | 扩大后的 $p$ 可整除共同模数。核实际对角、完整周期的高导子大筛、双中心及两种混合误差，必须支付全部放大素数。 |
+| [434](434-dilating-the-target-and-the-outer-variable-together.md) 第 6 节 | 未核 | CRT、Gevrey 尾、实相位和全实轴帽分离、节点期望、第二次平方前的合计及规范化。 |
+| [434](434-dilating-the-target-and-the-outer-variable-together.md) 的提升、CRT 和若干尺度 | 已核，局部代数和复算 | [SimultaneousDilation](SimultaneousDilation.lean) 和[程序](check_434.py)。 |
+| [435](435-an-inverse-phase-with-one-prime-outside-the-level.md) 第 1、2、5 节 | 未核 | 286 交换层与连续谱主项、去掉非单位 $j$、层外素数在列范数和换层中的代价。 |
+| [435](435-an-inverse-phase-with-one-prime-outside-the-level.md) 第 3、4 节 | 未核 | 285 的旧形式分解、碰撞的模数、只变换一列、$s$ 整除第二列系数时的处理及高谱极点。 |
+| [435](435-an-inverse-phase-with-one-prime-outside-the-level.md) 的碰撞和尺度 | 已核，局部代数和复算 | [ExternalTwist](ExternalTwist.lean) 和[程序](check_435.py)。 |
+| [436](436-the-difference-of-two-independently-dilated-frequencies.md) 第 1–3 节 | 未核 | 287 的固定指标和乘积大筛，随差商变化的 Hecke 除数、非单位、截高、添轴、异号核与谱奇偶。 |
+| [436](436-the-difference-of-two-independently-dilated-frequencies.md) 第 4–6 节 | 未核 | 将 351 的有符号变换延伸到分母 $b s$，导子 $b^2s^2t$，三种模式，消去 $t$ 后共用的权、435 的使用、变化除数的合计及相同放大素数。 |
+| [436](436-the-difference-of-two-independently-dilated-frequencies.md) 的矩阵、三种系数、Poisson 模型 | 已核，局部代数和复算 | [DilatedDifference](DilatedDifference.lean) 和[程序](check_436.py)。 |
+| [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 式 (2)、(11) | 未核 | 418 在真 Möbius 权上先行删选、放大素数整除差商的分支、同素数的 295、异素数的 436、格内整和及端点回装。 |
+| [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 的整盒指数与离散补全 | 已核，局部代数和复算 | [BalancedDilation](BalancedDilation.lean) 和[程序](check_437.py)。 |
+| [437](437-the-balanced-four-prime-box-by-simultaneous-dilation.md) 的余式 | **待证** | 对每个充分大的偶数 $A$，证明 $\mathcal H_4^{(437)}(A)=o(A)$。 |
