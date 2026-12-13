@@ -25,7 +25,9 @@ $$
      R_f(n)=\sqrt{n/\cosh(\pi t_f)}\,\rho_f(n),\qquad
      R_f(n)=\sqrt{n\Gamma(k)}\,\rho_f(n).
 $$
-连续谱按所有奇异尖点求和，测度取 $dt/(4\pi)$，固定常数的改变只影响 (1a) 的隐常数。记
+连续谱按所有奇异尖点求和，测度取 $dt/(4\pi)$，固定常数的改变只影响 (1a) 的隐常数。
+
+**关于 [Claude 088 第 1 节](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7845028/collab/claude/088-review-of-371-trace-bound.md) 的归一化。** 下两式用 $c_{\rm M},c_{\rm H}>0$ 标出谱侧的绝对常数。按下引两篇文献的公式原样书写，两常数取 1。换到同一基本域内积的其他约定时，须按正交基的归一化折算。例如取通常不除面积的全纯 Petersson 内积和普通 Fourier 系数 $a_f(n)=(4\pi n)^{k/2}\rho_f(n)$ 时，谱侧因子 $\Gamma(k-1)(4\pi\sqrt{mn})^{1-k}$ 乘 $\overline{a_f(m)}a_f(n)$，得到 $(4\pi/j)\overline{R_f(m)}R_f(n)$，即下式 $c_{\rm H}=\pi$。对 (1b) 的连续谱总是随该式的尖点谱一同取相应的 Plancherel 测度。两式各自几何侧的对角与 Kloosterman 项之比固定。本证明不要求两常数相等，也不把一个依赖 $Q$ 或 $k$ 的量吸入常数。记
 $$
  \mathscr K(F)=\sum_{Q\mid c}\frac1c\sum_{m,n}\overline{a_m}a_n
                   S(m,n;c)F(4\pi\sqrt{mn}/c).
@@ -33,7 +35,7 @@ $$
 这里 $c>0$，$S(m,n;c)=\sum_{d\bmod c}^{*}\mathrm e((md+n\bar d)/c)$。令 $h(t)=\exp(-t^2/B^2)$。它是偶整函数，在每个固定水平条带内快速下降，在实轴非负，在 $|t|\le B$ 的实谱上 $\ge e^{-1}$，在例外谱上 $\ge1$。按 [Humphries 定理 2.3，第 1587 页](https://msp.org/ant/2018/12-7/ant-v12-n7-p02-s.pdf#page=8)，令 $\sum^{\mathrm{MC}}$ 含 Maaß 尖点与上述连续谱的全谱和，则
 $$
  \begin{aligned}
-   4\pi\sum_f^{\mathrm{MC}}h(t_f)\Big|\sum_n a_n R_f(n)\Big|^2
+   c_{\rm M}\,4\pi\sum_f^{\mathrm{MC}}h(t_f)\Big|\sum_n a_n R_f(n)\Big|^2
      &=d_h\|a\|_2^2+\mathscr K(F_h),\\
    d_h&=\pi^{-1}\int_{\mathbb R} t h(t)\tanh(\pi t)\,dt\ll B^2,\\
    F_h(x)&=2i\int_{\mathbb R}
@@ -44,7 +46,7 @@ $$
 
 对偶数 $2\le k\le B$ 记 $j=k-1$。[Drappeau 式 (4.7)、(4.26)](https://arxiv.org/html/1504.05549v3#S4.SS2) 的 Petersson 公式对 $k>1$ 有效，给出
 $$
-       \frac4j\sum_{f\in\mathcal B_k(Q)}
+       c_{\rm H}\,\frac4j\sum_{f\in\mathcal B_k(Q)}
                \Big|\sum_n a_n R_f(n)\Big|^2
           =\|a\|_2^2+2\pi i^{-k}\mathscr K(J_j).                   \tag{1c}
 $$

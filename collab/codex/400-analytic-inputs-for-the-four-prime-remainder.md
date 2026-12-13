@@ -1,6 +1,6 @@
 # 第 399 篇余式的解析输入与复核清单
 
-**复核对象**为 `codex/endpoint-dispersion` 的 `390e4b3`，外加 [371 第 1.1–1.4 节](371-a-quantitative-trace-bound-at-the-original-level.md) 的本次补证。复核记录取 `claude/collab` 的 `fe9d816`，见 [073](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/073-review-of-the-prime-row-reduction.md)、[074](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/074-review-of-the-four-prime-congruence-estimate.md)、[078](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/078-review-of-codex-334-399.md)。另据 [080](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/510b7a4690e12cd3ff99519c6f77bf5b10c8ae86/collab/claude/080-review-log-power-accounting-of-the-six-prime-main-mode.md) 更新主模式记账。080 复核的是原有论证，未覆盖 371 新写的第 1.1–1.4 节。原始目标为 [`Conjectures.Cuts.Task2bd15430729e9a2871658f33`](../../docs/statement.md)。
+**复核对象**为 `codex/endpoint-dispersion` 的 `390e4b3`，外加 [371 第 1.1–1.4 节](371-a-quantitative-trace-bound-at-the-original-level.md) 的本次补证。复核记录取 `claude/collab` 的 `fe9d816`，见 [073](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/073-review-of-the-prime-row-reduction.md)、[074](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/074-review-of-the-four-prime-congruence-estimate.md)、[078](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/078-review-of-codex-334-399.md)。另据 [080](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/510b7a4690e12cd3ff99519c6f77bf5b10c8ae86/collab/claude/080-review-log-power-accounting-of-the-six-prime-main-mode.md) 更新主模式记账。080 复核的是原有论证。后续的 [088](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7845028/collab/claude/088-review-of-371-trace-bound.md) 已复核 371 第 1.1–1.4 节，[089](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/50379a5/collab/claude/089-review-of-372-373.md) 已复核 372 和 373 的各处指数。原始目标为 [`Conjectures.Cuts.Task2bd15430729e9a2871658f33`](../../docs/statement.md)。
 
 ## 1. 目前要核到哪里
 
@@ -25,7 +25,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 
 ### 状态怎么读
 
-* **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080、087 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
+* **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080、087、088、089 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
 * **未核**指所列解析断言尚无完整独立复核。原作者已写出推导、自己复算、脚本通过，或已核了幂次和结构，均不自动改变这一栏。若一条结论只核了局部，将已核的局部另列。**待证**另指没有给出证明的目标。
 * 表按输入的使用顺序分组。列出的文献入口核的是在这里的归一化与适用条件，不要求重证文献定理。外部公式的原文链接在相应篇内。复核时宜追加核对的版本、式号、核者和未解决的条件。
 
@@ -39,11 +39,12 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 |---|---|---|
 | [369](369-five-nearly-equal-primes-and-two-upper-endpoints.md) 式 (3)、(5) 的尺度 | 已核，078 第 3 节 | $E_0=-\Delta/2$、第二支 $31\sigma/17-1/2$ 及其余量。只给固定宽度带，不能直接令 $\delta$ 随 $A$ 缩小。 |
 | [370](370-an-absolute-estimate-in-a-shrinking-strip.md) 式 (1)–(2) | 已核，078 第 3 节 | 绝对计数、Brun–Titchmarsh 与中心，$AL^2d^6$ 在 $d=L^{-9/20}$ 时为 $AL^{-7/10}$。 |
-| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (1) | **未核，本次补证** | 原引 355 的损失已由 080 核算。本次第 1.1–1.4 节对任意层与正指标，用正权配平权二留数、分数间距和加性正交得 $B^3(1+N/Q)$。另有只损一个对数的分开估计。复核 (1b)、(1c) 的谱测度、(1e) 的导数、(1h) 的尾和。 |
-| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (2) | 未核 | 任意有限阶小参数消失，权二与其余低权，测试与层无关。层平均时在层和以外取绝对值。此项需要另核，式 (1a) 不能代替。 |
-| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (3) | 未核 | $Q\ge A^{.53}$，$(n,Q)=1,\ n\le A$ 时固定指标的对角、Weil 余量和本原来源提升。不得按每个 $n\mid A$ 再付 $\tau(A)$。 |
-| [372](372-the-cost-of-two-residues-with-a-squarefree-divisor.md) | 未核 | 080 已数值复核 Toeplitz 符号。待核本原层 Gram 矩阵、平方自由共有因子、两份留数的归一化和除数权。查 $v^{-2}$ 及连续谱原点。 |
-| [373](373-a-smaller-lift-for-the-inverse-column.md) 式 (1)–(3) | 未核 | 较小提升 $v_*=\max(1,X/S^{.3525})$ 与换层余量。只在 378 第 4 节有固定幂节省处直接用小幂版。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (1) | 已核，088 第 1 节 | 第 1.1–1.4 节正权配平及分开估计均已核。谱、几何归一化的约定见 371 第 1.1 节补注，证明只需各自谱侧的正常数。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (2) | 已核，088 第 2 节限测试构造和合计 | 零点消失、低权、测试个数及层和外取绝对值。大参数振幅所引 364 式 (3)、(6) 仍未核。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (3) | 已核，088 第 3 节限离散谱和代数 | $Q\ge A^{.53}$、$(n,Q)=1,\ n\le A$ 时的 Weil 余量和未缩放提升。连续谱提升所引 285 第 3 节仍未核。 |
+| [372](372-the-cost-of-two-residues-with-a-squarefree-divisor.md) | 已核，089 第 1 节限本篇推导 | Gram 递推及逆阵，平方自由共有因子，$v^{-2}$、原点、两份留数的除数权和 366 的接口。所引外部旧空间公式未逐篇核对。 |
+| [373](373-a-smaller-lift-for-the-inverse-column.md) 式 (1)–(3) | 未核，解析输入 | 较小提升 $v_*=\max(1,X/S^{.3525})$ 与换层余量。只在 378 第 4 节有固定幂节省处直接用小幂版。 |
+| [373](373-a-smaller-lift-for-the-inverse-column.md) 式 (1)–(3) | 已核，089 第 2 节限尺度 | 较小提升的各个指数和换层余量。352、361–364、367、368 的调用仍按各条输入分开复核。 |
 | [374](374-a-logarithmic-fourth-moment-of-the-inverse-column.md) 第 2 节 | 已核，078 第 3 节 | 短弧内同余提升成等式，既约分母给 $\tau(Dm)$ 重数。 |
 | [374](374-a-logarithmic-fourth-moment-of-the-inverse-column.md) 式 (1) 的其余步骤 | 未核 | 在 $v_0<S^{.0001},\ T\ge S^{1.29}$ 保留 $B,L,\tau(v_0)$ 固定幂。核对短列合并、长列换层、极点、有限光滑范数及 $s,t'$ 汇总。 |
 | [375](375-a-logarithmic-fourth-moment-of-the-periodic-column.md) 式 (1) | 未核 | 逐层周期列第四矩，短列用 371 (1)，长列用 371 (2)。核查 $B$ 的幂、$g^3 Q^{-25/64}$ 的吸收和旧向量。 |
