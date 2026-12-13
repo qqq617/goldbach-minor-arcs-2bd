@@ -1,5 +1,39 @@
 # 已有规约与待证明的余项
 
+## 小截断的余因子切换与原方向
+
+[408](../collab/codex/408-cofactor-switch-at-small-t.md) 逐项复核 Claude 084。$q'\le.525$ 时在该文 (1) 的条件下用 Weil 界完成第二次平方，允许非平方自由的 $m,l_0e_2$，保留全部小公因子。Mellin 频率截在对数幂，中心用卷积直接比较。按 279 式 (9) 的证明，原方向在 $.13938\le x\le.25,\ 0\le t\le.07$ 也可用。实数拆分窗口不保证整数 $e$ 有所需除数。[复验](../collab/codex/check_408.py) 和 10 条局部 Lean 定理通过，解析估计待独立复核。平衡点的较大右除数段仍待估。
+
+## 平衡点的两次整除
+
+[407 式 (3)](../collab/codex/407-two-divisibilities-in-the-selected-class.md) 在辅助素数的指定类中保留两次正权计数。按该文的书面估计已处理混合项和绝对值不超过 $A^{.024}$ 的整数差商，余下的有序对上界待证。式 (14) 给出带整除和区间条件的行列式形式。[复验](../collab/codex/check_407.py) 及六个模块的 51 条局部 Lean 定理通过。
+
+## 平衡点的完整四次平均
+
+[405 式 (2)](../collab/codex/405-the-fourth-moment-on-primitive-pairs.md) 用原始格点和最短向量估计完整周期的四次矩，中心指数为 $.7505$，预算为 $.76$。[406 第 3–5 节](../collab/codex/406-four-distinct-primes-at-the-balanced-point.md) 另用二次估计吸收所有重复标记，控制补全频率 $|j|\le A^{.009}$。这条路线余下四枚互异素数及中高频的有符号和，406 式 (2) 待证。[405](../collab/codex/check_405.py)、[406](../collab/codex/check_406.py) 的有限复算通过，七个模块的 57 条局部 Lean 定理通过。解析论证需独立复核，平衡格仍保留。
+
+## 平衡点的指定余类和非零频率
+
+[404 式 (2)](../collab/codex/404-the-nonzero-classes-at-an-auxiliary-prime.md) 直接从原真素数格得到另一条充分估计。辅助素数取 $a\asymp A^{.0395}$，第二次平方保留模 $a$ 的指定类，对角指数从 $+.015$ 改为 $-.0245$。同一标记的层约去一个素因子，模 $a$ 零频类用逆元提升和正交处理。只留下 $s\ne t,\ a\nmid j$ 的有符号和，仍待估。[复验](../collab/codex/check_404.py) 包含 $a^2\mid c$ 的提升，五个模块的 43 条局部 Lean 定理通过。书面解析论证仍待独立复核，未使用 401–403 的筛权替换。
+
+## 平衡点上消去长 Möbius 权
+
+[403 式 (4)–(8)](../collab/codex/403-short-weights-and-two-middle-factors.md) 将 402 的 $\mu(D)$ 换成两个短截断卷积。剩余的一枚大素因子与两枚中等素因子分别对应 $\mu_2$ 和 $\mu_3$ 的组合。计入 $j$ 后，右侧仅需 $t\le A^{.023+o(1)}$ 上的算术权，其余右列和四个左列为自由整数，另有左侧短容斥。[复验](../collab/codex/check_403.py) 包含 2,972 组拆分恒等式及五个模块的 47 条局部 Lean 定理。解析输入待独立复核。[403 式 (2)](../collab/codex/403-short-weights-and-two-middle-factors.md) 的两种整变量和仍待证。
+
+## 平衡点的整变量和
+
+[402 式 (1)–(3)](../collab/codex/402-the-balanced-point-as-an-integer-sum.md) 在同一格把右素数改写成两次除数截断之差，保留 $A^{.16725}<D\le A^{.1904}$ 上的 $\mu(D)$，使 $k$ 的指数下界升到 $.30959-o(1)$。通过核对粗糙合数右权的短素数估计和最大槽的双素数修正，将四枚左素数也展开为带短容斥权的整数。对 $W$ 作 Poisson 后的 (3) 仍待证。[复验](../collab/codex/check_402.py) 覆盖截断、单位条件和中心，六个模块的 50 条局部 Lean 定理通过。解析步骤尚待独立复核，$\mathcal H_4^{(399)}$ 保持不变。
+
+## 平衡点的右侧改写
+
+[401 式 (3)–(4)](../collab/codex/401-the-balanced-point-with-two-free-right-factors.md) 在 $(.23,.23,.23,.31;.5,.0625)$ 附近保留四枚真素数和单位中心，把右端写为 $b=Dak,\ e=ji$，其中 $A^{.16725}<D<A^{.1904}$，$a\le A^{.024+o(1)}$，$j\le A^{.006}$，$k,i$ 为自由整数列。第一次和第三次替换各有一个负号。分组和参数已在本地复算，解析替换待独立复核。式 (4) 仍待证，尚未从 $\mathcal H_4^{(399)}$ 中删格。
+
+## 第 371 篇式 (1) 的补证与第 399 篇解析输入清单
+
+[371 第 1.1–1.4 节](../collab/codex/371-a-quantitative-trace-bound-at-the-original-level.md) 从正向 Kuznetsov 与 Petersson 公式给出 $\mathcal S_{\le B}(Q,a)\ll B^3(1+N/Q)\|a\|_2^2$。正系数的权二项消去移线留数，模数分段后用既约分数间距控制两列。分开估计的备用证明只损一个对数，亦足以用于 378。[复算](../collab/codex/check_371.py) 检查分数间距、留数符号和导数。补证待独立复核。
+
+[第 400 篇](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md) 列出 $I(A)=2\mathcal H_4^{(399)}(A)+O(AL^{-1/2})$ 的输入、独立复核范围和待核细节。优先核 371–378 的主模式损失；式 (1) 的补证不覆盖 371 式 (2)、(3) 或后续谱矩。$\mathcal H_4^{(399)}=o(A)$ 的逐偶数估计仍待证。
+
 ## 右除数与五素数修正中的较大因子
 
 [398](../collab/codex/398-three-criteria-for-a-split-of-the-right-prime.md) 扩大右侧完整权阈值，给出内除数指数至 $1/4$ 的判据，以及允许右侧余因子较长的单素数判据。[399 式 (7)](../collab/codex/399-retaining-the-larger-factor-in-the-correction.md) 在先前书面输入下得到 $I(A)=2\mathcal H_4^{(399)}+O(A L^{-1/2})$。新增删除的 (1)–(2) 包括原余项中 $.148\le x\le.152,\ .158\le y\le.162,\ .395\le w\le.402$ 的交。先用真素数右权处理三因子修正，再在两因子修正中按右侧除数选择左积或单一因子。$(.15,.15,.29,.41)$ 与 $(.23,.23,.23,.31)$ 在 $\pi=.5,\eta=.0625$ 的尺度仍待估。

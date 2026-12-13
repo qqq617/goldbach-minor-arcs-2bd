@@ -1,0 +1,199 @@
+# 第 399 篇余式的解析输入与复核清单
+
+**复核对象**为 `codex/endpoint-dispersion` 的 `390e4b3`，外加 [371 第 1.1–1.4 节](371-a-quantitative-trace-bound-at-the-original-level.md) 的本次补证。复核记录取 `claude/collab` 的 `fe9d816`，见 [073](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/073-review-of-the-prime-row-reduction.md)、[074](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/074-review-of-the-four-prime-congruence-estimate.md)、[078](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/fe9d816f93c7d2610dee27b2c37404a96b5eff28/collab/claude/078-review-of-codex-334-399.md)。另据 [080](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/510b7a4690e12cd3ff99519c6f77bf5b10c8ae86/collab/claude/080-review-log-power-accounting-of-the-six-prime-main-mode.md) 更新主模式记账。080 复核的是原有论证，未覆盖 371 新写的第 1.1–1.4 节。原始目标为 [`Conjectures.Cuts.Task2bd15430729e9a2871658f33`](../../docs/statement.md)。
+
+## 1. 目前要核到哪里
+
+令 $L=\log(2A)$。在下表的书面输入下，[399 式 (7)](399-retaining-the-larger-factor-in-the-correction.md) 声称对每个充分大的偶数 $A$ 有
+$$
+        I(A)=2\mathcal H_4^{(399)}(A)+O(A L^{-1/2}).
+$$
+$I$ 可取原积分的实部。令 $h=\lfloor A^{63/64}\rfloor,\ U=\lfloor A^{1/16}\rfloor$。$\mathcal H_4^{(399)}$ 逐格保留原和
+$$
+ \sum_{a,p_1,p_2,p_3,b,e}(\log v)(\log b)\mu(e)
+       \left(\mathbf1_{be\mid A-n}
+                -\frac{\mathbf1_{(n,be)=1}}{\varphi(be)}\right),
+ \qquad v=p_1p_2p_3,\quad n=av .
+$$
+$a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\rfloor$，$\lfloor A^{.1336}\rfloor<p_1<p_2<p_3$，$p_3^2<v$，$v>U$，$h<n<A-h$，$(n,A)=1$。$\lfloor A^{111/256}\rfloor<b\le\lfloor\sqrt A\rfloor$，$1\le e\le U$，$(be,A)=1$，$A^{.529}<be\le A^{9/16}$。原槽和排列取 [322 第 1 节](322-the-four-prime-intervals.md)，重复素数、端带和中心在原指定位置处理。
+
+格代表的左指数按 $\log n$ 归一并排序为 $x\le y\le z\le w$，右指数按 $\log A$ 归一为 $\pi,\eta,q=\pi+\eta$。从 [335 第 5 节](335-the-short-prime-through-13392.md) 恢复真素数和 $\mu(e)$，经 [337](337-lifting-the-unit-before-enlargement.md)、[340](340-the-short-prime-and-the-upper-four-prime-range.md)、[344](344-the-short-prime-through-13938.md) 到 [379 式 (1)](379-keeping-the-split-pair-in-the-five-prime-correction.md) 所述的余项。再依次用 [382](382-a-pair-or-its-neighbouring-triple.md)、[386](386-expanding-the-largest-of-four-primes.md)、[391](391-two-product-intervals-in-the-four-prime-remainder.md)、[397](397-a-wider-free-slot-and-the-two-product-condition.md)、[399](399-retaining-the-larger-factor-in-the-correction.md) 的**整格**删选。379 式 (1) 只给必要条件。各篇的代表点与穿界误差仍按原文处理，不能单凭这些必要条件重新指定求和集。
+
+**尚待证明**的是对每个 $\varepsilon>0$ 存在 $A_0$，对每个偶数 $A\ge A_0$ 都有 $|\mathcal H_4^{(399)}(A)|\le\varepsilon A$。即使下表全部核完，仍需这一步。$\pi=.5,\eta=.0625$，$(x,y,z,w)=(.23,.23,.23,.31)$ 是未覆盖的尺度极限。
+
+### 状态怎么读
+
+* **已核**后写明证据。Lean 只覆盖该行指定的命题。073、074、078、080 表示另一分支明确逐式复算的部分。**已核（抽查）**只指该项的数值复算，连续全称命题另列依据。
+* **未核**指所列解析断言尚无完整独立复核。原作者已写出推导、自己复算、脚本通过，或已核了幂次和结构，均不自动改变这一栏。若一条结论只核了局部，将已核的局部另列。**待证**另指没有给出证明的目标。
+* 表按输入的使用顺序分组。列出的文献入口核的是在这里的归一化与适用条件，不要求重证文献定理。外部公式的原文链接在相应篇内。复核时宜追加核对的版本、式号、核者和未解决的条件。
+
+## 2. 优先核对的六素数主模式
+
+080 逐项复算了 355 原证明的对数损失、372 的 Gram 符号、376 的 Hölder 与除数求和、377 的移线余量和 378 的损失合计。该文仍将 Humphries 核的引用、351、353、354、356–359、364 及 373 的相应输入留给后续复核。下表将记账与支撑该记账的解析命题分列。
+
+从 [369 式 (4)](369-five-nearly-equal-primes-and-two-upper-endpoints.md)、[370 式 (2)](370-an-absolute-estimate-in-a-shrinking-strip.md) 到 [378 式 (1)](378-removing-the-six-prime-remainder.md)。固定 $\delta=.00002$，难段为 $L^{-9/20}<\Delta<\delta$。在 378 式 (6) 中已有 $A^{-\Delta/2}$，故可容忍总损失 $\exp(O(\sqrt L))$。在没有固定幂余量的项上，一个固定的 $A^\epsilon$ 就会使这一步失效。
+
+| 输入及位置 | 状态 | 逐项核对内容 |
+|---|---|---|
+| [369](369-five-nearly-equal-primes-and-two-upper-endpoints.md) 式 (3)、(5) 的尺度 | 已核，078 第 3 节 | $E_0=-\Delta/2$、第二支 $31\sigma/17-1/2$ 及其余量。只给固定宽度带，不能直接令 $\delta$ 随 $A$ 缩小。 |
+| [370](370-an-absolute-estimate-in-a-shrinking-strip.md) 式 (1)–(2) | 已核，078 第 3 节 | 绝对计数、Brun–Titchmarsh 与中心，$AL^2d^6$ 在 $d=L^{-9/20}$ 时为 $AL^{-7/10}$。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (1) | **未核，本次补证** | 原引 355 的损失已由 080 核算。本次第 1.1–1.4 节对任意层与正指标，用正权配平权二留数、分数间距和加性正交得 $B^3(1+N/Q)$。另有只损一个对数的分开估计。复核 (1b)、(1c) 的谱测度、(1e) 的导数、(1h) 的尾和。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (2) | 未核 | 任意有限阶小参数消失，权二与其余低权，测试与层无关。层平均时在层和以外取绝对值。此项需要另核，式 (1a) 不能代替。 |
+| [371](371-a-quantitative-trace-bound-at-the-original-level.md) 式 (3) | 未核 | $Q\ge A^{.53}$，$(n,Q)=1,\ n\le A$ 时固定指标的对角、Weil 余量和本原来源提升。不得按每个 $n\mid A$ 再付 $\tau(A)$。 |
+| [372](372-the-cost-of-two-residues-with-a-squarefree-divisor.md) | 未核 | 080 已数值复核 Toeplitz 符号。待核本原层 Gram 矩阵、平方自由共有因子、两份留数的归一化和除数权。查 $v^{-2}$ 及连续谱原点。 |
+| [373](373-a-smaller-lift-for-the-inverse-column.md) 式 (1)–(3) | 未核 | 较小提升 $v_*=\max(1,X/S^{.3525})$ 与换层余量。只在 378 第 4 节有固定幂节省处直接用小幂版。 |
+| [374](374-a-logarithmic-fourth-moment-of-the-inverse-column.md) 第 2 节 | 已核，078 第 3 节 | 短弧内同余提升成等式，既约分母给 $\tau(Dm)$ 重数。 |
+| [374](374-a-logarithmic-fourth-moment-of-the-inverse-column.md) 式 (1) 的其余步骤 | 未核 | 在 $v_0<S^{.0001},\ T\ge S^{1.29}$ 保留 $B,L,\tau(v_0)$ 固定幂。核对短列合并、长列换层、极点、有限光滑范数及 $s,t'$ 汇总。 |
+| [375](375-a-logarithmic-fourth-moment-of-the-periodic-column.md) 式 (1) | 未核 | 逐层周期列第四矩，短列用 371 (1)，长列用 371 (2)。核查 $B$ 的幂、$g^3 Q^{-25/64}$ 的吸收和旧向量。 |
+| [376](376-two-divisor-sums-on-opposite-sides-of-cauchy.md) 第 2 节的截断 | 已核，078 第 3 节 | 大 $\mathfrak t$ 的尾上界为 $\exp(-(\log L)^2+O(\log L))$。须在第二次平方前处理。 |
+| [376](376-two-divisor-sums-on-opposite-sides-of-cauchy.md) 第 3 节式 (3)–(4) | 已核，080 的记账 | 所用三个谱输入另列。Hölder 权保证逆元列每个有序对只出现一次。按 $v_0\mid A$ 合计 $v_0^{-1/2}$ 与除数权，验证最终只损 $\exp(O(\sqrt L))$。 |
+| [376](376-two-divisor-sums-on-opposite-sides-of-cauchy.md) 第 4 节 | 未核 | 080 核对了连续谱使用除数界的范围。待核原层连续谱，双平凡来源与其余部分分别核算，确认固定幂节省之后才付除数幂。 |
+| [377](377-finite-derivative-bounds-for-both-cuspidal-spectra.md) 式 (1) 及第 4 节 | 未核 | 080 已核例外极点的间距。待核有符号变换在零处的延拓、全纯权与 Maaß 的有限阶导数、$V,U,\gamma$ 的可和尾部。确认先选衰减阶数，再选放缩范围。 |
+| [378](378-removing-the-six-prime-remainder.md) 式 (6) 至 (8) 的数量级 | 已核，078 第 3 节及 080 的记账 | 已给定主模式损失时，$\Delta>L^{-9/20}$ 足以在两次开方后吸收。 |
+| [378](378-removing-the-six-prime-remainder.md) 式 (3)–(8) 的整合 | **未核** | 核对 $G/F,J_1/J_*,\sqrt{STR_1}/M_*$、$v_0^{-1/2}$ 的去向和共用模式。分别恢复两次 Cauchy，不能重复累加完整周期。 |
+
+## 3. 冻结积分到两项真素数和
+
+| 输入及位置 | 状态 | 接口与范围 |
+|---|---|---|
+| [主弧比较](major_bridge/README.md)、[289](289-unmarked-rows.md)、[291](291-marked-cofactor.md)、[293](293-totient-center.md)、[294](294-centered-cut.md) 式 (4) | 已核，Lean | [`integral_centered_all_log`](CenteredCut.lean) 对任意固定 $J$ 给出 $I=P^\circ+C^\circ+O_J(AL^{-J})$。公共因子 $g=(e,A)$ 先截尾再约分，完整 $u$ 前缀才能减中心。保留冻结窗和取整。 |
+| [311](311-exact-prime-windows.md)、[312](312-two-weighted-moments.md)、[313](313-common-endpoints.md) 第 1–4 节 | 已核，Lean | `fixedTest` 推出 `peakTest`，再由 312 式 (1)–(2) 得 $C^\circ\ll A/L$。这里只核了蕴含关系。 |
+| [313](313-common-endpoints.md) 第 5 节、[314](314-short-variance.md) 式 (1) | 未核 | $D=320,C=400$ 的一致方差，含小标记极限、完整周期、混合项、零差值及 $p\mid A$。检查 $M_A(S_A,k)\ll A^2 L^{-53}$ 的端点和求和费用。上端延至 $.1276$ 的增量并非必需。 |
+| [shift_gram/013](shift_gram/013-all-log-prime-reduction.md) 式 (2) 的替代路线 | 已核，073 第 2 节给出结论 | 已核换写、分组、完整周期、小公因子、谱界代入与无标记行。073 对 $E(\Delta)$ 的复核结论为通过。073 对端带、式 (12)、(14) 只核结构，这些细节仍未核。此记录不自动覆盖 314 的重写。 |
+| [moments/001](moments/001-a-fixed-index-and-the-fourth-moment-of-the-short-sum.md) 式 (1) | 已核，073 第 3–4 节 | 两尖点固定指标估计本身及 Pascadi (3.9)、(3.12)、G、H 的原版本。后文改变乘子、谱权、层平均的应用各自另核。 |
+| [moments/002](moments/002-reducing-the-left-cofactor-to-one-prime.md) 第 3–6 节、[moments/003](moments/003-an-integer-expansion-through-six-factors.md)、[moments/008](moments/008-a-longer-short-prime-range.md) | 未核 | 短标记方差到 $.1336$，粗糙条件从 $R_1$ 降到 $z_0$、截断展开及移位除数矩。用于任意独立右窗时须保留中心。参见 [266](266-both-marked-primes-in-the-endpoint-dispersion.md)、[267](267-rough-left-cofactors-below-the-square-root-band.md) 中被调用的完整周期与窄带计数。 |
+| [moments/004](moments/004-the-long-integer-factor.md)、[moments/006](moments/006-eliminating-two-long-factors.md) | 未核 | 一枚、两枚长整数的零频和两种补全。查长列光滑化、对角、二次 Poisson 的实际长度及原中心恢复。 |
+| [moments/005](moments/005-level-average-of-a-smooth-hecke-polynomial.md)、[moments/005a](moments/005a-principal-eisenstein-mean.md)、[moments/005b](moments/005b-the-switched-spectral-sum.md)、[moments/005c](moments/005c-a-test-function-for-switching.md)、[moments/010](moments/010-a-second-level-switch-without-subconvexity.md) | 未核 | 光滑 Hecke 列层平均及二次换层。核对本原化后的共用列、正测试、低连续谱主项和极点。取 010 指明的无次凸性依赖顺序。 |
+| [moments/011](moments/011-smooth-indices-at-arbitrary-levels.md)、[299](299-sixth-moment-including-weight-two.md)、[300](300-two-averages-and-the-inverse-twist.md) | 未核 | 任意层混合矩与全层六阶矩，包括权二、坏素数、第一枚素数在两次平均中的位置。 |
+| [271](271-the-square-root-cutoff-for-the-long-variable.md)、[moments/007](moments/007-odd-numbers-of-prime-factors-over-the-full-window.md) 式 (1)、[moments/008](moments/008-a-longer-short-prime-range.md)、[moments/012](moments/012-splitting-the-centered-mobius-weight.md) 式 (1) | 未核 | 平方根截断、奇数个因子、$2$ 与 $2(l(v)-3)$ 两权，$P$ 与 $P^\circ$ 的完整中心比较只用一次。先还原完整权再切 $be$。 |
+| [moments/009](moments/009-including-the-mobius-divisor-in-the-inner-sum.md)、[moments/012](moments/012-splitting-the-centered-mobius-weight.md) 式 (2)–(3)、[moments/013](moments/013-the-smallest-left-product-above-the-midpoint.md)、[298](298-the-lower-half-products.md) | 未核 | 子积和补积、有限分离、右侧 Möbius 除数入内列。六因子的平方根窄带需真项和中心分别处理。 |
+| [302](302-a-thin-left-product-and-the-endpoint-prime.md)、[031](031-prime-majorant-at-the-corner.md) | 未核 | 近半分窄带的两次筛权计数及前缀平方主项。真项上加筛的正性不可移到中心差上。 |
+| [301](301-the-difference-with-variable-hecke-divisor.md)、[303](303-the-short-prime-and-the-middle-pair.md)、[304](304-four-slots-through-21-over-40.md) | 未核 | 可变 Hecke 除数、短素数判据 (2)、中间一对及最长素数的展开。四枚推进到 $be\le A^{21/40}$。 |
+| [305](305-the-free-quotient-in-the-second-square.md)、[306](306-three-right-groups-in-the-high-range.md)、[307](307-triples-through-17-over-32.md) | 未核 | 先换右素数再分离合数，指定倍数上的差值、合数内除数谱界 (3) 与右列两次方差。六枚至 $17/32$。 |
+| [308](308-four-slots-through-529.md) 式 (8)、[309](309-six-slots-through-1099-over-2000.md) 式 (1) | 未核 | 四枚至 $.529$，六枚至 $.5495$。检查 $D>M$ 分支、互补三元组的选择、跨界、正负系数和各补项的合计。 |
+| [310](310-seven-primes-and-the-two-six-prime-ranges.md) 第 2–6 节、[318](318-removing-the-upper-six-prime-range.md) 式 (1) 的还原 | 未核 | 七素数修正、六枚近半分薄段、按 $a$ 合计对数权、$5!$ 重数及 $W>A^{.296}$ 上段。真素数上先作删选。 |
+
+这给出 [318](318-removing-the-upper-six-prime-range.md) 的 $I=2\mathcal T_3+\mathcal U_{6,<}/60+O(AL^{-1/2})$。后续若在六枚真素数上使用 319、326、329，取 310 改写成粗糙整数**之前**的分支。不能由整数矩形的总估计推出任意子集的估计。
+
+## 4. 多处调用的两次平方、尖点变换与早期换层
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [270](270-the-common-modulus-and-the-right-prime.md)、[275](275-the-full-e-window-with-two-right-primes.md)、[276](276-using-composite-divisors-of-the-right-variable.md) | 未核 | 右权拆为公共列和内列，真乘积减完整周期，两次 Cauchy 中保留的独立性。检查不同模数的共有因子与每次删去非单位的依据。 |
+| [277](277-the-full-modulus-and-a-left-prime-in-the-second-square.md)、[278](278-the-whole-large-third-prime-range.md)、[279](279-removing-the-shift-primes-before-completion.md)、[281](281-a-left-prime-in-a-single-residue-class.md) | 未核 | 第一次平方固定整模、辅助素数的平均、平移公因子、第二次平方的指定类和几何零频。后文只调用相应局部估计，不取早期三个闭窗的结论作全窗输入。 |
+| [283](283-voronoi-on-the-difference-of-two-frequencies.md)、[284](284-the-balanced-three-prime-window.md) | 未核 | 两频率之差的变换、正合因子与两条轴，短列、同一素数及不同素数的分离。查方差步骤能否保留后文的分列权。 |
+| [285](285-a-smooth-factor-and-an-inverse-twist-at-the-switched-level.md)、[286](286-averaging-over-one-prime-of-the-level.md)、[287](287-the-spectral-bound-for-the-balanced-difference.md) | 未核 | 光滑列与逆元扭转，$st$ 换到 $sl$，低连续谱分开处理。核对 Mellin 分离在层求和之外、主项和变换后的层长度。 |
+| [290](290-centered-prime-windows.md)、[292](292-inner-divisor.md)、[295](295-two-cusp-product.md) 第 1–3 节、[028](028-selberg-fixed-index.md) | 未核 | 右侧真素数的替换、完整权和两尖点 Selberg 恒等式。特别核对两次中心、$e$ 的位置和截点对最短素因子的要求。 |
+| [315](315-switched-level-with-residue-weights.md)、[316](316-level-in-a-residue-class.md)、[317](317-the-paired-column.md)、[318](318-removing-the-upper-six-prime-range.md) 第 2–5 节 | 未核，074 明列 | 半素数内列、按余类换层、连续谱随层的特征、共用一个层因子的贡献，辅助素数的幂不得额外支付。 |
+| [319](319-the-right-divisor-in-the-lower-six-prime-range.md) 第 2–3 节、[326](326-the-complementary-right-factor.md) | 未核 | 右除数只选一次、分列权及右余因子较长时的判据。核对 $f,h$ 的单位、轴、相同标记及各层完整周期。 |
+| [327](327-switching-only-the-inverse-twist.md) 含末节补充、[328](328-the-crossed-right-factor.md) | **未核** | 只变换逆元列的换层。查第二列的系数是否共用，第一列限于倍数时的缩放，低连续谱及只共有一枚素数时的降层。 |
+| [329](329-the-entire-low-end-of-the-six-prime-range.md) 式 (2)–(3) | 未核 | 低侧和中段的删格、两份短列、交叉分配与真素数恢复。剩余 $\mathcal V_6$ 保留 $H_<$ 和原 $\mu(e)$。 |
+
+## 5. 四素数上段、小素数和第 344 篇余式
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [322](322-the-four-prime-intervals.md) 第 2–3 节、[325](325-two-rectangles-and-one-half-weight.md) 第 3 节开头 | 未核 | 真素数先去 $\nu\le.512$ 和可处理的 $\nu\ge q+.0002$，区分 $y\le.2774$ 和 $y>.2774$，上段保留 $\mathcal C_4$ 的例外格。 |
+| [320](320-a-fixed-half-weight-for-the-six-factors.md)、[321](321-inverting-the-short-prefix.md)、[322](322-the-four-prime-intervals.md) 第 4 节、[323](323-five-primes-with-a-large-factor.md)、[324](324-six-primes-and-the-simultaneous-thin-bound.md)、[325](325-two-rectangles-and-one-half-weight.md) | 未核，部分可绕开 | 半权、卷积逆、五枚和六枚修正。若始终保留真素数与 $\mu(e)$，无需先证整个半权或粗糙整数矩形的合计公式再换回。后文引用的除数选择、独立格估计和穿界处理仍须逐处核查。 |
+| [330](330-a-matrix-form-of-the-spectral-sieve.md) 式 (1)–(2) | 已核，074 第 2 节 | 矩阵大筛的长度项和常数项。后续用到的相关矩阵仍须分别核其范数。 |
+| [331](331-the-cost-of-one-residue-prime.md)、[332](332-the-translation-sum-at-the-second-cusp.md) 式 (1) 的谱论部分 | 未核 | 辅助素数处的 Voronoi 变换、局部本原理论、平移后的低连续谱。 |
+| [332](332-the-translation-sum-at-the-second-cusp.md) 式 (2)–(3) | 已核，074 第 3 节 | 平移矩阵、像乘子。 |
+| [333](333-the-middle-pair-with-one-congruence.md) 式 (3)–(4)、(7)–(8) 的尺度 | 已核，074 第 4–5 节 | 由 332 式 (1) 到 333 的幂次和顶点不等式。 |
+| [333](333-the-middle-pair-with-one-congruence.md) 式 (2)、(9) | 未核 | 依赖 315–318、331–332，复核 $ag$ 同余、相同素数、完整周期与 $\mathcal C'_4$ 的范围。 |
+| [334](334-two-auxiliary-primes-in-the-difference.md)、[335](335-the-short-prime-through-13392.md) | 未核 | 两份辅助素数相同或不同、层平均及三个非零分支。**按 340 第 2 节更正**，将 $g$ 放在稀疏列上再只对 $A$ 反演，不能直接用 $A^\theta$ 界 $\lambda(Ag/v)$。 |
+| [336](336-a-variable-quotient-on-the-second-index.md)、[337](337-lifting-the-unit-before-enlargement.md) | 未核 | 放大前引入单位、差商进入第二指标、例外谱和调和权，核查 $\mathcal C_4^\natural$ 的必要条件。 |
+| [338](338-small-denominators-in-the-inverse-twist.md) 式 (2) | 已核，078 第 2 节 | 极点的 Gauss 和、加性导子和 $I/(dR)$ 界。 |
+| [338](338-small-denominators-in-the-inverse-twist.md) 第 3–5 节、[339](339-a-fourth-moment-after-raising-the-level.md) 第 3 节换层 | **未核** | 局部扭转、实际导子、Voronoi 矩阵，286、327 的换层是否保留共用列和所有层权。 |
+| [339](339-a-fourth-moment-after-raising-the-level.md) 第 2、4、5 节及第 3 节尺度合计 | 已核，078 第 2 节 | 升层指数、Bessel 不等式、卷积、两种极点的幂次、$Z,V$ 求和及还原。双极点按 363 修正版。 |
+| [340](340-the-short-prime-and-the-upper-four-prime-range.md) 式 (8) 首行、334–340 指定尺度 | 已核，078 第 2 节 | 三个分支的代数。其余数值复算范围以 078 所列表格为限。 |
+| [340](340-the-short-prime-and-the-upper-four-prime-range.md) 式 (2)、(10) 的解析合并 | 未核 | 共有标签、稀疏列、周期和两次开方，$x\le.13835$ 连同 337 条件消去 $\mathcal C_4^\natural$。 |
+| [341](341-two-right-factors-and-the-smallest-left-prime.md) 式 (15) | 未核 | 六枚项中两份右因子、重合程度与补全方向，留下 $e=j_0r$、唯一大素因子 $r$，$\rho>.037$。 |
+| [342](342-one-original-column-and-one-transformed-column.md)、[343](343-the-fourth-moment-with-a-common-divisor.md) | 未核 | 一列变换、共用除数的第四矩。低块取 343 第 3 节的移线，**不采用** 344 第 6 节已排除的 $T_0=XS^{1/7}$ 统一推断。 |
+| [344](344-the-short-prime-through-13938.md) 式 (3)、(7) 与 $f-z_*-\Delta$ | 已核，078 第 3 节 | 指数和分支表达式，未核整条谱估计。 |
+| [344](344-the-short-prime-through-13938.md) 式 (2)、(8) | 未核 | 吸收原层和变换列的三种代价，$x\le.13938$ 及该文式 (1) 的额外范围，合成 $e$ 权后再删格。 |
+
+这一步的接口为 $I=2\mathcal H_4^{(344)}+\mathcal V_6^{(344)}/60+O(AL^{-1/2})$。下面第 6 节和前面第 2 节只消去六枚项。其若干谱估计又在第 7 节中重新使用。
+
+## 6. 六枚项中有固定幂余量的部分与两类第四矩
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [345](345-a-periodic-column-and-an-arbitrary-column.md)、[346](346-two-outer-right-factors-in-the-spectral-sum.md)、[347](347-keeping-the-quotient-with-two-outer-factors.md) | 未核 | 周期列与任意列的混合平均，两个右因子的角色、外层同余和连续谱。逐次检查 $u$ 可与层重合的情况。 |
+| [348](348-fourth-moment-of-the-periodic-column.md) 式 (6) 及周期列第四矩 | 未核 | 两列大筛、旧空间投影、对不同相位分母的适用范围。 |
+| [349](349-inverse-twists-with-a-squarefree-modulus.md)、[350](350-two-fourth-moments-for-the-six-prime-range.md) | 未核 | 平方自由逆元列、消去 $g$ 的顺序、两类层平均、共用和不共用标签。$\rho\le.0515$ 分支以及 378 沿用的归一化。 |
+| [351](351-keeping-both-signs-through-the-cusp-transform.md)、[352](352-the-common-factor-in-inverse-frequencies.md) | 未核 | 两个符号在尖点变换前合并，$k=0$ 的处理，非单位逆元分母及两个尺度。双极点取 363。 |
+| [353](353-the-six-prime-range-after-the-signed-transform.md) | 未核 | 大 Hecke 除数、两轴、共有标签和非单位模式，$\rho\le.05625$ 的分支。378 第 2 节的变动界限须单独核。 |
+| [354](354-a-determinant-after-two-fourier-transforms.md)、[355](355-averaging-the-translated-cusps.md) | 未核 | 两次 Fourier 变换、行列式与平移尖点，非平凡乘子、投影大筛和层外 Hecke。371 (1a) 只处理平凡中心特征的无穷远，不能取代这一行。 |
+| [356](356-the-coprime-geometric-moduli-of-the-periodic-fourth-moment.md)、[357](357-character-average-at-a-fixed-translated-cusp.md)、[358](358-keeping-the-unit-ratio-at-the-common-primes.md) | 未核 | 几何模数互素部分、同一平移的特征平均、共有素数的单位比例。查局部重数与 CRT 约束。 |
+| [359](359-the-periodic-fourth-moment-at-one-level.md)、[360](360-a-single-scale-for-the-six-prime-remainder.md) | 未核 | $1+g^3Q^{-25/64}$ 的逐层界、$x+2\rho>.269228$ 的删格与 360 式 (7) 所要求的平均。 |
+| [361](361-two-original-frequencies-at-a-large-common-divisor.md)、[362](362-counting-pairs-of-dual-frequencies.md) | 未核 | 大公因子时原频率的两列碰撞，两个对偶指标的重合和短块。 |
+| [363](363-poles-with-a-required-denominator.md) 式 (1)–(2) | **未核** | 双极点为 $W'Z/R^2$ 量级，$Z$ 在分子。将这项带回 **339、343、349、352**，检查 $l$ 的个数和核权；单极点保留两个整除条件。 |
+| [364](364-a-level-switch-between-two-spectral-bands.md) 式 (1)–(2) | 未核 | 两个谱带换层，$Z_2<1$ 的小参数和 $Z_2\ge1$ 的双谱高衰减，全纯权二。 |
+| [365](365-additive-frequencies-with-a-character.md)、[366](366-normalizing-a-pole-before-summing-characters.md) | 未核 | 带特征的加性频率、Voronoi 后的表示、连续谱留数与谱分母先约去再对特征求和。 |
+| [367](367-choosing-how-many-columns-to-transform.md)、[368](368-averaging-the-inverse-column-over-both-level-factors.md)、[369](369-five-nearly-equal-primes-and-two-upper-endpoints.md) 的解析推论 | 未核 | 选择变换一列或两列、第一轮对偶频率脱离 $s$、离散支撑、第二次换层费用，合回固定 $\Delta\ge\delta$ 段。 |
+
+在此基础上回到第 2 节。若仅缺主模式的精度，停在 [369 式 (4)](369-five-nearly-equal-primes-and-two-upper-endpoints.md) 的固定宽度余项。若缺更早的换层或第四矩，连该式也要标为依赖未核输入。
+
+## 7. 从四枚项的原权到第 399 篇
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [379](379-keeping-the-split-pair-in-the-five-prime-correction.md)、[380](380-two-fourth-moments-at-multiples-of-the-original-level.md) | 未核 | 将最大槽展开时保留拆出的两枚。周期列取与分母互素的 $Q_0\mid Q$，逆元列先约掉同分母再升层。不可把 380 式 (1) 右侧的 $Q_0$ 直接换成 $Q$。 |
+| [381](381-auxiliary-primes-inside-the-signed-transform.md)、[382](382-a-pair-or-its-neighbouring-triple.md) | 未核 | 整模判据的辅助素数平均、两枚相同时的移位、异同时的层和两种 $\tau$。382 式 (1) 的三段使用真素数。 |
+| [383](383-the-repeated-prime-and-short-dual-blocks.md)、[384](384-the-middle-of-five-primes.md) | 未核 | 重复标记、短对偶块，以及五枚指数在 $[.13938,.265]$ 时的选择。核查短块的 Parseval 权和标记条件。 |
+| [385](385-a-free-left-slot-and-two-squarefree-factors.md) | 未核 | 自由整数 $Y$、两侧平方自由内列、同时共有的两个因子、补全长度和各符号。查 $h=q-w<\beta$ 和完整零频中心。 |
+| [386](386-expanding-the-largest-of-four-primes.md) 式 (5) 的尺度与 $w$ 上界 | 已核（抽查），078 第 4 节 | 三种选列的余量，最紧处 $3\beta+q-w$。 |
+| [386](386-expanding-the-largest-of-four-primes.md) 式 (6) | 未核 | 先扣两素数修正，再用 304 第 5 节、003 与 385 消去粗糙整数，核查在各独立物理格上的分离。 |
+| [387](387-moving-the-quotient-before-completing-the-square.md)、[388](388-the-fourth-moment-with-a-shared-inner-divisor.md) | 未核 | 非负平方内先约公因子再移动差商。六阶与十二阶混合，$Q=mst$ 处差值第四矩及大、小 Hecke 除数。 |
+| [389](389-a-squarefree-inner-group-without-the-fixed-moment-loss.md) 式 (1)、[390](390-returning-to-the-right-prime-on-a-product-interval.md) | 未核 | 平方自由内组、公共层重数、$3f_*\le\sigma\le2h_*$ 的选择。返回右素数时检查 295 的完整权与合数部分的唯一拆分，特别是 $e$ 换组。 |
+| [391](391-two-product-intervals-in-the-four-prime-remainder.md) 第 2 节的边界 | 已核，078 第 4 节 | $x+y$ 或 $w$ 在 $[.3546,.3746]$ 时的选积与边界。解析输入仍为上一行。 |
+| [392](392-keeping-the-first-common-divisor-on-a-subsequence.md)、[393](393-one-transform-with-the-first-common-divisor-still-present.md) | 未核 | 在子列上保留第一次换层的公因子，缩放后频率重数，第二次只变换长列。查 $1/U$ 节省是否只用于长度项。 |
+| [394](394-the-inverse-column-through-three-eighths.md) 式 (1) | 未核 | $W=\max(Sv^2,S^{1/4}X^2)$，两层平均从 $6/17$ 至 $3/8$。保留原有短块、极点和独立性要求。 |
+| [395](395-two-left-products-for-one-right-prime.md)、[396](396-five-left-primes-through-27475.md) | 未核 | 两个左乘积随同一右除数选取，五枚最大指数至 $.27475$。394 接入 380、381 时检查层、$v$ 和缩放。 |
+| [397](397-a-wider-free-slot-and-the-two-product-condition.md) 式 (4) | 已核，078 第 4 节 | 该式的边界推理。 |
+| [397](397-a-wider-free-slot-and-the-two-product-condition.md) 式 (1)–(3) | 未核 | 自由整数展开与五枚修正相接，检查 $3\times.1336$ 截断、标记位置和双方权重。 |
+| [398](398-three-criteria-for-a-split-of-the-right-prime.md) | 未核 | 右侧完整权阈值，$\sigma\le.25$ 的内除数判据及较大右余因子的单素数判据。 |
+| [399](399-retaining-the-larger-factor-in-the-correction.md) 式 (4) 与第 2–4 节的尺度 | 已核（抽查），078 第 4 节 | 区域和分支的复算。连续判定见 [`split_divisor_cover`](SplitLargest.lean#L87)、[`split_largest_box`](SplitLargest.lean#L101) 及 [复编脚本](check_399.py)。 |
+| [399](399-retaining-the-larger-factor-in-the-correction.md) 式 (7) | **未核** | 核查左展开先于右分组、三因子修正、两因子修正中 $s$ 的保留、$D_0,D_1$ 交接及右侧 $\mu(e)$ 恢复。 |
+| $\mathcal H_4^{(399)}=o(A)$ 逐偶数 | **待证** | 包括第 1 节给出的平衡点。 |
+
+## 8. 复核顺序及交接
+
+1. 根据 080 先核 359 第 2 节、373 式 (3)、351 式 (7)–(8)，再查第 2 节的 371、374–378，记录每次使用 $A^\epsilon$ 的具体余量。371 式 (1) 的两条证明可分开核。
+2. 再核 327、339、363、364、368、373。每次换层写下原层、新层、谱高、连续谱极点、哪些权对被平均的层共用。直接比对输入和输出两侧的长度归一化。
+3. 对照 [Pascadi 第 3 节](https://arxiv.org/html/2404.04239#S3) 查 334、340、344 及后续各次使用 B、E、G、H 的尖点、互素、固定指标与例外谱参数。073 已核的实例范围见第 3 节。
+4. 最后按第 3–7 节逐行补齐。若同一估计在三处改变了参数，应分别列出三个应用的验证。只复算了指数时保留解析项的“未核”状态。
+
+本清单以证明中调用的估计为单位。历史动机、独立小窗、数值试验和未使用的条件路线不作为额外前提。若发现错误，注明首个失效公式、目前仍可保留的结论、修订位置和复核版本。清单本身不会把任何未核估计变成已证引理。
+
+## 附录　399 以后对平衡点的尝试
+
+这部分与前七节分开，方便逐篇追踪。以下各项均不用于推出 399 式 (7)。标为未核的行即使已有本地脚本或 Lean 的一部分验证，也须独立核对估计本身。
+
+| 输入及位置 | 状态 | 复核要点 |
+|---|---|---|
+| [401](401-the-balanced-point-with-two-free-right-factors.md) 第 2–3 节 | 未核 | 核查 $[.1189,.135]$、$[.135,.16725]$、$[.1904,\pi/2]$ 三种内除数、左右各列的分组和 279、295 的完整筛权。复算不含大素数的合数分支及分界端点。 |
+| [401](401-the-balanced-point-with-two-free-right-factors.md) 第 4 节 | 未核 | 辅助权 $R(V)M_G(V)$ 的还原，重点在跨过阈值时的唯一选择。402 不需要这个替换。 |
+| [401](401-the-balanced-point-with-two-free-right-factors.md) 第 5 节 | 未核 | $e$ 的短除数落在 $[.006,.039]$ 时套 326 的独立性。余下使用 $\mu(e)=-(\mu*\mu)*1$ 的截断形式，检查重因子及符号。 |
+| [402](402-the-balanced-point-as-an-integer-sum.md) 式 (5)–(6) | 未核 | 295 的周期余量及上截断直接消去的合数，核查上、下端点和交换截断次序。 |
+| [402](402-the-balanced-point-as-an-integer-sum.md) 式 (7) | 未核 | 002、003、008 的短素数估计推广到粗糙合数 $b$ 及一般 $e$ 权。特别查大公因子的两份计数、小公因子的全部重数、第二次 Cauchy 后的互素条件和极短素数的零差。 |
+| [402](402-the-balanced-point-as-an-integer-sum.md) 第 4 节 | 未核 | 384 式 (4) 只取所需三枚，逐项核对 381、383 在 $r\ge.1336$ 及合并右权下的适用性。 |
+| [402](402-the-balanced-point-as-an-integer-sum.md) 第 5 节 | 未核 | 短容斥、母整数边界、单位中心、Poisson 截断及短权独立性。 |
+| [402](402-the-balanced-point-as-an-integer-sum.md) 式 (3) | **待证** | 六列自由整数及 $D,j$ 两列算术权的倒数相位和。 |
+| [403](403-short-weights-and-two-middle-factors.md) 第 2–3 节 | 未核 | 扩展到 $[.023,.055]$、$[.103,.135]$，核查两类权上选择右除数的唯一性、两枚中等因子的有序重数及 (6) 的符号。 |
+| [403](403-short-weights-and-two-middle-factors.md) 第 4 节 | 未核 | $a j$ 跨两列的分离及短权合并。402 式 (7) 在新权上须先分离 $b,e$，长变量的光滑性须在有限高频分离之外单独恢复。 |
+| [403](403-short-weights-and-two-middle-factors.md) 式 (2) | **待证** | 一个或两个额外自由整数。只需 (8) 对应的短权及物理格。 |
+| [404](404-the-nonzero-classes-at-an-auxiliary-prime.md) 第 2–3 节 | 未核 | 从真素数式直接出发，先按辅助素数分组。核对 $a$ 与 $e,l$ 的互素、去掉 $a\mid l$ 修正、共用的 $s$ 权和 (5) 的单侧方向。 |
+| [404](404-the-nonzero-classes-at-an-auxiliary-prime.md) 第 4–6 节 | 未核 | $s=t$ 时在两尖点的层中消掉一个 $s$，然后核平移平均的两支。$a\mid c$ 时在逆元上放宽，不能在原变量上取非单位逆。 |
+| [404](404-the-nonzero-classes-at-an-auxiliary-prime.md) 式 (2) | **待证** | 独立于 401–403 的另一条充分路线。$s\ne t$ 且 $a\nmid j$ 的有符号 Kloosterman 和。 |
+| [405](405-the-fourth-moment-on-primitive-pairs.md) 第 2–3 节 | 未核 | (3) 的 Poisson 符号、删去 $b/c$ 的总误差、原始点的 $1/(s+1)$ 密度及有短向量时的第二个误差界。 |
+| [405](405-the-fourth-moment-on-primitive-pairs.md) 第 4–5 节 | 未核 | 两两不同的截距使最短向量上各式非零，反向计数给 (6)。再查独立模型、重复标签的四次展开与 (9) 的幂次。 |
+| [406](406-four-distinct-primes-at-the-balanced-point.md) 第 2–4 节 | 未核 | 指定类上的 Hölder、(4) 的三元块与两对重合、非零差相关的两条轴、001 在层 $st$ 和 $s^2$ 的使用及 (8)。 |
+| [406](406-four-distinct-primes-at-the-balanced-point.md) 第 5 节 | 未核 | 核查 $(c,Aa)=1$、约去 $(g,c)$ 后的单位提升、符号期望、405 的模数下限和小频率总损失。 |
+| [406](406-four-distinct-primes-at-the-balanced-point.md) 式 (2) | **待证** | 无 $u,v$ 的四个互异标记。须在 $A^{.009}<\lvert j\rvert\le S A^{.0001}$ 给出有符号和的上界。 |
+| [407](407-two-divisibilities-in-the-selected-class.md) 第 2–3 节 | 未核 | 从原始 $a\nmid c$ 出发，核对正权的 Fourier 分离、指定类与最大区间、单次计数在 $v,av$ 两种模数列上的符号和权。 |
+| [407](407-two-divisibilities-in-the-selected-class.md) 式 (11)–(14) | 已核，局部代数 | 有序对、差商、行列式双向还原和 $a\mid k$ 时的模 $a$ 条件见 [SelectedPairs](SelectedPairs.lean)。估计 (12) 仍依赖 (7)。 |
+| [407](407-two-divisibilities-in-the-selected-class.md) 式 (3) | **待证** | 两个不同标记，整数差商的绝对值大于 $A^{.024}$。须比较主项 $\mathcal B$，单侧预算为 $\mathcal D$ 乘幂节省。 |
+| [408](408-cofactor-switch-at-small-t.md) 第 2–3 节 | 未核 | 084 的 $k,m$ 互换，核对 (2) 的局部因子、总变差、任意小公因子、对数幂 Mellin 分离和 276 的完整周期。 |
+| [408](408-cofactor-switch-at-small-t.md) 第 4–6 节 | 未核 | $q'\le.525$ 的 Weil 估计，$t\le.07$ 原方向复用 279 的全部条件。实数窗口与整数 $e$ 须分开检查。 |
+| [408](408-cofactor-switch-at-small-t.md) 第 5、7 节 | 已核，局部代数和复算 | [SmallCofactor](SmallCofactor.lean) 及 [脚本](check_408.py) 核对端点，084 原脚本的两种子计数已复现。 |
