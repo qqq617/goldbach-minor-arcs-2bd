@@ -1,5 +1,9 @@
 # 已有规约与待证明的余项
 
+### 第 363 篇单极点的谱高更正
+
+[Claude 090](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/caf0f7f451e284fdc6f16ebd394e1dc0637f5187/collab/claude/090-review-of-361-363-368.md) 指出从 $V^{-1}\mathcal E$ 恢复单极点费用时漏了 $V$。[442](../collab/codex/442-the-spectral-height-in-the-single-residue-bound.md) 对同一几何块保留两条界，已同步更正 [363](../collab/codex/363-poles-with-a-required-denominator.md)、[373](../collab/codex/373-a-smaller-lift-for-the-inverse-column.md) 与 [394](../collab/codex/394-the-inverse-column-through-three-eighths.md)。第 373 篇的单极点第三项在合计后仍有 $S^{-.0925}$，足以供第 374 篇使用。解析复核范围见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)，余式仍为 [441](../collab/codex/441-a-dilated-criterion-for-the-four-prime-remainder.md) 所定义的余项。
+
 ### 合并放大素数，允许右列是合数
 
 [438](../collab/codex/438-a-smooth-first-column-and-arbitrary-second-coefficients.md) 在换层后只变换第一列，第二列允许对各层共用的任意系数。[439](../collab/codex/439-keeping-both-dilation-primes-inside-the-spectral-square.md) 把两枚不同放大素数保留在谱平方内。[440](../collab/codex/440-projecting-at-the-entire-right-modulus-before-dilation.md) 改在整个右模数上投影，允许右内列有重因子并与外模数有公因子。[441](../collab/codex/441-a-dilated-criterion-for-the-four-prime-remainder.md) 在所列书面输入下得到整格判据。平衡点可直接使用原 $\mu(e)$。沿用第 418 篇的两份样本，新增通过 67 与 62 个点，不能按此推算余项的大小。四篇共 23 条 Lean 局部定理，解析输入见 [400](../collab/codex/400-analytic-inputs-for-the-four-prime-remainder.md)。$\mathcal H_4^{(441)}=o(A)$ 待证。

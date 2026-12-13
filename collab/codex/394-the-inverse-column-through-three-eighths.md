@@ -30,7 +30,7 @@ $$
 $L_0\lesssim W'$，所以原低位留数、截断和 $L_0\lesssim1$ 仍按 368。第一次换层后的本原层 $C\mid P,\ D_0=P/C,\ b_i\mid D_1\mid D_0$，对应权 $Z_0\le1/D_0$。写 $u\asymp U$ 为 [361 式 (1)](361-two-original-frequencies-at-a-large-common-divisor.md) 中两列的共同公因子。
 
 * $U\ge S^{1/4}$ 时，采用 361 式 (2)–(4)。对 $U<\sqrt{L_0}$ 有 $d_* U R\lesssim R_*R\lesssim S$，且 $U^3\ge S^{3/4}\ge R_*^2$。末项 $S/(WU)$ 也合格。$U\ge\sqrt{L_0}$ 时该文已直接处理。这就给出 361 式 (1) 的同一上界。
-* 以下 $U\le S^{1/4}\lesssim R$。对每列作第一次尖点变换，长度为 $T_i$，符号固定。若一列为极点，用 [363 式 (1)](363-poles-with-a-required-denominator.md)。双极点只需 $L_0\lesssim R^2$，单极点合计用 $L_0 X/Y\lesssim X^2/(d_* W)\lesssim1,\ X^2/b_0\lesssim W'$，仍成立。
+* 以下 $U\le S^{1/4}\lesssim R$。对每列作第一次尖点变换，长度为 $T_i$，符号固定。若一列为极点，用 [363 式 (1)](363-poles-with-a-required-denominator.md)。双极点只需 $L_0\lesssim R^2$，单极点取该文修正后的式 (8)，核合计后相对费用 $\lesssim R_*^2/S+R_*^3/(S\sqrt R)\lesssim S^{-1/56}$，因 $R_*\le S^{3/8},\ R\gtrsim S^{2/7}$。本项使用的 363 第 2–3 节只需 $U\lesssim R$ 和这里列出的整除、长度条件。
 * 两列均为变换余项而 $\min(T_1,T_2)\lesssim XR$ 时，用 [362 第 5 节](362-counting-pairs-of-dual-frequencies.md)。只需 $U\lesssim R,\ R_*^2 R^2\lesssim S^2,\ R_*^4 R\lesssim S^2$，最后一条正是 $4(3/8)+1/2=2$。常数项在 $v\ge S^{1/4}$ 用 $R_*^4/(S v^2)\lesssim1$；在 $v\le S^{1/4}$ 用 $v R_*^2/S\lesssim1$。两边另需 $L_0(v,l)^2\lesssim W'$，由 $v\le v_*,\ b_0\le d_*$ 可得。
 
 余下为 $U\le S^{1/4}$ 且 $T_1,T_2\gtrsim XR$ 的两列。此处在第一次本原层上保留对 $u$ 的和，一直到第二次换层以后。

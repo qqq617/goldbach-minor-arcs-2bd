@@ -76,7 +76,12 @@ $$
 $$
 首式用 $v/v_*=R_*/R$。362 所用的 $U\lesssim R$ 和 $D_i I_i\lesssim S X$ 仍成立。
 
-**一列是极点。** 用 [363 第 2–3 节](363-poles-with-a-required-denominator.md)。该文式 (4) 的中项对 $l$ 合计后要用 $L_0 X/Y\le X^2/(d_* W)$，另两项要用 $X^2/W$。两者均至多 $R_*^2/S\le S^{-.295}$。式 (6) 的倍数求和不要求 $R_*\le R$。
+**一列是极点。** 用 [363 修正后的式 (4)–(8)](363-poles-with-a-required-denominator.md)。由 $L_0\lesssim R_*^2/d_*^2$，中项和首项在核合计后相对费用至多 $\lesssim R_*^2/S\le S^{-.295}$。第三项必须保留单位谱区间的 $V$，并与 $b_2\mid D_0$ 给出的第二界取小，合计后为
+$$
+       \lesssim (X^2/W)\sqrt{L_0 b_0/R}
+                    \lesssim R_*^3/(S\sqrt R)\le S^{-.0925}.
+$$
+该处不要求 $R_*\le R$，余量足以用于式 (3)。参见 [442](442-the-spectral-height-in-the-single-residue-bound.md)。
 
 **两列都是极点。** 这里直接用 [372 式 (1)](372-the-cost-of-two-residues-with-a-squarefree-divisor.md)，$S/b_0\le W'$。在 $Z\ge1$ 时恢复 $V^2$ 后核至多为 $\Omega(1+\Omega)^{-D'}$，在 $Z<1$ 用 (2) 的第一行。此项只给目标尺度。
 
