@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[534](../collab/codex/534-the-unique-short-direction-in-the-first-box.md)–[538](../collab/codex/538-a-one-sided-deficit-on-the-long-lattice-scale.md) 在第一盒 56 型保留模 $A$ 的短方向。书面推导给出指数为 $A$ 的格上的反号等式、两端对角主项和 538 式 (3) 的平均误差。中心的整格单侧条件尚差 $.01625$ 加固定小余量。原样本的平方比值尚差 $.0025$，不能据此消去中心。37 条局部 Lean 定理和五份复算通过，解析输入仍待独立复核。
+
 [529](../collab/codex/529-a-residue-on-one-divisor-of-the-inner-product.md)–[533](../collab/codex/533-the-three-small-factors-in-the-five-slot-correction.md) 把指定的左素数与一个右因子合用，利用本原第四矩分开两枚 4 号素数。按书面输入，第一盒消去 036 和 445，右素数形式只余 531 式 (1) 的 56 型。整数形式可用三个独立右截点，五槽修正中两个拆分指数均在 $(.1498775,.1501225)$ 内。40 条局部 Lean 定理和五份复算通过。中心的 56 型和总余式待证，解析步骤尚未独立复核。
 
 [524](../collab/codex/524-six-mobius-factors-in-a-fourth-power.md)–[528](../collab/codex/528-the-integer-right-column-and-a-continuous-four-slot-region.md) 在本原第四矩中用六个两两公因数及倍数子和按素因子数归纳。按书面输入，任意整数右内列也可用 $f>0,\ 2h<\sigma,\ 3h<2\nu$，在 528 式 (4) 的连续区域消去原格，含第二盒及 $(.155,.260,.286,.299;.5,.0625)$。40 条局部 Lean 定理和五份复算通过。解析证明尚未独立复核，第一盒及总余式待证。

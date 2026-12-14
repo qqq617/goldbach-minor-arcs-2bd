@@ -490,3 +490,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [533](533-the-three-small-factors-in-the-five-slot-correction.md) 式 (1)–(3) | 未核 | 五槽修正先在真素数上取三枚短因子的最小者，再在留下的原位置恢复有序整数列和负二分之一系数。 |
 | [529](529-a-residue-on-one-divisor-of-the-inner-product.md)–[533](533-the-three-small-factors-in-the-five-slot-correction.md) 局部检查 | 已核，局部代数和复算 | 40 条 Lean 定理，55,188 个逆元相位、61,238 个换元、两端及短截点位置、19,440 个有序格测试等。 |
 | [533](533-the-three-small-factors-in-the-five-slot-correction.md) 以后 | **待证** | 第一盒只余 56 的式 (1) 区域（531），另一写法为 533 式 (3)。中心点和完整余式仍待证明。 |
+| [534](534-the-unique-short-direction-in-the-first-box.md) 式 (2) ⇒ (5) 所需节省 | 未核 | 沿 517 取第一盒 56 的第三左素数和右内素数。每个实际点换代表后具有唯一短方向。这里的二次矩是充分条件。 |
+| [535](535-the-index-in-the-fourier-sign.md) 式 (1) | 未核 | 指数为 $A$ 的格内本原方向用 514 的有限变换和 520 的射线正权。对偶尺度要乘 $A$。 |
+| [536](536-integral-slopes-in-a-lattice-of-index-a.md) 式 (1) | 未核 | 控制两端容斥修正。整数斜率上的首点由 $A$ 的除数确定，须保留非平面本原点。 |
+| [537](537-the-diagonal-at-both-lattice-scales.md) 式 (1) | 未核 | 沿格基分成平行线，补全、容斥后补回唯一漏掉的斜率，两端对角密度均为 $s/(s+1)$。 |
+| [538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 式 (1)、(3) | 未核 | 原格二次矩与长尺度带权和相加。小公因子用 521 的第四矩，大公因子及整数斜率直接计数。 |
+| [534](534-the-unique-short-direction-in-the-first-box.md)–[538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 局部检查 | 已核，局部代数和复算 | 37 条局部 Lean 定理，3,927 个代表、146,043 个格内方向、44,415 条整数斜率、两类完整周期和 114,258 个带权有序对等。 |
+| [538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 以后 | **待证** | 538 式 (2) 是第一盒 56 的一个充分下界。中心整格的平均误差指数尚差 .01625，直接原样本的平方比值尚差 .0025。总余式未证。 |
