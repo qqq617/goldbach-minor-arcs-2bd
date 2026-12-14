@@ -460,3 +460,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 式 (1) | 未核 | 511 的下端在 $p\le A^{1/Q}$ 上由 512 删除。单端配对用 506–507，第二段用 510。粗糙行以 500 控制宽度 $Q^{-3}$ 引出的误差和 Fourier 尾。 |
 | [511](511-averaging-the-lower-product-away-from-the-upper-cut.md)–[513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 局部检查 | 已核，局部代数和复算 | 23 条 Lean 定理，24,570 个移动截点、3,072 个有限差分、14,999 行单端配对及 24,000 个正频率等。 |
 | [513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 将 513 式 (1) 的和估为 $o(A)$。前两段只剩上端，第三段只用至多 $\ell^8$ 个正频率时仍须证明足够的相消。 |
+| [514](514-projective-poisson-summation-away-from-integral-slopes.md) 式 (4) | 未核 | 每枚素数取斜率零均值函数，二维 Fourier 在正交直线上还原同一函数，换长前后用直线主积分相同扣除异常方向。 |
+| [515](515-a-fourth-moment-for-projective-prime-sums.md) 式 (1) | 未核 | 对互异四元组用 514，变换后先用非零除数界，再按短同余算二次矩。重复素数在原矩形上由完整周期支付。 |
+| [516](516-simultaneous-multiples-in-the-fourth-moment.md) 式 (1) | 未核 | 同时乘两整数因子，逆元和不变，非本原像仍在 515 的范围中。二分树处理移动端点。 |
+| [517](517-a-right-prime-and-the-actual-projective-sample.md) 式 (2)、(6) | 未核 | 417 第 2–4 节和 476 的第一次方差，保留单位条件和非零差。差商与第二份左积互素使实际样本原像数只有除数级。516 取满表参数，在 446 第二盒三项同时去掉 $\sigma\le.29390$ 的格。 |
+| [514](514-projective-poisson-summation-away-from-integral-slopes.md)–[517](517-a-right-prime-and-the-actual-projective-sample.md) 局部检查 | 已核，局部代数和复算 | 32 条 Lean 定理，1,023 个局部频率、604,800 个互异单项式、167,232 个对偶类、283,840 个放大相位、216,010 组双同余及 16 个盒端点等。 |
+| [517](517-a-right-prime-and-the-actual-projective-sample.md) 以后 | **待证** | 第二盒 517 式 (6) 仍有 $\sigma\in(.29390,.29580]$ 的部分，第一盒及总余式也未消去。513 的三段是另一种完整表述。 |

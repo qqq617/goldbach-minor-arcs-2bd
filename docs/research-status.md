@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[514](../collab/codex/514-projective-poisson-summation-away-from-integral-slopes.md)–[517](../collab/codex/517-a-right-prime-and-the-actual-projective-sample.md) 在二维 Poisson 换长时扣掉整数斜率，再同时放大模数和剩余类，得到素数分母和的第四矩。取实际差商样本后，右内素数判据的主要条件为 $2h<\min(\nu,\sigma)$。在 446 等书面输入下，第二盒三项都只须留编号 5 的代表指数 $>.29390$ 的部分，原上限 $.29580$。32 条局部 Lean 定理及复算通过，解析论证未独立复核，第一盒及完整余式仍待证。
+
 [511](../collab/codex/511-averaging-the-lower-product-away-from-the-upper-cut.md)–[513](../collab/codex/513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 在 $b>A^{.4665}$ 处平均乘积下端。对 $P^-(c)\le A^{1/Q}$ 只留一个固定的 $U$ 截点，其余行可把两端同时光滑化。取 $\ell=1+\log L,\ Q=\ell^2$ 时，后一支只用 $\ell^8$ 个正频率及 $\omega(c)\le14\log\ell$，总误差 $O(A/\ell)$。23 条局部 Lean 定理及复算通过，书面输入未独立复核，三段相消仍待证。
 
 [508](../collab/codex/508-a-finite-model-for-weighted-divisor-squares.md)–[510](../collab/codex/510-an-adaptive-factor-count-before-fourier-inversion.md) 将带素因子权的平方和转到有限独立模型，用两个频率估计随 $r,b$ 移动的截点。在 504 的书面输入下，变换前只须保留 $\omega(c)\le3.31\log\min(\sqrt L,L/\log P^-(c))+\delta\log L$，代价 $O_\delta(A L^{-\delta/2})$。25 条局部 Lean 定理及复算通过，解析证明未独立复核，保留行上的两前缀之差待估。
