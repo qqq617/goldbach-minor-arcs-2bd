@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[574](../collab/codex/574-removing-repeated-sample-columns.md)–[578](../collab/codex/578-rational-differences-in-primitive-characters.md) 将第一盒样本写成两个素数上的矩阵，得到重复列和低秩部分的删法。六种频率坐标都有样本四次矩界，因而可联合删去异常频率。对有理数表给出本原乘法特征大筛，并把剩余条件写成 578 式 (3) 的有符号和。41 条局部 Lean 定理和五份复算通过，解析论证待独立复核。第一盒中心的绝对值界尚差 $.0025$，有符号上界待证。
+
 [569](../collab/codex/569-conditioning-on-common-projective-lines.md)–[573](../collab/codex/573-even-moments-for-integer-denominators.md) 将射影大筛推进到素数幂和一般整数模数。对乘积先取有限正交投影，用最小公倍数合计抵消归纳产生的阶乘。得到任意整数分母、任意有界联合系数的固定混合偶次矩，不限制素因子数和重数。43 条局部 Lean 定理和五份复算通过。解析证明待独立复核。第一盒中心的长差商段仅按点数作 Hölder 时，四次方仍差 $.005$，更高固定阶矩的另一项更大。
 
 [564](../collab/codex/564-weighted-rows-on-primitive-directions.md)–[568](../collab/codex/568-a-projective-sieve-on-product-spaces.md) 从非分离矩阵系数推进到每一对素数上任意逐坐标零均值的函数。按共用素数上的直线转入子格，得到对所有面积不变形变一致的射影大筛，常数项为 $M^2+S^4$，能量按每对的有限平方均值相加。另有投影对偶和矩形加性频率版。41 条局部 Lean 定理和五份复算通过。解析证明待复核，第一盒的实际样本仍须另估。

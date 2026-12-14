@@ -546,3 +546,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [573](573-even-moments-for-integer-denominators.md) 式 (1)–(2) | 未核 | 任意整数分母和联合有界频率系数的混合偶次矩，给出第一盒取任意固定矩阶时的两项费用。 |
 | [569](569-conditioning-on-common-projective-lines.md)–[573](573-even-moments-for-integer-denominators.md) 局部检查 | 已核，局部代数和复算 | 43 条 Lean 定理及五份复算，含 1,550 个容斥等式、5,209 个素数幂频率、46,185 个投影配对和 79,776 个互反相位。 |
 | [573](573-even-moments-for-integer-denominators.md) 以后 | **待证** | 长差商段仅按实际位置数做 Hölder，中心在四次方仍差 $.005$，六次方第二项为 $.33$。须另用同余或系数结构。总余式未证。 |
+| [574](574-removing-repeated-sample-columns.md) 式 (1)–(3) 与第 3 节 | 未核 | 扩大到两坐标确定的全部样本。按整除见证删重复列，剩余矩阵的算子范数允许删低秩部分。 |
+| [575](575-additive-energy-of-the-reciprocal-sample.md) 的样本四次矩 | 未核 | 两个有理等式各自按整数恒等或非零整数的素因子分开计数。 |
+| [576](576-mixed-coordinates-on-the-sample.md) 式 (1) | 未核 | 加法、乘法及第二坐标取逆后的六种组合，乘法能量由分母的最小公倍数控制。 |
+| [577](577-joint-frequency-masks-on-the-sample.md) 式 (2)–(3) | 未核 | 允许频率集合依赖两张表，联合删去大值、小值和稀疏频率。 |
+| [578](578-rational-differences-in-primitive-characters.md) 式 (1)–(2) 与第 3 节变换 | 未核 | 本原乘法特征上的有理数大筛。两素数差允许任意联合系数，样本变换保留两侧相位。 |
+| [574](574-removing-repeated-sample-columns.md)–[578](578-rational-differences-in-primitive-characters.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 3,780 个样本位置、六种坐标、52,432 个联合频率和 261 个本原特征。 |
+| [578](578-rational-differences-in-primitive-characters.md) 式 (3) | **待证** | 中间尺度的有符号配对只需单侧上界，绝对值 Cauchy 在中心尚差 $.0025$。总余式未证。 |
