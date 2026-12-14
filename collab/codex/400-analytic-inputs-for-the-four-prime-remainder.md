@@ -497,3 +497,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 式 (1)、(3) | 未核 | 原格二次矩与长尺度带权和相加。小公因子用 521 的第四矩，大公因子及整数斜率直接计数。 |
 | [534](534-the-unique-short-direction-in-the-first-box.md)–[538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 局部检查 | 已核，局部代数和复算 | 37 条局部 Lean 定理，3,927 个代表、146,043 个格内方向、44,415 条整数斜率、两类完整周期和 114,258 个带权有序对等。 |
 | [538](538-a-one-sided-deficit-on-the-long-lattice-scale.md) 以后 | **待证** | 538 式 (2) 是第一盒 56 的一个充分下界。中心整格的平均误差指数尚差 .01625，直接原样本的平方比值尚差 .0025。总余式未证。 |
+| [539](539-one-line-for-the-retained-right-prime.md) 式 (1)–(4) | 未核 | 固定短方向及第二枚右内素数，保留公共模数的唯一剩余类。从方向向量反求短素数用 $N<S$。 |
+| [540](540-the-fourier-sign-in-the-basis-of-the-retained-line.md) 式 (1)–(3) | 未核 | 基坐标内用全整数高斯权，可能取负的轴由 520 处理。异素数处有限傅里叶变换的行列式为 $Ar$。 |
+| [541](541-two-complete-periods-in-the-dual-diagonal.md) 式 (1)–(2) | 未核 | 长尺度对角按两个模 $s$ 的完整周期补全，主项 $s(s-1)H_s$。 |
+| [542](542-counting-after-adding-the-gaussian-weights.md) 式 (1) | 未核 | 小公因子用 521，唯一短方向和差的除数重数。大公因子整除 $Am$，另按第一坐标的倍数计数。 |
+| [543](543-the-single-row-and-its-reduced-frequencies.md) 式 (5)–(6) | 未核 | 只在实际一行作光滑补全，两次 Parseval 删去非单位频率和 $V A^{-.001}$ 以下的部分，保留带符号交叉和。 |
+| [539](539-one-line-for-the-retained-right-prime.md)–[543](543-the-single-row-and-its-reduced-frequencies.md) 局部检查 | 已核，局部代数和复算 | 38 条 Lean 定理，7,026 条直线、两类高斯变换、31,152 个非轴位置、4,024 个中国剩余频率等。 |
+| [543](543-the-single-row-and-its-reduced-frequencies.md) 以后 | **待证** | 第一盒 56 有 541 式 (4) 和 543 式 (2) 两个充分条件，保留实际素数后中心平方比值仍差 .0025 加固定小余量。总余式待证。 |

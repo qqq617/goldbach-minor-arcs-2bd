@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[539](../collab/codex/539-one-line-for-the-retained-right-prime.md)–[543](../collab/codex/543-the-single-row-and-its-reduced-frequencies.md) 保留第二枚右内素数和一条整数直线，反号变换后仍保有原样本精度。单行交叉和已去掉非单位频率和一段短频率，中心的指数范围为 $.1465$ 至 $.5725$，平方比值还差 $.0025$ 加固定余量。38 条局部 Lean 定理、五份复算通过。541 式 (4)、543 式 (2) 及整道余式未证，解析步骤待独立复核。
+
 [534](../collab/codex/534-the-unique-short-direction-in-the-first-box.md)–[538](../collab/codex/538-a-one-sided-deficit-on-the-long-lattice-scale.md) 在第一盒 56 型保留模 $A$ 的短方向。书面推导给出指数为 $A$ 的格上的反号等式、两端对角主项和 538 式 (3) 的平均误差。中心的整格单侧条件尚差 $.01625$ 加固定小余量。原样本的平方比值尚差 $.0025$，不能据此消去中心。37 条局部 Lean 定理和五份复算通过，解析输入仍待独立复核。
 
 [529](../collab/codex/529-a-residue-on-one-divisor-of-the-inner-product.md)–[533](../collab/codex/533-the-three-small-factors-in-the-five-slot-correction.md) 把指定的左素数与一个右因子合用，利用本原第四矩分开两枚 4 号素数。按书面输入，第一盒消去 036 和 445，右素数形式只余 531 式 (1) 的 56 型。整数形式可用三个独立右截点，五槽修正中两个拆分指数均在 $(.1498775,.1501225)$ 内。40 条局部 Lean 定理和五份复算通过。中心的 56 型和总余式待证，解析步骤尚未独立复核。
