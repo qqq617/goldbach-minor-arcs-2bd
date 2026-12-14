@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[477](../collab/codex/477-two-against-three-before-cutting-the-mobius-sum.md)–[478](../collab/codex/478-the-long-left-factor-in-a-single-interval.md) 在四枚原素数的最大指数 $w\ge.3746$ 时先保留两个完整 Möbius 前缀，再在五枚修正上作连续覆盖。在所列书面输入下，长段只须保留 $.145\le x\le y\le.155$、$.2862\le z\le.3015$、$.4030\le w\le.4169$、$\pi\ge.4932$ 的交，或使用 478 式 (4) 的五枚和。17 条局部定理通过 Lean，解析规约待复核。当前仍须逐个充分大偶数证明 $\mathcal H_4^{(478)}(A)=o(A)$。
+
 [475](../collab/codex/475-keeping-the-second-right-factor-in-the-level.md)–[476](../collab/codex/476-a-short-right-factor-beyond-the-old-diagonal.md) 将第二份右因子保留在谱层，得到短右内列的新界。$\nu\in[.435,.436],\sigma\in[.13,.15],q\in[.5615,.5625]$ 的参数盒满足判据。两个中心所需的内列更长，谱项仍超额。15 条 Lean 局部定理通过，保留 474 的余式。
 
 [473](../collab/codex/473-the-signed-transform-in-one-residue-class.md)–[474](../collab/codex/474-the-boundary-of-the-residue-window-at-the-second-box.md) 对两枚左素数在第二次平方内保留一条同余，换元后在层 $st$ 同时变换两种符号。在所用书面输入下得到 $I(A)=2\mathcal H_4^{(474)}(A)+O(A\log(2A)^{-1/2})$。23 个诊断点又通过 47.15 和 47.16。第二盒附近所选 $Z,T$ 的截面为 $4z+w+q\le1.9998$，中心的末次指数仍差 $1/4000$。13 条 Lean 定理只核局部代数。

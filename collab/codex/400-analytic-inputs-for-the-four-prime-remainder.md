@@ -391,3 +391,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [475](475-keeping-the-second-right-factor-in-the-level.md) 式 (1)、[476](476-a-short-right-factor-beyond-the-old-diagonal.md) 式 (2) | 未核 | 在 417 第一次平方后标记右列，先约掉差商与第二份右列的公因子再用 295 式 (3)，保留第二份右因子在谱层。 |
 | [475](475-keeping-the-second-right-factor-in-the-level.md)、[476](476-a-short-right-factor-beyond-the-old-diagonal.md) 的局部相位及参数 | 已核，局部代数和复算 | 15 条 Lean 局部定理。两个中心处所选右标记的非对角指数分别为 $+.09625,+.14025$，均未通过。 |
 | [476](476-a-short-right-factor-beyond-the-old-diagonal.md) 以后 | **待证** | 仍为逐个充分大偶数 $A$ 的 $\mathcal H_4^{(474)}(A)=o(A)$。 |
+| [477](477-two-against-three-before-cutting-the-mobius-sum.md) 式 (2) | 未核 | 在 335 还原真权时先保留完整 $e$ 区间。385 处理最大槽的整数列，302 在切 $e$ 以前处理两个前缀，417 的小差商只需足够大的对数幂。 |
+| [478](478-the-long-left-factor-in-a-single-interval.md) 式 (2)、(4) | 未核 | 在五枚修正上使用 398 的初始截点，按 445 延长，再合并 417、470 及三个右标记判据。需复核原格、前缀与三枚修正的合计次序。 |
+| [477](477-two-against-three-before-cutting-the-mobius-sum.md)–[478](478-the-long-left-factor-in-a-single-interval.md) 的局部不等式与连续覆盖 | 已核，局部代数和复算 | 17 条 Lean 局部定理。八支、68 个叶子，7 个使用余区，另检验 2,376 组前缀及 12,000 组放大选择。 |
+| [478](478-the-long-left-factor-in-a-single-interval.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(478)}(A)=o(A)$。 |
