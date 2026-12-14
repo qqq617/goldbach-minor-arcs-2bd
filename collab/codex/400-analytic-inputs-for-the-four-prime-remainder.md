@@ -539,3 +539,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [568](568-a-projective-sieve-on-product-spaces.md) 式 (1)–(4) | 未核 | 任意逐坐标零均值联合函数，固定共用素数上的直线后换到指数为该素数的子格。对偶为减去行列均值的投影。 |
 | [564](564-weighted-rows-on-primitive-directions.md)–[568](568-a-projective-sieve-on-product-spaces.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 18 次三因子换长、152,456 个四因子方向、5,405 个模直线类与 90 个直线置换。 |
 | [568](568-a-projective-sieve-on-product-spaces.md) 以后 | **待证** | 568 式 (4) 放宽了系数和区域，但还须对 534 的实际特殊样本取得额外节省。总余式未证。 |
+| [569](569-conditioning-on-common-projective-lines.md) 式 (2)–(3) | 未核 | 固定整个共有因子的射影直线，以子格上的本原方向放大。按实际删去的不同素数个数合计能量。 |
+| [570](570-a-squarefree-projective-large-sieve.md) 式 (1)–(5) | 未核 | 两边指定除数后先排除交叉整除。原侧与对偶侧同时吸收未知量，平方自由表的常数为 $C_0 k!(C_1\Lambda)^k$。 |
+| [571](571-primitive-components-at-prime-powers.md) 式 (1)–(2) | 未核 | 素数幂上在每个末级纤维减均值，换长用全模数，射线容斥用根基。随机指定各个素数的正指数。 |
+| [572](572-projective-moments-from-local-projections.md) 式 (1)–(3) | 未核 | 正交投影乘积，按每枚素数的最高出现次数控制局部二范数。最小公倍数的调和和抵消阶乘。 |
+| [573](573-even-moments-for-integer-denominators.md) 式 (1)–(2) | 未核 | 任意整数分母和联合有界频率系数的混合偶次矩，给出第一盒取任意固定矩阶时的两项费用。 |
+| [569](569-conditioning-on-common-projective-lines.md)–[573](573-even-moments-for-integer-denominators.md) 局部检查 | 已核，局部代数和复算 | 43 条 Lean 定理及五份复算，含 1,550 个容斥等式、5,209 个素数幂频率、46,185 个投影配对和 79,776 个互反相位。 |
+| [573](573-even-moments-for-integer-denominators.md) 以后 | **待证** | 长差商段仅按实际位置数做 Hölder，中心在四次方仍差 $.005$，六次方第二项为 $.33$。须另用同余或系数结构。总余式未证。 |

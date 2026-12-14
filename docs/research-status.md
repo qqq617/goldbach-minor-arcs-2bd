@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[569](../collab/codex/569-conditioning-on-common-projective-lines.md)–[573](../collab/codex/573-even-moments-for-integer-denominators.md) 将射影大筛推进到素数幂和一般整数模数。对乘积先取有限正交投影，用最小公倍数合计抵消归纳产生的阶乘。得到任意整数分母、任意有界联合系数的固定混合偶次矩，不限制素因子数和重数。43 条局部 Lean 定理和五份复算通过。解析证明待独立复核。第一盒中心的长差商段仅按点数作 Hölder 时，四次方仍差 $.005$，更高固定阶矩的另一项更大。
+
 [564](../collab/codex/564-weighted-rows-on-primitive-directions.md)–[568](../collab/codex/568-a-projective-sieve-on-product-spaces.md) 从非分离矩阵系数推进到每一对素数上任意逐坐标零均值的函数。按共用素数上的直线转入子格，得到对所有面积不变形变一致的射影大筛，常数项为 $M^2+S^4$，能量按每对的有限平方均值相加。另有投影对偶和矩形加性频率版。41 条局部 Lean 定理和五份复算通过。解析证明待复核，第一盒的实际样本仍须另估。
 
 [559](../collab/codex/559-removing-the-partial-zero-classes.md)–[563](../collab/codex/563-sparse-deletions-after-one-local-transform.md) 从第一盒实际区间的短平移出发，补入只在一个素因子上为零的剩余类，估出局部矩阵块。先变换一个素因子，每列可再删去最大的 $A^{.2567}$ 个坐标。另一侧取 $d=u$ 时，中心每列只需 $O(A^{.0276+o(1)})$ 个频率。41 条局部 Lean 定理和五份复算通过。解析推导待复核，整体平方和仍差中心指数 $.005$ 加任意固定幂余量。
