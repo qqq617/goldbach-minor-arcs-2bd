@@ -384,3 +384,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [472](472-the-long-column-on-the-right-divisor-axis.md) 式 (2)–(4) | 未核 | 将长内列的可行区间加入 445，在盒 I 用 $XY$ 标记 $Y$，放大指数 $.018$。 |
 | [471](471-two-restricted-projections-for-a-long-right-column.md)、[472](472-the-long-column-on-the-right-divisor-axis.md) 的局部计数与不等式 | 已核，局部代数和复算 | 11 条 Lean 局部定理。1,440 个完整周期、4,680 个可行性比较及 32 个端点组合。 |
 | [472](472-the-long-column-on-the-right-divisor-axis.md) 以后 | **待证** | 逐个充分大偶数 $A$ 的 $\mathcal H_4^{(472)}(A)=o(A)$。 |
+| [473](473-the-signed-transform-in-one-residue-class.md) 式 (2)、(5)–(6) | 未核 | 318 的单同余配 381 的整数换元，低 Maaß 尖点谱先按 351 恢复符号，按实际 Hecke 除数计 332 的长列费用。 |
+| [474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 式 (2) | 未核 | 用两枚真素数和外权 $l=be$，按 473 处理完整格，仍需上游穿格及端带输入。 |
+| [473](473-the-signed-transform-in-one-residue-class.md)、[474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 的局部换元及尺度 | 已核，局部代数和复算 | 13 条 Lean 局部定理。47.15、47.16 通过，第二盒中心的末次指数下限为 $1/4000$。 |
+| [474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(474)}(A)=o(A)$。 |

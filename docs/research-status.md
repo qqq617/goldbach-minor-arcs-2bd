@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[473](../collab/codex/473-the-signed-transform-in-one-residue-class.md)–[474](../collab/codex/474-the-boundary-of-the-residue-window-at-the-second-box.md) 对两枚左素数在第二次平方内保留一条同余，换元后在层 $st$ 同时变换两种符号。在所用书面输入下得到 $I(A)=2\mathcal H_4^{(474)}(A)+O(A\log(2A)^{-1/2})$。23 个诊断点又通过 47.15 和 47.16。第二盒附近所选 $Z,T$ 的截面为 $4z+w+q\le1.9998$，中心的末次指数仍差 $1/4000$。13 条 Lean 定理只核局部代数。
+
 [471](../collab/codex/471-two-restricted-projections-for-a-long-right-column.md)–[472](../collab/codex/472-the-long-column-on-the-right-divisor-axis.md) 在完整周期分别投影两份标签，放宽了右内列的长度限制。按所列书面输入，$(.15,.26,.289,.301;.5,.0625)$ 附近有新通过的整格。446 的盒 I 中心仍余 $(.1999,.20015)$，盒 II 中心不变。$\mathcal H_4^{(472)}=o(A)$ 待证。
 
 [468](../collab/codex/468-summing-the-hecke-divisors-after-two-transforms.md)–[470](../collab/codex/470-the-refined-dilation-window-for-four-prime-cells.md) 合计两列变换后的 Hecke 除数，在相同放大素数上先提出本征值。依赖清单所列书面输入，得到 $\mathcal H_4^{(470)}$。原 45 个诊断位置中有 22 个满足新判据，剩下的 23 个包括 446 的两个中心，最小费用仍为 $1/400$ 和 $3/400$。解析步骤仍待复核，$\mathcal H_4^{(470)}=o(A)$ 待证。
