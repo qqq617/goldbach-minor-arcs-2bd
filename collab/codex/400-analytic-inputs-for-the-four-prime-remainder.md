@@ -446,3 +446,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 式 (4) | 未核 | 配对或筛行在整行未平滑时作。保留小素因子后，可在各行选不同的平方自由积。先用 498 的两条带，再用 500 的正积。 |
 | [504](504-cutting-the-original-prime-row-at-the-product.md)–[505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 局部检查 | 已核，局部代数和复算 | 17 条 Lean 定理，49,146 组移动截点、45,841 次除数配对和 6,903 组反射端点等。 |
 | [505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 以后 | **待证** | 需对逐个充分大的偶数 $A$ 证明 504 式 (2) 或 505 式 (4) 的保留和为 $o(A)$。现已去掉 $c$ 为素数的行，仍有两枚素数及更长的积。 |
+| [506](506-tilting-one-and-two-divisors-near-moving-cutoffs.md) 式 (1) | 未核 | 在 500 上扩展指定因子到 $A^{1/8}$。固定两个平方自由除数的最小公倍数，分拆完整素数幂给出调和短段界。区分两商中较小者是否低于 $\exp(\sqrt L)$。 |
+| [507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 式 (2) | 未核 | 含 $p\le\exp(L^{.055})$ 的行先按 505 配对。在所有候选和不同大素因子积的对上分别用 $1.36,.68$，每个候选均由一份有序对支付。大素因子积只须保留一种。 |
+| [506](506-tilting-one-and-two-divisors-near-moving-cutoffs.md)–[507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 局部检查 | 已核，局部代数和复算 | 19 条 Lean 定理，41,248 对平方自由数、60,000 条对数分解、276,070 个端点候选及 9,816 次单射检查等。 |
+| [507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 估计 507 式 (2) 两项之和为 $o(A)$。小素因子分支仍有同一大素因子积之下的多个短除数，另一支仍有完全无小素因子的行。 |

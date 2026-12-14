@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[506](../collab/codex/506-tilting-one-and-two-divisors-near-moving-cutoffs.md)–[507](../collab/codex/507-a-single-large-prime-part-at-the-two-cutoffs.md) 对含有 $p\le\exp(L^{.055})$ 的缺段行，分别估计一个除数和一对除数。在 504 的书面输入下，这一支只须保留一个截点和一个由 $\ge\exp(L^{.12}/2)$ 的素数组成的积，误差 $O(A L^{-.002})$。另一支没有这样的 $p$。19 条局部 Lean 定理及复算通过，带权上界与两支余式仍待复核和推进。
+
 [504](../collab/codex/504-cutting-the-original-prime-row-at-the-product.md)–[505](../collab/codex/505-pairing-the-two-endpoints-before-the-odd-transform.md) 在原素数行扣去 $be\le A^{.529}$ 的前缀，再作缺段筛选。每行至少有平方自由除数 $A^{.029}<e\le U$ 且 $be>A^{.529}$，因此素数 $c$ 的行全部消失。505 先按一枚素因子配对，得到保留两端的奇频和。17 条局部 Lean 定理和有限复算通过，移动前缀的解析转移和上游输入待复核，余式仍未证。
 
 [502](../collab/codex/502-bessel-in-the-long-factor-of-the-modulus.md)–[503](../collab/codex/503-character-criteria-and-a-sparse-set-of-conductors.md) 将 497 的绝对偏差界在 $q\le A^{1-\beta}$ 上归到特征短和。沿 488–494 的书面输入，无立方因子的 $A$ 可逐点到 $A^{3/4-\delta}$，足够光滑的 $A$ 可到 $A^{1-\beta}$，一般 $A$ 的后一个范围允许 $[X,2X]$ 内 $O(X^{1-3\beta+\nu})$ 个例外。原权全窗仍未证。20 条局部 Lean 定理和有限复算通过，解析证明待核。
