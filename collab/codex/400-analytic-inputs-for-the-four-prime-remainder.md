@@ -518,3 +518,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [553](553-the-product-of-the-two-remaining-frequencies.md) 式 (1)–(3) | 未核 | 先缩短实际 $l$ 的计数，再按非负平方保留 $r\mid c$。合计短差值并用 487 式 (3)。 |
 | [549](549-the-twentieth-moment-of-the-reciprocal-centers.md)–[553](553-the-product-of-the-two-remaining-frequencies.md) 局部检查 | 已核，局部代数和复算 | 39 条 Lean 定理、五份复算，含 236,505 个位置、9,720 个投影、6,660 组 Ramanujan 项和 32,256 次差值表示。 |
 | [553](553-the-product-of-the-two-remaining-frequencies.md) 以后 | **待证** | 第一盒 $U=Z$ 的 549 式 (5) 或 $U=XY$ 的 553 式 (5) 仍须处理长频率。两种选列的节省不能相乘。完整余式待证。 |
+| [554](554-completing-every-solution-of-the-congruence.md) 式 (1)–(2) | 未核 | $U=Z$，加公倍数后放到同余全部解。补全时保留 $Ax\equiv0\bmod c$ 的异素数项，得到有符号的两列除数和。 |
+| [555](555-two-simultaneous-denominator-cutoffs.md) 式 (1)–(3) | 未核 | 取共同实变换尺度 $Z=C N/G$，连同 $v=0$ 同时约分。两列既约分母的乘积有下限。 |
+| [556](556-positive-weights-on-reduced-fractions.md) 式 (1)–(2) | 未核 | 先排除和 $st$ 不互素的分母，再还原到同一平方。正性要求在既约分母列，反演后的除数权允许为负。 |
+| [557](557-a-second-moment-on-products-of-frequencies.md) 式 (1)–(4) | 未核 | 用 522 的第四矩和大筛一起处理分母。公因子部分先固定除数再约分。中心乘积频率下端为 $.8185$。 |
+| [558](558-two-local-fourier-variables-at-the-sample.md) 式 (1)–(4) | 未核 | 保留 $g\mid u-d$。在两个整数坐标上取 Fourier 投影，由单射、522 和分母间距删去小分母及第二变量的例外集。 |
+| [554](554-completing-every-solution-of-the-congruence.md)–[558](558-two-local-fourier-variables-at-the-sample.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理、五份复算，含 269,996 个同余解、1,608 个非零约分项、756 个邻近分数对和 4,674 对 Fourier 变量。 |
+| [558](558-two-local-fourier-variables-at-the-sample.md) 以后 | **待证** | 第一盒可用 558 式 (5) 的平方积分上界或 557 式 (4) 的单侧估计。两种删频使用不同的权。完整余式未证。 |

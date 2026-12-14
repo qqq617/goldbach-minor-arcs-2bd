@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[554](../collab/codex/554-completing-every-solution-of-the-congruence.md)–[558](../collab/codex/558-two-local-fourier-variables-at-the-sample.md) 对第一盒的 $U=Z$ 标记先放到同余的全部解，得到两列除数和及既约分母上的正平方。放宽位置后用大筛可把中心的乘积频率下端提到 $.8185$。另从实际整除条件出发，第 558 篇把问题限制到两个 Fourier 变量的指定区域，平方积分比全局界节省 $A^{-.0054}$ 即够。41 条局部 Lean 定理和五份复算通过。书面规约待复核，所需的节省与总余式未证。
+
 [549](../collab/codex/549-the-twentieth-moment-of-the-reciprocal-centers.md)–[553](../collab/codex/553-the-product-of-the-two-remaining-frequencies.md) 对第一盒的两种选列分别处理倒数坐标和右素数给出的剩余类。$U=XY$ 时预选每个差商的 $g^{.78}$ 个单位类可以删除，保留 $r\mid c$ 后，中心最长差商段只剩两个频率的乘积指数至少 $.458$。第 550 篇的固定平移估计不能直接用于随 $c$ 变化的类。39 条局部 Lean 定理和五份复算通过。解析步骤待复核，长频率和总余式未证。
 
 [544](../collab/codex/544-smoothing-the-two-columns-on-the-determinant-line.md)–[548](../collab/codex/548-sparse-sets-in-the-last-additive-frequency.md) 在直线上补全两列并合成模 $lrst$ 的 Kloosterman 和。直接固定原第一坐标还可删去每组任意稀疏频率，第一盒中心 548 式 (4) 只需处理 $A^{.2665}<|j|\ll A^{.2725+o(1)}$。平方比值缺口仍为 $.0025$ 加固定余量。37 条局部 Lean 定理、五份复算通过。解析步骤待独立复核，总余式未证。
