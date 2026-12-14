@@ -426,3 +426,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [495](495-second-moment-of-the-sifted-full-prefix.md) 式 (1) | 未核 | 只在缺段集上对 Möbius 前缀取绝对值。筛后两矩、平方主项及去掉大乘积 $P$ 的 Euler 因子。 |
 | [493](493-the-full-prime-row-with-prescribed-right-divisors.md)–[495](495-second-moment-of-the-sifted-full-prefix.md) 局部检查 | 已核，局部代数和复算 | 24 条 Lean 定理。91,884 对前缀拆分、14,997 组路径费用、1,000 个 Gram 和、14,698 个筛样本和 8,000 个去因子系数等。 |
 | [495](495-second-moment-of-the-sifted-full-prefix.md) 以后 | **待证** | 在 493 式 (8) 的早期输入下需证 $P(A;\mathcal Z_K)=o(A)$。495 对整个右素数窗只给 $O_\eta(A L^{1/2+\eta})$，逐偶数目标未证。 |
+| [496](496-marking-the-cofactor-outside-an-arbitrary-modulus.md) 式 (1) | 未核 | 标记 $p\nmid j$，先将中心和真项都转到 $j\mid h$，再删去 $a,j$ 的交叠条件。模数完整保留在记录权一侧。核对变区间分离和 $jk\le A^{2/3-\delta}$ 的余量。 |
+| [497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 式 (1)、(6) | 未核 | 每个模数独立取绝对值和区间上确界。小因子短中心、缺段商的筛计数及全部模数分解。依赖 496 和图上比较。 |
+| [496](496-marking-the-cofactor-outside-an-arbitrary-modulus.md)–[497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 局部检查 | 已核，局部代数和复算 | 18 条 Lean 定理。95,942 个选择、7,248 个平方位置、1,245 组局部密度、654 个区间重建及整数端点等。 |
+| [497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 以后 | **待证** | 497 式 (6) 全窗质量达到两个对数幂。保留前缀符号时 495 仍需约半个对数幂的额外节省。 |
