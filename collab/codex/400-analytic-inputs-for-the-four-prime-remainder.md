@@ -412,3 +412,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [487](487-averaging-the-quotient-at-the-right-level.md) 式 (2) | 未核 | 层为 $Qv$ 时先合并 $w$，再按 $\kappa\mid v$ 同时限制两列。需核带双限制的谱输入、间距行和及原方差中的 $G_0/F$ 费用。 |
 | [487](487-averaging-the-quotient-at-the-right-level.md) 局部检查 | 已核，局部代数和复算 | 10 条 Lean 定理。94,172 个间距与行和、29,194 个限制块、40,000 对列的费用及三行指数。 |
 | [487](487-averaging-the-quotient-at-the-right-level.md) 以后 | **待证** | 逐个充分大的偶数 $A$ 消去 399 的四枚余式或 486 的有符号组合。446 的两处中心在 487 中仍分别差 $.0725$ 与 $.1065$ 次幂。 |
+| [488](488-primitive-roots-in-the-lattice-of-the-shift.md) 式 (4) | 未核 | 模 $A$ 的格只对普通互素且首坐标为单位的根取迹。核第一行原始剩余对密度、舍入及实位置中的 $Az_2/u$。 |
+| [489](489-minor-arcs-with-width-depending-on-both-labels.md) 式 (1) | 未核 | P 第 4 节的路径算子沿用所有格中原始位置，重查根替换、暂存指标去重、实格盒、式 (8) 的变弧宽及恢复补槽。主弧尚保留 $A$ 倍的同余。 |
+| [488](488-primitive-roots-in-the-lattice-of-the-shift.md)–[489](489-minor-arcs-with-width-depending-on-both-labels.md) 局部检查 | 已核，局部代数和复算 | 21 条 Lean 定理，64,620 个格坐标、17,559 个区间类计数、19,188 个原始行、5,128 对比较位置和 20,324 组频率变换等。 |
+| [489](489-minor-arcs-with-width-depending-on-both-labels.md) 以后 | **待证** | 在 $A-x$ 有指定素因子时还要将 (1) 的主弧与 488 的中心除数权配对。没有这些素因子的部分及原无条件余式仍待证。 |
