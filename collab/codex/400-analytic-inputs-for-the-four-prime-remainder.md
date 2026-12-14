@@ -388,3 +388,6 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 式 (2) | 未核 | 用两枚真素数和外权 $l=be$，按 473 处理完整格，仍需上游穿格及端带输入。 |
 | [473](473-the-signed-transform-in-one-residue-class.md)、[474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 的局部换元及尺度 | 已核，局部代数和复算 | 13 条 Lean 局部定理。47.15、47.16 通过，第二盒中心的末次指数下限为 $1/4000$。 |
 | [474](474-the-boundary-of-the-residue-window-at-the-second-box.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(474)}(A)=o(A)$。 |
+| [475](475-keeping-the-second-right-factor-in-the-level.md) 式 (1)、[476](476-a-short-right-factor-beyond-the-old-diagonal.md) 式 (2) | 未核 | 在 417 第一次平方后标记右列，先约掉差商与第二份右列的公因子再用 295 式 (3)，保留第二份右因子在谱层。 |
+| [475](475-keeping-the-second-right-factor-in-the-level.md)、[476](476-a-short-right-factor-beyond-the-old-diagonal.md) 的局部相位及参数 | 已核，局部代数和复算 | 15 条 Lean 局部定理。两个中心处所选右标记的非对角指数分别为 $+.09625,+.14025$，均未通过。 |
+| [476](476-a-short-right-factor-beyond-the-old-diagonal.md) 以后 | **待证** | 仍为逐个充分大偶数 $A$ 的 $\mathcal H_4^{(474)}(A)=o(A)$。 |

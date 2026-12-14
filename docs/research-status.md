@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[475](../collab/codex/475-keeping-the-second-right-factor-in-the-level.md)–[476](../collab/codex/476-a-short-right-factor-beyond-the-old-diagonal.md) 将第二份右因子保留在谱层，得到短右内列的新界。$\nu\in[.435,.436],\sigma\in[.13,.15],q\in[.5615,.5625]$ 的参数盒满足判据。两个中心所需的内列更长，谱项仍超额。15 条 Lean 局部定理通过，保留 474 的余式。
+
 [473](../collab/codex/473-the-signed-transform-in-one-residue-class.md)–[474](../collab/codex/474-the-boundary-of-the-residue-window-at-the-second-box.md) 对两枚左素数在第二次平方内保留一条同余，换元后在层 $st$ 同时变换两种符号。在所用书面输入下得到 $I(A)=2\mathcal H_4^{(474)}(A)+O(A\log(2A)^{-1/2})$。23 个诊断点又通过 47.15 和 47.16。第二盒附近所选 $Z,T$ 的截面为 $4z+w+q\le1.9998$，中心的末次指数仍差 $1/4000$。13 条 Lean 定理只核局部代数。
 
 [471](../collab/codex/471-two-restricted-projections-for-a-long-right-column.md)–[472](../collab/codex/472-the-long-column-on-the-right-divisor-axis.md) 在完整周期分别投影两份标签，放宽了右内列的长度限制。按所列书面输入，$(.15,.26,.289,.301;.5,.0625)$ 附近有新通过的整格。446 的盒 I 中心仍余 $(.1999,.20015)$，盒 II 中心不变。$\mathcal H_4^{(472)}=o(A)$ 待证。
