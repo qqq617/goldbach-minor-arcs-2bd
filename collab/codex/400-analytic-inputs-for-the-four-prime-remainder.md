@@ -476,3 +476,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [523](523-removing-the-entire-second-box-by-primitive-classes.md) 式 (2)–(5) | 未核 | 417、517、518 的第一轮方差和原像，按两个公因数分块。单素数情形所有原像可逆，四次方费用 $H^2/V+H^3/N^2$。446 第二盒三个字串全部通过。 |
 | [520](520-a-fourier-sign-with-positive-ray-sums.md)–[523](523-removing-the-entire-second-box-by-primitive-classes.md) 局部检查 | 已核，局部代数和复算 | 32 条 Lean 定理、24 组平面换长、278,100 个方向、4,608 个模式、253,480 个互反相位、45,819 个原位置及 16 个端点等。 |
 | [523](523-removing-the-entire-second-box-by-primitive-classes.md) 以后 | **待证** | 第一盒尚有 519 式 (1) 的三项。523 新判据取第三枚左素数和右编号 6 时，即使在最有利端点也超出 $.00435$。完整余式未消去。 |
+| [524](524-six-mobius-factors-in-a-fourth-power.md) 式 (1)–(3) | 未核 | 六个两两公因数各作一次 Möbius 展开，按边依次用 Cauchy，传给所有倍数子和的二次范数。 |
+| [525](525-large-divisors-on-primitive-rays.md) 式 (1) | 未核 | 互素频率的局部投影。大除数限制斜率所在的剩余类，整数方向另算，本原性使 $c=1$。 |
+| [526](526-prescribed-divisors-lower-the-number-of-primes.md) 式 (2)–(4) | 未核 | 按 $x=i c+r y$ 分组并换成 $(c,a y)$，真除数使素因子数下降。指数 $-1$ 的除数节省足以支付方向修正。 |
+| [527](527-a-primitive-fourth-moment-for-squarefree-denominators.md) 式 (1) | 未核 | 在 520 的正方向权上对平方自由分母归纳，按互素四元组分配小除数并吸收变化的对偶尺度，最后按频率公因数求调和和。 |
+| [528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 式 (2)–(4) | 未核 | 417 的第一轮方差加本原第四矩，先截极大平方因子，再固定平方自由分解中的平方根。任意整数内列只须 $f>0,\ 2h<\sigma,\ 3h<2\nu$，配合 398 和 417 覆盖 (4)。 |
+| [524](524-six-mobius-factors-in-a-fourth-power.md)–[528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 局部检查 | 已核，局部代数和复算 | 40 条 Lean 定理，1,125,576 个六元组、38,840 个同余位置、55,952 个本原像、41,544 个频率、358,676 个相位及四段端点等。 |
+| [528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 以后 | **待证** | (4) 覆盖第二盒并扩大到连续区间，第一盒中心 $2z-y=.320$ 仍超出 $.312$。完整余式仍待证明。 |

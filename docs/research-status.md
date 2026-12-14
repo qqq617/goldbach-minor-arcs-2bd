@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[524](../collab/codex/524-six-mobius-factors-in-a-fourth-power.md)–[528](../collab/codex/528-the-integer-right-column-and-a-continuous-four-slot-region.md) 在本原第四矩中用六个两两公因数及倍数子和按素因子数归纳。按书面输入，任意整数右内列也可用 $f>0,\ 2h<\sigma,\ 3h<2\nu$，在 528 式 (4) 的连续区域消去原格，含第二盒及 $(.155,.260,.286,.299;.5,.0625)$。40 条局部 Lean 定理和五份复算通过。解析证明尚未独立复核，第一盒及总余式待证。
+
 [520](../collab/codex/520-a-fourier-sign-with-positive-ray-sums.md)–[523](../collab/codex/523-removing-the-entire-second-box-by-primitive-classes.md) 用 Fourier 变换反号而沿本原方向求和为正的径向权，同时控制两边的第四矩。右内列为素数时实际样本全在可逆类，四次方相对费用为 $H^2/V+H^3/N^2$。在 446、417 等书面输入下，第二盒的 $45,135,1115$ 及原和均为任意对数精度的小量。32 条局部 Lean 定理与四份复算通过，解析证明尚未独立复核。第一盒及完整余式仍待证。
 
 [518](../collab/codex/518-reduced-fractions-for-a-composite-right-column.md)–[519](../collab/codex/519-the-second-left-prime-at-the-right-cut.md) 将射影样本估计推广到右素数乘一个整数，区分独立权和联合权。按 446、417、517 等书面输入，两盒的六项只需留 $y+a+v-q<.00001$，其中 $a$ 为 $e=jP$ 中 $j$ 的指数，$v$ 为右长因子指数。第二盒还须 $v>.29390$，故 $v+a<.29556,\ a<.00166$。16 条局部 Lean 定理与复算通过。两盒及总余式仍待证。
