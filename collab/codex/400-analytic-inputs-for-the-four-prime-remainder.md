@@ -399,3 +399,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [480](480-the-entire-remainder-with-free-integer-factors.md) 式 (4) | 未核 | 逐格用 417 或 moments/009、011 消去越界。408、390 删右补积过小的长列。保持 $b$ 粗糙到 402 已将全部左槽换权，最后撤去长列上的粗糙限制。 |
 | [479](479-one-truncation-for-the-prime-and-the-mobius-weight.md)–[480](480-the-entire-remainder-with-free-integer-factors.md) 卷积及尺度 | 已核，局部代数和复算 | 25 条 Lean 局部定理。549,389 组联合系数、1,497,603 个越界、71 个区间顶点和 24 个补积顶点。 |
 | [480](480-the-entire-remainder-with-free-integer-factors.md) 以后 | **待证** | 对逐个充分大的偶数 $A$ 证明 $\mathcal U_4(A)-\mathcal U_5(A)=o(A)$。长列为自由整数，仍有短系数、端点、中心及有符号合计。 |
+| [481](481-five-primes-from-a-short-parent.md) 式 (2) | 未核 | 一槽拆开的短段上先作 302 两个前缀，再按 417、418、470 和 478 的选择消去 (3) 外的格。补积可带分列原权。 |
+| [482](482-six-primes-with-the-original-distinguished-slot.md) 式 (1)–(2) | 未核 | 六枚上保留原指定对数权，前缀、324 窄带与 370 窄带分开合计。后段从 319 的真素数步骤到 378 均需独立左区间，363 用 442 的订正。 |
+| [481](481-five-primes-from-a-short-parent.md)–[482](482-six-primes-with-the-original-distinguished-slot.md) 五枚覆盖及六、七枚尺度 | 已核，局部代数和复算 | 17 条 Lean 局部定理。五支 45 个末端，2 个不能还原父格。8,000 组费用比较，556,992 组六枚及 309,048 组七枚检查。 |
+| [482](482-six-primes-with-the-original-distinguished-slot.md) 以后 | **待证** | 合并两种来源并控制 (3) 所在五枚和及短段粗糙四槽的合计，或证明 480 所需的 $o(A)$ 界。 |

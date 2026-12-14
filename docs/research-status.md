@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[481](../collab/codex/481-five-primes-from-a-short-parent.md)–[482](../collab/codex/482-six-primes-with-the-original-distinguished-slot.md) 在完整 $e$ 区间打开短段的四槽。依所列书面输入，同时拆开两个或三个位置可消去。只拆一个位置时，所留五枚落回 478 式 (3) 的区间。两种来源的重数、原权与合计仍须处理。五支连续覆盖和六、七枚尺度的 17 条 Lean 局部定理已通过。
+
 [479](../collab/codex/479-one-truncation-for-the-prime-and-the-mobius-weight.md)–[480](../collab/codex/480-the-entire-remainder-with-free-integer-factors.md) 在 478 式 (4) 的两族格上，给出 $I(A)=2(\mathcal U_4-\mathcal U_5)+O(A L^{-1/2})$ 的书面规约。左右长列都换成自由正整数，右侧的短系数共用 $cd\le A^{q-\nu+.0002}$，每列 $B_i$ 满足 $b/B_i>A^{.1403}$。已核 25 条 Lean 局部定理。前缀、光滑列、穿格及谱估计仍依赖书面输入，两个整数和之差为 $o(A)$ 尚待证明。
 
 [477](../collab/codex/477-two-against-three-before-cutting-the-mobius-sum.md)–[478](../collab/codex/478-the-long-left-factor-in-a-single-interval.md) 在四枚原素数的最大指数 $w\ge.3746$ 时先保留两个完整 Möbius 前缀，再在五枚修正上作连续覆盖。在所列书面输入下，长段只须保留 $.145\le x\le y\le.155$、$.2862\le z\le.3015$、$.4030\le w\le.4169$、$\pi\ge.4932$ 的交，或使用 478 式 (4) 的五枚和。17 条局部定理通过 Lean，解析规约待复核。当前仍须逐个充分大偶数证明 $\mathcal H_4^{(478)}(A)=o(A)$。
