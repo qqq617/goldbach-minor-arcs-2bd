@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[520](../collab/codex/520-a-fourier-sign-with-positive-ray-sums.md)–[523](../collab/codex/523-removing-the-entire-second-box-by-primitive-classes.md) 用 Fourier 变换反号而沿本原方向求和为正的径向权，同时控制两边的第四矩。右内列为素数时实际样本全在可逆类，四次方相对费用为 $H^2/V+H^3/N^2$。在 446、417 等书面输入下，第二盒的 $45,135,1115$ 及原和均为任意对数精度的小量。32 条局部 Lean 定理与四份复算通过，解析证明尚未独立复核。第一盒及完整余式仍待证。
+
 [518](../collab/codex/518-reduced-fractions-for-a-composite-right-column.md)–[519](../collab/codex/519-the-second-left-prime-at-the-right-cut.md) 将射影样本估计推广到右素数乘一个整数，区分独立权和联合权。按 446、417、517 等书面输入，两盒的六项只需留 $y+a+v-q<.00001$，其中 $a$ 为 $e=jP$ 中 $j$ 的指数，$v$ 为右长因子指数。第二盒还须 $v>.29390$，故 $v+a<.29556,\ a<.00166$。16 条局部 Lean 定理与复算通过。两盒及总余式仍待证。
 
 [514](../collab/codex/514-projective-poisson-summation-away-from-integral-slopes.md)–[517](../collab/codex/517-a-right-prime-and-the-actual-projective-sample.md) 在二维 Poisson 换长时扣掉整数斜率，再同时放大模数和剩余类，得到素数分母和的第四矩。取实际差商样本后，右内素数判据的主要条件为 $2h<\min(\nu,\sigma)$。在 446 等书面输入下，第二盒三项都只须留编号 5 的代表指数 $>.29390$ 的部分，原上限 $.29580$。32 条局部 Lean 定理及复算通过，解析论证未独立复核，第一盒及完整余式仍待证。

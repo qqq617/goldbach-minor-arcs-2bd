@@ -470,3 +470,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [519](519-the-second-left-prime-at-the-right-cut.md) 式 (1)–(2) | 未核 | 在 446 的两盒取第二枚左素数与右长因子乘 $j$，逐项重验 417 的小正余量。五项也可用 518。盒 II 另用 517 的第三枚左素数。 |
 | [518](518-reduced-fractions-for-a-composite-right-column.md)–[519](519-the-second-left-prime-at-the-right-cut.md) 局部检查 | 已核，局部代数和复算 | 16 条 Lean 定理及 69,105 个原位置、255,277 个双同余和相位、432 组尺度、72 组端点等。 |
 | [519](519-the-second-left-prime-at-the-right-cut.md) 以后 | **待证** | 两盒保留 $y+a+v-q<.00001$，盒 II 另须 $v>.29390$。完整四素数余式及 513 的三段仍未消去。 |
+| [520](520-a-fourier-sign-with-positive-ray-sums.md) 式 (1)–(4) | 未核 | 二维径向高斯导数变换反号，一维 Poisson 给正的方向和。配对伸缩，按本原方向分组后保留非互素倍数的 Möbius 修正。 |
+| [521](521-the-fourth-moment-on-primitive-directions.md) 式 (1)、(4) | 未核 | 本原第四矩。零差的整数斜率只在 $c=1$，按短方向支付修正。固定窄比例素数表，将变化的对偶尺度分为共同模式，用双边正矩上确界吸收。 |
+| [522](522-primitive-residues-and-bounded-common-factors.md) 式 (1)、(3) | 未核 | 计短边，按单位类换代表。公因子分块时先删掉整除公因子的分母，再约分，满表费用为 $1+S^3 H/C^2$ 乘随机尺度。 |
+| [523](523-removing-the-entire-second-box-by-primitive-classes.md) 式 (2)–(5) | 未核 | 417、517、518 的第一轮方差和原像，按两个公因数分块。单素数情形所有原像可逆，四次方费用 $H^2/V+H^3/N^2$。446 第二盒三个字串全部通过。 |
+| [520](520-a-fourier-sign-with-positive-ray-sums.md)–[523](523-removing-the-entire-second-box-by-primitive-classes.md) 局部检查 | 已核，局部代数和复算 | 32 条 Lean 定理、24 组平面换长、278,100 个方向、4,608 个模式、253,480 个互反相位、45,819 个原位置及 16 个端点等。 |
+| [523](523-removing-the-entire-second-box-by-primitive-classes.md) 以后 | **待证** | 第一盒尚有 519 式 (1) 的三项。523 新判据取第三枚左素数和右编号 6 时，即使在最有利端点也超出 $.00435$。完整余式未消去。 |
