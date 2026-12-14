@@ -409,3 +409,6 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [486](486-the-last-prime-past-the-joint-cutoff.md) 式 (5)、(9) | 未核 | 在 483 的粗糙槽上先做 417、418、485。五槽越界用 (7) 保持内列为素数或整个短积。右侧 479 不加筛，最后在 484 后恢复全部左窗口并用 402。 |
 | [483](483-nine-parents-of-the-same-five-primes.md)–[486](486-the-last-prime-past-the-joint-cutoff.md) 局部检查 | 已核，局部代数和复算 | 共 35 条 Lean 定理。11,556 个还原，44,489 个相位，1,400 个周期，770 个仿射检查，275 个右截断顶点，299,603 个越界及 29,176 组联合权。 |
 | [486](486-the-last-prime-past-the-joint-cutoff.md) 以后 | **待证** | 逐个充分大的偶数 $A$ 证明 $2\mathcal V_4(A)-\mathcal V_5(A)=o(A)$。五槽在真右权上仍可能有接近 $A^{1/16}$ 的单个大素因子。 |
+| [487](487-averaging-the-quotient-at-the-right-level.md) 式 (2) | 未核 | 层为 $Qv$ 时先合并 $w$，再按 $\kappa\mid v$ 同时限制两列。需核带双限制的谱输入、间距行和及原方差中的 $G_0/F$ 费用。 |
+| [487](487-averaging-the-quotient-at-the-right-level.md) 局部检查 | 已核，局部代数和复算 | 10 条 Lean 定理。94,172 个间距与行和、29,194 个限制块、40,000 对列的费用及三行指数。 |
+| [487](487-averaging-the-quotient-at-the-right-level.md) 以后 | **待证** | 逐个充分大的偶数 $A$ 消去 399 的四枚余式或 486 的有符号组合。446 的两处中心在 487 中仍分别差 $.0725$ 与 $.1065$ 次幂。 |

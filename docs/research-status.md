@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[487](../collab/codex/487-averaging-the-quotient-at-the-right-level.md) 在右因子留层时合并差商，在第 2 节谱输入及前述规约下将 476 的最后费用降低 $A^{f/2}$ 倍。$(\nu,\sigma,q)=(.435,.16,.5625)$ 处指数降至 $-.0125$，446 的两个中心仍为正。10 条局部 Lean 定理和有限复算通过，双限制的谱估计及解析结论待核。
+
 [483](../collab/codex/483-nine-parents-of-the-same-five-primes.md)–[486](../collab/codex/486-the-last-prime-past-the-joint-cutoff.md) 将五枚修正的九个来源按对数权合并。在所列书面输入下得到 $I=2\mathcal V_4-\mathcal V_5+O(AL^{-1/2})$。左边恰为四或五列自由整数及短容斥，右边不再筛小素数。五槽的 $e$ 只有一个自由整数列，前缀 $\le A^{.0032}$。若保留原来的右素数，该列可取素数，系数按 [486 式 (9)](../collab/codex/486-the-last-prime-past-the-joint-cutoff.md) 改变。35 条局部 Lean 定理及有理数复算已过，解析估计和有符号合计的 $o(A)$ 界仍待核证。
 
 [481](../collab/codex/481-five-primes-from-a-short-parent.md)–[482](../collab/codex/482-six-primes-with-the-original-distinguished-slot.md) 在完整 $e$ 区间打开短段的四槽。依所列书面输入，同时拆开两个或三个位置可消去。只拆一个位置时，所留五枚落回 478 式 (3) 的区间。两种来源的重数、原权与合计仍须处理。五支连续覆盖和六、七枚尺度的 17 条 Lean 局部定理已通过。
