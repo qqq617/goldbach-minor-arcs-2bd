@@ -504,3 +504,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [543](543-the-single-row-and-its-reduced-frequencies.md) 式 (5)–(6) | 未核 | 只在实际一行作光滑补全，两次 Parseval 删去非单位频率和 $V A^{-.001}$ 以下的部分，保留带符号交叉和。 |
 | [539](539-one-line-for-the-retained-right-prime.md)–[543](543-the-single-row-and-its-reduced-frequencies.md) 局部检查 | 已核，局部代数和复算 | 38 条 Lean 定理，7,026 条直线、两类高斯变换、31,152 个非轴位置、4,024 个中国剩余频率等。 |
 | [543](543-the-single-row-and-its-reduced-frequencies.md) 以后 | **待证** | 第一盒 56 有 541 式 (4) 和 543 式 (2) 两个充分条件，保留实际素数后中心平方比值仍差 .0025 加固定小余量。总余式待证。 |
+| [544](544-smoothing-the-two-columns-on-the-determinant-line.md) 式 (2)、(5)–(6) | 未核 | 行列式标号先取非负大权再放宽至整数 $d,b$。合数 $r$ 的平面公因子需先提取 $(r,g)$。 |
+| [545](545-combining-the-two-prime-columns-at-one-modulus.md) 式 (1)–(2) | 未核 | 两个素数有限变换合成模 $st$ 的 Kloosterman 和，保留互反产生的实相位。 |
+| [546](546-the-single-kloosterman-sum-after-two-completions.md) 式 (1)–(3) | 未核 | $b$ 方向只留零频，补全 $d$ 后合成模 $lrst$ 的一个和。允许 $A$ 和 $lr$ 有公因子。 |
+| [547](547-two-parts-of-the-common-factor-after-smoothing.md) 式 (1) | 未核 | 两个来源的公因子分开计数，平行短方向的重数按 $A$ 的除数计，521 合计所有 $(r,g)$。 |
+| [548](548-sparse-sets-in-the-last-additive-frequency.md) 式 (2)–(3) | 未核 | 固定实际 $u,r$，模 $lr$ 的进程补全。用 Parseval 及 522 的本原第四矩删每个位置选出的稀疏频率。 |
+| [544](544-smoothing-the-two-columns-on-the-determinant-line.md)–[548](548-sparse-sets-in-the-last-additive-frequency.md) 局部检查 | 已核，局部代数和复算 | 37 条 Lean 定理，148,380 个移位、4,059 个模式、228 个合并和、36,456 个平面位置及 855 组稀疏投影等。 |
+| [548](548-sparse-sets-in-the-last-additive-frequency.md) 以后 | **待证** | 第一盒中心可在 548 式 (4) 只留最后频率指数 $.2665$ 至 $.2725$，尚差平方比值 $.0025$ 加固定余量。高频部分和完整余式待证。 |
