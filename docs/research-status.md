@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[508](../collab/codex/508-a-finite-model-for-weighted-divisor-squares.md)–[510](../collab/codex/510-an-adaptive-factor-count-before-fourier-inversion.md) 将带素因子权的平方和转到有限独立模型，用两个频率估计随 $r,b$ 移动的截点。在 504 的书面输入下，变换前只须保留 $\omega(c)\le3.31\log\min(\sqrt L,L/\log P^-(c))+\delta\log L$，代价 $O_\delta(A L^{-\delta/2})$。25 条局部 Lean 定理及复算通过，解析证明未独立复核，保留行上的两前缀之差待估。
+
 [506](../collab/codex/506-tilting-one-and-two-divisors-near-moving-cutoffs.md)–[507](../collab/codex/507-a-single-large-prime-part-at-the-two-cutoffs.md) 对含有 $p\le\exp(L^{.055})$ 的缺段行，分别估计一个除数和一对除数。在 504 的书面输入下，这一支只须保留一个截点和一个由 $\ge\exp(L^{.12}/2)$ 的素数组成的积，误差 $O(A L^{-.002})$。另一支没有这样的 $p$。19 条局部 Lean 定理及复算通过，带权上界与两支余式仍待复核和推进。
 
 [504](../collab/codex/504-cutting-the-original-prime-row-at-the-product.md)–[505](../collab/codex/505-pairing-the-two-endpoints-before-the-odd-transform.md) 在原素数行扣去 $be\le A^{.529}$ 的前缀，再作缺段筛选。每行至少有平方自由除数 $A^{.029}<e\le U$ 且 $be>A^{.529}$，因此素数 $c$ 的行全部消失。505 先按一枚素因子配对，得到保留两端的奇频和。17 条局部 Lean 定理和有限复算通过，移动前缀的解析转移和上游输入待复核，余式仍未证。

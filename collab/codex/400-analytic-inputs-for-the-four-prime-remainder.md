@@ -450,3 +450,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 式 (2) | 未核 | 含 $p\le\exp(L^{.055})$ 的行先按 505 配对。在所有候选和不同大素因子积的对上分别用 $1.36,.68$，每个候选均由一份有序对支付。大素因子积只须保留一种。 |
 | [506](506-tilting-one-and-two-divisors-near-moving-cutoffs.md)–[507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 局部检查 | 已核，局部代数和复算 | 19 条 Lean 定理，41,248 对平方自由数、60,000 条对数分解、276,070 个端点候选及 9,816 次单射检查等。 |
 | [507](507-a-single-large-prime-part-at-the-two-cutoffs.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 估计 507 式 (2) 两项之和为 $o(A)$。小素因子分支仍有同一大素因子积之下的多个短除数，另一支仍有完全无小素因子的行。 |
+| [508](508-a-finite-model-for-weighted-divisor-squares.md) 式 (1) | 未核 | 在完整平方和上放大原行，有限截断后用 CRT，在两个除数的最小公倍数上强制命中。概率为 $g(p)/(p-2+g(p))$，尾部先用固定阶除数矩。 |
+| [509](509-a-moving-prefix-under-the-weighted-prime-law.md) 式 (1)–(2) | 未核 | 508 的有限模型中保留两个频率和三个余弦。中段用带余项素数定理，平方均值处理整数端点，频率差的积分给出 $1/X$。 |
+| [510](510-an-adaptive-factor-count-before-fourier-inversion.md) 式 (1)–(2) | 未核 | 第 494 篇的有限避开条件及 509 的两个权，最小素因子作分组，配合 504 得变换前共同适用的限制。 |
+| [508](508-a-finite-model-for-weighted-divisor-squares.md)–[510](510-an-adaptive-factor-count-before-fourier-inversion.md) 局部检查 | 已核，局部代数和复算 | 25 条 Lean 定理。40 个完整周期、1,930 个平方项、144 个相关、1,056,275 对频率、10,447 组网格及 10,000 个前缀等。 |
+| [510](510-an-adaptive-factor-count-before-fourier-inversion.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 将 510 式 (2) 的带符号差估为 $o(A)$。因子数上界只限制需要相消的行。 |
