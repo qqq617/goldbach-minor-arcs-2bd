@@ -483,3 +483,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 式 (2)–(4) | 未核 | 417 的第一轮方差加本原第四矩，先截极大平方因子，再固定平方自由分解中的平方根。任意整数内列只须 $f>0,\ 2h<\sigma,\ 3h<2\nu$，配合 398 和 417 覆盖 (4)。 |
 | [524](524-six-mobius-factors-in-a-fourth-power.md)–[528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 局部检查 | 已核，局部代数和复算 | 40 条 Lean 定理，1,125,576 个六元组、38,840 个同余位置、55,952 个本原像、41,544 个频率、358,676 个相位及四段端点等。 |
 | [528](528-the-integer-right-column-and-a-continuous-four-slot-region.md) 以后 | **待证** | (4) 覆盖第二盒并扩大到连续区间，第一盒中心 $2z-y=.320$ 仍超出 $.312$。完整余式仍待证明。 |
+| [529](529-a-residue-on-one-divisor-of-the-inner-product.md) 式 (1) | 未核 | 类只限制乘积的指定因子。异标记用差的除数计数，同标记用公因子支付所有差商。非零补全用 295 式 (3)。 |
+| [530](530-a-left-prime-with-one-right-factor-removes-036.md) 式 (2)–(3) | 未核 | 417 第一次方差后，把左素数与第一份右内列的一个因子合并。先取小公因子，再指定左剩余类。以此消去第一盒 036。 |
+| [531](531-only-one-right-pair-in-the-first-box.md) 式 (2) | 未核 | 445 在两枚 4 号之间拆开后用 528。56 两端用 470、471 及 307 的严格余量，中间的短除数另用 528。 |
+| [532](532-three-independent-right-cutoffs-in-the-first-box.md) 式 (4)、(6)–(7) | 未核 | 447 的右侧截断与 448 的左修正。把短除数分别移过公共模数，得到三个独立截点。降左粗糙阈值用 484。 |
+| [533](533-the-three-small-factors-in-the-five-slot-correction.md) 式 (1)–(3) | 未核 | 五槽修正先在真素数上取三枚短因子的最小者，再在留下的原位置恢复有序整数列和负二分之一系数。 |
+| [529](529-a-residue-on-one-divisor-of-the-inner-product.md)–[533](533-the-three-small-factors-in-the-five-slot-correction.md) 局部检查 | 已核，局部代数和复算 | 40 条 Lean 定理，55,188 个逆元相位、61,238 个换元、两端及短截点位置、19,440 个有序格测试等。 |
+| [533](533-the-three-small-factors-in-the-five-slot-correction.md) 以后 | **待证** | 第一盒只余 56 的式 (1) 区域（531），另一写法为 533 式 (3)。中心点和完整余式仍待证明。 |

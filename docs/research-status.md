@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[529](../collab/codex/529-a-residue-on-one-divisor-of-the-inner-product.md)–[533](../collab/codex/533-the-three-small-factors-in-the-five-slot-correction.md) 把指定的左素数与一个右因子合用，利用本原第四矩分开两枚 4 号素数。按书面输入，第一盒消去 036 和 445，右素数形式只余 531 式 (1) 的 56 型。整数形式可用三个独立右截点，五槽修正中两个拆分指数均在 $(.1498775,.1501225)$ 内。40 条局部 Lean 定理和五份复算通过。中心的 56 型和总余式待证，解析步骤尚未独立复核。
+
 [524](../collab/codex/524-six-mobius-factors-in-a-fourth-power.md)–[528](../collab/codex/528-the-integer-right-column-and-a-continuous-four-slot-region.md) 在本原第四矩中用六个两两公因数及倍数子和按素因子数归纳。按书面输入，任意整数右内列也可用 $f>0,\ 2h<\sigma,\ 3h<2\nu$，在 528 式 (4) 的连续区域消去原格，含第二盒及 $(.155,.260,.286,.299;.5,.0625)$。40 条局部 Lean 定理和五份复算通过。解析证明尚未独立复核，第一盒及总余式待证。
 
 [520](../collab/codex/520-a-fourier-sign-with-positive-ray-sums.md)–[523](../collab/codex/523-removing-the-entire-second-box-by-primitive-classes.md) 用 Fourier 变换反号而沿本原方向求和为正的径向权，同时控制两边的第四矩。右内列为素数时实际样本全在可逆类，四次方相对费用为 $H^2/V+H^3/N^2$。在 446、417 等书面输入下，第二盒的 $45,135,1115$ 及原和均为任意对数精度的小量。32 条局部 Lean 定理与四份复算通过，解析证明尚未独立复核。第一盒及完整余式仍待证。
