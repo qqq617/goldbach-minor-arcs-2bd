@@ -553,3 +553,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [578](578-rational-differences-in-primitive-characters.md) 式 (1)–(2) 与第 3 节变换 | 未核 | 本原乘法特征上的有理数大筛。两素数差允许任意联合系数，样本变换保留两侧相位。 |
 | [574](574-removing-repeated-sample-columns.md)–[578](578-rational-differences-in-primitive-characters.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 3,780 个样本位置、六种坐标、52,432 个联合频率和 261 个本原特征。 |
 | [578](578-rational-differences-in-primitive-characters.md) 式 (3) | **待证** | 中间尺度的有符号配对只需单侧上界，绝对值 Cauchy 在中心尚差 $.0025$。总余式未证。 |
+| [579](579-two-coordinate-rational-dilations.md) 式 (1)–(3) | 未核 | 两坐标上分别作有理数伸缩。第二个有理等式成立时，再在模第一枚素数下读出两个伸缩参数的比值。 |
+| [580](580-large-values-on-dilated-samples.md) 式 (1)–(3) | 未核 | 固定共同表，先逐点选两指标矩形，再与伸缩样本对偶。允许任意多有界高度的候选。 |
+| [581](581-first-box-with-exceptional-targets.md) 式 (1)–(2) | 未核 | 第一盒所有整格共用至多 $B^{.005285+\epsilon}$ 个例外整数。乘积窗在第一次平方前拆节点，混合项补全后再按素数对合计。 |
+| [582](582-short-ratios-on-prime-differences.md) 式 (1)–(3) | 未核 | 短分子分母的长度乘积至多 $A^{.127}$ 时，两素数差的联合大筛，重数按两个频率和短分母的最大公因子支付。 |
+| [583](583-variable-weights-on-short-dilations.md) 式 (1) | 未核 | 短伸缩之间独立选择素数表，对不同素数直接用加性平方和，同一素数另计零差和非零差。 |
+| [579](579-two-coordinate-rational-dilations.md)–[583](583-variable-weights-on-short-dilations.md) 局部检查 | 已核，局部代数和复算 | 46 条 Lean 定理及五份复算，含 65,046 个碰撞、3,186 个最大值位置、3,696 组同余、54,720 个伸缩标签和 3,024 项配对。 |
+| [583](583-variable-weights-on-short-dilations.md) 以后 | **待证** | 尚不能排除指定 $A$ 或乘数 $1$ 为例外。直接复制两个频率时，相位相同的重数消去潜在增益。第一盒的逐点条件和总余式仍待证。 |

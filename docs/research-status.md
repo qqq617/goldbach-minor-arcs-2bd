@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[579](../collab/codex/579-two-coordinate-rational-dilations.md)–[583](../collab/codex/583-variable-weights-on-short-dilations.md) 按两枚素数分别统计伸缩样本的碰撞。在所列解析输入下，第一盒原和全部整格在 $[B,2B]$ 内共用至多 $O_{J,\epsilon}(B^{.005285+\epsilon})$ 个例外偶数，其余整数有任意对数节省。另对长度乘积至多 $A^{.127}$ 的短伸缩证明加权平方和界，允许每个参数独立选择系数。46 条局部 Lean 定理及五份复算通过，解析证明待独立复核。逐个指定 $A$ 的估计及总余式仍待证。
+
 [574](../collab/codex/574-removing-repeated-sample-columns.md)–[578](../collab/codex/578-rational-differences-in-primitive-characters.md) 将第一盒样本写成两个素数上的矩阵，得到重复列和低秩部分的删法。六种频率坐标都有样本四次矩界，因而可联合删去异常频率。对有理数表给出本原乘法特征大筛，并把剩余条件写成 578 式 (3) 的有符号和。41 条局部 Lean 定理和五份复算通过，解析论证待独立复核。第一盒中心的绝对值界尚差 $.0025$，有符号上界待证。
 
 [569](../collab/codex/569-conditioning-on-common-projective-lines.md)–[573](../collab/codex/573-even-moments-for-integer-denominators.md) 将射影大筛推进到素数幂和一般整数模数。对乘积先取有限正交投影，用最小公倍数合计抵消归纳产生的阶乘。得到任意整数分母、任意有界联合系数的固定混合偶次矩，不限制素因子数和重数。43 条局部 Lean 定理和五份复算通过。解析证明待独立复核。第一盒中心的长差商段仅按点数作 Hölder 时，四次方仍差 $.005$，更高固定阶矩的另一项更大。
