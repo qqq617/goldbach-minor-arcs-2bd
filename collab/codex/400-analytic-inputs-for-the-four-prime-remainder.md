@@ -466,3 +466,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [517](517-a-right-prime-and-the-actual-projective-sample.md) 式 (2)、(6) | 未核 | 417 第 2–4 节和 476 的第一次方差，保留单位条件和非零差。差商与第二份左积互素使实际样本原像数只有除数级。516 取满表参数，在 446 第二盒三项同时去掉 $\sigma\le.29390$ 的格。 |
 | [514](514-projective-poisson-summation-away-from-integral-slopes.md)–[517](517-a-right-prime-and-the-actual-projective-sample.md) 局部检查 | 已核，局部代数和复算 | 32 条 Lean 定理，1,023 个局部频率、604,800 个互异单项式、167,232 个对偶类、283,840 个放大相位、216,010 组双同余及 16 个盒端点等。 |
 | [517](517-a-right-prime-and-the-actual-projective-sample.md) 以后 | **待证** | 第二盒 517 式 (6) 仍有 $\sigma\in(.29390,.29580]$ 的部分，第一盒及总余式也未消去。513 的三段是另一种完整表述。 |
+| [518](518-reduced-fractions-for-a-composite-right-column.md) 式 (2)、(4) | 未核 | 右内列取整数乘一枚素数，把整数放进样本的分母，按它和差商的公因数分块。独立权与联合权的第四矩费用相差一个整数列的长度。 |
+| [519](519-the-second-left-prime-at-the-right-cut.md) 式 (1)–(2) | 未核 | 在 446 的两盒取第二枚左素数与右长因子乘 $j$，逐项重验 417 的小正余量。五项也可用 518。盒 II 另用 517 的第三枚左素数。 |
+| [518](518-reduced-fractions-for-a-composite-right-column.md)–[519](519-the-second-left-prime-at-the-right-cut.md) 局部检查 | 已核，局部代数和复算 | 16 条 Lean 定理及 69,105 个原位置、255,277 个双同余和相位、432 组尺度、72 组端点等。 |
+| [519](519-the-second-left-prime-at-the-right-cut.md) 以后 | **待证** | 两盒保留 $y+a+v-q<.00001$，盒 II 另须 $v>.29390$。完整四素数余式及 513 的三段仍未消去。 |

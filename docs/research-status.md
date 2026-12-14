@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[518](../collab/codex/518-reduced-fractions-for-a-composite-right-column.md)–[519](../collab/codex/519-the-second-left-prime-at-the-right-cut.md) 将射影样本估计推广到右素数乘一个整数，区分独立权和联合权。按 446、417、517 等书面输入，两盒的六项只需留 $y+a+v-q<.00001$，其中 $a$ 为 $e=jP$ 中 $j$ 的指数，$v$ 为右长因子指数。第二盒还须 $v>.29390$，故 $v+a<.29556,\ a<.00166$。16 条局部 Lean 定理与复算通过。两盒及总余式仍待证。
+
 [514](../collab/codex/514-projective-poisson-summation-away-from-integral-slopes.md)–[517](../collab/codex/517-a-right-prime-and-the-actual-projective-sample.md) 在二维 Poisson 换长时扣掉整数斜率，再同时放大模数和剩余类，得到素数分母和的第四矩。取实际差商样本后，右内素数判据的主要条件为 $2h<\min(\nu,\sigma)$。在 446 等书面输入下，第二盒三项都只须留编号 5 的代表指数 $>.29390$ 的部分，原上限 $.29580$。32 条局部 Lean 定理及复算通过，解析论证未独立复核，第一盒及完整余式仍待证。
 
 [511](../collab/codex/511-averaging-the-lower-product-away-from-the-upper-cut.md)–[513](../collab/codex/513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 在 $b>A^{.4665}$ 处平均乘积下端。对 $P^-(c)\le A^{1/Q}$ 只留一个固定的 $U$ 截点，其余行可把两端同时光滑化。取 $\ell=1+\log L,\ Q=\ell^2$ 时，后一支只用 $\ell^8$ 个正频率及 $\omega(c)\le14\log\ell$，总误差 $O(A/\ell)$。23 条局部 Lean 定理及复算通过，书面输入未独立复核，三段相消仍待证。
