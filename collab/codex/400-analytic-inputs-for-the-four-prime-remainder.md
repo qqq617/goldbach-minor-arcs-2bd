@@ -560,3 +560,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [583](583-variable-weights-on-short-dilations.md) 式 (1) | 未核 | 短伸缩之间独立选择素数表，对不同素数直接用加性平方和，同一素数另计零差和非零差。 |
 | [579](579-two-coordinate-rational-dilations.md)–[583](583-variable-weights-on-short-dilations.md) 局部检查 | 已核，局部代数和复算 | 46 条 Lean 定理及五份复算，含 65,046 个碰撞、3,186 个最大值位置、3,696 组同余、54,720 个伸缩标签和 3,024 项配对。 |
 | [583](583-variable-weights-on-short-dilations.md) 以后 | **待证** | 尚不能排除指定 $A$ 或乘数 $1$ 为例外。直接复制两个频率时，相位相同的重数消去潜在增益。第一盒的逐点条件和总余式仍待证。 |
+| [584](584-fourth-moment-on-inverse-rows.md) 式 (1)–(3) | 未核 | 放宽第二坐标，第一坐标只限倒数。重复分母由逐行正交和非零整数的除数计数支付。 |
+| [585](585-mixed-moments-off-the-zero-class.md) 式 (1)–(4) | 未核 | 不同表的非零类混合偶次矩，按约分长度改变大筛所用表数。相同两张表的第四矩费用为 $(C^2+C S^2)(S H)^2$。 |
+| [586](586-fejer-rows-with-composite-moduli.md) 式 (1)–(3) | 未核 | 用三角权放宽两列为整数。对第二列因子正交后只含一个 Kloosterman 和，允许两列模数有公因子。 |
+| [587](587-divisor-averages-in-inverse-rows.md) 式 (1)–(2) | 未核 | 在固定既约点上，按被约去的公因子和短区间代表的乘积计数。大公因子贡献可删。 |
+| [588](588-arithmetic-progressions-in-the-row-transform.md) 式 (1)–(2) | 未核 | 公差并入移位，倒数窗口控制等差数列。可删总长至多 $A^{.0219}$、段数至多 $A^{.0119}$ 的不交数列。 |
+| [584](584-fourth-moment-on-inverse-rows.md)–[588](588-arithmetic-progressions-in-the-row-transform.md) 局部检查 | 已核，局部代数和复算 | 45 条 Lean 定理及五份复算，含 27,488 个频率命中、75,357 个约分相位、11,286 个三角权位置、16,920 个乘积窗口及 94,080 个等差和。 |
+| [586](586-fejer-rows-with-composite-moduli.md) 式 (4) 及 [588](588-arithmetic-progressions-in-the-row-transform.md) 第 3 节 | **待证** | 只留较长频率时仍需四枚不同素数的有符号单侧估计。指定 $A$ 的第一盒及总余式未证。 |
