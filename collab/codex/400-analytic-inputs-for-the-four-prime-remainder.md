@@ -416,3 +416,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [489](489-minor-arcs-with-width-depending-on-both-labels.md) 式 (1) | 未核 | P 第 4 节的路径算子沿用所有格中原始位置，重查根替换、暂存指标去重、实格盒、式 (8) 的变弧宽及恢复补槽。主弧尚保留 $A$ 倍的同余。 |
 | [488](488-primitive-roots-in-the-lattice-of-the-shift.md)–[489](489-minor-arcs-with-width-depending-on-both-labels.md) 局部检查 | 已核，局部代数和复算 | 21 条 Lean 定理，64,620 个格坐标、17,559 个区间类计数、19,188 个原始行、5,128 对比较位置和 20,324 组频率变换等。 |
 | [489](489-minor-arcs-with-width-depending-on-both-labels.md) 以后 | **待证** | 在 $A-x$ 有指定素因子时还要将 (1) 的主弧与 488 的中心除数权配对。没有这些素因子的部分及原无条件余式仍待证。 |
+| [490](490-positive-major-arcs-at-the-full-shift.md) 式 (1)、(9) | 未核 | 每个分母对应新层正交投影，模 $Ad$ 按 $(y,Ad)$ 分层，保留所有例外特征。需核实频测度和实际短区间上的系数为 1 的 Bessel 界。 |
+| [491](491-the-output-coefficients-at-sparse-shift-characters.md) 式 (1) | 未核 | 固定模 $d$ 的两类后引入模 $a$ 的本原特征。先合并诱导重复，短列固定大模特征，长列对全部不同乘积作均方。 |
+| [492](492-centered-right-divisors-after-one-sided-marking.md) 式 (1) | 未核 | 先在模型整体上截短记录，后逐特征用 Burgess 的 $r=3$。需核记录权与 $j$ 重叠时的公倍数、主特征和误差次序。 |
+| [490](490-positive-major-arcs-at-the-full-shift.md)–[492](492-centered-right-divisors-after-one-sided-marking.md) 局部检查 | 已核，局部代数和复算 | 25 条 Lean 定理。13,473 个层卷积、60,604 个平移类、45,094 个诱导项和 113,860 个公倍数整除检验等。 |
+| [492](492-centered-right-divisors-after-one-sided-marking.md) 以后 | **待证** | 488 的带标记估计已有书面论证。接回原式时仍需处理 $a$ 与 $e$ 的重叠、短中心和缺少标记的真项。全窗的 $o(A)$ 目标未证。 |

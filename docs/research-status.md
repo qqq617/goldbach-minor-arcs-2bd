@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[490](../collab/codex/490-positive-major-arcs-at-the-full-shift.md)–[492](../collab/codex/492-centered-right-divisors-after-one-sided-marking.md) 在 489 的路径估计下给出 488 式 (1) 的带标记估计。按模 $Ad$ 的正交投影重写主弧，长列同时控制全部例外特征，再用 Burgess 界估计记录权下的中心除数和。25 条局部 Lean 定理及有限复算通过。该估计要求 $A-x$ 有指定素因子，未覆盖原窗中缺少标记的真项，也未形式化解析部分。
+
 [488](../collab/codex/488-primitive-roots-in-the-lattice-of-the-shift.md)–[489](../collab/codex/489-minor-arcs-with-width-depending-on-both-labels.md) 研究右端有指定小素数因子的辅助和。以平移量 $A$ 为格行列式，对根作不等长的区间计数。使用 [OpenAI 预印本第 4 节](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026/paper.pdf) 的路径展开和算子估计，写出弧宽随两枚标签积改变的次弧替换。21 条局部 Lean 定理及有限复算已过，解析推广待独立核对。这一步保留模 $A$ 的主弧条件，不涉及右端缺少标记的整数。
 
 [487](../collab/codex/487-averaging-the-quotient-at-the-right-level.md) 在右因子留层时合并差商，在第 2 节谱输入及前述规约下将 476 的最后费用降低 $A^{f/2}$ 倍。$(\nu,\sigma,q)=(.435,.16,.5625)$ 处指数降至 $-.0125$，446 的两个中心仍为正。10 条局部 Lean 定理和有限复算通过，双限制的谱估计及解析结论待核。
