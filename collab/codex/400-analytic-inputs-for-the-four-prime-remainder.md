@@ -395,3 +395,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [478](478-the-long-left-factor-in-a-single-interval.md) 式 (2)、(4) | 未核 | 在五枚修正上使用 398 的初始截点，按 445 延长，再合并 417、470 及三个右标记判据。需复核原格、前缀与三枚修正的合计次序。 |
 | [477](477-two-against-three-before-cutting-the-mobius-sum.md)–[478](478-the-long-left-factor-in-a-single-interval.md) 的局部不等式与连续覆盖 | 已核，局部代数和复算 | 17 条 Lean 局部定理。八支、68 个叶子，7 个使用余区，另检验 2,376 组前缀及 12,000 组放大选择。 |
 | [478](478-the-long-left-factor-in-a-single-interval.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 证明 $\mathcal H_4^{(478)}(A)=o(A)$。 |
+| [479](479-one-truncation-for-the-prime-and-the-mobius-weight.md) 式 (2) | 未核 | 右素数和 Möbius 权共用光滑部分的截点。用卷积逆分开长整数，先在 $s_G(be)\le D$ 内相乘，再分别在两边按首次越界分列。 |
+| [480](480-the-entire-remainder-with-free-integer-factors.md) 式 (4) | 未核 | 逐格用 417 或 moments/009、011 消去越界。408、390 删右补积过小的长列。保持 $b$ 粗糙到 402 已将全部左槽换权，最后撤去长列上的粗糙限制。 |
+| [479](479-one-truncation-for-the-prime-and-the-mobius-weight.md)–[480](480-the-entire-remainder-with-free-integer-factors.md) 卷积及尺度 | 已核，局部代数和复算 | 25 条 Lean 局部定理。549,389 组联合系数、1,497,603 个越界、71 个区间顶点和 24 个补积顶点。 |
+| [480](480-the-entire-remainder-with-free-integer-factors.md) 以后 | **待证** | 对逐个充分大的偶数 $A$ 证明 $\mathcal U_4(A)-\mathcal U_5(A)=o(A)$。长列为自由整数，仍有短系数、端点、中心及有符号合计。 |

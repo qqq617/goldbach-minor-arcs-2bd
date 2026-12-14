@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[479](../collab/codex/479-one-truncation-for-the-prime-and-the-mobius-weight.md)–[480](../collab/codex/480-the-entire-remainder-with-free-integer-factors.md) 在 478 式 (4) 的两族格上，给出 $I(A)=2(\mathcal U_4-\mathcal U_5)+O(A L^{-1/2})$ 的书面规约。左右长列都换成自由正整数，右侧的短系数共用 $cd\le A^{q-\nu+.0002}$，每列 $B_i$ 满足 $b/B_i>A^{.1403}$。已核 25 条 Lean 局部定理。前缀、光滑列、穿格及谱估计仍依赖书面输入，两个整数和之差为 $o(A)$ 尚待证明。
+
 [477](../collab/codex/477-two-against-three-before-cutting-the-mobius-sum.md)–[478](../collab/codex/478-the-long-left-factor-in-a-single-interval.md) 在四枚原素数的最大指数 $w\ge.3746$ 时先保留两个完整 Möbius 前缀，再在五枚修正上作连续覆盖。在所列书面输入下，长段只须保留 $.145\le x\le y\le.155$、$.2862\le z\le.3015$、$.4030\le w\le.4169$、$\pi\ge.4932$ 的交，或使用 478 式 (4) 的五枚和。17 条局部定理通过 Lean，解析规约待复核。当前仍须逐个充分大偶数证明 $\mathcal H_4^{(478)}(A)=o(A)$。
 
 [475](../collab/codex/475-keeping-the-second-right-factor-in-the-level.md)–[476](../collab/codex/476-a-short-right-factor-beyond-the-old-diagonal.md) 将第二份右因子保留在谱层，得到短右内列的新界。$\nu\in[.435,.436],\sigma\in[.13,.15],q\in[.5615,.5625]$ 的参数盒满足判据。两个中心所需的内列更长，谱项仍超额。15 条 Lean 局部定理通过，保留 474 的余式。
