@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[500](../collab/codex/500-positive-products-on-the-prime-row.md)–[501](../collab/codex/501-removing-small-and-repeated-factors-by-frequency.md) 给出带指定除数的正权筛估计，写明逐个 $A$ 的局部因子。沿 494、498–499 的书面路线，可在 $n\le L^{.19}$ 的奇频中只保留无 $\le\exp(\sqrt L)$ 素因子的平方自由 $c$，在全部频率限制 $c/\operatorname{rad}(c)$ 和不同素因子的个数。所取参数保持比较误差 $O(A L^{-1/64})$。保留和未证为 $o(A)$。19 条局部 Lean 定理与有限复算通过，全称渐近式未形式化。
+
 [498](../collab/codex/498-sifting-both-factors-at-a-moving-divisor-cutoff.md)–[499](../collab/codex/499-an-odd-fourier-sum-of-finite-euler-products.md) 在 493–494 的书面输入下同时筛窄带内的右除数及其商。全窗改变 Möbius 截点，若每个 $b$ 的对数变化至多 $L^{-\sigma}$，误差 $\ll_\sigma A L^{-\sigma/2}$。据此用正三角核把原素数行化为 $O(L^{1+\sigma})$ 个奇频率上的有限 Euler 积和。常数项逐行相消，奇频合计仍待证。18 条局部 Lean 定理和有限复算通过，完整估计未形式化。
 
 [496](../collab/codex/496-marking-the-cofactor-outside-an-arbitrary-modulus.md)–[497](../collab/codex/497-absolute-averages-with-the-residue-equal-to-the-shift.md) 的书面推导把标记移到模数以外。在 488–494 的输入下，对于 $q\le A^{2/3-\delta}$、$(q,A)=1$，原两素数行在 $rv\equiv A\bmod q$ 上的中心差，逐模取绝对值并允许独立子区间，权 $0\le w_q\le L^C\tau(q)^C$ 下总计 $\ll A L^{-1/2+\eta}\sum w_q/q + A L^{-J}$。这里的留数固定为同一个平移量。这个界尚不足以合计全窗带符号前缀。18 条局部 Lean 定理和有限核对通过，平均估计及上游图论证仍待复核。

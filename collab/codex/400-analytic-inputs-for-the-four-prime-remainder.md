@@ -434,3 +434,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [499](499-an-odd-fourier-sum-of-finite-euler-products.md) 式 (1)、(4) | 未核 | 用正的四次三角核平均平移截点。近端用 498，远端用母整数除数和。取完整除数集后逐行消去常数。式 (4) 另用 moments/002 等早期比较。 |
 | [498](498-sifting-both-factors-at-a-moving-divisor-cutoff.md)–[499](499-an-odd-fourier-sum-of-finite-euler-products.md) 局部检查 | 已核，局部代数和复算 | 18 条 Lean 定理。1,811 组变端点、964,656 次互素、4,247 个核值、9,607 个有限 Euler 积等。 |
 | [499](499-an-odd-fourier-sum-of-finite-euler-products.md) 以后 | **待证** | 需对逐个充分大的偶数证明 499 式 (1) 有限奇频和为 $o(A)$，或证明 495 的完整前缀有足够的额外抵消。 |
+| [500](500-positive-products-on-the-prime-row.md) 式 (1) | 未核 | 每个 $r,b$ 上分组容斥，同时筛 $c$ 与 $v$。按小素因子积首次越过阈值分类，保留 $w$ 的重数和 $A$ 的局部因子。这一步不依赖格路径。 |
+| [501](501-removing-small-and-repeated-factors-by-frequency.md) 式 (1)–(3) | 未核 | 先在原前缀上按 494 留缺段，再由 498 第 3 节控制卷积。500 及素数定理给逐频正积界，三类取绝对值的费用可合计。 |
+| [500](500-positive-products-on-the-prime-row.md)–[501](501-removing-small-and-repeated-factors-by-frequency.md) 局部检查 | 已核，局部代数和复算 | 19 条 Lean 定理。138,600 个类、21,998 个分解、43,125 个重复部分的见证除数和 5,000 个带条件 Euler 积等。 |
+| [501](501-removing-small-and-repeated-factors-by-frequency.md) 以后 | **待证** | 501 的保留和仍含 $c$ 为一枚大素数的全部行，需按原系数与其余项合计证明 $o(A)$。 |
