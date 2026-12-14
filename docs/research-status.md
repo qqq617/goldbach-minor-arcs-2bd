@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[498](../collab/codex/498-sifting-both-factors-at-a-moving-divisor-cutoff.md)–[499](../collab/codex/499-an-odd-fourier-sum-of-finite-euler-products.md) 在 493–494 的书面输入下同时筛窄带内的右除数及其商。全窗改变 Möbius 截点，若每个 $b$ 的对数变化至多 $L^{-\sigma}$，误差 $\ll_\sigma A L^{-\sigma/2}$。据此用正三角核把原素数行化为 $O(L^{1+\sigma})$ 个奇频率上的有限 Euler 积和。常数项逐行相消，奇频合计仍待证。18 条局部 Lean 定理和有限复算通过，完整估计未形式化。
+
 [496](../collab/codex/496-marking-the-cofactor-outside-an-arbitrary-modulus.md)–[497](../collab/codex/497-absolute-averages-with-the-residue-equal-to-the-shift.md) 的书面推导把标记移到模数以外。在 488–494 的输入下，对于 $q\le A^{2/3-\delta}$、$(q,A)=1$，原两素数行在 $rv\equiv A\bmod q$ 上的中心差，逐模取绝对值并允许独立子区间，权 $0\le w_q\le L^C\tau(q)^C$ 下总计 $\ll A L^{-1/2+\eta}\sum w_q/q + A L^{-J}$。这里的留数固定为同一个平移量。这个界尚不足以合计全窗带符号前缀。18 条局部 Lean 定理和有限核对通过，平均估计及上游图论证仍待复核。
 
 [493](../collab/codex/493-the-full-prime-row-with-prescribed-right-divisors.md)–[495](../collab/codex/495-second-moment-of-the-sifted-full-prefix.md) 回到 [288 式中的两素数行](../collab/codex/288-full-window-roadmap.md)，保留右侧完整 Möbius 前缀。沿用 489 的书面算子论证，允许标记上限为 $\exp(L^\theta)$，固定 $\theta<1/2$。对任意右素数子集 $\mathcal B'$，495 给出 $\sum_{b\in\mathcal B'}(\log b)|S_b|\ll_{\eta,J} A L^{-1/2+\eta}\sum_{b\in\mathcal B'}(\log b)/b+A L^{-J}$。全窗仍差约半个对数幂，回到冻结命题另需核前期余因子估计。24 条局部 Lean 定理及有限复算通过，完整渐近界待复核。

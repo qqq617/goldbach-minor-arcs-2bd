@@ -430,3 +430,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 式 (1)、(6) | 未核 | 每个模数独立取绝对值和区间上确界。小因子短中心、缺段商的筛计数及全部模数分解。依赖 496 和图上比较。 |
 | [496](496-marking-the-cofactor-outside-an-arbitrary-modulus.md)–[497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 局部检查 | 已核，局部代数和复算 | 18 条 Lean 定理。95,942 个选择、7,248 个平方位置、1,245 组局部密度、654 个区间重建及整数端点等。 |
 | [497](497-absolute-averages-with-the-residue-equal-to-the-shift.md) 以后 | **待证** | 497 式 (6) 全窗质量达到两个对数幂。保留前缀符号时 495 仍需约半个对数幂的额外节省。 |
+| [498](498-sifting-both-factors-at-a-moving-divisor-cutoff.md) 式 (1) | 未核 | 积性权与大素因子部分的联合权可分离。在缺段时先固定 $e$ 筛商，再筛窄带内的 $e$，两次分开核取整。 |
+| [499](499-an-odd-fourier-sum-of-finite-euler-products.md) 式 (1)、(4) | 未核 | 用正的四次三角核平均平移截点。近端用 498，远端用母整数除数和。取完整除数集后逐行消去常数。式 (4) 另用 moments/002 等早期比较。 |
+| [498](498-sifting-both-factors-at-a-moving-divisor-cutoff.md)–[499](499-an-odd-fourier-sum-of-finite-euler-products.md) 局部检查 | 已核，局部代数和复算 | 18 条 Lean 定理。1,811 组变端点、964,656 次互素、4,247 个核值、9,607 个有限 Euler 积等。 |
+| [499](499-an-odd-fourier-sum-of-finite-euler-products.md) 以后 | **待证** | 需对逐个充分大的偶数证明 499 式 (1) 有限奇频和为 $o(A)$，或证明 495 的完整前缀有足够的额外抵消。 |
