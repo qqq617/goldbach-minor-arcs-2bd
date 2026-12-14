@@ -511,3 +511,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [548](548-sparse-sets-in-the-last-additive-frequency.md) 式 (2)–(3) | 未核 | 固定实际 $u,r$，模 $lr$ 的进程补全。用 Parseval 及 522 的本原第四矩删每个位置选出的稀疏频率。 |
 | [544](544-smoothing-the-two-columns-on-the-determinant-line.md)–[548](548-sparse-sets-in-the-last-additive-frequency.md) 局部检查 | 已核，局部代数和复算 | 37 条 Lean 定理，148,380 个移位、4,059 个模式、228 个合并和、36,456 个平面位置及 855 组稀疏投影等。 |
 | [548](548-sparse-sets-in-the-last-additive-frequency.md) 以后 | **待证** | 第一盒中心可在 548 式 (4) 只留最后频率指数 $.2665$ 至 $.2725$，尚差平方比值 $.0025$ 加固定余量。高频部分和完整余式待证。 |
+| [549](549-the-twentieth-moment-of-the-reciprocal-centers.md) 式 (2)–(5) | 未核 | $U=Z$ 时将倒数坐标的区间中心放在 $u\bar g$，在外素数上平均至二十阶，删去稀疏频率及过大、过小的中心系数。 |
+| [550](550-the-residue-of-the-second-right-prime.md) 式 (2) | 未核 | $U=XY$、右内列为编号 5 素数。固定实平移的非对角系数绝对值和，用 285、348、350 和 388 的谱输入。 |
+| [551](551-counting-before-the-residue-average.md) 式 (2)–(4) | 未核 | 预选类可在原位置先计数。随 $c$ 改变的频率只用正性及有限 Fourier 反演，不能在 550 先选随 $c$ 改变的类。 |
+| [552](552-averaging-the-inverse-over-the-outer-prime.md) 式 (1)–(5) | 未核 | 每个非零频率按 $r$ 完整平均，强幂数及 Ramanujan 和计四阶矩。保留谱层的两列整除。 |
+| [553](553-the-product-of-the-two-remaining-frequencies.md) 式 (1)–(3) | 未核 | 先缩短实际 $l$ 的计数，再按非负平方保留 $r\mid c$。合计短差值并用 487 式 (3)。 |
+| [549](549-the-twentieth-moment-of-the-reciprocal-centers.md)–[553](553-the-product-of-the-two-remaining-frequencies.md) 局部检查 | 已核，局部代数和复算 | 39 条 Lean 定理、五份复算，含 236,505 个位置、9,720 个投影、6,660 组 Ramanujan 项和 32,256 次差值表示。 |
+| [553](553-the-product-of-the-two-remaining-frequencies.md) 以后 | **待证** | 第一盒 $U=Z$ 的 549 式 (5) 或 $U=XY$ 的 553 式 (5) 仍须处理长频率。两种选列的节省不能相乘。完整余式待证。 |
