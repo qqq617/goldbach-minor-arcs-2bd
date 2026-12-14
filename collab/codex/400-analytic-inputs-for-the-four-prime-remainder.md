@@ -438,3 +438,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [501](501-removing-small-and-repeated-factors-by-frequency.md) 式 (1)–(3) | 未核 | 先在原前缀上按 494 留缺段，再由 498 第 3 节控制卷积。500 及素数定理给逐频正积界，三类取绝对值的费用可合计。 |
 | [500](500-positive-products-on-the-prime-row.md)–[501](501-removing-small-and-repeated-factors-by-frequency.md) 局部检查 | 已核，局部代数和复算 | 19 条 Lean 定理。138,600 个类、21,998 个分解、43,125 个重复部分的见证除数和 5,000 个带条件 Euler 积等。 |
 | [501](501-removing-small-and-repeated-factors-by-frequency.md) 以后 | **待证** | 501 的保留和仍含 $c$ 为一枚大素数的全部行，需按原系数与其余项合计证明 $o(A)$。 |
+| [502](502-bessel-in-the-long-factor-of-the-modulus.md) 式 (1)、(2) | 未核 | 缺段时由 $A-nz$ 唯一恢复两素数，不固定 $r$。命中时在长模数因子上分格取特征二范数，(6) 保留记录的公倍数以只付对数幂。仍用 488–494。 |
+| [503](503-character-criteria-and-a-sparse-set-of-conductors.md) 式 (1) | 未核 | 短和判据按完整幂次切分导子，分别用 Burgess 和 Chang 定理 5。一般情形用 (5) 的高次矩限制例外导子，有例外集的结论不逐点。 |
+| [502](502-bessel-in-the-long-factor-of-the-modulus.md)–[503](503-character-criteria-and-a-sparse-set-of-conductors.md) 局部检查 | 已核，局部代数和复算 | 20 条 Lean 定理，266,156 个双曲线点、38,242 个筛位置、7,000 组导子与 3,740 次 Gauss 反演等。 |
+| [503](503-character-criteria-and-a-sparse-set-of-conductors.md) 以后 | **待证** | 需对每个充分大的偶数 $A$ 证明 501 式 (1) 的保留和为 $o(A)$，或直接处理 400 第 1 节的余式。加长模数没有消掉 497 的调和质量。 |
