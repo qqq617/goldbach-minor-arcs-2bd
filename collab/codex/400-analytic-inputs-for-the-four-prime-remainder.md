@@ -525,3 +525,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [558](558-two-local-fourier-variables-at-the-sample.md) 式 (1)–(4) | 未核 | 保留 $g\mid u-d$。在两个整数坐标上取 Fourier 投影，由单射、522 和分母间距删去小分母及第二变量的例外集。 |
 | [554](554-completing-every-solution-of-the-congruence.md)–[558](558-two-local-fourier-variables-at-the-sample.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理、五份复算，含 269,996 个同余解、1,608 个非零约分项、756 个邻近分数对和 4,674 对 Fourier 变量。 |
 | [558](558-two-local-fourier-variables-at-the-sample.md) 以后 | **待证** | 第一盒可用 558 式 (5) 的平方积分上界或 557 式 (4) 的单侧估计。两种删频使用不同的权。完整余式未证。 |
+| [559](559-removing-the-partial-zero-classes.md) 式 (1)–(2) | 未核 | 补入只在一枚素数上为零的类。降到另一枚素数后按特征展开，两个长度各用一次大筛，整零类单独扣除。 |
+| [560](560-short-translations-of-the-centered-square.md) 式 (1)–(3) | 未核 | 先扩大倒数坐标上的区间并，取非负平移平均，再减均值。只须估不同平移的单侧相关。 |
+| [561](561-deleting-additive-classes-at-both-primes.md) 式 (1)–(3) | 未核 | 两处各可去掉 $A^{.108}$ 个指定加性频率类。单侧投影使用原平方的非负性。补点在轴上按投影收缩另计。 |
+| [562](562-tensor-blocks-of-the-translation-average.md) 式 (1)–(5) | 未核 | 压缩平移到两个素模矩阵。在一侧先用正交和 Weil 界，再控制另一侧整个矩阵块。 |
+| [563](563-sparse-deletions-after-one-local-transform.md) 式 (1)–(3) | 未核 | 每列可自选 $A^{.2567}$ 个坐标删除，采用有权二范数处理交叉项。零频及常数列在选坐标前处理。 |
+| [559](559-removing-the-partial-zero-classes.md)–[563](563-sparse-deletions-after-one-local-transform.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 410 个特征、68,376 个单位平移、8,909 个局部和和 612 个谱位置。 |
+| [563](563-sparse-deletions-after-one-local-transform.md) 以后 | **待证** | 563 式 (3) 的短窗仍须在中心节省超过 $.005$ 的指数。局部删项未给出整体相关上界。总余式未证。 |
