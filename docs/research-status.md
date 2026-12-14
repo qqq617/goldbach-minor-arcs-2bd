@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[504](../collab/codex/504-cutting-the-original-prime-row-at-the-product.md)–[505](../collab/codex/505-pairing-the-two-endpoints-before-the-odd-transform.md) 在原素数行扣去 $be\le A^{.529}$ 的前缀，再作缺段筛选。每行至少有平方自由除数 $A^{.029}<e\le U$ 且 $be>A^{.529}$，因此素数 $c$ 的行全部消失。505 先按一枚素因子配对，得到保留两端的奇频和。17 条局部 Lean 定理和有限复算通过，移动前缀的解析转移和上游输入待复核，余式仍未证。
+
 [502](../collab/codex/502-bessel-in-the-long-factor-of-the-modulus.md)–[503](../collab/codex/503-character-criteria-and-a-sparse-set-of-conductors.md) 将 497 的绝对偏差界在 $q\le A^{1-\beta}$ 上归到特征短和。沿 488–494 的书面输入，无立方因子的 $A$ 可逐点到 $A^{3/4-\delta}$，足够光滑的 $A$ 可到 $A^{1-\beta}$，一般 $A$ 的后一个范围允许 $[X,2X]$ 内 $O(X^{1-3\beta+\nu})$ 个例外。原权全窗仍未证。20 条局部 Lean 定理和有限复算通过，解析证明待核。
 
 [500](../collab/codex/500-positive-products-on-the-prime-row.md)–[501](../collab/codex/501-removing-small-and-repeated-factors-by-frequency.md) 给出带指定除数的正权筛估计，写明逐个 $A$ 的局部因子。沿 494、498–499 的书面路线，可在 $n\le L^{.19}$ 的奇频中只保留无 $\le\exp(\sqrt L)$ 素因子的平方自由 $c$，在全部频率限制 $c/\operatorname{rad}(c)$ 和不同素因子的个数。所取参数保持比较误差 $O(A L^{-1/64})$。保留和未证为 $o(A)$。19 条局部 Lean 定理与有限复算通过，全称渐近式未形式化。

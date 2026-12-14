@@ -442,3 +442,7 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [503](503-character-criteria-and-a-sparse-set-of-conductors.md) 式 (1) | 未核 | 短和判据按完整幂次切分导子，分别用 Burgess 和 Chang 定理 5。一般情形用 (5) 的高次矩限制例外导子，有例外集的结论不逐点。 |
 | [502](502-bessel-in-the-long-factor-of-the-modulus.md)–[503](503-character-criteria-and-a-sparse-set-of-conductors.md) 局部检查 | 已核，局部代数和复算 | 20 条 Lean 定理，266,156 个双曲线点、38,242 个筛位置、7,000 组导子与 3,740 次 Gauss 反演等。 |
 | [503](503-character-criteria-and-a-sparse-set-of-conductors.md) 以后 | **待证** | 需对每个充分大的偶数 $A$ 证明 501 式 (1) 的保留和为 $o(A)$，或直接处理 400 第 1 节的余式。加长模数没有消掉 497 的调和质量。 |
+| [504](504-cutting-the-original-prime-row-at-the-product.md) 式 (1)–(3) | 未核 | 在原素数行取移动上限 $V_b$，短标记前分离，长变量零频先合回各自的前缀。四槽用 308，六槽重用 307 的局部推导。式 (2) 对两个截点使用相同的 494 标记。 |
+| [505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 式 (4) | 未核 | 配对或筛行在整行未平滑时作。保留小素因子后，可在各行选不同的平方自由积。先用 498 的两条带，再用 500 的正积。 |
+| [504](504-cutting-the-original-prime-row-at-the-product.md)–[505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 局部检查 | 已核，局部代数和复算 | 17 条 Lean 定理，49,146 组移动截点、45,841 次除数配对和 6,903 组反射端点等。 |
+| [505](505-pairing-the-two-endpoints-before-the-odd-transform.md) 以后 | **待证** | 需对逐个充分大的偶数 $A$ 证明 504 式 (2) 或 505 式 (4) 的保留和为 $o(A)$。现已去掉 $c$ 为素数的行，仍有两枚素数及更长的积。 |
