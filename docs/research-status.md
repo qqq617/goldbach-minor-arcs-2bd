@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[493](../collab/codex/493-the-full-prime-row-with-prescribed-right-divisors.md)–[495](../collab/codex/495-second-moment-of-the-sifted-full-prefix.md) 回到 [288 式中的两素数行](../collab/codex/288-full-window-roadmap.md)，保留右侧完整 Möbius 前缀。沿用 489 的书面算子论证，允许标记上限为 $\exp(L^\theta)$，固定 $\theta<1/2$。对任意右素数子集 $\mathcal B'$，495 给出 $\sum_{b\in\mathcal B'}(\log b)|S_b|\ll_{\eta,J} A L^{-1/2+\eta}\sum_{b\in\mathcal B'}(\log b)/b+A L^{-J}$。全窗仍差约半个对数幂，回到冻结命题另需核前期余因子估计。24 条局部 Lean 定理及有限复算通过，完整渐近界待复核。
+
 [490](../collab/codex/490-positive-major-arcs-at-the-full-shift.md)–[492](../collab/codex/492-centered-right-divisors-after-one-sided-marking.md) 在 489 的路径估计下给出 488 式 (1) 的带标记估计。按模 $Ad$ 的正交投影重写主弧，长列同时控制全部例外特征，再用 Burgess 界估计记录权下的中心除数和。25 条局部 Lean 定理及有限复算通过。该估计要求 $A-x$ 有指定素因子，未覆盖原窗中缺少标记的真项，也未形式化解析部分。
 
 [488](../collab/codex/488-primitive-roots-in-the-lattice-of-the-shift.md)–[489](../collab/codex/489-minor-arcs-with-width-depending-on-both-labels.md) 研究右端有指定小素数因子的辅助和。以平移量 $A$ 为格行列式，对根作不等长的区间计数。使用 [OpenAI 预印本第 4 节](https://github.com/openai/math/blob/1581d4cbdd69a0faf34b2089614fe2a814316a6a/preprints/The-Poisson-Dirichlet-Law-for-Prime-Predecessors-September-24-2026/paper.pdf) 的路径展开和算子估计，写出弧宽随两枚标签积改变的次弧替换。21 条局部 Lean 定理及有限复算已过，解析推广待独立核对。这一步保留模 $A$ 的主弧条件，不涉及右端缺少标记的整数。

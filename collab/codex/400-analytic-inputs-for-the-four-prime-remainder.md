@@ -421,3 +421,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [492](492-centered-right-divisors-after-one-sided-marking.md) 式 (1) | 未核 | 先在模型整体上截短记录，后逐特征用 Burgess 的 $r=3$。需核记录权与 $j$ 重叠时的公倍数、主特征和误差次序。 |
 | [490](490-positive-major-arcs-at-the-full-shift.md)–[492](492-centered-right-divisors-after-one-sided-marking.md) 局部检查 | 已核，局部代数和复算 | 25 条 Lean 定理。13,473 个层卷积、60,604 个平移类、45,094 个诱导项和 113,860 个公倍数整除检验等。 |
 | [492](492-centered-right-divisors-after-one-sided-marking.md) 以后 | **待证** | 488 的带标记估计已有书面论证。接回原式时仍需处理 $a$ 与 $e$ 的重叠、短中心和缺少标记的真项。全窗的 $o(A)$ 目标未证。 |
+| [493](493-the-full-prime-row-with-prescribed-right-divisors.md) 式 (1)、(7) | 未核 | 原两素数行保留整段 $e$ 前缀，先做短中心，再把 $e$ 中已选因子按子集分离。式 (8) 另用 moments/002 式 (3) 所列早期输入。 |
+| [494](494-wider-bands-by-charging-only-first-appearances.md) 式 (5)–(7) | 未核 | 直线模型的夹差只在素数首次出现时支付命中概率。核阶段次序、段数与全程去重，及固定 $\theta<1/2$ 时根误差的阈值。 |
+| [495](495-second-moment-of-the-sifted-full-prefix.md) 式 (1) | 未核 | 只在缺段集上对 Möbius 前缀取绝对值。筛后两矩、平方主项及去掉大乘积 $P$ 的 Euler 因子。 |
+| [493](493-the-full-prime-row-with-prescribed-right-divisors.md)–[495](495-second-moment-of-the-sifted-full-prefix.md) 局部检查 | 已核，局部代数和复算 | 24 条 Lean 定理。91,884 对前缀拆分、14,997 组路径费用、1,000 个 Gram 和、14,698 个筛样本和 8,000 个去因子系数等。 |
+| [495](495-second-moment-of-the-sifted-full-prefix.md) 以后 | **待证** | 在 493 式 (8) 的早期输入下需证 $P(A;\mathcal Z_K)=o(A)$。495 对整个右素数窗只给 $O_\eta(A L^{1/2+\eta})$，逐偶数目标未证。 |
