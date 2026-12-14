@@ -455,3 +455,8 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [510](510-an-adaptive-factor-count-before-fourier-inversion.md) 式 (1)–(2) | 未核 | 第 494 篇的有限避开条件及 509 的两个权，最小素因子作分组，配合 504 得变换前共同适用的限制。 |
 | [508](508-a-finite-model-for-weighted-divisor-squares.md)–[510](510-an-adaptive-factor-count-before-fourier-inversion.md) 局部检查 | 已核，局部代数和复算 | 25 条 Lean 定理。40 个完整周期、1,930 个平方项、144 个相关、1,056,275 对频率、10,447 组网格及 10,000 个前缀等。 |
 | [510](510-an-adaptive-factor-count-before-fourier-inversion.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 将 510 式 (2) 的带符号差估为 $o(A)$。因子数上界只限制需要相消的行。 |
+| [511](511-averaging-the-lower-product-away-from-the-upper-cut.md) 式 (1) | 未核 | 对 $b>A^{.4665}$ 的高带，按 504 在其两个比较上复用 307、308 等输入，再平均较低的乘积截点，保留 $U$。 |
+| [512](512-smooth-divisor-weights-on-the-original-prime-row.md) 式 (1)、(5) | 未核 | 500 的强制整除权配合光滑反演，固定多枚小素数获得各自的对数尺度。对最小的三分之一素因子作无序计数，扩张至 $w\le A^{.19}$。 |
+| [513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 式 (1) | 未核 | 511 的下端在 $p\le A^{1/Q}$ 上由 512 删除。单端配对用 506–507，第二段用 510。粗糙行以 500 控制宽度 $Q^{-3}$ 引出的误差和 Fourier 尾。 |
+| [511](511-averaging-the-lower-product-away-from-the-upper-cut.md)–[513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 局部检查 | 已核，局部代数和复算 | 23 条 Lean 定理，24,570 个移动截点、3,072 个有限差分、14,999 行单端配对及 24,000 个正频率等。 |
+| [513](513-one-hard-cut-and-a-short-spectrum-for-the-rough-rows.md) 以后 | **待证** | 对每个充分大的偶数 $A$ 将 513 式 (1) 的和估为 $o(A)$。前两段只剩上端，第三段只用至多 $\ell^8$ 个正频率时仍须证明足够的相消。 |
