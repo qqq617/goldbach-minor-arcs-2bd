@@ -532,3 +532,10 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [563](563-sparse-deletions-after-one-local-transform.md) 式 (1)–(3) | 未核 | 每列可自选 $A^{.2567}$ 个坐标删除，采用有权二范数处理交叉项。零频及常数列在选坐标前处理。 |
 | [559](559-removing-the-partial-zero-classes.md)–[563](563-sparse-deletions-after-one-local-transform.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 410 个特征、68,376 个单位平移、8,909 个局部和和 612 个谱位置。 |
 | [563](563-sparse-deletions-after-one-local-transform.md) 以后 | **待证** | 563 式 (3) 的短窗仍须在中心节省超过 $.005$ 的指数。局部删项未给出整体相关上界。总余式未证。 |
+| [564](564-weighted-rows-on-primitive-directions.md) 第 1–3 节 | 未核 | 在本原方向上逐个系数估单项与双项，并用有限加性频率的间距控制长周期。 |
+| [565](565-a-repeated-prime-at-the-triple-scale.md) 式 (1) | 未核 | 共有素数上的绝对平方先减去有限斜率均值，再将三个不同素数的乘积换到短长，整数斜率单列。 |
+| [566](566-a-projective-sieve-for-prime-pairs.md) 式 (1) | 未核 | 任意复矩阵系数按素数对乘积切块。反号换长后的相对变动用保范数的两种扭转吸收。 |
+| [567](567-primitive-directions-at-prime-level.md) 式 (1)–(5) | 未核 | 行列式间距，计入无穷远，对任意面积不变形变给出素数水平大筛和互素部分的充分条件。 |
+| [568](568-a-projective-sieve-on-product-spaces.md) 式 (1)–(4) | 未核 | 任意逐坐标零均值联合函数，固定共用素数上的直线后换到指数为该素数的子格。对偶为减去行列均值的投影。 |
+| [564](564-weighted-rows-on-primitive-directions.md)–[568](568-a-projective-sieve-on-product-spaces.md) 局部检查 | 已核，局部代数和复算 | 41 条 Lean 定理及五份复算，含 18 次三因子换长、152,456 个四因子方向、5,405 个模直线类与 90 个直线置换。 |
+| [568](568-a-projective-sieve-on-product-spaces.md) 以后 | **待证** | 568 式 (4) 放宽了系数和区域，但还须对 534 的实际特殊样本取得额外节省。总余式未证。 |

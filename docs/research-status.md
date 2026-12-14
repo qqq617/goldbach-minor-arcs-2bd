@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[564](../collab/codex/564-weighted-rows-on-primitive-directions.md)–[568](../collab/codex/568-a-projective-sieve-on-product-spaces.md) 从非分离矩阵系数推进到每一对素数上任意逐坐标零均值的函数。按共用素数上的直线转入子格，得到对所有面积不变形变一致的射影大筛，常数项为 $M^2+S^4$，能量按每对的有限平方均值相加。另有投影对偶和矩形加性频率版。41 条局部 Lean 定理和五份复算通过。解析证明待复核，第一盒的实际样本仍须另估。
+
 [559](../collab/codex/559-removing-the-partial-zero-classes.md)–[563](../collab/codex/563-sparse-deletions-after-one-local-transform.md) 从第一盒实际区间的短平移出发，补入只在一个素因子上为零的剩余类，估出局部矩阵块。先变换一个素因子，每列可再删去最大的 $A^{.2567}$ 个坐标。另一侧取 $d=u$ 时，中心每列只需 $O(A^{.0276+o(1)})$ 个频率。41 条局部 Lean 定理和五份复算通过。解析推导待复核，整体平方和仍差中心指数 $.005$ 加任意固定幂余量。
 
 [554](../collab/codex/554-completing-every-solution-of-the-congruence.md)–[558](../collab/codex/558-two-local-fourier-variables-at-the-sample.md) 对第一盒的 $U=Z$ 标记先放到同余的全部解，得到两列除数和及既约分母上的正平方。放宽位置后用大筛可把中心的乘积频率下端提到 $.8185$。另从实际整除条件出发，第 558 篇把问题限制到两个 Fourier 变量的指定区域，平方积分比全局界节省 $A^{-.0054}$ 即够。41 条局部 Lean 定理和五份复算通过。书面规约待复核，所需的节省与总余式未证。
