@@ -1,5 +1,7 @@
 # 已有规约与待证明的余项
 
+[483](../collab/codex/483-nine-parents-of-the-same-five-primes.md)–[486](../collab/codex/486-the-last-prime-past-the-joint-cutoff.md) 将五枚修正的九个来源按对数权合并。在所列书面输入下得到 $I=2\mathcal V_4-\mathcal V_5+O(AL^{-1/2})$。左边恰为四或五列自由整数及短容斥，右边不再筛小素数。五槽的 $e$ 只有一个自由整数列，前缀 $\le A^{.0032}$。若保留原来的右素数，该列可取素数，系数按 [486 式 (9)](../collab/codex/486-the-last-prime-past-the-joint-cutoff.md) 改变。35 条局部 Lean 定理及有理数复算已过，解析估计和有符号合计的 $o(A)$ 界仍待核证。
+
 [481](../collab/codex/481-five-primes-from-a-short-parent.md)–[482](../collab/codex/482-six-primes-with-the-original-distinguished-slot.md) 在完整 $e$ 区间打开短段的四槽。依所列书面输入，同时拆开两个或三个位置可消去。只拆一个位置时，所留五枚落回 478 式 (3) 的区间。两种来源的重数、原权与合计仍须处理。五支连续覆盖和六、七枚尺度的 17 条 Lean 局部定理已通过。
 
 [479](../collab/codex/479-one-truncation-for-the-prime-and-the-mobius-weight.md)–[480](../collab/codex/480-the-entire-remainder-with-free-integer-factors.md) 在 478 式 (4) 的两族格上，给出 $I(A)=2(\mathcal U_4-\mathcal U_5)+O(A L^{-1/2})$ 的书面规约。左右长列都换成自由正整数，右侧的短系数共用 $cd\le A^{q-\nu+.0002}$，每列 $B_i$ 满足 $b/B_i>A^{.1403}$。已核 25 条 Lean 局部定理。前缀、光滑列、穿格及谱估计仍依赖书面输入，两个整数和之差为 $o(A)$ 尚待证明。

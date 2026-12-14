@@ -403,3 +403,9 @@ $a,p_1,p_2,p_3,b$ 均为素数，$\lfloor A^{.1336}\rfloor<a\le\lfloor A^{1/4}\r
 | [482](482-six-primes-with-the-original-distinguished-slot.md) 式 (1)–(2) | 未核 | 六枚上保留原指定对数权，前缀、324 窄带与 370 窄带分开合计。后段从 319 的真素数步骤到 378 均需独立左区间，363 用 442 的订正。 |
 | [481](481-five-primes-from-a-short-parent.md)–[482](482-six-primes-with-the-original-distinguished-slot.md) 五枚覆盖及六、七枚尺度 | 已核，局部代数和复算 | 17 条 Lean 局部定理。五支 45 个末端，2 个不能还原父格。8,000 组费用比较，556,992 组六枚及 309,048 组七枚检查。 |
 | [482](482-six-primes-with-the-original-distinguished-slot.md) 以后 | **待证** | 合并两种来源并控制 (3) 所在五枚和及短段粗糙四槽的合计，或证明 480 所需的 $o(A)$ 界。 |
+| [483](483-nine-parents-of-the-same-five-primes.md) 式 (3) | 未核 | 四槽保留全部原整数格，在五枚共用区上求三个短段和六个长段的还原重数。两端补集各按原来的整段筛权先删，五槽对数要按有位置的三元组计。 |
+| [484](484-the-short-prime-with-an-arbitrary-right-weight.md) 式 (1) | 未核 | 右权只需在 $b,e$ 间分列，允许 $b$ 有小素因子。要核小公因子的平移与两轮补全、大公因子次序及辅助素数的排除费用。 |
+| [485](485-a-marked-triple-and-an-inner-prime-through-0593.md) 式 (2) | 未核 | 三枚左素数和右内素数，补积可任意。复核 350、353、359 的放宽及有符号变换，逆向用 394、442 校正后的费用。 |
+| [486](486-the-last-prime-past-the-joint-cutoff.md) 式 (5)、(9) | 未核 | 在 483 的粗糙槽上先做 417、418、485。五槽越界用 (7) 保持内列为素数或整个短积。右侧 479 不加筛，最后在 484 后恢复全部左窗口并用 402。 |
+| [483](483-nine-parents-of-the-same-five-primes.md)–[486](486-the-last-prime-past-the-joint-cutoff.md) 局部检查 | 已核，局部代数和复算 | 共 35 条 Lean 定理。11,556 个还原，44,489 个相位，1,400 个周期，770 个仿射检查，275 个右截断顶点，299,603 个越界及 29,176 组联合权。 |
+| [486](486-the-last-prime-past-the-joint-cutoff.md) 以后 | **待证** | 逐个充分大的偶数 $A$ 证明 $2\mathcal V_4(A)-\mathcal V_5(A)=o(A)$。五槽在真右权上仍可能有接近 $A^{1/16}$ 的单个大素因子。 |
