@@ -108,3 +108,64 @@
 
 有限核查 `check_first_box_physical_schatten_seven_absorption.py`：
 核随机小复矩阵的两种 Frobenius 堆叠恒等式与精确素数位置数。
+
+
+## 5. 原权版本：随机着色噪声不需未知的一致界
+
+上面的统一包络适合将来可对任意色权估计八素数项的情形。
+如果原始右素数权具有额外分析结构（例如光滑素数权），其实只需对原权的
+八素数项证明目标。下面在一次固定共同帽和原权 \(\alpha,\beta\) 下工作。
+记原完整四次 \(M=\sum_c\|U_{\alpha,\beta,c}\|_{S_4}^4\)，
+原有号八素数项 \(D_8(\alpha,\beta)\)，不再取上确界。
+
+作第 1 节的七色独立着色。对每个颜色 \(i\) 令
+\[
+               \mathbf1_{\mathrm{col}(s)=i}=1/7+\varepsilon_i(s),
+        \qquad\mathbb E\varepsilon_i(s)=0 .
+\]
+同一个右素数的不同色变量可以相关，不同右素数的颜色独立。
+定义双线性（第二变元共轭线性）映射
+\(U_{\gamma,\delta}=\Pi_u[\sum_{s\ne t}\gamma_s\bar\delta_t T_s\odot\bar T_t]\Pi_r\)，
+从开始就保留 \(s\ne t\)。对于 \(i\ne j\)，色表
+\(C=U_{\alpha\mathbf1_i,\beta\mathbf1_j}\) 等于
+\[
+    7^{-2}U_{\alpha,\beta}
+      +7^{-1}U_{\alpha\varepsilon_i,\beta}
+      +7^{-1}U_{\alpha,\beta\varepsilon_j}
+      +U_{\alpha\varepsilon_i,\beta\varepsilon_j}.              \tag{2}
+\]
+若色布局共轭方向倒过来，则使用 \(U_{\beta,\alpha}=U_{\alpha,\beta}\) 的逐元
+共轭（\(\Pi_u,\Pi_r\) 皆实），其 Schatten 范数相同；
+整个迹形式或共轭均可直接估计。注意未用不带 \(s\ne t\) 的原平方替代 (2)。
+
+任一误差表的四次迹，每个角至少有一个带中心选择器的右素数槽，
+共至少四个带标槽。若一个带标槽所用素数只出现一次，
+条件于其他所有素数颜色，该项精确期望为零。
+在 \(j=8\) 所有槽单现；在 \(j=7\) 只有两个非单现槽，不足以覆盖四个标槽，
+故两型均精确消去。这不要求在同一个素数处的选择器相互独立。
+余下 \(j\le6\) 的有界权逐次实现值全部由已付低重数预算 \(O(L)\)。
+因此误差各有 \(\mathbb E\sum_c\|U_{\rm err}\|_{S_4}^4\lesssim L\)，
+按 \(L^4\) 三角（\(c\) 及染色共同）得
+\[
+         (\mathbb E M_4(C))^{1/4}
+                           \le 7^{-2} M^{1/4}+O(L^{1/4}).      \tag{3}
+\]
+实际 \(C,D\) 两个色表均可用 (3)。固定同一染色，前两节的堆叠能量
+依旧一致 \(\lesssim L\)，给界 \(\sqrt L(M_4(C)M_4(D))^{1/4}\)。
+取染色期望，以概率 Hölder/ Cauchy 上界
+\[
+   \sqrt L(\mathbb E M_4(C)\,\mathbb E M_4(D))^{1/4}
+                 \ll L+\sqrt{LM}.
+\]
+乘固定颜色恢复常数及有限布局数，Young 吸收 \(M\) 得
+\[
+       \boxed{\displaystyle M\ll |D_8(\alpha,\beta)|+L.}
+\]
+反向也由同一分割给 \( |D_8(\alpha,\beta)|\ll M+L\)。
+因此现在只要求**原共同帽、原系数**的八素数有号迹，而不要求证明它
+对所有未知素数权一致。已付低重数的有界权一致性仅用于随机着色噪声。
+此改进并未估计原八素数迹本身。
+
+有限核查 `check_first_box_physical_schatten_seven_coloring.py` 枚举
+七、八素数的重复位置和所有中心标槽，并以精确有理概率检查随机着色消项。
+
