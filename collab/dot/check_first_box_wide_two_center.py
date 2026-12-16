@@ -60,3 +60,21 @@ expected={'one':'-.006265','two':'-.0113825','three':'-.024315',
           'short-axis':'-.17489','other-axis':'-.32153'}
 assert mx=={k:F(e) for k,e in expected.items()}
 print('weighted center: 364; line frequencies: 32710; ell locks: 1050752; corners:',expected)
+
+# Positive full true-u t-lock adds only the tiny folded principal term.
+principal_max = [None]*3
+for z,s,q,g in product(map(F,('.28995','.29005')),map(F,('.29989','.300185')),
+                        map(F,('.5624','.5625')),map(F,('.2895','.29010'))):
+    p=q-s
+    h=z+s+q-1
+    v=s-h
+    f=z-p
+    area=h+5*s-2*g
+    vsharp=s-f
+    terms=(p-z+area/2-5*s/2+vsharp/2,
+           p-z+area-5*s+v+vsharp/2,
+           p-z+area/2-7*s/2+3*v/2+vsharp/2)
+    for i,a in enumerate(terms):
+        principal_max[i]=a if principal_max[i] is None else max(principal_max[i],a)
+assert principal_max==list(map(F,('-0.104395','-0.170175','-0.182960')))
+print('added principal overlap maxima:', list(map(float,principal_max)))
