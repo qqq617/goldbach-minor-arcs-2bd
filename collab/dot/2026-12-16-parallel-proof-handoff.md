@@ -340,3 +340,5 @@
 第一盒倒数行的[跨真左素数 Bessel](2026-12-16-first-box-physical-inverse-row-tiny-k-bessel.md)把同一光滑 \(K\) 窗推至 \(A^{.167}\)（最坏 \(-.000475\)）。合并全部斜率分母后以 \(m=\ell Q\) 恢复右标签，原中心逆元函数在各真 \(u\) 上严格零均值，长整数窗对不同真素数用 CRT；右系数平方用同一两枚右素数上的短斜率格计数。小 \(b\) 在同窗重付。大 \(K\)、大 \(b\) 的真实有号主项、原硬大提升窗和 D8 仍开。[有限复验](check_first_box_inverse_row_tiny_k_bessel.py)已运行。
 
 第一盒真倒数行先[合完整短 \(\ell\) 后做二次平均](2026-12-16-first-box-physical-inverse-row-tiny-k-aggregated.md)：每真左素数的合行函数精确零均值、周期二次 \(\le P\)，沿共同 \(Q\) 长窗用不同左素数 CRT；右系数不再为每个 \(\ell\) 重复计平方，故省 \(\sqrt P\)。同一光滑 \(K\) 窗到 \(A^{.298}\)（\(-.0006325\)），可跨越 \(u\) 的尺度，因为 \(u\mid K\) 已在原行中心化中精确消失。小 \(b\) 在同窗重付；大 \(K\)、大 \(b\) 的真正倒数行、其他独立准则和冻结命题仍开。[有限复验](check_first_box_inverse_row_tiny_k_aggregated.py)已运行。
+
+第一盒近 \(N\) 的[真本原直线充分平方](2026-12-16-first-box-primitive-line-overlap.md)在引入 Möbius 前固定首右素数及其斜率 \(a=v_0d+p_0c\)，使其余表成为固定射影拉回。分别估计一、二、三枚共享的正平方，再用精确容斥付款，最坏 \(-.00825\)。这一个充分平方只余六枚右素数全异的带号项；直接 Cauchy 的 \(+.0813275\) 不闭合，不替换先前整体稀疏基准，也不新增覆盖。[有限复验](check_first_box_primitive_line_overlap.py)已运行。
