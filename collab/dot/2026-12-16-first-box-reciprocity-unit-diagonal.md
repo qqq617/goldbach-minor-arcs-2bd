@@ -91,5 +91,17 @@ $$
 
 另可在固定 $d,g,s,t$ 完整 $n\bmod Q$ 上先合计 $u=d+l g$：Parseval 的碰撞 $(a t-b s)u'\equiv(a't-b's)u\bmod Q$ 由 $HN S<Q$ 强制为整数等号。$u=u'$ 为频率本身配对；$u\ne u'$ 时原 $(a,b)$ 只给除数级多个 $u\mid k$，对每个 $k/u$ 至多 $O(P)$ 个伙伴。故该完整平方和至多 $\lesssim Q^2 P H^2$。这是完整窗的独立核对，不能直接替代 (1) 的短窗估计，也不估计 (2)。
 
+## 5. 可恢复同内素数的全单位频率周期正交
+
+在第 4 节的 $f$ 中，把 $\mathbf1_{(n,Q)=1}$ 改成 $\mathbf1_{d\nmid n}$，记得到的量为 $f^\flat$。这是二次矩意义下的合法改变，不只是原有符号和的改变。对 $0<|n|\le C A^\epsilon<S^2$，至多一枚 $s\asymp S$ 的素数整除 $n$，故每个 $(u,d,g,n)$ 至多有 $O(S)$ 对的系数改变。由上一稿的局部核界 $dH\sqrt S$、加权次数 $\lesssim A^\epsilon C/S$ 及 Cauchy，
+$$
+ \sum_{u,d,g,n}\left|\sum_{s\ne t}(f^\flat_{u,d,g;s,t}(n)
+                                  -f_{u,d,g;s,t}(n))\right|^2
+ \lesssim A^{O(\epsilon)} N^5 S^4 H^2 .
+$$
+除以 (2) 的尺度 $C N^2 S^6=N^3S^7$，比值 $N^2H^2/S^3$ 的指数至多 $-.01469$。所以可在 $f^\flat$ 上证明相同的联合二次矩目标。$n=0$ 未补进；共同的 $d\mid n$ 仍去掉。
+
+写 $e=CS/Q\asymp1$。函数 $e\widehat\omega(e n/C)$ 在 $e$ 的固定紧支盒上 Fourier 展开，把依赖 $Q$ 的参数系数与共同的 $n/C$ 光滑衰减帽分开，所有固定阶导数有共同快速衰减包络。对每个模式去掉共同 $n/C$ 帽后，固定 $u,d,g$，不同无序对的周期分量在共同 CRT 完整周期上**严格正交**：任选出现在其中一对而不出现在另一对的素数 $p$，$p$ 上的唯一局部 Kloosterman 因子在完整 $n\bmod p$ 求和为零，因为其展开只用单位 $x\bmod p$。公共的 $\mathbf1_{d\nmid n}$ 不触及 $p$ 坐标。直接保留 $\mathbf1_{(n,st)=1}$ 则不具此性质：若第二参数为单位，排除 $n=0\bmod p$ 后的局部和变为 $1$ 而不是 $0$。这里恢复的是完整周期的正交结构，不是长约 $C$ 的截短 (2)。
+
 
 有限复算：同目录运行 `python3 -B check_first_box_reciprocal_unit_diagonal.py`。
