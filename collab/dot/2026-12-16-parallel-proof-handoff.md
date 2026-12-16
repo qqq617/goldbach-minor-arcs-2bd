@@ -407,3 +407,10 @@
 - 第一盒完整 \(j\)：旧代表的[至少两射影 β 轴](2026-12-16-first-box-physical-inverse-row-dual-beta-means.md) 已单独付款。新的[长代表](2026-12-16-first-box-physical-inverse-row-ramanujan-long-rep.md) 把 β 对偶尺度短 \(W=S/H\)，不移植旧图掩码。顶部 \(D\ge A^{.752}\) 整壳 \(k\ge A^{.0035}\) 已付，\(D\ge A^{.686}\) 的至少一个 β 轴新分支已付。顶部极小 \(k\) 的零轴四色只有正界 \(H^2/S\)（最坏 \(+.005285\)），不是证明。[真实左稀行一色二次与双矩重合](2026-12-16-first-box-physical-inverse-row-long-rep-weighted-m1.md) 保留同积和一枚共享的所需密度，四异加权矩仍开。不对直接 D8 推断。
 - 47.18 真素数 \(d\) 原路线：[外 r 聚合最优样本四次矩](2026-12-16-4718-native-sample-aggregate-fourth.md) 缩窄本原角色实振幅，仍要有号相关；[完整本原对角迹的同时八长、八峰全异](2026-12-16-4718-native-schatten-peaks.md) 是独立矩阵路线，不叠加前一振幅掩码。实体原短素数的四号背景保留；八长八峰全异的主迹仍未证。
 - 47.18 新的**初始正放大**路线：[真实单位剪切后秩一](2026-12-16-4718-native-shear-rank-one.md) 首先合法放大整数 d 再使用同样的部分导子付款，不沿用真 d 样本四次矩。坏行、行对角、近行和外短素数倍数差已付，泛型行仍开。另在**未删坏行**的同一初始放大上，[单 m 对偶、补偿及若干尾](2026-12-16-4718-native-shear-one-frequency.md) 把未付泛型写为真正单频 raw Kloosterman 核（两频单位）；低频能量门槛仍未证明。
+
+### 04:50 CST — 混合首色同一平方、长代表补充与泛型短差
+
+- [首色交叉分母](2026-12-16-first-box-fourier-first-cross-denominator.md)（b416759a）经真固定标记与短本原分母的两边 Cauchy，单边和两向最坏 −.03060625、−.14254；同高 gcd .175 区相交为空。两侧分母可同时与所有七右素数互素。
+- [同一混合首色平方](2026-12-16-first-box-hybrid-first-fourier.md)（374dda64）用同一两真帽的精确低 Fourier 空窗和实际窄首斜率窗，在同一平方兼有有限 \(b\)-Parseval 的全部共享色付款、保留非零 \(b\) 实加性大筛后的高 gcd/交叉分母付款；两条真短 \(\ell\) 权的版本完整新增主平方已付。只剩低 gcd 六异有号核心。有限加权 Cauchy 和无零别名 [Lean](HybridFirstFourier.lean) 已独立通过固定 Lean 4.36 与 warnings-as-errors，只有标准公理；解析估计未形式化。
+- [长代表 §5](2026-12-16-first-box-physical-inverse-row-ramanujan-long-rep.md)（9997bf63）在同一真实 \(K\sim L\) 壳取 \(W=S^3/L\)、\(M=L/D\)，四 \(L^4\) 的联合窗 \(DJ\le A^{.902},J\ge A^{.003}\sqrt M,J\ge A^{-.0215}M\)，更大 \(DJ\) 用两 \(L^2\)；所有真实壳按其条件，未付 \(M,J\asymp1\) 顶部。
+- [单频 §5](2026-12-16-4718-native-shear-one-frequency.md)（c6ea3459）Poisson 得短差能量后，真实 \(b\mid n\) 用非负频窗投影付（不在每个有号短差绝对取值），超小 \(n\) 另付。剩单位 \(n\) 的真实两极差核与两份有理系数协方差仍未估。
