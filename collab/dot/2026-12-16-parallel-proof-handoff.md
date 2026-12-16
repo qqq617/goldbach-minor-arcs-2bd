@@ -38,3 +38,10 @@
 - 31.16：45 与 444 的 [互反固定积对角](2026-12-16-31-16-reciprocity-diagonal.md) 和 [更短窗](2026-12-16-31-16-short-dual-lift.md) 同样可做，窗上端 .567581。444 允许复合内列，一组四素数的有限种拆法都计入对角。
 - 47.18：[逆元行的中间频带](2026-12-16-47-18-row-band.md) 可限 [四枚互异素数](2026-12-16-47-18-distinct-primes.md)、[原频率本原](2026-12-16-47-18-primitive-frequencies.md) 和 [完整单位指标](2026-12-16-47-18-unit-kloosterman-level.md)。另有独立 [互反短窗](2026-12-16-47-18-short-dual-lift.md)，上端 .562793；两条路线各自的带符号主块仍未估。
 - 已独立复跑 [CleanFourierMask](CleanFourierMask.md)、[CollisionNumerator](CollisionNumerator.md)，都是有限接口，不是完整谱论证明。
+
+## 19:24 后续：双补全与两条备选余式
+
+- 第一盒真实样本，新增[双补全](2026-12-16-first-box-double-reciprocal-completion.md)：差商从三阶主核消去，仅留外部逆元相位；两条对偶变量的非单位部分均可删除。**并未估计**剩下的双单位带符号和。另有[逆坐标薄带删选](2026-12-16-first-box-signed-inverse-strips.md)，不宣称它处理大的补集。
+- 47.18：[完整本原化与相容薄切](2026-12-16-47-18-direct-projections.md) 不需要先选加法中间带，可以进入[本原乘法特征中间带](2026-12-16-47-18-primitive-character-band.md)；这一带的带符号求和仍开。对 31.16 和 47.18 的[互反薄带](2026-12-16-complementary-signed-inverse-strips.md) 只是另一条坐标路线。
+- 独立备选：[47.18 的共同例外集](2026-12-16-47-18-exceptional-targets.md) 基数为 (O(B^{.003908+\epsilon}))，[31.16](2026-12-16-31-16-exceptional-targets.md) 为 (O(B^{.007574+\epsilon}))。都是缺逐点时的近乎处处界，不可用来改冻结命题的量词，不按两处物理窗已删。
+- 新增 [HyperbolaFibre](HyperbolaFibre.md) 与 [行条件相位](RowPhaseBound.md) 的 Lean 接口，固定模素数方向的删选可不先删所有差碰撞。高重数 [结式接口](CollisionResultant.md) 记录固定列定位，但不声称改善最佳总量或主解析估计。
