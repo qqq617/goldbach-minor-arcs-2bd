@@ -72,3 +72,6 @@
 - [Lean 本原降阶](PrimitiveRankTwoCore.md) 独立复验：补零与三处局部常数的扣除是精确有限恒等式，不涉及后续 Poisson 与解析抵消。
 - [第一盒二维／四维带符号估计](2026-12-16-first-box-double-rank-two-signed-correlations.md) 及 [跨右素数对](2026-12-16-first-box-varying-right-gram.md)：实际短窗有局部抵消，外层重新合计后仍不如固定模 Mellin 的上界。另可 [删稀疏整数逆元代表](2026-12-16-first-box-double-rank-two-sparse-x.md)，不可当成估主和。
 - [47.18 右局部加性频率自选稀带](2026-12-16-4718-adaptive-local-indices.md)：对固定 $A$、每个右局部模 $r$ 可自行选集（平均大小不超过 $\sqrt S A^{.002}$，选集须独立于 $u,l,g$ 与内标签）。两维补全与移心加性大筛给逐点幂节省，完整右频量仍未估。
+
+- [三重中心化的物理整除式](2026-12-16-first-box-triple-centered-hyperbola.md)：局部双加法变换后，原有符号核变为对同一个整数 $xur-Ag$ 的三个中心化整除指示。完整逆向 Poisson 保留原相位及短差商投影；不假定这三个事件独立。此为本分支主要的下一步。
+- [586 原式的相对尖点](2026-12-16-first-box-586-opposite-cusps.md)：独立核对尖点与真实稀疏权，现成谱大筛逐级取绝对值仍不足；不是对端 Fejér 路线的直接估计。
