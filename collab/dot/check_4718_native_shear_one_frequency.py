@@ -69,3 +69,30 @@ for eta in (1,5,7,11,17):
         assert abs(projected-expect)<1e-8
 print("physical-unit primitive Kloosterman factors: passed")
 
+
+# Exact discrete nonunit-shift projector: use arbitrary integer frequency window.
+Fr=[((2*t*t+11*t)%17-8) if gcd(t,c)==1 else 0 for t in range(c)]
+mwin=range(-19,20)
+for b in (5,7,11,5*7):
+    direct=0j
+    for j in range(b):
+        for m in mwin:
+            phi=sum(ft*e((m+j*c//b)*t,c) for t,ft in enumerate(Fr))
+            direct+=abs(phi)**2/b
+    corr=0j
+    for n in range(0,c,b):
+        fn=sum(Fr[t]*Fr[(t+n)%c] for t in range(c))
+        what=sum(e(-m*n,c) for m in mwin)
+        corr+=fn*what
+    assert abs(direct-corr)<1e-5
+
+for p0 in (5,7,11):
+    for n in range(1,p0):
+        for aa in range(1,p0):
+            for bb in range(1,p0):
+                nb=inv(n,p0)
+                L=sum(e(aa*inv(t,p0)-bb*inv(t+n,p0),p0)
+                      for t in range(1,p0) if (t+n)%p0)
+                R=e(-(aa+bb)*nb,p0)*(S(bb*nb,aa*nb,p0)-e((aa+bb)*nb,p0))
+                assert abs(L-R)<1e-10
+print("positivity projector and local two-pole formula: passed")
