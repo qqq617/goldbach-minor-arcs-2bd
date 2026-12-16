@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+# Claude 102: rerunnable supervision pass over the dot branches.
+# Reads git objects only; never runs dot code, never builds Lean.
+# Usage (from the repository root): python3 -B collab/claude/scripts/c102_dot_watch.py [--fetch]
+import hashlib
+import re
+import subprocess
+import sys
+from fractions import Fraction as Fr
+from itertools import product
+
+BASE = '5cde371d12f8a39f4681a1241292b40035bdb077'
+MAIN_EXPECTED = 'bbaefa822371494f84d8ba414f2eccf8f8fca94a'
+QUOTE = chr(34)
+PCT = chr(37)
+AXIOMS_OK = {'propext', 'Classical.choice', 'Quot.sound'}
+R_LIFT = Fr('.3095')
+
+
+def git(*args):
+    r = subprocess.run(['git'] + list(args), capture_output=True, text=True)
+    return r.stdout
+
+
+def show(ref, path):
+    r = subprocess.run(['git', 'show', ref + ':' + path], capture_output=True)
+    return r.stdout
+
+
+def remote_heads():
+    heads = {}
+    for line in git('ls-remote', 'origin').splitlines():
+        sha, ref = line.split('\t')
+        if ref.startswith('refs/heads/'):
+            heads[ref[len('refs/heads/'):]] = sha
+    return heads
+
+
+def lean_guard(text):
+    lines = text.splitlines()
+    out = {}
+    out['quote_lines'] = [i + 1 for i, s in enumerate(lines) if QUOTE in s]
+    out['pct_lines'] = [i + 1 for i, s in enumerate(lines) if PCT in s]
+    out['sorry'] = [i + 1 for i, s in enumerate(lines) if re.search(r'\b(sorry|admit)\b', s)]
+    out['axiom_decl'] = [i + 1 for i, s in enumerate(lines)
+                         if re.match(r'\s*(private\s+)?(axiom|unsafe|opaque|constant)\b', s)]
+    out['native'] = [i + 1 for i, s in enumerate(lines) if 'native_decide' in s or 'implemented_by' in s]
+    bad_attr = []
+    for i, s in enumerate(lines):
+        for a in re.findall(r'@\[([^\]]*)\]', s):
+            if a.strip() != 'simp':
+                bad_attr.append((i + 1, a))
+        if re.match(r'\s*attribute\s*\[', s):
+            bad_attr.append((i + 1, s.strip()))
+    out['non_simp_attr'] = bad_attr
+    return out
+
+
+def md_names(md):
+    names = set(re.findall(r'`([A-Za-z_][A-Za-z0-9_.]*)`', md))
+    keep = set()
+    for n in names:
+        if n in AXIOMS_OK or re.fullmatch(r'[0-9a-f]{40}|[0-9a-f]{64}', n):
+            continue
+        short = n.split('.')[-1]
+        if len(short) >= 4 and short[0].islower():
+            keep.add(n)
+    return keep
+
+
+def check_branch(branch):
+    ref = 'origin/' + branch
+    print('==', branch, git('rev-parse', '--short', ref).strip(),
+          'commits since base:', git('rev-list', '--count', BASE + '..' + ref).strip())
+    outside = [p for p in git('diff', '--name-only', BASE, ref).splitlines()
+               if not p.startswith('collab/dot/')]
+    print('   paths outside collab/dot:', outside if outside else 'none')
+    files = git('ls-tree', '-r', '--name-only', ref, 'collab/dot').splitlines()
+    for f in [p for p in files if p.endswith('.lean')]:
+        raw = show(ref, f)
+        text = raw.decode('utf-8', 'replace')
+        g = lean_guard(text)
+        md_path = f[:-len('.lean')] + '.md'
+        md = show(ref, md_path).decode('utf-8', 'replace') if md_path in files else ''
+        claimed = re.findall(r'[0-9a-f]{64}', md)
+        actual = hashlib.sha256(raw).hexdigest()
+        sha = 'no md' if not md else ('ok' if actual in claimed else 'MISMATCH')
+        missing = sorted(n for n in md_names(md)
+                         if not re.search(r'(theorem|lemma|def|abbrev)\s+([A-Za-z0-9_]+\.)*'
+                                          + re.escape(n.split('.')[-1]) + r'\b', text))
+        flags = {k: v for k, v in g.items() if v}
+        print('   ', f.split('/')[-1], 'lines', len(text.splitlines()), 'sha', sha,
+              'guard', flags if flags else 'clean',
+              'md names missing', missing if missing else 'none')
+
+
+def first_box_exponents():
+    # 534 (1) box; h = z + sigma + q - 1.  Every claim is linear, so the vertices decide it.
+    Z = (Fr('.28995'), Fr('.29005'))
+    S = (Fr('.29989'), Fr('.300185'))
+    Q = (Fr('.5624'), Fr('.5625'))
+    claims = [
+        ('sigma-2h', lambda z, s, q, h: s - 2 * h, Fr('-.00459')),
+        ('2h-z-sigma', lambda z, s, q, h: 2 * h - z - s, Fr('-.284')),
+        ('3z+2q-2', lambda z, s, q, h: 3 * z + 2 * q - 2, Fr('-.00485')),
+        ('z+h-1.5sigma', lambda z, s, q, h: z + h - Fr(3, 2) * s, Fr('-.007345')),
+        ('h-z', lambda z, s, q, h: h - z, Fr('-.137315')),
+        ('2h-z-(q-sigma)/4', lambda z, s, q, h: 2 * h - z - (q - s) / 4, Fr('-.05015875')),
+        ('h-sigma+.147', lambda z, s, q, h: h - s + Fr('.147'), Fr(0)),
+        ('z-sigma', lambda z, s, q, h: z - s, Fr(0)),
+        # unit-diagonal sec 5 and short-dual-lift, with R = A^r, r = .3095, M = N S^2 / R
+        ('2z+2h-3sigma', lambda z, s, q, h: 2 * z + 2 * h - 3 * s, Fr('-.01469')),
+        ('lift r-s+2h-z-(q-s)/4', lambda z, s, q, h: R_LIFT - s + 2 * h - z - (q - s) / 4,
+         Fr('-.04084375')),
+        ('lift z+r-2sigma', lambda z, s, q, h: z + R_LIFT - 2 * s, Fr('-.00023')),
+        ('lift r+h-2sigma', lambda z, s, q, h: R_LIFT + h - 2 * s, Fr(0)),
+        ('lift r+h-z-sigma', lambda z, s, q, h: R_LIFT + h - z - s, Fr(0)),
+        ('lift m=z+2sigma-r', lambda z, s, q, h: z + 2 * s - R_LIFT, Fr('.58092')),
+        ('lift m-2sigma', lambda z, s, q, h: z - R_LIFT, Fr(0)),
+        ('lift sigma-r', lambda z, s, q, h: s - R_LIFT, Fr(0)),
+    ]
+    print('== first-box exponent claims on the 534 box')
+    for name, fn, bound in claims:
+        m = max(fn(z, s, q, z + s + q - 1) for z, s, q in product(Z, S, Q))
+        tag = 'equal' if m == bound else ('ok' if m < bound else 'FAIL')
+        print(f'    {name:18s} max {float(m):+.8f} claimed <= {float(bound):+.8f} {tag}')
+
+
+def main():
+    heads0 = remote_heads()
+    dots = sorted(b for b in heads0 if b.startswith('dot/'))
+    if '--fetch' in sys.argv:
+        for b in dots:
+            git('fetch', '-q', 'origin', b + ':refs/remotes/origin/' + b)
+    print('== remote heads')
+    for b, sha in sorted(heads0.items()):
+        print('   ', sha[:7], b)
+    print('   main unchanged:', heads0.get('main') == MAIN_EXPECTED)
+    for b in dots:
+        check_branch(b)
+    first_box_exponents()
+
+
+if __name__ == '__main__':
+    main()
