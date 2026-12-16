@@ -2,7 +2,7 @@
 
 不改变 [短 ℓ 第四矩的真素数版本](2026-12-16-first-box-short-ell-fourth-moment-target.md)。
 这里只对其正的四次矩作合法放宽，并把剩余 \(u\nmid n\) 的减项算到主项；
-**没有证明该除数切换的负主项**，故没有完成第一盒。
+第 4 节用完整单位均值精确支付正负主项的抵消；**剩余短行中心化和仍未估计**，故没有完成第一盒。
 
 同前取 \(u\asymp N\) 为不整除 \(A\) 的素数，\(\ell\asymp P=N/F\)，
 \(s\asymp S\) 为较大的真素数，\(H\) 为短频尺度。用固定的平滑非负
@@ -141,3 +141,73 @@
 
 有限交叉验证见[配套检查](check_first_box_integer_r_divisor_switch.py)：逐素数完整 r
 Ramanujan 符号、复合 r 上的完整 CRT 分解与单位掩码差、闭框所有比较。
+
+## 4. 已支付的真负主项：取 ℓ 的完整单位均值
+
+对 \(\gamma\ne0\bmod u\)，令
+\[
+ L_u(\gamma)=\sum_\ell w(\ell/P)e_u(\gamma\bar\ell)
+       =-\frac{L_w}{u-1}+L_u^\circ(\gamma),\qquad L_u^\circ(0)=0.
+\]
+此处 \(L_u^\circ\) 的严格定义是先把 \(\ell\) 帽周期化并在单位群
+上减去 \(L_w/(u-1)\)，再在倒数坐标上做加法 Fourier。
+**完整单位均值的分母是 \(u-1\)，不是直接整数 Poisson 的 \(u\)。**
+在 \(\mathfrak D\) 的 \(u\nmid n\) 支，\(\gamma=-A(n/r)\bar D\ne0\)。
+令 \(B_0(u)\) 是固定 \(u\) 后不带 \(\ell\) 相位的 \(r\mid n\) 加权
+质量（包括 \(r\omega(r/S)\) 及右系数），\(B_1(u)\) 是其中
+\(ur\mid n\) 的子和。正交精确给
+\[
+ \begin{aligned}
+ B_0(u)&=\sum_{(r,u)=1}\omega(r/S)
+                 \sum_{x_r\bmod r}|T(ur,(0,x_r))|^4,\\
+ B_1(u)&=\frac1u\sum_{(r,u)=1}\omega(r/S)
+                 \sum_{x\bmod ur}|T(ur,x)|^4 .
+ \end{aligned}
+\]
+若只保留四异右项，等号中的四次幂换成同一四异有符号形式；
+其绝对值仍 \(\lesssim|T|^4+B^2\)，且 \(B^2\) 通过随机符号的
+平均四次矩可用 585 支付。
+
+把两和的原点**明确保留**后，\(B_0-B_1\) 的原点系数是 \(1-1/u\)。
+每个 \(r\) 因 \(s\mid r\) 只删掉 \(O(1)\) 个 \(O(H)\) 短和，
+所以原点把掩码改为无掩码 \(|\tau_u|^4\) 的误差
+\(\ll S^3H^4\) 每个 \(r\)。四异形式的原点与全四次幂差也同阶。
+乘上 \(L_w/(u-1)\) 后这只付参考量纲的
+\(H^2/(NF)\lesssim A^{-.012315}\)。非零 x 的掩码始终保留。
+简单的 r 光滑 Poisson（完整 r 和 u 的倍数各做一次）给
+\[
+ \sum_{(r,u)=1}\omega(r/S)
+                       =(1-1/u)S\Omega+O_K(A^{-K}),
+\]
+因为 \(S/u\) 仍有固定幂余。故完整 ℓ 单位均值与两个原点因子合并：
+\[
+ -\frac{L_w}{u-1}(1-1/u)^2 S\Omega|\tau_u|^4
+      =-S\Omega L_w\,\frac{1-1/u}{u}|\tau_u|^4.
+\]
+按 u 求和恰为 \(-\mathfrak M\)，没有遗留 \(1/u\) 的修正误差。
+
+\(B_0\) 里 \(x_r\ne0\) 的位置退化到模 \(r\) 非零类，用 585 得其
+加权和（含 \(L_w/(u-1)\)）\(\lesssim P S^5H^2\)，归一
+\(S/(NF)\lesssim A^{-.0174}\)。\(B_1\) 里 \(x\ne0\bmod ur\)
+用 585 的 \(NS\) 体积，外权 \(L_w/(u(u-1))\ll P/N^2\)，
+归一 \((P/N^2)(1+S/N)\) 更小。每一步均保留零轴，只在显式估计时
+把原点另记；没有用非零类界代替原点。
+
+因此本稿现在确证
+\[
+ \boxed{\quad \mathfrak D+\mathfrak M
+       =\mathfrak D^\circ+O(A^{-.012315+o(1)}E_{\mathrm{ref}}),\quad}
+\]
+其中严格的剩余是一条**中心化有符号**估计：
+\[
+ \mathfrak D^\circ =
+ \sum_{u,\mathbf s,\mathbf b:\,u\nmid n}c_{\mathbf s,\mathbf b}
+       \sum_{\substack{r\mid n\\(r,uD)=1}}
+           r\omega(r/S)L_u^\circ(-A(n/r)\bar D)
+            \ \lesssim\ A^{-.006}E_{\mathrm{ref}} .
+\]
+该不等式尚未证明。现在的大负主项确已由单位均值支付，不必再
+用某个绝对界去追它的符号。真正难点是短倒数 \(\ell\) 的中心化残差
+和实际四右除数谱的联合抵消。自然系数范数见
+[除数切换本征谱](2026-12-16-first-box-divisor-switch-spectrum.md)，
+它不能代替联合有符号估计。
