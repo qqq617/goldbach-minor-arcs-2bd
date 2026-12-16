@@ -372,3 +372,9 @@
 ### 03:12 CST — 47.18 原真 W 本原谱可去掉极端振幅
 
 [样本乘法四次矩与振幅删段](2026-12-16-4718-native-sample-chi-amplitudes.md)（c801d27b，[核查](check_4718_native_sample_chi_amplitudes.py)）。在同一物理原 \(N^2S^3\) 量，先付两内分母的共享长短因子，再按原合法共帽、\(g\sim G\) 精确做乘法展开；必须保留真素数 \(d=u-lg\)，不可扩大到整数 d 来证明能量。新样本四次矩 \(\ll c(LG)^2(1+G^2N/S)A^\epsilon\)，和 #578 搭配可付本原谱的高、低振幅扇区。保留 \(|D|/(SH)\in(A^{-.004},A^{.022}]\)、\(|\widehat E|/\sqrt N\in(A^{-.004},A^{.018}]\) 的原有号项；部分导子不套本原 Gauss 因子、仍待付。不与直接整数峰掩码交换，也不是加权 J 的谱估计。
+
+### 03:16 CST — 更新三条线的真实剩余
+
+- [真倒数行完整 \(j\) 的 Ramanujan 零腿相消](2026-12-16-first-box-physical-inverse-row-ramanujan-nonzero.md)（fa2cfc41，[核查](check_first_box_inverse_row_ramanujan_nonzero.py)）。对 \(b>1\)，整个 \(x=0\) 支 \(\sum_{d\mid b}\mu(b/d)=0\)，**先相消后切内部 \(d\)**。同一 GRH 下的普通和、Möbius 倒数 \(L\) 和、原右四表无零峰及双对跨 \(u\) Bessel 给 \(D_{\rm int}^{3/2}\sqrt P/(N^{3/2}\sqrt L)\)。在已有小 \(K\)、大 \(g\) 两互补帽的真残差，以共同光滑帽把既约分母进一步付至 \(A^{.301}\)（最坏 \(-.00112\)）。完整 \(j\) 必须保留，不能自动和旧 .079 短外频硬掩码一起用。更大 \(b\) 与原 D8 留下。
+- [47.18 W 全部部分导子](2026-12-16-4718-native-sample-partial-conductors.md)（51a5f106，[核查](check_4718_native_sample_partial_conductors.py)）。保留原真实投影质量，分别使用未保留素因子的 Ramanujan \(b\mid\kappa\) 子和及小导子 #578，七个类型全部绝对支付，最坏 \(-.0334515\)。这与前一谱振幅稿在同一精确展开内可并用，只剩**本原、常规振幅的有号项**；不与另一个物理整数峰掩码或 \(J\) 路线混算。
+- [near-N 双中心全 \(t\) 锁物理近峰](2026-12-16-first-box-wide-two-center-peak-gap.md)（2a642671，[核查](check_first_box_wide_two_center_peak_gap.py)）。两中心符号分别计、保留真实两短模式的除数锁，已支付九个跨侧实际峰位差中任意一个 \(\le A^{.13}\) 的项。宽 cap 正常、对角退化及负均值退化的最坏界 \(-.0091075,-.05889,-.06024\)。仅用在 **物理全锁**，不宣称同一掩码在因子化 \(\kappa\) Poisson 后仍维持简洁形状，也不等于旧未中心化的 .27。六异分离主项仍未估。
