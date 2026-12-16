@@ -241,3 +241,5 @@
 
 - [七素数吸收](2026-12-16-first-box-physical-schatten-seven-absorption.md)：唯一重复素数在相邻或相对两角产生的堆叠二次能量，都回到至多六枚素数的已付款。全局 Cauchy–Young 得 \(\mathscr M\ll\mathscr D_8+L\)，其中 \(\mathscr D_8\) 是统一有界色权族的八素数有号迹，\(L=A^{o(1)}\mathcal V_4(1+H^2/S)\)。不是七素数单项已具 \(L\) 绝对界，也尚未证 \(\mathscr D_8\)；[有限核查](check_first_box_physical_schatten_seven_absorption.py)已运行。
 - [仿射右对共素数](2026-12-16-first-box-affine-shared-prime-gram.md)：在按正平方选定的同一 \(t\) 大帽和真实平移下，固定共用右素数再补全另一对，零横频利用短 \(t\) 的真相位产生非零除数锁。由此给共享素数而另一素数不同的那部分**上界**，零横频最坏 \(-.011765\)，不是任意有号掩码的绝对估计。同对对角仍临界，四个右素数全异的仿射协方差仍未估。
+
+补充：七素数稿 §5 的[原权吸收](2026-12-16-first-box-physical-schatten-seven-absorption.md#5-原权版本随机着色噪声不需未知的一致界)消除了上一段“一致控制未知色权族”的附加要求。把实际色表拆成原表系数与中心随机选择器；误差的四次迹至少有四个带标槽，若有标素数单现则期望恰为零。因此七、八素数形状都从噪声能量消失，低重数已有一致预算。对**同一原帽、原权**的完整迹得到 \(M\ll |D_8(\alpha,\beta)|+L\)，反向比较也成立。未给原权八素数有号项界；[概率核查](check_first_box_physical_schatten_seven_coloring.py)已运行。
