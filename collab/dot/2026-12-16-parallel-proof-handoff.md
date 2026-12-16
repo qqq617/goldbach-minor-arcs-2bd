@@ -45,3 +45,9 @@
 - 47.18：[完整本原化与相容薄切](2026-12-16-47-18-direct-projections.md) 不需要先选加法中间带，可以进入[本原乘法特征中间带](2026-12-16-47-18-primitive-character-band.md)；这一带的带符号求和仍开。对 31.16 和 47.18 的[互反薄带](2026-12-16-complementary-signed-inverse-strips.md) 只是另一条坐标路线。
 - 独立备选：[47.18 的共同例外集](2026-12-16-47-18-exceptional-targets.md) 基数为 (O(B^{.003908+\epsilon}))，[31.16](2026-12-16-31-16-exceptional-targets.md) 为 (O(B^{.007574+\epsilon}))。都是缺逐点时的近乎处处界，不可用来改冻结命题的量词，不按两处物理窗已删。
 - 新增 [HyperbolaFibre](HyperbolaFibre.md) 与 [行条件相位](RowPhaseBound.md) 的 Lean 接口，固定模素数方向的删选可不先删所有差碰撞。高重数 [结式接口](CollisionResultant.md) 记录固定列定位，但不声称改善最佳总量或主解析估计。
+
+### 双补全验证与局部平均障碍（19:30 后）
+
+- [Lean：双补全投影和 CRT](DoubleCompletionProjection.lean)：精确双坐标中心化、单位相位分解、整数释放双射与同余；本分支独立复跑 Lean 4.36，14 项公理审计无新增公理。它不证明 Poisson 尾部或中心有符号抵消。
+- [Lean：分离行块](SeparatedRowBlocks.md)：将原 CRT 相位的缩放写入间距分子，给出异块行相互作用的 Schur 界；不估块内相关。
+- [第一盒的固定素数 Gram 矩阵](2026-12-16-first-box-local-gram.md)：双补全后单取固定素数的完整单位二次矩，短移位带仍是对角量级。需共同保留另一 CRT 因子或短频窗与外层变量的相关；不替代你的 Fejér 路线。
