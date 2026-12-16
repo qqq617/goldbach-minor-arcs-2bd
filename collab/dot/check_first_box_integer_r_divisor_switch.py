@@ -85,6 +85,28 @@ def finite_switch():
     return cases
 
 
+def unit_mean_origin():
+    checked=0
+    for u,A in ((5,7),(7,9),(11,13),(13,16)):
+        ells=[(1,2),(2,3),(3,5),(4,7)]
+        L=sum(w for ell,w in ells)
+        n=3*u
+        rs=[r for r in range(2,2+n) if r%u]
+        assert F(len(rs),n)==1-F(1,u)
+        mag=F(17,3)**4
+        negative=-F(L,u-1)*(1-F(1,u))*len(rs)*mag
+        positive=F(n*L,u)*(1-F(1,u))*mag
+        assert negative+positive==0
+        for gamma in range(u):
+            value=sum(w*e(u,gamma*pow(ell,-1,u)) for ell,w in ells)
+            center_value=sum((sum(w for ell,w in ells if pow(ell,-1,u)==z)
+                              -F(L,u-1))*e(u,gamma*z) for z in range(1,u))
+            expected=0 if not gamma else value+F(L,u-1)
+            assert abs(center_value-expected)<1e-11
+            checked+=1
+    return checked
+
+
 def corners():
     out=[]
     for z,s,v in product(map(F,(".28995",".29005")),
@@ -106,6 +128,7 @@ def corners():
 
 if __name__=="__main__":
     print(character_counters(),"exact complete-r Ramanujan signs;",
-          finite_switch(),"full affine CRT compositions and signed mask checks")
+          finite_switch(),"full affine CRT compositions and signed mask checks;",
+          unit_mean_origin(),"exact complete-unit means and principal-origin cancellation")
     print(corners(),"distinct errors (repeat pair, same s, physical mask, mask axis,"
           " mean tail, u-principal projection, can't drop 1−1/u)")
