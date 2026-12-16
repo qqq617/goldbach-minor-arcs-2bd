@@ -332,3 +332,5 @@
 第一盒近 \(N\) 的[双平移特征平方](2026-12-16-first-box-near-n-shifted-character-gram.md)保留移动后真实 \(\overline\chi(d)\)，把同积、模真 \(u\) 同余时单／双共享、以及任意同余状态下两共享的部分分别支付；不同积的主特征减项另计。任意状态两共享相对 \(-.067415\)，通用单共享只有 \(+.00641\)，不是付款。互素及平衡有号项仍开，不新增第一盒覆盖。[有限复验](check_first_box_near_n_shifted_character_gram.py)已运行。
 
 第一盒真倒数行的[小既约斜率分母](2026-12-16-first-box-physical-inverse-small-slope-denominator.md)产生精确 \(c_b(B)\)，控制 \(b=|K|/\gcd(K,X)\le A^{.022}\)，归一最坏 \(-.00045\)。[同权左均值](2026-12-16-first-box-physical-inverse-row-centering.md)在原正行阶段先减全单位行平均，精确杀 \(u\mid K\)；小分母内另核两个进程的零频抵消，故在中心后仍已付。余下 \(b>A^{.022},\ p'\mid X,\ (K,uQ)=1\) 的完整逆元权必须和 \(+P_u/(u-1)\) 一起估，不能单独丢掉背景。本项只作用于真倒数行，不是整矩阵、D8 或冻结结论。
+
+第一盒真倒数行的[小 \(K\) 光滑窗](2026-12-16-first-box-physical-inverse-row-tiny-k.md)在原正行阶段选完整无权 \(\ell\) 包含区间；合全部 \(b\) 复原真 \(r=B/K\) 除数锁，再对非零逆元相位作素数模补全，控制 \(K_0=A^{.139}\) 的窄窗，最坏 \(-.00074\)。在同一窗重付原小 \(b\) 和中心均值校正，仍留下大 \(K\)、大 \(b\) 真有号行。不是整 \(X\) 小窗，也不触及 D8。[有限复验](check_first_box_inverse_row_tiny_k.py)已运行。
