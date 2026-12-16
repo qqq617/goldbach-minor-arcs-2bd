@@ -342,3 +342,5 @@
 第一盒真倒数行先[合完整短 \(\ell\) 后做二次平均](2026-12-16-first-box-physical-inverse-row-tiny-k-aggregated.md)：每真左素数的合行函数精确零均值、周期二次 \(\le P\)，沿共同 \(Q\) 长窗用不同左素数 CRT；右系数不再为每个 \(\ell\) 重复计平方，故省 \(\sqrt P\)。同一光滑 \(K\) 窗到 \(A^{.298}\)（\(-.0006325\)），可跨越 \(u\) 的尺度，因为 \(u\mid K\) 已在原行中心化中精确消失。小 \(b\) 在同窗重付；大 \(K\)、大 \(b\) 的真正倒数行、其他独立准则和冻结命题仍开。[有限复验](check_first_box_inverse_row_tiny_k_aggregated.py)已运行。
 
 第一盒近 \(N\) 的[真本原直线充分平方](2026-12-16-first-box-primitive-line-overlap.md)在引入 Möbius 前固定首右素数及其斜率 \(a=v_0d+p_0c\)，使其余表成为固定射影拉回。分别估计一、二、三枚共享的正平方，再用精确容斥付款，最坏 \(-.00825\)。这一个充分平方只余六枚右素数全异的带号项；直接 Cauchy 的 \(+.0813275\) 不闭合，不替换先前整体稀疏基准，也不新增覆盖。[有限复验](check_first_box_primitive_line_overlap.py)已运行。
+
+第一盒[同权真倒数行的大公因子壳](2026-12-16-first-box-physical-inverse-row-large-gcd.md)在保留真的左中心相位后，先固定约分右腿，再对 \(g=\gcd(K,X)\) 补全并分别支付尖频率及中心基线。可删 \(g\gtrsim A^{.363}\) 的光滑壳，原行尺度最窄 \(-.00063\)；同一壳重付小 \(b\)，与低 \(K\) 窗不交。剩下真实大 \(K\)、小 \(g\) 的非整数有号项；不转入整 \(X\) 或 D8。[有限复验](check_first_box_inverse_row_large_gcd.py)已运行。
