@@ -2088,3 +2088,570 @@ console.log(right5());
 * 两种情况的 \(P^\pm\)、端点、前缀、原 \(e\) 窗等均是单列条件或有界次两列整数秩比较，先按 #306 §4、moments/012 (2) 的有限 Fourier 方式分离，合计系数绝对值只损对数幂；给定 \(l\) 的 \(b,d,c,u\) 恢复至多固定次除数幂。原 \(X,Y,Z,W\) 的对数权照原法分部求和，\((lt,A)=1\) 在两列分验。按首达的 \(d\) 尺度分格，每项使用 §2，不根据同一个 \(e\) 的可选因子数作二次加权。先把 #470 的精度取够，便得 (2) 所需总误差。
 
 两种替换仍留一个带原中心的有符号和。不能从这个替换推得任何局部主项已小。
+
+## 00:34 交接：丙组扩表勘误；#553 同斜率；#5 双余量定位
+
+**勘误优先。** 本页 00:04 丙组部分在把原带 \(\Phi\) 的短线扩大到所有 \(m'X\equiv l\) 后，所给充分目标 (4)、(11) 对允许的同号权过强。零行列式反例和正确本原表如下；并非原余式的反例。修正后同字符及低导子已付款保留，非零行列式可严格归入同型 \(k=1\)，仍缺有符号高导子联合抵消。
+
+第一盒 #553 在原三素数模数与同权延拓下，同 \(j\) 对角及 \(r\) 局部同斜率全部高度已付；保守框端平方指数 \(-.005750\)。异 \(j\) 且异斜率的原有号协方差未估。#5 在 00:04 的自由整数支上可以分别付纯均值、两个单中心与实际大公因子部分；同一整数上两个剩余中心权乘积仍未付。本批不把任何候选近共振预算发布为整格结论。
+
+已读[并行分支的 00:30 交接与其后核验](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/e79112dc3852aea37d288092f59457ba9e0170e3)。第一盒物理矩形仍有七、八枚素数的全异有号块；47.18 的加权原条件 Gram 新付共享外部长素数，外部长素数不同仍开。两支保留分工，不把物理矩形预算借给本方 #553 或丙组短线。
+
+### 丙组联合乘法平方勘误：排除零行列式假峰
+
+接本页 00:04《真实短线上的联合乘法平方与同字符估计》（下称 J）。旧 J(3)–(5) 的正平方上界作为**充分条件**没有方向错误，但把三元组表扩至所有 m′X≡l 的单位 X 后，旧 J(4)、(11) 对允许的同号权**不成立**。下面给出定量反例，改成保留原方向本原性的表，并逐项重核已付子集。不是对原带 Φ 的余式给反例，也没有证明新表上全协方差的净节省。
+
+#### 1. 一个没有其他真项可以抵消的假峰
+
+取任一点，w=1，M₁=M，A=2^k，ξ=0；名义尺度 N=S W₀，M=A/N，F=N/B，T=M F，H₀=B/M。用覆盖固定倍数区间的旧矩形扩表，例如 m′∈[M,4M]，l∈[B,4B]；包含负 m′ 的扩大也不影响下界。取 J §2 的 s₀=τ=0、t>0、W 在 [0,2] 等于 1 且紧支。两条 λ 槽分别是 [S,1.01 S]、[W₀,1.01 W₀] 中的真素数示性，β_u=1 取 [R,1.01 R] 中真素数。全为奇数，满足单位条件。
+
+置 P=B/W₀，取真素数 v∈[W₀,1.01 W₀]、n∈[M/P,1.01 M/P]；它们的尺度不同且都大于 R。任取奇数 D∈[P,2P]，置
+
+    m′=Dn， l=Dv， X≡v·overline n mod A.
+
+对该 X，凡 K_X 中有非零权，必有 n x≡v t mod A，且
+
+    |n x−v t| ≪ (M/P) N+W₀ T ≪ A/P < A.
+
+故只有 n x=v t 这一支，不存在其他行列式可以抵掉。于是 x=v s，t=n s，其中 s 为上述 S 槽真素数；反过来每个这样的 s 都给一个非零项。因 n,s 均为大于 u 的素数，
+
+    U(ns)=−Σ_{u}1/u，   K_X=−#{s} · Σ_{u}1/u，    |K_X| ≫ S/log² A.
+
+三元组互异，因为 (m′,l)=D，且 n,v 不同。素数定理给旧 J(3) 的正平方
+
+    𝒬 ≫ P · W₀ · (M/P) · S² / log⁶ A = A S / log⁶ A.
+
+这比 A F 大固定幂。原 Φ((m′x−l t)/A) 在此为零：反例只针对先分离再扩表后的 J(4)，并非 J(1)。J(5) 恒等式、原 J(6)、(10) 以及已付子集仍有效，所以原 J(11) 的统一估计也不可能成立。
+
+仅加 (m′,l)|A 仍然不够：把 D 改成 [P,2P] 中的一枚 2 的幂，余同，(m′,l)=D|A，旧表仍允许 X=v·overline n mod A。这次 𝒬 ≫ A S/(P log⁶ A)=A F/log⁶ A，仍没有幂节省。此时下文 b=D，h≡0 mod b。反过来，第一种奇数 D 的例子中 b=1，(h,b)=1 自动成立，缺的是 (n,v)=1。
+
+#### 2. 原方向本原性与无重数
+
+保留 J §§1–2 的参数、紧支帽、两列模式及所有单位条件。用 𝔈♯ 代替 𝔈：对每个三元组 (m′,l,X)，先要求 |m′|≈L，l≈B>0，X 模 A′ 为单位，m′X≡l mod A′。再置
+
+    b=(m′,A′)， a=A′/b， n=m′/b， v=l/b， h=(v−nX)/a，
+
+并同时要求
+
+    (n,v)=1，     (h,b)=1.                                          (A)
+
+h 模 b 与 X 的提升代表无关。J §1 的 n c−v D′=a 和 n(c−X D′)=a(1+h D′) 已证明原方向都满足 (A)，故正平方上界继续有效。
+
+同一 X 若有两个方向，则 m′₁l₂−m′₂l₁≡0 mod A′，绝对值 ≪B L≪A′/F<A′。由 (n,v)=1 与 v>0，n,v 唯一。再由
+
+    b=A′/(A′,v−nX)
+
+得 b 也唯一。因此 ♯ 表中每个 X 至多出现一次，且 #𝔈♯≤#𝔈≲BL。对任意 x,t 满足 x≡X t mod A′，必有 m′x−l t=k A′，|k|≲1（固定紧支时 O(1)）。若 k=0，则 x=j v，t=j n，且 b|jh，故 b|j，从而 l|x。这与 x 是两个真素数之积、两个真因子均小于 l 而 x>l 矛盾。故零行列式在整个新表上消失。
+
+对每个 k≠0，若有一个解，另一个解与它的差恰是 (g l,g m′)：差为零行列式，按上段论证；反向由 m′X≡l。故每个 k 只有 O(1+N/l)=O(F) 个可能项。k=1 是原支；k≠0,1 是分离 Φ 后可能新增的支，逐项除数界仅得 |K_X|≲F，合计 𝒬♯≲A′ F，**没有**所需固定幂。即便现在把 k≠0,1 全部逐支限制回原式，k=1 的实际短线协方差也未估出。
+
+#### 3. 新比值权的精确公式
+
+设 I_m,I_l 为新表 m′,l 的整区间（负号可分段），ρ 为模 A′ 的特征，降到模 c 的特征记 ρ_c，仅在 cond(ρ)|c 时使用。置
+
+    Mρ♯=Σ_{𝔈♯} ρ(X)，
+    S_c(I,bd)=Σ_{j:bd j∈I} ρ_c(j).
+
+则
+
+    Mρ♯ = Σ_{b|A′} Σ_{z|b, cond(ρ)|az} μ(z) φ(A′)/φ(az)
+                · Σ_{d≥1, (d,az)=1} μ(d)
+                      S_{az}(I_l,bd) conjugate(S_{az}(I_m,bd)).         (B)
+
+先保持 (n,v)=1、(n,a)=1，对 (h,b)=1 作 Möbius 容斥，z|h 即 v≡nX mod az。因 X 单位和 (n,v)=1，此时 n,v 自动均为模 az 的单位；反之在该模单位内已保证 (m′,A′)=b。单位群降映射满射，每个 v·overline n 有 φ(A′)/φ(az) 个单位提升；若 ρ 不通过该降映射，沿核求和为零。现在在模 az 的单位内再对 (n,v)=1 作 Möbius 容斥，d 同时除 n,v 时 (d,az)=1，ρ_{az}(d) 及其共轭相消。这给出 (B)，包括 z 与 a 有公因子、m′ 不为模 A′ 单位、以及负 m′ 的情形。
+
+主特征有 M₁♯=#𝔈♯≤#𝔈≲BL，不能把 Möbius 项当成彼此独立主项。对固定倍数的完整矩形，取 b=1 和 n,v 为不同且不除 A′ 的真素数还可得 #𝔈♯≫BL/log² A，但不需要下界。非主 ρ 的每个有效 ρ_{az} 也非主。内层只需 bd≲min(B,L)，且非空时两整区间的项数分别 ≪B/(bd),L/(bd)，即使实际短区间仅有一个整数也成立。沿用 J 的合数 Burgess 二阶界后，利用 φ(A′)/φ(az)≤b/z，得
+
+    |Mρ♯| ≲ √(BL) (A′)^{3/8}
+               · Σ_{b|A′} Σ_{z|b} (1/z) Σ_{d≲min(B,L)/b} (1/d)
+           ≲ √(BL) (A′)^{3/8} ≲ (A′/F) A^{−.09}.                    (C)
+
+此处的 ≲ 仍允许任意小幂，.09 取自 J(10) 同一端点校验。没有把 d 误作 A′ 的除数。
+
+#### 4. 哪些继承、哪些未证
+
+J(3)–(5) 和 (9)–(11) 分别用 𝔈♯、𝒬♯、Mρ♯、(B)、(C) 替换。aχ、Cρ、χ 的加权矩 (6)–(8) 都不变。故同字符项仍 ≲A′ F A^{−.00012}。任意至多 A^.09 个非主比值（含导子 ≤A^.045 的包）仍有同一节省；再从未付部分先取 ρ²=1、后取 χ=conjugate(ψ)，按 J §4 互不重复。剩余目标是
+
+    Σ_{ρ:cond(ρ)>A^.045, ρ²≠1} Mρ♯ Cρ* ≪ (A′/F) A^{−ε₀}，            (D)
+
+其中 Cρ* 在 Σ_ψ a_{ρψ} conjugate(aψ) 中去掉 ρψ=conjugate(ψ)。允许取实部的单侧界。**(D) 仍未证明**。新表消掉了确定的假峰，不代表完整估计成立。
+
+#### 5. 有限复验
+
+模 A′=2,4,…,200，对 m′=±1,…,±10，l=1,…,13，逐单位 X 核 Möbius 展开前后的示性（662434 次），本原方向 6930 个，其中 b>1 有 2910 个。对 11022 组有效模数核单位提升数；在 A′>70、|m′|≤5、l≤7 的适用区间核 1412 个方向均无 X 重复。
+
+```js
+function primitiveChecks(){
+ const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),phi=n=>{let c=0;for(let i=0;i<n;i++)if(gcd(i,n)===1)c++;return c};
+ const ds=n=>Array.from({length:n},(_,i)=>i+1).filter(d=>n%d===0);
+ const mu=n=>{let t=1;for(let i=2;i<=n;i++)if(n%i===0){n/=i;t*=-1;if(n%i===0)return 0}return t}
+ let checks=0,ok=0,lifts=0,big=0,uni=0;
+ for(let A=2;A<=200;A+=2){
+   const seen=new Set;
+   for(let m=-10;m<=10;m++)if(m)for(let l=1;l<=13;l++){
+     const b=gcd(A,m),a=A/b,n=m/b,v=l/b;if(l%b)continue;
+     const zv=ds(b).map(z=>[z,mu(z)]),dv=ds(gcd(n,v)).map(d=>[d,mu(d)]);
+     for(let X=1;X<A;X++)if(gcd(X,A)===1){
+       const h=(v-n*X)/a, direct=+(Number.isInteger(h)&&gcd(n,v)===1&&gcd(h,b)===1);
+       let alt=0;
+       for(const [z,r] of zv)if(gcd(n*v,a*z)===1)for(const [d,s] of dv)
+         if(gcd(d,a*z)===1&&(v/d-(n/d)*X)%(a*z)===0)alt+=r*s;
+       if(direct!==alt)throw Error("möbius");checks++;
+       if(!direct)continue;ok++;if(b>1)big++;if(A/gcd(A,v-n*X)!==b)throw Error("b");
+       if(Math.abs(m)<=5&&l<=7&&A>70){if(seen.has(X))throw Error("duplicate");seen.add(X);uni++}
+     }
+     for(const [z] of zv)if(gcd(n*v,a*z)===1){
+       let count=0;for(let X=1;X<A;X++)if(gcd(X,A)===1&&(v-n*X)%(a*z)===0)count++;
+       if(count*phi(a*z)!==phi(A))throw Error("lift");lifts++;
+     }
+   }
+ }
+ return {checks,ok,big,uni,lifts};
+}
+console.log(primitiveChecks());
+```
+
+#### 6. 非零附加支严格归回同型 k=1
+
+新表中的 k≠0 与 k=1 的真实算术型没有额外解析区别，但下述归约需要对常数倍模数、正负 m′,t 和相应尺度一致，不能只对给定的偶数模数作假设。令 𝒬₁(A′;L,B,T′) 为 𝒬♯ 中每个 K_X **在平方前**限定 m′x−lt=A′ 后的量。x 仍为原两槽真素数乘积，t 为带符号整数，X、m′、l 仍取本原表。固定紧支下 |k|≤C。设 ε_k=sgn(k)，对 m′x−lt=kA′ 的非零项取
+
+    d=(m′,t)，  m″=ε_k m′/d，  t″=ε_k t/d，  A″=|k|A′/d.
+
+由于 x 与 A′ 互素且 x≡X t mod A′，故 (t,A′)=1，(d,A′)=1，进而 d|k。两枚真素数都大于 C，故 (x,A″)=1。于是
+
+    m″x−lt″=A″，    (m″,t″)=1，    (t″,A″)=1.
+
+最后一式的理由是：若 p|A″ 且 p|t″（包括来自 |k|/d 的新素因子），等式给 p|m″x，因 p∤x 必有 p|m″，与 (m″,t″)=1 矛盾。置 X″=x·overline{t″} mod A″，则 m″X″≡l，X″≡ε_k d X mod A′；新三元组按 J §1 的推导满足 (A)。所有 u 大于 C 且 U(−n)=U(n)，故 U(t)=U(t″)，原 t 模式只需把号改为 ε_k 倍、T′ 换成 T′/d。
+
+固定旧三元组和 k,d，X″ 至多有 |k|/d 个候选。反向固定上述任一符合条件的 X″，新 k=1 线上按相应模式取的每个非零权项均还原旧项：令 m′=ε_k d m″、t=ε_k d t″，则 x≡X t mod A′，且 (m″,t″)=1（共同因子必须同时整除 A″，而 t″ 是单位），所以 d 确实恢复。每个新的三元组给定 k,d 后最多来自一个旧三元组，因 d 在模 A′ 下可逆。于是先在 k,d 及提升集合上 Cauchy，再在外层按非负性补齐新表，得
+
+    𝒬♯ ≪_C Σ_{0<|k|≤C} Σ_{d∣k, (d,A′)=1}
+                   𝒬₁(|k|A′/d; L/d, B, T′/d).                        (E)
+
+正负端与上述模式按相应变量变换。若原 Schwartz 支集略有加宽，使 C 只为任意小幂，也只多付 C 的固定次幂，前提是 k=1 的估计在这些尺度轻微变动下一致。此归约没有支付新的解析主项；仍要在 k=1 的短线上证明有符号联合节省。
+
+### I-56 实际本原频率：只对 XY 局部作 Cauchy
+
+接同日《在实际 \(c=X_0Y_0r\) 上消去全部 \((jk,c)>1\)》第 1–3 节，输入仍是 5cde371d12f8a39f4681a1241292b40035bdb077 第 550–553、573(1) 篇。下面直接在该实际延拓位置上保留两枚本原频率和 r 的局部相位。**同 j 对角可付，完整异 j 相关量未证。**
+
+#### 1. 只保留实际本原位置
+
+记 \(u=X_0Y_0\asymp N,\ c=u r\asymp C=NS,\ E=S H\)。三枚不同素数均不整除 A，\(r\asymp S,\ g\asymp G\lesssim F\)。\(s,t\) 为内标记区间素数，\(s\ne t,\ (s t,c)=1\)，\(k=a t-a's\)，\(a a'\ne0,\ |a|,|a'|\lesssim H\)。保留 \((j k,c)=1\)，不假设 \((j,s t)=1\)。对每个 c 定义
+\[
+ b_c(m)=
+ \sum_{\substack{s\ne t,\ (s t,c)=1\\a a'\ne0,\ k\overline{s t}\equiv m\bmod c}}
+        \lambda_s\bar\lambda_t\psi(a/H)\overline{\psi(a'/H)} .
+\]
+本式对全部 m 定义；在原本原和中只取可逆的 m。记 m 的两坐标为 \((\tau,\eta)\bmod(u,r)\)。令
+\[
+ {\rm Kl}_v(x)=v^{-1/2}S(1,x;v),\qquad
+ w_{g,c}(j)=
+ \mathbf1_{\substack{j\ne0,\ (j,c)=1\\g/(g,j)>A^{.027}}}
+            \widehat w_2(jN/(gc))e_g(j\bar r).
+\]
+j 在原支撑 \(0<|j|\lesssim G S\)，两种符号都保留。取逆元均按相位所在模数，\(g=1\) 的剩余类取通常约定。为每个 \(z\in(\mathbb Z/u)^\times\) 置
+\[
+ P_{c,j}(z)=\sum_{\eta\bmod r}^* b_c(z\bar j,\eta)\,
+                         {\rm Kl}_r(A\bar u^2 j\eta).
+\]
+在 \((j,c)>1\) 时直接置零。两份局部 CRT 及两参数皆可逆给精确式
+\[
+ \frac1c S(A m,j;c)
+    =\frac1{\sqrt c}{\rm Kl}_u(A\bar r^2 j\tau)
+                         {\rm Kl}_r(A\bar u^2 j\eta).
+\]
+故 #553 原比例中此部分的分子是
+\[
+ {\cal K}=N\sum_{g\asymp G}\frac1g
+   \sum_{c} \frac{w_1(c/C)}{\sqrt c}
+     \sum_{z\bmod u}^* {\rm Kl}_u(A\bar r^2 z)
+                  \sum_j w_{g,c}(j) P_{c,j}(z).                    \tag{1}
+\]
+c 只取上面的实际三素数积；分解在这些支撑上唯一。
+
+对 g 先用 \(\sum 1/g\lesssim1\) 的加权 Cauchy，再对 c,z 用 Cauchy。由
+\(\sum_z^*|{\rm Kl}_u(A\bar r^2 z)|^2\le u\)（在全部 z 用加性 Parseval）有
+\[
+ \frac{|{\cal K}|^2}{(N C S^2)^2}
+ \lesssim \frac{\mathcal E}{C S^5},\qquad
+ {\cal E}=\sum_{g\asymp G}\frac1g\sum_c w_1(c/C)
+          \sum_{z\bmod u}^*\left|\sum_j w_{g,c}(j) P_{c,j}(z)\right|^2 .
+                                                                    \tag{2}
+\]
+全程非负大权 \(w_1\)。这里没有丢掉同 j 不同 g 的交叉：**在打开平方前**已按 g 做 Cauchy，跨 g 交叉由该不等式整体覆盖，(2) 不是把原平方误作等号。
+
+#### 2. 同 j 对角有固定余量
+
+对 \(r\nmid\kappa\) 以及 \(v_0=0\) 的模 r 向量 v，
+\[
+ \sum_{j\bmod r}\left|\sum_{\eta\bmod r}v_\eta
+             {\rm Kl}_r(\kappa j\eta)\right|^2
+       =r\sum_\eta|v_\eta|^2-\left|\sum_\eta v_\eta\right|^2
+       =r\sum_\eta|v_\eta-\overline v_{\rm av}|^2,                 \tag{3}
+\]
+其中 \(\overline v_{\rm av}\) 仅表示算术均值 \(r^{-1}\sum_\eta v_\eta\)。展开后 j 使 \(\eta/x=\eta'/x'\)，非零两指标相等时内积 \(r-1\)，不同时 \(-1\)。对任意向量 b，把零坐标改成零后的 v 满足
+\[
+ \sum_\eta|v_\eta-\overline v_{\rm av}|^2
+   \ll \sum_\eta|b_\eta-\overline b_{\rm av}|^2
+                        + r^{-1}\sum_\eta|b_\eta|^2 .               \tag{4}
+\]
+由先拆 \(b-\overline b_{\rm av}\) 与常向量，后者去掉一个坐标并减均值后的平方范数至多 \(|\overline b_{\rm av}|^2\)。
+
+同 j 时 \(z\mapsto z\bar j\) 置换模 u 的单位类。去掉 \(w_{g,c}(j)\) 的模长和筛选后，j 区间只有 \(\lesssim G\) 个 r 周期。对每个 \(\tau\) 的 \(b_c(\tau,\eta)\) 用 (3)–(4)，再把 \(\tau\) 放为全类。记
+\[
+  M_c(x)=\sum_{m\bmod c} b_c(m)e_c(m x)=|Z(c,x)|^2-\sum_s |z_s(c,x)|^2 ,
+\quad
+  z_s(c,x)=\mathbf1_{s\nmid c}\lambda_s
+               \sum_{a\ne0}\psi(a/H)e_c(a x\bar s),\quad
+ Z=\sum_s z_s .
+\]
+局部减掉 \(\eta\) 方向均值后，在 x 侧恰是 \(r\nmid x\) 的投影。故 (2) 的同 j 项 \(\mathcal D\) 满足
+\[
+ {\cal D}\lesssim GS \sum_c\left[
+    \frac1c\sum_{x\bmod c,\, r\nmid x}|M_c(x)|^2
+              +\frac1{r c}\sum_{x\bmod c}|M_c(x)|^2\right].         \tag{5}
+\]
+
+以下分别支付这两份，不能把所有 x 直接当作模 c 单位。写 \(d=(x,c),v=c/d\)，在模 v 是单位指标。只可能有原来排除的 \(s=r\) 在 v 上恢复，删去单项的费用 \(\lesssim H\)。用前稿 (4)，即 #573(1) 的 \(m=2\) 与随机符号，得在 \(d\asymp D_0\) 的一段上，
+\[
+ \sum_c\frac1c\sum_{\substack{x\bmod c\\(x,c)\asymp D_0}}|M_c(x)|^2
+  \lesssim \sum_{d\asymp D_0}\frac1d
+                    \left(\frac C d+\frac{S^3H d}C\right)E^2
+  \lesssim \left(\frac C{D_0}+\frac{S^3 H D_0}C\right)E^2 .          \tag{6}
+\]
+单项删改用 \(H^4\le E^2\)；包括 \(v=1\)。在 (5) 第一份 \(r\nmid x\) 使 \(D_0\lesssim C/S\)，第二份可取 \(D_0\lesssim C\) 但外有 \(r^{-1}\lesssim1/S\)。二者总费用 \(\lesssim(C+S^2 H)E^2\lesssim C E^2\)。因此
+\[
+          \boxed{\quad\frac{\mathcal D}{C S^5}
+                     \lesssim \frac{G H^2}{S^2}
+                           \le A^{-.006550+o(1)}.\quad}            \tag{7}
+\]
+这是 (2) 的平方比例，不是原线性和直接得到这一幂次。
+
+#### 3. 异 j 的精确相关量
+
+写 \(j=d a,\ j'=d b\)，此处 d 是 \((|j|,|j'|)\)，a,b 为约化后的有符号比值分子、分母，不再指第 1 节标记频率。令
+\(W_{\tau,c}(\xi)=\sum_{\eta\bmod r}^*b_c(\tau,\eta){\rm Kl}_r(\xi\eta)\)。
+则 \({\cal E}-{\cal D}\) 恰为
+\[
+ \sum_{g\asymp G}\!\frac1g\sum_c w_1(c/C)
+ \sum_{\substack{a b\ne0,\ (a,b)=1\\a\ne b}}
+ \sum_{\substack{d\ge1\\(a b d,c)=1}}
+ w_{g,c}(d a)\overline{w_{g,c}(d b)}
+ \sum_{\tau\bmod u}^*
+     W_{\tau,c}(A\bar u^2 d a)
+        \overline{W_{a\bar b\tau,c}(A\bar u^2 d b)} .              \tag{8}
+\]
+其中平移相位恰为 \(e_g(d(a-b)\bar r)\)，保留原 \(g/(g,j)\) 和 \(g/(g,j')\) 两份限制，两个 \(\widehat w_2\) 的参数必须同步。由 \(2|xy|\le |x|^2+|y|^2\)，对 \(\max(|a|,|b|)\le D_1\) 的部分至多 \(\lesssim D_1{\cal D}\)：固定 j 只有除数级个 \(d\mid j\)，每个 d 至多 \(2D_1\) 个 \(j'\)，反向相同。因此在 (7) 同一归一化下，约化高度 \(\le A^{.0060}\) 的异 j 也可支付。大高度部分仍须在 (8) 的有符号总和上取得严格小于 \(C S^5\) 的幂级上界；当前没有假定它已成立。
+
+### I-56 真实本原和：全高度 r 局部同一斜率块
+
+本篇取同日《在实际 c 上消去全部 \((j k,c)>1\)》的原本原线性和，改写《只对 XY 局部作 Cauchy》的坐标空间。输入依 5cde371d12f8a39f4681a1241292b40035bdb077 第 550–553、567、569–570、573 篇。**下面的整块包括任意大的 \(j/j'\) 比值高度，剩下的 r 局部异斜率相关未证。**
+
+记 \(u=X_0Y_0\asymp N=X Y,\ r\asymp S,\ c=u r\asymp C=N S\)，三素数互异且均不整除 A。\(g\asymp G\lesssim F,\ J_0\lesssim G S,\ E=S H\)，\(\lesssim\) 隐含任意小幂，原光滑频率尾可按此截去。\(s,t\asymp S\) 为不同内素数，两者均异于 r，自动与 u 互素。\(Q=s t,\ k=a t-a's,\ 0<|a|,|a'|\lesssim H\)，\(k\ne0,\ (k,Q)=1\)，给定 \(s,t,k\) 后两小频率至多一组，因为宽度 \(\ll H A^{o(1)}<\min(s,t)\)。令
+\[
+ \beta(s,t,a,a')=\lambda_s\bar\lambda_t\psi(a/H)\overline{\psi(a'/H)},\qquad
+ w_{g,c}(j)=
+ \mathbf1_{\substack{0<|j|\le J_0,\ (j,c)=1\\g/(g,j)>A^{.027}}}
+            \widehat w_2(jN/(g c))\,e_g(j\bar r).
+\]
+
+#### 1. 先在原线性和作零延拓
+
+\(\mathrm{Kl}_p(v)=p^{-1/2}S(1,v;p)\)。每个 \(p=X_0,Y_0\) 取 \(\kappa_p=A\overline{(c/p)}^{\,2}\bmod p\)，在 \(\mathbb P^1(\mathbb F_p)\) 上定义
+\[
+ K_p(z)=
+ \begin{cases}
+  \mathrm{Kl}_p(\kappa_p z),&z\in\mathbb F_p^\times,\\
+  0,&z=0,\\
+  -p^{-1/2},&z=\infty .
+ \end{cases}
+\]
+标准 \(\mathrm{Kl}_p(0)=-p^{-1/2}\)，在全有限类之和为零，平方和为 \(p-1\)，分别由加性正交和 Parseval 得。这里只把零点的值移到无穷远。故 \(K_p\) 总和仍为零，平方和仍为 \(p-1\)。令
+\(\mathcal L_u=\prod_{p\mid u}\mathbb P^1(\mathbb F_p)\)，\(K_u(z)=\prod_{p\mid u}K_p(z_p)\)，\(\Pi_u=\prod_{p\mid u}(1-\mathbf E_p)\)，其中 \(\mathbf E_p\) 是在该坐标所有 \(p+1\) 个点上的平均投影。于是 \(\Pi_u K_u=K_u,\ \sum_z |K_u(z)|^2\le u\)。实际 \(Q\) 只来有限斜率；补入 \((k,u)>1\) 的系数后，所配的 \(K_u\) 有一个坐标恰为零，因此**没有加回任何非零的线性贡献**。这一等式并不声称标准 \(\mathrm{Kl}_p(0)=0\)。
+
+用 \([Q:n]_v\) 记本原对 \((Q,n)\) 的射影方向，有限斜率是 \(n/Q\)。非本原整数对先除正最大公因子；这里 \((Q,c)=1\)，故不改变模 c 的方向。对 \(\eta\in\mathbb F_r^\times\) 定义 \(\mathcal L_u\) 上向量
+\[
+ F_{g,c,\eta}=\Pi_u
+  \sum_{\substack{s,t,a,a',j\\ [Q:j k]_r=\eta}}
+     w_{g,c}(j)\beta(s,t,a,a')\,\delta_{[Q:j k]_u}.                  \tag{1}
+\]
+\(\delta\) 是单点指标。仍有 \((j,c)=1\) 且 \(r\nmid k\)，无 \((j,Q)=1\) 要求。先用 CRT 分成三局部，再用 \(K_u\) 的逐坐标零均，原本原线性和即为
+\[
+ N\sum_g\frac1g\sum_c\frac{w_1(c/C)}{\sqrt c}
+       \sum_{z\in\mathcal L_u}K_u(z)
+           \sum_{\eta\ne0} \mathrm{Kl}_r(A\bar u^2\eta) F_{g,c,\eta}(z).
+\]
+同前稿先对 g 加权 Cauchy，再对 c,z 作 Cauchy，除以 \(N C S^2\) 后的平方至多 \(\lesssim\mathfrak E/(C S^5)\)，其中
+\[
+ \mathfrak E=\sum_g\frac1g\sum_c w_1(c/C)
+       \left\|\sum_{\eta\ne0}\mathrm{Kl}_r(A\bar u^2\eta)F_{g,c,\eta}\right\|_2^2 .
+                                                                    \tag{2}
+\]
+范数按计数测度，不是平均测度。
+
+同 j 对角仍可按前稿 (3)–(7) 付：在每个 j 向量上先去掉收缩 \(\Pi_u\)，\((j,u)=1\) 使原有限类 \(\tau\mapsto j\tau\) 置换。克服非单位 x 的同一估计已经把 \(\tau\) 放宽到所有有限类，故仍得 \(\lesssim G S C E^2\)。当只取一组 j 时，(1) 中的投影和单个 j 均线性，不涉及换序丢掉交叉。下面在 (2) 中另按 \(\eta\) 展开。
+
+#### 2. 固定 r，吸收原平移与原帽
+
+本篇支付的整块为
+\[
+ \mathfrak D_r=\sum_g\frac1g\sum_c w_1(c/C)
+       \sum_{\eta\ne0}|\mathrm{Kl}_r(A\bar u^2\eta)|^2
+                          \|F_{g,c,\eta}\|_2^2 .
+\]
+先在此非负式上用素模 Weil 界 \(|\mathrm{Kl}_r|\le2\)，去掉外帽的有界值。逐个固定 g,r。对 \(\widehat w_2(jN/(g c))\) 在正紧区间的 \(u/N\) 上作光滑 Fourier 分离，参数是 \(j/(g r)\)，固定阶导数一致可损任意小幂。用三角不等式和可积包络，每个模式留下共同的 j 系数，模长 \(\lesssim1\)。它保留原 \(\mathrm e_g(j\bar r)\)、\(g/(g,j)>A^{.027}\)、\(r\nmid j\) 和两种符号；这些都不依赖 u。没有用随 r 改变的系数去套跨 r 的大筛。还剩 \((j,u)=1\)，因 \(|j|\le J_0<Y_0\)，正是全列减去 \(X_0\mid j\) 的列，在二范数内分别估计。
+
+先不加 \(X_0\nmid j\)。把每个 \(n=j k,\ Q=s t\) 合并到既约方向 \((Q_*,n_*)=(Q,n)/(Q,n)\)（右边分母指正最大公因子）。分离后的总系数为 \(b(Q_*,n_*)\)，其二范数满足
+\[
+                  \sum |b(Q_*,n_*)|^2\lesssim J_0 E^2.                \tag{3}
+\]
+若 \((j,Q)=1\)，给定方向后 \(s,t\) 至多两种顺序，\(j\mid n\)，确定 j 就有 k，再确定小频率，故重数除数级。若 \(s\mid j\)，因 \(J_0<S^2\)，不会再有 \(t\mid j\)；此时方向是 \((t,(j/s)k)\)。给定方向后 \(j/s\) 仍只有除数级选择，而 s 至多 \(O(S)\) 种。该支总位置数 \(\lesssim S^2 H^2 J_0/S\)，最大重数与位置数相乘仍是 (3)。\(t\mid j\) 同理。若根本没有共享项则不计。三支合并仅用常数次 Cauchy。
+
+#### 3. 每个 \(\eta\) 的格把体积除以 r
+
+第 570 篇式 (1) 的对偶版：对任意 \({\rm SL}_2(\mathbb R)\) 椭圆中半径 \(\mathcal T\) 内的既约方向与系数 \(\xi_v\)，平方自由模数 \(q\asymp U,\ \omega(q)\le2\)，有
+\[
+ \sum_q\left\|\Pi_q\sum_v \xi_v\delta_{[v]_q}\right\|_2^2
+    \lesssim\frac{U^2+\mathcal T^2}{U}\sum_v|\xi_v|^2.                \tag{4}
+\]
+这里可把方向半径扩大固定倍以使第 567 篇的正权有固定下界。对偶在逐坐标零均子空间上进行，原能量是 \(\#\mathcal L_q\asymp U\) 个值的平方平均，故右端有 \(1/U\)。任意子集也成立。
+
+固定 \([Q_*:n_*]_r=\eta\)。对应格为 \(M_\eta\mathbb Z^2,\ M_\eta=\left(\begin{smallmatrix}1&0\\\eta&r\end{smallmatrix}\right)\)，\(\eta\) 取整数代表。每个既约方向在该格的原像仍既约，且 \(M_\eta\) 在每个 \(p\mid u\) 上可逆，置换射影线，保持 \(\Pi_u\) 与二范数。先用行列式 1 的对角伸缩把宽度 \(\lesssim S^2,J_0E\) 的矩形放入平方半径 \(\lesssim J_0 E S^2\) 的椭圆，再按第 569 篇第 2 节换基，即伸缩矩阵右乘 \(M_\eta/\sqrt r\)。原像的平方半径为
+\[
+                 \mathcal T^2\lesssim J_0 E S^2/r .
+\]
+用 (4) 取 \(U=N\)，对 \(\eta\) 求和时每个既约方向只出现一次，故全列总二矩（固定 g,r，合计 u 与 \(\eta\)）为
+\[
+       \lesssim \left(N+\frac{J_0 E S^2}{r N}\right)J_0 E^2.          \tag{5}
+\]
+
+对于减去的 \(X_0\mid j\) 列，固定 \(X_0\)，写 \(j=X_0 j_1\)。因 \(Q\) 与 \(X_0\) 互素，\(X_0\) 坐标恒为 0，投影后仅多出范数不超过 1 的 \((1-\mathbf E_{X_0})\delta_0\)。另两坐标去掉分子的 \(X_0\) 只置换各自射影线；相应 r 坐标分组改作 \(\eta\overline{X_0}\)。重复 (3)–(4)，取 \(U=Y,\ \mathcal T^2\lesssim J_0 E S^2/(X r)\)，总费用不超过
+\[
+  \sum_{X_0\asymp X}\left(Y+\frac{J_0 E S^2}{X r Y}\right)
+                         \frac{J_0 E^2}{X}
+       \lesssim \left(N+\frac{J_0 E S^2}{r N}\right)J_0 E^2 .
+\]
+不同 \(X_0\) 是互不相交的输出模数行。这里在 \(Y_0\) 上仍有共同系数，\(X_0\) 放入 j 帽和相位均无碍。
+
+#### 4. 比例与剩余量
+
+合计 \(O(S)\) 个 r 与 \(\sum_g 1/g\lesssim1\)，得
+\[
+ \boxed{\quad\frac{\mathfrak D_r}{C S^5}
+       \lesssim \frac{G H^2}{S^2}
+               \left(1+\frac{G H S^3}{N^2}\right).\quad}             \tag{6}
+\]
+完全独立放宽第 550 篇各端点，首项指数至多 \(-.006550\)，括号附加指数至多
+\(.047760+.172660+3(.200060)-2(.40990)=.000800\)，故 (6) 至多 \(A^{-.005750+o(1)}\)。若用原 \(f+h=2\nu+2\sigma-1\)，附加指数至多 \(5\sigma-1\le.000300\)。均有固定余量，且没有依靠 \(G/F\) 的另一份前因子。
+
+即使只算同 j 且同 \(\eta\)，也可在 (3)–(5) 对各 j 分别用同一半径后合计，各个 j 的方向二范数总和仍满足 (3)（或在 j 上先乘独立随机符号再取期望）。于是按包含排除，余下的主量确为 (2) 中**异 j 且异 \(\eta\)** 的原符号交叉。仍然需要它单侧小于 \(C S^5\) 一个固定幂。这里 \(\eta\) 是乘 j 后在 r 上的斜率，与《只对 XY 局部作 Cauchy》式 (8) 中乘 j 前的指标不同。不同的 \(\eta\) 直接用 Cauchy 会多出 S，不能据此报过线。
+
+### #5 稀疏首方差：真正的双余量，及单列项的独立估计
+
+条件于 #440 §§2–5 和 #295 (3) 的书面输入，沿用 codex 5cde371d12f8a39f4681a1241292b40035bdb077。以下只处理稀疏方差的主误差分解，最后一项仍待估；不能单独删格。
+
+#### 1. 原权、两次中心的先后次序
+
+沿《#5 内部新五维盒：保留一枚真右素数的两种短列替换》的
+\[
+ (x,y,z,\pi,\eta)=(.146517,.232726,.310253,.498637,.062379)
+                      +[-.000010,.000010]^5.
+\]
+此处只用该稿式 (2)：\(e=c_* E,\ c_*<A^{.0002}\) 带 \(-(\mu*\mu)(c_*)\)，\(E\) 是自由整数，**不要求素数**。保留原单位和整数端点。先按原法把乘积比较分离，再把 \(c_*\) 并入 \(l=b c_*\)，\(t=E\) 为内列。令 \(\tau=\log_A c_*\in[0,.0002]\) 为短列代表尺度；\(l,t,U=YZ,m=XW,Y\) 的尺度分别写 \(B,R,N,M,S\)，指数依次为
+\[
+  \pi+\tau,\quad \eta-\tau,\quad \nu=y+z,\quad 1-\nu,\quad \sigma=y.
+\]
+保留实际 \(\lambda_{l,m},\beta_t\) 的除数幂和对数幂包络。\(f=\nu-\pi-\tau,\ F=N/B,\ q=\pi+\eta,\ \mathcal D_0=MN^2/B\)。克服原 \(P^2/F\) 障碍采取《#5 原父格，稀疏首方差的可付三块》§§2–4 的那一个正平方：\(P=A^{.022500}, Z_{\rm cond}=A^{.022550}\)，\(k=a\ell,\ m'=am,\ a\) 为 \(P<a\le2P,\ a\nmid A\) 的放大素数。该三块仍成立，\(P/F\le A^{-.021612+o(1)}\)，小 \(\delta<A^{.001}\) 时 \(F/(P\delta)\ge A^{.020612+o(1)}\)，\(q+f\) 不增，原混合项余量不减。只用 #440 (1) 中此前说明的各项，**不**声称 \(2\alpha<f\)。
+
+此时原 \(D_{be}\) 的 \(\varphi(be)^{-1}\) 单位中心已经在 #440 §2 的投影里准确处理，非主导子误差精度任意对数幂；随后 §3 的完整投影周期与 §4 的两个中心误差亦已支付。以下 \(1/u,1/v\) 只是双真项的局部整数密度，**不是**把原 \(\varphi(be)^{-1}\) 换成 \(1/(be)\)。
+
+#### 2. 精确的整数正交
+
+令 \(t_1=\delta u,\ t_2=\delta v,\ (u,v)=1,\ u,v\asymp R/\delta,\ a\nmid t_1t_2\)，均保留单位和外权 \(\beta_{t_1}^*\overline{\beta_{t_2}^*}\)，包括 #440 的按 \(t\) 校正因子。余下双真项取 \(U_1\ne U_2,\ U_i\asymp N\)，
+\[
+  \Delta=\ell\delta,\qquad U_1-U_2=\Delta\gamma,\qquad
+  \gamma=ag\ne0,\qquad |\gamma|\ll F/\delta.
+\]
+这里 \(\ell\asymp B\) 已放宽为整数，可能与 \(A,t_1,t_2,a\) 有公因子。真行要求 \(U_1,U_2\) 各与 \(\ell\) 互素，左素数又都大于 \(a,t_i,|\gamma|\)。故 \((U_1,U_2)=1\)：若有公素因子，它整除 \(\gamma\)，矛盾。反过来差式和这个互素条件给 \((U_i,\ell)=1\)。\((m,\ell)\) 不要求等于 1。原 \(i\) 与两份单位 \(x\) 在给定 \(U_1,U_2\) 时唯一，不再额外乘 \(a\)。
+
+记 \(M_a=PM/a\)，\(\Psi_m=\psi(m/M_a)\)，\(I=\int_{\mathbb R}\psi\)，
+\[
+ \mathcal M=\{m\in\mathbb Z:m U_1\equiv A\bmod\Delta\},\quad
+ z=\frac{mU_1-A}{\Delta},\qquad n'=\frac{A-mU_2}{\Delta}.
+\]
+\(m\) 在 \(\mathcal M\) 时二者均为整数，满足
+\[
+       U_2 z+U_1 n'=A\gamma,\qquad z+n'=m\gamma .
+\]
+等价地，\(z\equiv A\gamma\bar U_2\bmod U_1\)，
+\(n'=(A\gamma-U_2 z)/U_1,\ m=(A+\Delta z)/U_1\)。由差式可核最后一式整除。\(z=0\) 或 \(n'=0\) 要求某个 \(U_i\mid A\)，因 \(U_i>1,\ (U_i,A)=1\) 不可能。帽内 \(|z|,|n'|\lesssim A/(B\delta)\)，严格小于 \(N\) 的固定次幂比例，故每个位置最多一个 \(z\) 代表；若无代表仍须保留周期减项。
+
+对 \(m\in\mathcal M\)，两份真行恰等价于 \(u\mid z,\ v\mid n'\)。理由是 \(a\ell t_i\mid a(A-mU_i)\) 可先约 \(a\)，再约 \(\Delta\)，不需 \((u,\ell\delta)=(v,\ell\delta)=1\)。当 \(m\) 沿该类加 \(\Delta\)，\(z,n'\) 分别加 \(U_1,-U_2\)。因 \((U_1,u)=(U_2,v)=1\) 及 \((u,v)=1\)，同时命中只取模 \(uv\) 的一个步数类，故整个 \(m\) 轴的均值乘回 \(M_a I\) 正是
+\[
+    \frac{M_a I}{\Delta u v}=\frac{PM I}{a\ell\delta u v}.
+\]
+这就是 #440 (12) 的 \(j=0\) 真周期；不论 \(\ell\) 与 \(A\) 如何均无额外倍率。
+
+对这一固定位置，以 \(T(r_1,r_2)\) 表示
+\[
+ T(r_1,r_2)=\sum_{m\in\mathcal M}\Psi_m\mathbf1_{r_1\mid z}
+                       \mathbf1_{r_2\mid n'}-\frac{M_a I}{\Delta r_1r_2},
+ \qquad r_1\in\{1,u\},\quad r_2\in\{1,v\}.
+\]
+于是逐位置有
+\[
+ \boxed{\begin{aligned}
+ T(u,v)={}&\sum_{m\in\mathcal M}\Psi_m
+    \left(\mathbf1_{u\mid z}-\frac1u\right)
+    \left(\mathbf1_{v\mid n'}-\frac1v\right)\\
+   &+\frac1v T(u,1)+\frac1u T(1,v)-\frac1{uv}T(1,1).
+ \end{aligned}}                                                     \tag{1}
+\]
+展开后实际常数和三个周期恰好抵消至原真周期。首行保留同一 \(m\) 与同一 \(\gamma\)；没有取绝对值，也没有给两侧分配不同的可选 \(a\)。
+
+#### 3. 只活跃一列的统一平方
+
+以下只估 (1) 第二行三项在原稀疏方差中的有权和。对 \(T(1,v)\) 交换 \(U_1,U_2\) 及 \(u,v\)，则 \(\gamma\mapsto-\gamma,\ (z,n')\mapsto(-n',-z)\)，\(\mathcal M\) 不变。两份 \(U\) 原本各是同一真素数对 \(YZ\) 的独立副本，可在新的 \(U_2\) 中标记 \(Y\)。若原取 \(U_1>U_2\) 的一半，这里只改变 \(\gamma\) 的符号，后式对任一固定符号均成立。原外权随置换移入新外位置，不要求它取实值；\(a\nmid t_1t_2\) 及两个右列的互素限制也不改变。
+
+现在只需 \(T(r,1)\)，\(r=u\asymp T=R/\delta\) 或 \(r=1,\ T=1\)。另一列按 \(1/v\) 求和至多小幂；纯均值两列按 \(1/(uv)\) 合计同样。可固定 \(a\mid\gamma\) 为位置标签，\(g=\gamma/a\) 即定，每个非零 \(\gamma\) 至多除数级个 \(a\)，无需额外乘 \(P\)。写
+\[
+  c=U_1,\quad U_2=d_0 s,\quad d=d_0 r,\quad C=N,\quad D=NT/S,
+ \quad J_*=C/D=S/T,\quad H_*=B\delta T/M .
+\]
+有 \((c,ds)=1\)。若 \(i_*=\overline{ds}\bmod c\)，则
+\[
+          m_0=A(1+\Delta\gamma r i_*)/c
+\]
+为整数，且代表模 \(\Delta r\) 的唯一真行。对 \(m\) 作 Poisson，\(j=0\) 已由 \(T(r,1)\) 的减项抵消，其余给出
+\[
+ \frac{M_a}{\Delta r}\sum_{j\ne0}\widehat\psi(j M_a/(\Delta r))
+              \mathrm e\left(\frac{A j}{c\Delta r}\right)
+              \mathrm e_c(A\gamma j\overline{d s}).               \tag{2}
+\]
+频率截在 \(|j|\lesssim H_*\)。\(M_a/(\Delta r)\asymp1/H_*\)，实相位归一尺度 \(A/(MN)\) 仅对数幂。\(w_0(a\ell/(PB))\) 与 \(\ell/B=(c-d_0s)/(B\delta\gamma)\) 的其余权在固定外位置沿 \(s\) 单调参量有对数幂总变差。按 #417 §4 共同模式与 #440 §5 二分树处理，原 \(\beta^*\)、\(a\mid\gamma\)、单位和另一列的调和和只进外权。所需整数类仅是 \(s\equiv c\overline{d_0}\bmod\delta|\gamma|\)，\(d_0\) 是比 \(\delta|\gamma|\) 大的素数。
+
+分 \(|\gamma|\asymp G\)，在 \(c,d_0,r,\gamma,a\) 外作 Cauchy，外位置 \(\lesssim G C D\)。在正平方中才放大指定类至全部类、放宽分解 \(d=d_0r\) 至除数重数及 \(c,d\) 至光滑大权。对任一共同 \(|\lambda'_s|\le1,\ \psi_0\) 只需
+\[
+ W=\sum_{|\gamma|\asymp G}\sum_{(c,d)=1} w_1(c/C)w_2(d/D)
+ \sum_{i\bmod\delta|\gamma|}
+ \left|\sum_{\substack{s\equiv i\ (\delta|\gamma|)\\ s\nmid c}}
+ \lambda'_s \sum_{j\ne0}\psi_0(j/H_*)\mathrm e_c(A\gamma j\overline{ds})
+ \right|^2\lesssim A^{-\epsilon}\mathcal D,\quad \mathcal D=CDS^2/G.
+\]
+因为 \(H_*^{-1}\sqrt{GCD\mathcal D}=CDS/H_*=\mathcal D_0/\delta\)，每段有固定幂余量即可调和合计 \(\delta\)。本步骤没有放掉任何仍在第一行双余量中的掩码；两项用的第二平方不是同一个。
+
+#### 4. 不对称长度的谱核算
+
+\(H_*<S\) 有幂余量。展开平方，标记素数记 \(s,t\)。零差只在 \(s=t,j=j'\)，相对费用 \(\lesssim G^2 H_*/S\)。若 \(s\ne t\)，设 \(Q=st,\ k=jt-j's\)；若 \(s=t\)，设 \(Q=s,\ k=j-j'\)。非零差在 \(d\) 上补全得到
+\[
+   \frac Dc\sum_{h\in\mathbb Z}\widehat w_2(hD/c)
+               S(A|\gamma|\,|k|\bar Q,\pm h;c).
+\]
+\(h=0\) 用 \(\sum_{c\asymp C}(A\gamma k,c)/c\lesssim1\)。不同素数时 \(\gamma\mid s-t\)，每对只付除数级；相同时只付 \(GS\lesssim S^2\) 个位置。故相对 \(\lesssim G H_*^2/C\)。
+
+取 \(0<|h|\asymp J\lesssim J_*,\ |k|\asymp K\)，异素数 \(K_*=S H_*\)，同素数 \(K_*=H_*\)，记 \(D_1=K_*/K\gtrsim1\)。在 #295 (3) 中取两正交因子 \(Q,1\)，大指标 \(A|\gamma|\) 与 \(Q\) 互素。固定符号，按 #417 §5、#284 分离光滑权 \(c/C,h/J,k/K\)；\(D/c\) 提出 \(D\sqrt Q\) 之后正是该式权。测试尺度
+\[
+ Z_{\rm test}^2\asymp_{\log}
+ \frac{A G K J}{Q C^2}
+ \asymp_{\log}\frac{\delta G}{F}\frac J{J_*}\frac1{D_1}.
+\]
+因此除任意小幂外，核损失只用
+\((F/(\delta G))^\theta (J_*/J)^\theta D_1^\theta,\ \theta=7/64\)。
+\(J\) 的损失由 \(\sqrt J\) 吸收。异素数时每个 \(k\) 至多常数个 \((j,j')\)，因 \(H_*\) 比 \(s,t\) 小固定幂；固定 \(j\) 后 \(j'\) 落在至多两段长 \(O(H_*/D_1)\) 的区间。故 \(k\) 列二范数平方 \(\lesssim H_*^2(1/H_*+1/D_1)\)。吸收 \(D_1^\theta\) 后二范数至多
+\[
+       \lesssim H_* L_*,\qquad L_*=\max(1,(S H_*)^\theta/\sqrt{H_*}).
+\]
+尤其纯均值时 \(H_*\) 较短，**不能无条件把 \(L_*\) 算作 1**。同素数时直接用 \(H_*\sqrt K\) 吸收 \(D_1^\theta\)。
+
+令 \(G_*=F/\delta\)，用 \(G(F/(\delta G))^\theta\lesssim G_*\) 及相同素数二次幂的对应界。异、同素数各自按上述 \(S^2,GS\) 个位置合计，#295 (3) 给相对费用
+\[
+ \begin{aligned}
+ \mathcal E_{\ne}&\lesssim
+ \frac{G_* S\sqrt{J_*}H_*}{C}
+  \left(1+\frac{\sqrt{A G_*}}{S^2}\right)^{1/2}
+  \left(1+\frac{J_* H_*}{S}\right)^{1/2}L_*,\\
+ \mathcal E_{=}&\lesssim
+ \frac{G_*^2\sqrt{J_*/S}H_*^{3/2}}{C}
+  \left(1+\frac{\sqrt{A G_*}}S\right)^{1/2}
+  \left(1+\frac{J_* H_*}S\right)^{1/2}.
+ \end{aligned}                                                     \tag{3}
+\]
+未直接引用 #417 判据的 \(q\) 下限或 \(J_*=S\)，而是使用它的补全及 #295 上界。连续 \(\xi=\log_A\delta\in[0,.001],\ \tau\in[0,.0002]\) 连同原五维盒，指数是仿射或有限个仿射式之最大值，故枚举 128 个角点即可。下表为最坏相对指数，单位 \(10^{-6}\)，负数非整数时向上取整。
+
+| 项 | \(T=1\) | \(T=R/\delta\) |
+|---|---:|---:|
+| \(G_*^2 H_*/S\) | −102366 | −39977 |
+| \(G_* H_*^2/C\) | −414155 | −290577 |
+| \(\mathcal E_{\ne}\) | −49531 | −27527 |
+| \(\mathcal E_{=}\) | −226278 | −163889 |
+
+```js
+function single5(){
+const results=[];
+for(const active of [0,1]){
+ const list=[];
+ for(let i=0;i<128;i++){
+ const [x,s,z,p,e]=[146517,232726,310253,498637,62379].map((x,k)=>x+(i>>k&1?10:-10));
+ const t=i&32?200:0,xi=i&64?1000:0;
+ const n=s+z, f=n-p-t,g=f-xi,r=active?e-t-xi:0, j=s-r,h=p+t+xi+r+n-1000000;
+ const b=Math.max(0,j+h-s)/2, hshift=Math.max(0,7*(s+h)/64-h/2);
+ const a2=Math.max(0,(1000000+g)/2-2*s)/2,a1=Math.max(0,(1000000+g)/2-s)/2;
+ list.push([f,g,r,j,h,2*g+h-s,g+2*h-n,g+s+j/2+h-n,a2,b,hshift,
+ g+s+j/2+h-n+a2+b+hshift,2*g+(j-s)/2+3*h/2-n+a1+b]);
+ }
+ results.push(list[0].map((_,k)=>[Math.min(...list.map(r=>r[k])),Math.max(...list.map(r=>r[k]))]));
+}
+return results;
+}
+console.log(single5());
+```
+
+脚本每行输出依次为 \(f,\log_A G_*,\log_A T,\log_A J_*,\log_A H_*\)，零差、补全零频、异素数基底、两括号和 \(L_*\) 的指数、异素数总计、同素数总计的最小和最大值。于是 (1) 第二行的三项在原稀疏方差中各自有固定幂节省。
+
+#### 5. 尚未支付的精确对象
+
+仍需对 \(U_1\ne U_2,\ U_1-U_2=a\ell\delta g\) 的真实标签证明
+\[
+ \sum_{\substack{\delta<A^{.001},\ (u,v)=1\\a\nmid\delta u v}}
+ \sum_{a,\ell,g,U_1,U_2}^{\dagger}
+ w_0(a\ell/(PB))\,\alpha_{U_1}\overline{\alpha_{U_2}}\,
+ \beta_{\delta u}^*\overline{\beta_{\delta v}^*}
+ \sum_{m\in\mathcal M}\psi(m/M_a)
+ \left(\mathbf1_{u\mid z}-\frac1u\right)
+ \left(\mathbf1_{v\mid n'}-\frac1v\right)
+            \ll_J \mathcal D_0\log(2A)^{-J}.                       \tag{4}
+\]
+\(\dagger\) 表示 §2 所有尺度、符号与原单位要求；外部 \(a\nmid\delta uv\) 是对内层放大素数的筛限。\((u,v)=1\) 必须保留，且 \(\beta_t^*\) 仍带 \(t\) 的单位、窗口与按 \(\#\{a:a\nmid t\}\) 的校正。对 \(u\mid z,\ v\mid n'\) 的除数重数不能推出 (4)。原稀疏稿中 .000688 为 \(\tau=0\) 未放宽首方差所缺的最坏幂，不是本篇已经得到的全额节省；若以 \(\tau>0\) 把 \(c_*\) 并入 \(l\)，原未改首方差的指数会再增 \(\tau\)。式 (4) 是在已改稀疏首方差上另需的任意对数节省。
+
+#### 6. 式 (4) 的真实公因子截断
+
+本节仍在同一个有符号式 (4) 上工作，不把两份除数权拆成独立均值。令 \(L_0=A^\varepsilon\)，可固定 \(0<\varepsilon\le .005\)。以下上界 \(\lesssim\) 中的任意小幂取在该余量内。对于已给的 \(m,U_1,\ell,\delta,\gamma\)，\(U_2=U_1-\Delta\gamma\) 和 \(z,n'\) 皆定，\(a\mid\gamma\) 给除数级重数。由于 \(z,n'\ne0\)，对于每个 \(a\)，式 (4) 的两个中心乘积连同各自的 \(\beta^*\)，对 \(u,v\) 取绝对值合计至多
+\[
+  \lesssim \left(\tau(|z|)+\sum_{u\asymp R/\delta}1/u\right)
+        \left(\tau(|n'|)+\sum_{v\asymp R/\delta}1/v\right)\lesssim1.
+\]
+这只是对所删除子集的上界；未把余项的两份权换成绝对值。左标签、有限分离模式、\(w_0,\psi\) 的包络皆可吸收。以下以 \(\delta\) 固定，除以 \(\mathcal D_0/\delta=MN F/\delta\) 后记相对费用。 \(|\gamma|\ll F/\delta\)，\(\ell\asymp B,\ \Delta=\ell\delta\)。
+
+* \(h=(z,n')\)。因 \((U_1U_2,A\gamma)=1\)，行列式 \(U_2z+U_1n'=A\gamma\) 给
+\[
+               (z,n')=(z,A\gamma)=(n',A\gamma).
+\]
+对给定 \(U_1,\gamma,\ h\mid A|\gamma|,\ h>L_0\)，有 \(m\equiv A\bar U_1\bmod h\)，故至多 \(O(M/L_0+1)\) 个。再按 \(mU_1-A\ne0\) 的除数恢复 \(\ell\)，故相对费用 \(\lesssim L_0^{-1}+M^{-1}\)。这也同时支付 \(z\) 或 \(n'\) 与 \(A,\gamma\) 的大公因子。
+* 若 \((\Delta,A\gamma)>L_0\)，固定 \(U_1,\gamma\) 后以该公因子作上一行的 \(h\)，同样有 \(h\mid mU_1-A\)，相同相对费用 \(\lesssim L_0^{-1}+M^{-1}\)。\((m,\Delta)\mid A\)，故已包含。若 \((m,A\gamma)>L_0\)，直接用 \(h\mid m,\ h\mid A|\gamma|\) 并按非零 \(mU_1-A\) 恢复 \(\ell\)，仍为同一上界。
+* \((\gamma,A)>L_0\) 时，对 \(h\mid A,\ h>L_0\) 只数 \(\gamma\ne0\) 的倍数，数量 \(\ll F/(\delta h)\)，再固定 \(U_1,m\) 后按除数计 \(\ell\)，相对 \(\lesssim L_0^{-1}\)。此外 \((z,U_1)=(n',U_2)=1\) 自动成立。
+* 交叉 \((z,U_2)>1\)。先删上述 \((m,\Delta)>L_0\)。取素数 \(p\mid z,U_2\)，其大小至少 \(A^{.232716+o(1)}\)。由 \(A=m U_1-\Delta z\) 得
+\[
+                  p\mid m\Delta\gamma-A .
+\]
+若右边非零，固定 \(m,\ell,\gamma\) 后 \(p\) 仅除数级选择。令 \(d=(m,\Delta)\)。\(mU_2\equiv A\bmod\Delta\) 无解则略，否则 \(d\mid A\)，且 \(U_2\) 在模 \(\Delta/d\) 唯一一类，由 \((m/d,\Delta/d)=1\)。真实标签给 \((p,\Delta)=1\)，故与 \(p\mid U_2\) 合并后模数为 \(p\Delta/d\)。其与 \(N\) 之比至少为
+\[
+       \gtrsim \frac{p\delta}{L_0 F}\ge A^{.232716-.005-.044372+o(1)}.
+\]
+因此整段至多一个 \(U_2\)。本计数不需 \(p\nmid m\)，亦不需 \((m,\Delta)=1\)；若实际单位条件再删去该解，只有减少。相对费用
+\[
+             \lesssim \frac{MB(F/\delta)}{MN(F/\delta)}=1/F.
+\]
+若 \(m\Delta\gamma=A\)，三元组 \(m,\ell,\gamma\) 由 \(A\) 的整数因子给出至多除数级选择，按 \(N\) 种 \(U_2\) 放宽，相对 \(\lesssim\delta/(MF)\)。另一交叉 \((n',U_1)>1\) 交换两份，即用 \(p\mid m\Delta\gamma+A\)，退化 \(m\Delta\gamma=-A\) 同账。两种退化均单独支付，不以非零除数论处理。
+* 还可顺便限制 \(|\gamma|\ge (F/\delta)A^{-\varepsilon}\)。短端按 \(\gamma\) 个数、固定 \(m,U_1\) 后 \(\ell\mid mU_1-A\) 计，归一 \(\lesssim A^{-\varepsilon}\)。同理，若 \(|z|<A^{1-\varepsilon}/(B\delta)\)，则 \(|mU_1-A|\ll A^{1-\varepsilon}\)，固定 \(U_1\) 时 \(m\) 可取 \(\lesssim 1+M A^{-\varepsilon}\) 个，归一 \(\lesssim M^{-1}+A^{-\varepsilon}\)；\(|n'|\) 对称。
+
+以上费用对 \(\delta\) 只付调和和。特别可以在保留部分令 \(z=h Z_1,\ n'=h Z_2\)，\((Z_1,Z_2)=1,\ 1\le h\le L_0\)，并保留实际两份中心 \(1_{u\mid hZ_1}-1/u,\ 1_{v\mid hZ_2}-1/v\)，不改成与约去的 \(h\) 无关的条件。本节不蕴含余下本原行列式有消去。
