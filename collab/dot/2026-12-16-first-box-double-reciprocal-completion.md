@@ -1,6 +1,6 @@
 # 第一盒：外整数的双补全和单位双对偶和
 
-沿用 [互反长举](2026-12-16-first-box-reciprocal-lift.md) 的 $N,S,H,F$，$R\le A^{.3095}$。$d\asymp N$ 保留为不整除 $A$ 的素数，$s,t\asymp S$ 为不同的右内素数，也不整除 $A$。固定差商倍块 $g\asymp G\le F A^{o(1)}$，记 $P_G=N/G$、$\mathcal D=N^2S^3$。以下 $\lesssim$ 允许任意固定小幂。
+沿用 [互反长举](2026-12-16-first-box-short-dual-lift.md) 的 $N,S,H,F$，$R\le A^{.3095}$。$d\asymp N$ 保留为不整除 $A$ 的素数，$s,t\asymp S$ 为不同的右内素数，也不整除 $A$。固定差商倍块 $g\asymp G\le F A^{o(1)}$，记 $P_G=N/G$、$\mathcal D=N^2S^3$。以下 $\lesssim$ 允许任意固定小幂。
 
 ## 1. 只在非负量里放宽两条外素数
 
@@ -69,7 +69,7 @@ $$
 
 先取完整 $d\mid h$，在 $l$ 的 Poisson 逆向作投影：固定 $u\bmod st$，在 $u\bmod d$ 上平均，外面的 $u=d+l g$ 长度仍是 $P_G$（投影变量与该实权分开）。$d$ 局部因子为 $1_{d\mid k}-1/d$。$d\mid n$ 同理，平均 $r\bmod d$。两者都取时，乘积 $u_d r_d$ 的每个单位值有 $d-1$ 个原像，因子变为 $(1-1/d)(1_{d\mid k}-1/d)$。这些是带符号的**完整**投影，包括局部零频。未投影的变量仍受原来的互素限制；已投影的实变量允许被 $d$ 整除。
 
-在 $st$ 部分，留下的相位一律形如 $\mathrm e_{st}(-c\,\overline{u r})$，$c=A g k\,\bar d\bmod st$ 是单位。当 $d\mid k$ 时也可写成 $A g(k/d)$。对固定 $d,g,s,t,a,b$，沿用 [长举稿](2026-12-16-first-box-reciprocal-lift.md) 的倒数能量法，不需要 $u$ 为素数：
+在 $st$ 部分，留下的相位一律形如 $\mathrm e_{st}(-c\,\overline{u r})$，$c=A g k\,\bar d\bmod st$ 是单位。当 $d\mid k$ 时也可写成 $A g(k/d)$。对固定 $d,g,s,t,a,b$，沿用 [长举稿](2026-12-16-first-box-short-dual-lift.md) 的倒数能量法，不需要 $u$ 为素数：
 $$
  \left|\sum_{l,r}\nu((d+l g)/N)\omega(r/R)\,
                   \mathrm e_{st}(-c\overline{(d+l g)r})\right|^4
