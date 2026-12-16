@@ -5354,3 +5354,427 @@ if '--zoom' in sys.argv:
 
 ```
 
+
+
+## 07:34 交接：31.16 双自由的准确系数；两条真素主项门槛
+
+- **保留原权的替代表示（已独核）。** 定义 \(T=A^{.166050}, Z=A^{.172850}\)。将二素支换为 \(b=kvt,\ v>T,\ kv<Z\)，系数 \((\mu*\mu)(k)\)，且 \(k< A^{.006800}\)。三素数每枚可作短边，恰计三次，所以整个原余式是 \(-\mathcal W_2+2\mathcal P_3\) 加任意对数节省的误差，并不抵消。附双自由的真有号二重补全：目标 \(N^2K^2 A^{-\epsilon}\)，逐层旧界最坏正差 .030225；保留 \(g\mid u-d\) 及双帽。
+- **保持真素数的两套解析接口（送审）。** 二素支独立地可改为短频 Kloosterman 行，目标 \(C^3(SH)^2A^{-.0068}\)。完整射影轨中始终扣双无穷点，单无穷点与短位移的处理不等于跨模主和 (7) 的估计。三素支在两份外标记同取 R 槽时，可保留两个实际射影样本，用重数二矩与逐模式六矩控制稀疏 Fourier 模式；普通大小、正密度模式的有号相关仍未估。这些是替代或局部输入，不叠加成整支结论。
+- **第一盒及分工。** 我方 #553 U=Z 原权低频的临界差为 \(+.005285\)，真实逆元窗的约 \(A^{-.010}\) 密度只是可试的切入点，未当成节省。已读并行分支 \(\texttt{c2a5e8b279}\) 的共享零模与真权增补；其一条均值边结论不外推到非零共享频率，GRH 全格比较不外推到任意分色或合数 r。我方不重复其 D8 主体。
+
+# 31.16：二素主项换成两个自由整数，连同三素项的准确系数
+
+承接《31.16 的原始格：整数提升后的无尾二素数和三素数》，依赖该稿全部书面输入。本稿是精确的带权规约，尚未估完两个自由整数的有符号和。三素支可独立用《31.16 的无尾三素支：三枚右真素数同时换成自由整数，总小因子至多 .001442》，两项需要分别估计，不是相互抵消。
+
+仍取
+\[
+ (x,y,z,\pi,\eta)=(.166098,.275288,.275554,.499582,.061696)
+                  \quad\text{各坐标}\ \pm.000010,\quad w=1-x-y-z .
+\]
+\(A\) 为充分大偶数，\(T=A^{.166050},\ Z=A^{.172850}\)。保留全部独立物理格、左四枚真素数、指定槽及原对数权，右 \(b,e\) 的整数端点、\((nbe,A)=1,\ (\log b)\mu(e)\) 和原单位中心
+\[
+ D_{be}(n)=\mathbf1_{be\mid A-n}
+          -\mathbf1_{(n,be)=1}/\varphi(be) .
+\]
+记 \(\mathcal P_2\) 为 \(b=P Q\) 两枚相异真素数、\(T<P<Z,\ P<Q\) 的和，\(\mathcal P_3\) 为 \(b=P Q R\) 三枚相异真素数、\(T<P<Q<R\) 的和，均只计一次，不含前稿的负号。定义 \(\mathcal W_2\) 为
+\[
+ b=d a v t,\qquad v>T,\quad d a v<Z,\qquad
+                 \text{附加权}\ \mu(d)\mu(a) .                        \tag{1}
+\]
+\(d,a,v,t\) 均取正整数；\(v,t\) 是不附素性、粗糙性、平方自由性或相互互素条件的自由整数。\(d a<Z/T=A^{.006800}\)，不能将两枚的尺度各自取到上限再乘。对 \(d a=k\) 可合为系数 \((\mu*\mu)(k)\)。原权仅依赖 \(b\)，因而这个合并不损原比较。这里不把硬区间指示直接当作光滑权。
+则逐个充分大的 A、每个固定 J 有
+\[
+ \boxed{\quad \mathcal W_2=\mathcal P_2+3\mathcal P_3
+                  +O_J(A\log^{-J}(2A)),\qquad
+        \mathcal P_{\rm orig}=-\mathcal W_2+2\mathcal P_3
+                  +O_J(A\log^{-J}(2A)).\quad}                         \tag{2}
+\]
+第二式用前稿 \(\mathcal P_{\rm orig}= -\mathcal P_2-\mathcal P_3+O_J\)。
+
+## 1. 第一枚小素数的截断
+
+将 (1) 先写成 \(P=d v,\ Q=a t,\ b=P Q,\ T<P<Z\)。由 \(2\log_A Z<\pi\)，\(P<Q\) 自动。两列附加权恰为
+\[
+ W_1(P)W_2(P,Q)=
+ \left(\sum_{dv=P,\ v>T}\mu(d)\right)
+ \left(\sum_{at=Q,\ P a<Z}\mu(a)\right).                             \tag{3}
+\]
+若 \(P\) 有真素因子 \(p>T\)，写 \(P=p z_0\)，则 \(z_0<Z/T<T\)，\(v>T\) 等价于 \(p\mid v\)。故 \(W_1(P)=\sum_{d\mid z_0}\mu(d)=\mathbf1_{z_0=1}\)。
+
+余下 \(P^+(P)\le T\)，按 (3) 的每个 \(d,v\) 标签估计。\(d<A^{.0068}\)，只须对 \(v\) 选因子，记 \(r=P^+(v)\)：
+* \(r\ge A^{.159}\) 时，取新的 \(D'=r\)，用无尾稿表的第 4 行。
+* \(A^{.136}<r<A^{.159}\) 时，取 \(a_*=v/r\mid P\)，其指数在 \((.00705,.03685)\)，用 \(D=P\) 的第 1 行。
+* \(A^{.0069}\le r\le A^{.136}\) 时，取 \(a_*=r\mid P\)，用 \(D=P\) 的第 1 或 2 行。
+* \(r<A^{.0069}\) 时，按非降素因子顺序取 \(v\) 中首达 \(A^{.0069}\) 的前缀 \(a_*\)，指数小于 .0138，仍用第 1 行。
+
+各项保留第二枚的 \(\mu(a)\) 及原端点。于是可把 \(W_1(P)\) 换成 \(P\) 为真素数的指示。
+
+## 2. 大整数 Q 的低端与高端
+
+固定已恢复的 \(P\) 之槽，唯一写
+\(Q=z_1 B\)，\(z_1\) 的素因子全不超过 T，\(B\) 的素因子全大于 T，允许空积。由 \(a<Z/P<A^{.0068}\)，\(a\mid Q\) 逐项等价于 \(a\mid z_1\)。若 \(P z_1<Z\)，
+\[
+                  W_2(P,Q)=\sum_{a\mid z_1}\mu(a)=\mathbf1_{z_1=1}.
+\]
+此处包括 \(Q\) 带有多枚大素数的情形，不需平方自由。
+
+若 \(P z_1\ge Z,\ z_1\le A^{.014}\)，取 \(D'=P z_1\) 的整列作第 5 行，指数在 \([.172850,.186850)\)，剩余为 \(B\)。若 \(z_1>A^{.014}\)，按 (3) 写 \(z_1=a z_2\)，于是 \(z_2>A^{.0072}\)。记 \(r=P^+(z_2)\)：
+* \(r\ge A^{.159}\) 时，以 \(D'=r\) 用第 4 行；
+* \(A^{.0069}\le r<A^{.159}\) 时，以 \(D=P,V=Q,\ a_*=r\mid V\) 用第 3 行；
+* \(r<A^{.0069}\) 时，选 \(z_2\) 的首达 \(A^{.0069}\) 的前缀 \(a_*\) 用第 3 行。
+
+上述各行都在实际整数标签上选择一次。取最大素数写成 \(v=r v'\), \(P^+(v')\le r\) 或对应 \(z_2=r z_2'\)；首达前缀用 \(P^+(a_*)\le P^-(v/a_*)\) 及 \(a_*/P^+(a_*)<A^{.0069}\le a_*\) 识别，\(z_2\) 同理。即使等号及重复素数出现也没有位置多重计数。合数部分的 \(d,a\) 均保留独立标签，未将 \(\mu\) 擅自拆到可能有公因子的两列上。有限个比较按 #306 §4 在第一次平方前分离，列内重数只有固定除数幂；第 3 行所需另一份表示在标签上真实存在。所有已估项均在无尾稿表的闭范围，故可取任意对数精度。
+
+## 3. 计数三素支
+
+只剩 \(P\) 真素数和 \(P^-(Q)>T\)。\(T^4>b\)，故 \(Q\) 有一或两枚真素数（按重数）。任一重复素数项可直接删除：\(b\) 被某个素数 \(p>T\) 的平方整除。每 \(b,e\) 的真项绝对值至多 \((A/(be)+1)\) 乘任意小幂，中心至多 \(A/(be)\) 乘任意小幂。\(be<A\)，对 \(p^2\mid b\) 合调和和至多对数幂乘 \(\sum_{p>T}p^{-2}\ll1/T\)，已足够。
+
+若 \(Q\) 本身是素数，唯一得到 \(\mathcal P_2\)。若 \(Q\) 有两枚大于 T 的相异素数，且与 \(P\) 也相异，三枚的指数均不超过 \(.499592-2(.166050)+o(1)=.167492+o(1)\)，每一枚都在 \((T,Z)\)。每个无序三元组有三种选取 \(P\) 的方法，\(Q\) 只是另两枚之积，不再排序。这就给 (2) 的系数 3 及 2。
+
+
+# 31.16 双自由稿的真有符号二重补全
+
+这是《31.16：二素主项换成两个自由整数，连同三素项的准确系数》式 (1) 的一条解析充分目标。只给原权主项、已付项及旧界尚缺的幂。沿用 #279 §§3–4、#292 §2、#295(3)、#390 §2 的书面输入。不把逐层未过的估计或去掉真实限制后的模型作为证明。
+
+## 1. 取长自由整数作内列
+
+用双自由稿 \(b=k v t,\ T<v,\ k v<Z,\ k<Z/T\)，右标签附加权 \((\mu*\mu)(k)\)，按原比较分物理格，取
+\[
+        l=e k v\asymp P,\quad t\asymp K,\qquad
+        a=Y\asymp N,\quad m=X Z_{\rm left}W\asymp M .
+\]
+式中的 \(Z_{\rm left}\) 是左素数槽，不是上限 Z。\(a\) 是不整除 A 的真素数。左指数 \(\nu=y\)，令 \(j=\log_A(k v)\in[.166050,.172850]\) 代表右格，
+\[
+  \sigma=\log_A K=\pi-j,\quad q=\pi+\eta,\quad f=\nu-j-\eta,\quad
+  H_0=P K^2/M,\quad h=\log_A H_0=2q+f-1.
+\]
+右列同一个 \(l\) 下的表示数只有除数级，无须 \(k,v,e\) 互素。保留 \((l t,A)=1\)。\(v>T,\ k v<Z\) 只在 l 列内；\(b,e\) 端点与 \(k v,t\) 的乘积比较先按 #390 §2 所用 #290 的移位、调和除数矩削去任意窄的对数端带、作对数宽度的独立小格，再把唯一长整数 t 做光滑逼近。每个标签新增重数至多固定除数幂，且 \(\sum_{t\asymp K}1/t\) 在相对宽度 \(L^{-B}\) 的端带为 \(O(L^{-B}+1/K)\)，真计数每 \(b,e\) 至多 \(A/(be)+1\) 个母整数；固定次除数幂包络可按前稿的移位 Cauchy 与调和矩支付。字面 (1) 中没有 t 与 v 的额外排序；若有原 n 的端带，依 #390 的独立物理格次序先处理。后文只对固定光滑帽使用导数界，不将精确硬比较的高 Fourier 模式视作光滑。
+
+依 #279(2)、#292(2) 的第一次 Cauchy 只须
+\[
+ \sum_{l\asymp P,\ (l,A)=1}\ \sum_m\psi(m/M)
+ \left|\sum_{a,\ t:(t,A)=1}\alpha_a W(t/K)D_{lt}(am)\right|^2
+        \ll_B (MN^2/P)L^{-B}.                                        \tag{1}
+\]
+\(\alpha_a\) 为真素数区间指示，\(W\) 为固定尺度光滑帽，\(\psi\) 非负光滑紧支大权；固定阶导数至多对数幂。这里不能直接说 #279 的原指数窗包含本格。使用的是其分步证明：\(f\in[.040722,.047562]\)，\(PK/M=A^{q+\nu-1+o(1)}\le A^{-.163404+o(1)}\)，\(H_0/K=PK/M\)，\(h>0\)。故 #292 §2.1 的完整周期单位类方差、混合与双中心的周期误差、大公因子 \(\delta=(t_1,t_2)>\Delta=L^{C_1}\) 及相同左素数，全都在原有严格范围。小导子仍用真素数槽；\(P\Delta<N/2\)。以下仅处理 \(\delta\le\Delta\)，\((\delta,A)=1\)，两份不同左素数 \(u,d\)，及
+\[
+           u-d=l\delta g,\qquad 0<|g|\ll F=N/P .
+\]
+两种符号都保留。合并单位条件为 \((d\,t_1/\delta,u\,t_2/\delta)=1\)，两份 \(t_i/\delta\) 起初均与 A 互素。
+
+## 2. 真移位和两个帽
+
+按 #279 §3 在真同余减真周期上交替约去平移素数，得
+\(Z_1 Z_2=Z_*\mid A,\ A'=A/Z_*,\ M'=M/Z_*\)。
+每组大约分 \(Z_*>A^\xi\) 由 #279(6) 支付，\(\xi>0\) 可取任意充分小的固定数；总标签数为除数级。小约分时按其 §4 容斥最后单列排除，写
+\[
+   t_i=\delta Z_i w_i t_i',\quad w_1 w_2\mid Z_*,\quad
+   (w_1w_2,A')=1,\qquad K_i=K/(\delta Z_i w_i),\qquad
+   r=d w_1,\quad s=u w_2 .
+\]
+只留 \((r,s)=1,\ (rs,A')=1\) 的标签。允许 \(Z_1,Z_2\) 不互素。记 \(t=t_1',\ n=t_2',\ J_0=l\delta\)。固定标签时 \((r t,s n)=1\)，解的相位按 #279 为
+\[
+ {\rm e}\left(\frac{A'b}{u J_0 w_1 w_2 t n}\right)
+       {\rm e}_{s n}\big(A' g b\,\overline{r t}\big),\qquad b\ne0.
+\]
+此处 b 改记 m 的 Poisson 频率，不再是右母整数。令
+\[
+\begin{split}
+  B_{u,l,n}(b,z)={}&
+ \frac{P K^2/Z_*}{J_0 w_1w_2 K_1 z n}
+ W(z)W(n/K_2)\,
+ \widehat\psi\left(\frac{M'b}{J_0 w_1w_2 K_1 z n}\right)
+ {\rm e}\left(\frac{A'b}{u J_0 w_1w_2 K_1 z n}\right),\\
+ \mathcal B_{u,l,n}(b,j')={}&\int_{\mathbb R}B_{u,l,n}(b,z)
+                           {\rm e}(-j'K_1 z/(s n))\,dz .
+\end{split}
+\]
+归一前因子恰为 \(M'/(J_0 w_1w_2 t n)\) 除以 \(M/(P K^2)\)，\(z=t/K_1\)。用 \(\widehat\psi(\xi)=\int\psi(z){\rm e}(-\xi z)dz\)。帽中两实参数同量级 \(O_{\log}(|b|\delta/H_0)\)。先截到 \(|b|\lesssim H_0\)，再对 t 在模 \(s n\) 的单位类上 Poisson，可截到 \(|j'|\lesssim N A^{O(\xi)}\)，尾项任意负幂。这里及下文 \(\lesssim\) 允许任意小固定幂。\(j'=0\) 项按 #279(8) 下方，用 \((A' g b,s n)\le s(A' g b,n)\) 及 n 的除数和，除以本稿 (3) 右端的自然尺度后至多 \(A^{O(\xi)+o(1)}H_0/K\)。
+
+## 3. 尚需的联合有号界
+
+因此一个充分输入是对每个上述小约分标签，固定 \(\epsilon_0>0\) 且 \(\xi\) 取足够小时
+\[
+ \begin{split}
+ \mathscr K={}&
+ \sum_{\substack{u,d\ {\rm 上述真素数},\,l\asymp P,\ (l,A)=1\\
+             u-d=l\delta g,\ g\ne0}}
+ \alpha_u\bar\alpha_d
+ \sum_{\substack{n\asymp K_2\\(n,r)=1}}\frac{K_1}{s n}
+ \sum_{b\ne0,\ j'\ne0}
+   \mathcal B_{u,l,n}(b,j')\, S(A' g b\bar r,j';s n),                 \tag{2}\\
+ \boxed{\qquad|\mathscr K| \ll N^2 K^2 A^{-\epsilon_0} .\qquad}      \tag{3}
+ \end{split}
+\]
+\(S(m,n;c)=\sum_{a\bmod c}^*{\rm e}_c(m a+n\bar a)\)；变量取逆不改其值。每个 \(\bar r\) 按模 \(s n\) 取，外和保留 \((r,s)=1\)，\((rs,A')=1\)。合并 \(l\) 时可有固定的光滑非负大权，或保持区间。式 (3) 乘 \(M/(P K^2)\) 正是 (1) 的尺度带幂节省。这里用全部有号项，不能把模数 \(u n\) 上的分解或 \(g\mid u-d\) 的限制直接抹掉。特别 \(g\) 在 Kloosterman 和内，不可在固定 \(g\) 的逐层估计后再把所有 g 当独立正交。
+
+## 4. 旧逐层界的距离
+
+对固定 \(u,d,l,g\) 作倍段和共同帽分离。#295(3) 的层 \(r s\asymp N^2 A^{O(\xi)}\)，固定指标 \(A'\)；若取 \(a=A'\)，频率 \(g b\) 而非 \(b\) 单独作第二列，归一二范数至多 \(\sqrt{H_0}\) 乘微损，长度 \(\ll F H_0\)。另一列 \(j'\) 长至 \(N A^{O(\xi)}\)。\(\sqrt A<N^2,\ F H_0 N<N^2\)，后一余量为 \(\nu-f-h>.057\)。实际 Bessel 变量平方的主尺度为 \((|g|/F)(|b|/H_0)(|j'|/N)\) 乘 \(A^{O(\xi)}\)。低 b、低 \(j'\) 的损失由各自二范数的平方根相抵；低 g 的位置数逐段至多 \(N P |g|\) 乘对数幂，可吸收 \((F/|g|)^{7/64}\)。帽分离及正负号按 #279、#295 的同一步。于是
+\[
+       |\mathscr K|\lesssim
+          A^{O(\xi)} N^2\, K\sqrt N\,\sqrt{N H_0},
+ \qquad \frac{N\sqrt{H_0}}K
+       = A^{(3y+j+\eta-1)/2+o(1)}.                                  \tag{4}
+\]
+最后的指数在代表盒为 \([.026785,.030225]\)。故逐层绝对值并未给 (3)。即便采用去掉 \(u\mid C\) 等真实支持的低层模型，亦不能把该模型的数字余量并入这里。
+
+
+# 31.16 三素支的两个真实射影：同尺度重数二矩与逐模式六矩
+
+承接《31.16 无尾三素支：在真实一类上去掉全部低阶中心》及其书面输入；再用 #520 (2)、#572 (1)。这里仍为三枚真素数，不是三自由版本。以下不把非负平方全扩到 \(g\le F\) 的其它行，与另稿中同枚谱界是两个不同估法。所有结论在同一个真实母格使用；**全体 Fourier 模式的相干和仍待估**。
+
+## 1. 同一槽放到两份外端
+
+仍取
+\[
+ (x,y,z,\pi,\eta)=(.166098,.275288,.275554,.499582,.061696)
+       \quad\text{各坐标容许}\ \pm .000010,\qquad q=\pi+\eta .
+\]
+照上稿用 \(U=Y\asymp N,\ l=P e\asymp L_0,\ F=N/L_0\)，Q,R 两真素数的尺度 B,T，\(S=B T,\ C=N S\)，\(H\asymp_{\log} C^2/(AF)\)，宽界
+\[
+ .166050\le\log_A(B),\log_A(T)\le.167492,\quad
+ .046080\le\log_A F\le.047562,\quad .168616\le\log_A H\le.170138
+\]
+至一致 \(o(1)\)。记
+\[
+                  K=N T,\qquad J=B^2/H,\qquad K^2J\asymp_{\log} AF.
+\]
+固定原色分及模式，\(u>d\) 为 Y 的两份，\(u-d=l g,\ g\ll F\)。这次让 s,r **都**在 R 槽，t,b 都在 Q 槽，即把上稿第一份的 s,t 名字交换。四枚素数互不相同；可以先分离各项原比较，再独立染色，保留 s,r 为第一色、t 第二色、b 第三色的项，在原线性式上取期望后乘 \(3^4\)，外端保留 \(s\ne r\)。所有右素数仍不整除 A。本稿不改 \(\mu(e)\)、原对数权和单位中心，也不对分离后的 \(P\) 加与 s,r,t,b 互素的限制。
+
+先在上稿 (6) 把 s 的中心恢复为真整除指标。所增项正是该稿 (5) 已付的 b,t 两中心；若有色分可在色分前做此步。于是对每个外位置 \(\mathfrak p=(u,d,g,r,s)\) 取
+\[
+ c=u r,\qquad D=d s,\qquad c,D\asymp K,\qquad
+ Z_0\equiv Ag\bar D\bmod c,\quad 0\le Z_0<c,\quad Y_0=(Ag-D Z_0)/c .
+\]
+\(c,D\) 互素且均与 \(Ag\) 互素。若 \(x_0,L\) 为上稿的整数，则 s 真整除时，取 \(Z=(x_0-cj)/s,\ Y_*=L+d j\)。此为全部
+\[
+             cY_*+DZ=Ag,\qquad Z=Z_0-c i,\quad Y_*=Y_0+D i .
+\]
+反过来 \(j=(x_0-s Z)/c\) 为整数。因 \(t\ne s\)，\(D_t(s Z)=D_t(Z)\)，设 \(D_p(z)=\mathbf1_{p\mid z}-1/p\)。实帽恰为
+\(H\widehat\psi(H(i-Z_0/c)/(b t))\)。故余下是以下形式（允许模式固定对数幂总代价）：
+\[
+ H\sum_{\mathfrak p} a_{\mathfrak p}\sum_i\sum_{b,t}
+   \lambda_b\gamma_t\,
+   \widehat\psi\left(\frac{i-Z_0/c}{J}\frac{B^2}{bt}\right)
+         D_b(Y_0+D i)D_t(Z_0-c i).                                  \tag{1}
+\]
+原各列权先分离后，\(\lambda_b,\gamma_t\) 分别对所有位置共同且有界。外系数 \(|a_{\mathfrak p}|\lesssim1\)，l 由差商恢复，原 l 内部标记只给除数级重数。\(\lesssim\) 允许任意小幂。比较基准为 \(C^2=K^2 B^2=K^2 J H\)。
+
+## 2. 两个真实投影的重数
+
+分别记样本投到 \((c,Z_0\bmod c)\)、\((D,Y_0\bmod D)\) 时的重数为 \(\nu_1,\nu_2\)。则
+\[
+         \boxed{\qquad \sum\nu_1^2+\sum\nu_2^2\lesssim K^2 .\qquad}     \tag{2}
+\]
+先看第一份。相同 c 恢复 u,r 到除数级。两组标签满足
+\[
+ g d's'-g' d s=m u r,\qquad
+ u(g s'-g's-mr)=g g'(l's'-l s).                                      \tag{3}
+\]
+若 \(m=0\)，因 \((g,ds)=(g',d's')=1\)，两分数既约，故 \(g=g'\)、\(ds=d's'\)，再次按除数恢复。样本数 \(\lesssim N^2 T^2\)，因为 \(g\mid u-d\ne0\)。若 \(m\ne0,\ l's'\ne ls\)，先选 \(g,g',l,l',s,s'\)；u 是 \(l's'-ls\) 的除数，因为 \(u>g,g'\)。再令 \(a=(l's'-ls)/u\)，r 是非零整数 \(gs'-g's-a g g'\) 的除数。只有
+\[
+               \lesssim F^2 L_0^2 T^2=K^2
+\]
+组。若 \(m\ne0,\ l's'=ls\)，给定 \(l,s\) 恢复 \(l',s'\) 到除数级，u 自由、r 仍是非零整数 \(gs'-g's\) 的除数，合计
+\(\lesssim F^2 L_0 T N\lesssim K^2\)，用 \(F<T\)。第二份固定 \(D=d s\)，把 \(u=d+lg,\ u'=d+l'g'\) 代入
+\(g u'r'-g'u r=m d s\)，即
+\[
+ d(g r'-g' r-m s)=-g g'(l' r'-l r).
+\]
+同样计数得 (2)。这里不要求每一个点的重数为除数级，关键是两枚不同的除数依次恢复。若把 g 的整除限制先抹去，这个论证失效。
+
+## 3. 逐模式六矩
+
+取任意足够小的固定 \(\delta>0\)，\(M=\lceil J A^\delta\rceil,\ I=[-M,M]\cap\mathbb Z,\ m_0=2M+1\)。本盒 \(J\gg A^{.161962+o(1)}\)，且 \(M/B=o(1)\) 有幂余量；可取 \(\delta<.0005\)。在 (1) 以外的 i 尾由光滑帽快速衰减做到任意负幂。不改动原权重，只在 \(\log(b/B),\log(t/B)\) 上乘固定光滑截断并作 Fourier 反演；其余系数 \(w_{\mathfrak p}(i)\) 在 I 上的上界及总变差均至多固定对数幂乘可积包络。确实每个所需导数是对数幂控制的 Schwartz 函数及自变量幂的积，沿 i 的变差只需再取一次实导数并积分。实参数 \(Z_0/c\) 留在这个系数内。以下提出包络并固定模式。
+
+定义
+\[
+ \begin{split}
+  X_{\mathfrak p}(\xi)&=m_0^{-1/2}\sum_{i\in I}
+    {\rm e}_{m_0}(\xi i)w_{\mathfrak p}(i)
+                       \sum_t\gamma_t D_t(Z_0-ci),\\
+  Y_{\mathfrak p}(\xi)&=m_0^{-1/2}\sum_{i\in I}
+    {\rm e}_{m_0}(-\xi i)\sum_b\lambda_b D_b(Y_0+D i).
+ \end{split}                                                        \tag{4}
+\]
+式 (1) 的该模式等于 \(H\sum_{\mathfrak p}a_{\mathfrak p}\sum_{\xi\bmod m_0} X_{\mathfrak p}(\xi)Y_{\mathfrak p}(\xi)\)。此处两份是乘积，第二份取负频，不另取共轭。
+
+固定 \(\xi\)，有两个只依赖各自投影的非负包络 \(\mathcal X_\xi(c,z),\mathcal Y_\xi(D,y)\)，在实际行控制 (4) 两模长，并且
+\[
+ \sum_{c\asymp K}\sum_{z\bmod c}^* \mathcal X_\xi(c,z)^6
+ +\sum_{D\asymp K}\sum_{y\bmod D}^* \mathcal Y_\xi(D,y)^6
+                      \lesssim K^2.                                 \tag{5}
+\]
+以下给出构造。对通用投影 \((n,z)\)，取 \(0\le z<n\)，以 \(O(M)\) 内任意整数子区间上的部分和最大值为包络，项形如
+\[
+ m_0^{-1/2}{\rm e}_{m_0}(\pm\xi i)
+          \sum_{p\nmid n}\theta_p D_p(z\pm n i),\qquad p\asymp B
+\]
+且 p 为素数。前式中 \(p\nmid n\) 在真实行由分色和原单位自动给出。第一份由分部求和；第二份 \(Y_0=y+D v\)，其中 \(-1\le v\ll_{\log}J\) 因 \(Y_0/D=Ag/(cD)-Z_0/c\)，整数平移只把指数乘一个单位相位。两边的 \(O(M)\) 常数均可固定。
+
+对每个 z 改取 \(z'=z+j n,\ 0\le j<M\) 的 M 个代表。上面最大值仍由扩大固定倍数区间后的最大值控制，因为 i 的平移仍只产生公共相位。这样可按本原整数向量 \((n,z')\) 合计，事后除以 M。先不除以 \(\sqrt{m_0}\)，对任一长 U 的固定子区间，模 p 有限斜率上的函数为
+\[
+       \theta_p\sum_{i\in I_U} {\rm e}_{m_0}(\pm\xi i)
+                         (\mathbf1_{z'/n\equiv\mp i\bmod p}-1/p),
+\]
+无穷远补零。它是本原分量，因 \(U=O(M)<p\)，模 p 的 i 互异，平方均值 \(O(U/B)\)。在形变 \({\rm diag}(\sqrt M,1/\sqrt M)\) 下半径 \(\ll K\sqrt M\)。由 #520 (2) 及 #572 (1) 的 \(m=3\) 得六次和
+\[
+                    \lesssim (K^2 M+B^6)U^3\lesssim K^2 M U^3 .
+\]
+末步有严格余量：
+\[
+  6\log_A B-\log_A(K^2 J)=
+  4\log_A B-2y-2\log_A T+h+o(1)
+                 \le-.042550+o(1).
+\]
+每层 \(O(M/U)\) 个二分区间，任一子区间每层至多两块。先同层以六次和控制最大值，再对各层合计，未归一最大值的六次和 \(\lesssim K^2 M^4\)。除以 M 个代表及 \(m_0^3\) 即得 (5)。
+
+## 4. 对两向量共同选模
+
+任各真实位置在知道两向量后选 \(\mathcal I_{\mathfrak p}\subset\mathbb Z/m_0\mathbb Z\)，每行至多 R 个模式。则
+\[
+ \frac{H}{C^2}\sum_{\mathfrak p}|a_{\mathfrak p}|
+   \sum_{\xi\in\mathcal I_{\mathfrak p}}
+    |X_{\mathfrak p}(\xi)Y_{\mathfrak p}(\xi)|
+           \lesssim (R/m_0)^{2/3}\,m_0/J .                          \tag{6}
+\]
+若各行用同一模式集，右端可直接取 \(R/J\)。事实上第一份的所选模长平方和至多
+\[
+ \sum_{c,z}\nu_1(c,z) R^{2/3}
+                 \left(\sum_\xi\mathcal X_\xi(c,z)^6\right)^{1/3}
+          \lesssim K^2 R^{2/3} m_0^{1/3},
+\]
+由 Hölder、(2)、(5) 及投影空间大小 \(O(K^2)\)。第二份同理，Cauchy 相乘即得 (6)。共同模式集则逐 \(\xi\) 用 (2)、(5) 得 \(O(K^2 A^{o(1)})\) 后直接合计。这里 \(A^{o(1)}\) 按任意小幂读。如 \(R\le J A^{-\rho}\) 且 \(\rho>0\) 固定，可在选 M 时令 \(\delta<\min(.0005,\rho)\)，得到真负幂。也可直接由 (2)、(5) 得每个模式在实际行的三次绝对矩 \(\lesssim K^2\)；故某份模长大于 \(A^\rho\) 的全部乘积有固定幂节省（在 M 取足够小的额外指数后）。
+
+还须在全部普通大小、正密度的模式上控制 \(\sum_{\mathfrak p,\xi}a_{\mathfrak p}X_{\mathfrak p}(\xi)Y_{\mathfrak p}(\xi)\)。两份的投影各有六矩包络不等于它们相互正交。
+
+# 31.16 真双素数：完整反样本行、短 Kl 谱及双无穷点中心
+
+沿用《31.16 的原始格：整数提升后的无尾二素数和三素数》的真双素数项 \(\mathcal P_2\)，不使用《二素主项换成两个自由整数》的另一套二重补全。本稿只给原有符号主核的解析充分条件和已付子项；主条件尚待证，不能当作原格闭合。依赖 #417 §§2–4、#517 §§2–3、#573(1)、#585 §2 的书面输入。
+
+## 1. 真实位置与平滑行
+
+在 \((x,y,z,\pi,\eta)=(.166098,.275288,.275554,.499582,.061696)\) 各 \(\pm.000010\)、\(w=1-x-y-z\) 的原盒中，\(b=p t\) 两枚真素数，\(j_0=\log_A p\in(.166050,.172850)\)，取
+\[
+ U=Y\asymp N,\qquad l=e p\asymp P,\quad t\asymp S,\quad
+ C=NS,\quad F=N/P,\quad H\asymp_{\log}P S^2/(A/N).
+\]
+令 \(\nu=y,\ \sigma=\pi-j_0,\ q=\pi+\eta,\ f=\nu-j_0-\eta,\ h=\nu+\sigma+q-1\) 为相应指数。逐盒端有
+\[
+ .040722\le f\le .047562,\quad .163258\le h\le .170138,\qquad
+ 2h-\sigma\le .006734,\quad \sigma+h-2\nu\le-.046896,\quad
+ \sigma-\nu-h\le-.111814 .
+\]
+端点只作代表指数，允许对数幂伸缩。下文 \(\lesssim\) 损任意小固定幂。按 #306 §4 将真实端点与乘积窗先分离；\(e\) 的 Möbius 权仍在外列，\(l\) 各表示只付除数重数。依 #517 §2 的分步证明，第一次方差、大公因子、混合与中心均适用：\(.529<q<.5625,\ 0<f<.1336,\ \nu+\sigma<2/3\)。不套其 \(2h<\min(\nu,\sigma)\) 的总判据。真 \(u,d\asymp N\) 是两枚不同的 Y 素数，真 \(r,s\asymp S\) 是两枚不同的 t 素数，交换副本后 \(u-d=l g,\ 1\le g\ll F\)。保留 \((A,u d r s)=1\)，且 \(r,s>u,d\)、\(g<u,r\)。已分离的实相位和帽依 #517(3)；每个模式有共同表 \(z_{s,a}=\psi_s(a/H)\)，非零整数 a，固定光滑紧支，各阶导数允许对数幂，\(\psi_s\) 可为零。不是把硬切频率直接当光滑。
+
+记 \(c=u r,\ w_0=d\bar g\equiv u\bar g-l\bmod c\)，是单位。对 \(w\bmod c\) 为单位记
+\[
+ T_s(w)=\mathbf1_{s\ne r}\sum_{a\ne0}z_{s,a}\mathrm e_c(A a\overline{s w}),\quad
+ T(w)=\sum_sT_s(w),\quad B(w)=\sum_s|T_s(w)|^2,\quad L(w)=|T(w)|^2-B(w).
+\]
+非单位点全置零；各函数均随 c 变。目标是 #517(4) 的 \(\mathcal R=\sum^\dagger|T(w_0)|\lesssim C^2 A^{-\epsilon_0}\)，其中 \(\dagger\) 指真实外位置。用正平方 Cauchy 后才把 \(l\) 放到全整数，取实光滑紧支 \(V\ge0\)，在所需 \(l/P\) 上至少 1。真实位置和放大位置都至多 \(\lesssim CN\) 个。由 #585 §2 同一 Poisson 证明，在非零点有 \(\sum_s|T_s(w)|\lesssim S\)（逐 s 先绝对值，补零频的总费为 S），故 \(B(w)\lesssim SH\)。于是
+\[
+ \mathcal R^2\lesssim CN\left(CN SH+
+   \left|\sum_{c=u r}\sum_{1\le g\ll F}\sum_{l\in\mathbb Z}V(l/P)
+                          L(u\bar g-l)\right|\right).                 \tag{1}
+\]
+未保留 \(l=e p\) 的重量是来自正平方放大，不是在有符号和内删除相应指示。
+
+## 2. 短 n 行的精确门槛
+
+对每个 c，以 \(\mu=(s,t,a,b)\) 记 \(s,t\) 两枚不同、均非 r 的内真素数及非零频率，暂以 b 改记频率。置
+\[
+ Q_\mu=st,\qquad k_\mu=a t-b s,\quad
+ m_\mu=A k_\mu\overline{Q_\mu}\pmod c,\qquad
+ z_\mu=z_{s,a}\overline{z_{t,b}} .
+\]
+\(k_\mu\ne0,\ (k_\mu,Q_\mu)=1\)；不要求 \((k_\mu,c)=1\)。令
+\[
+ S(a,b;c)=\sum_{x\bmod c}^*\mathrm e_c(a\bar x+b x),\qquad
+ Z_c(n)=\sum_\mu z_\mu S(m_\mu,-n;c)
+       =\sum_{w\bmod c}L(w)\mathrm e_c(-n w).
+\]
+式 (1) 绝对值内精确为
+\[
+ \sum_c\frac P c\sum_{n\in\mathbb Z}\widehat V(Pn/c)
+    \left(\sum_{1\le g\ll F}\mathrm e_r(n\bar g)\right)Z_c(n),
+ \quad\widehat V(\xi)=\int V(t)\mathrm e(-\xi t)\,dt .                 \tag{2}
+\]
+因 \(g<r\)，该 g 和在每 r 个连续 n 上平方和为 \(O(rF)\)。取 \(\Phi(t)=(1+t^2)^{-4}\)，其 Fourier 变换任意幂衰减；\(D=C/P=SF\gg r\)。用 \(|\widehat V|^2/\Phi\) 快速衰减，(2) 按 Cauchy 至多
+\[
+ \lesssim (P/C)\sqrt{C D F}\sqrt{\mathcal E}=\sqrt{N\mathcal E},\qquad
+ \mathcal E=\sum_{c=u r}\sum_{n\in\mathbb Z}\Phi(Pn/c)|Z_c(n)|^2.
+\]
+写 \(D_4=C^2(SH)^2\)，代入 (1) 得
+\[
+ \left(\mathcal R/C^2\right)^4
+ \lesssim (H/S)^2+\frac{H^2}{S}\frac{\mathcal E}{C D_4}.              \tag{3}
+\]
+全 n 一个周期 Parseval 后，由 #573 一表二阶积及 \(|B|\lesssim SH\) 有
+\(\sum_c\sum_{n\bmod c}|Z_c(n)|^2\lesssim C D_4\)；
+这里 \(S^3H/C^2=SH/N^2\ll A^{-.04689}\)。须改进的是短 n 的
+\(\mathcal E\lesssim C D_4 A^{-.0068}\)，而不是逐频估计。只有四次方上的要求为 .0068。
+
+## 3. 合数 c 的两条额外射影轨
+
+由 n 上的 Poisson
+\[
+ \mathcal E=\sum_{c=u r}\frac cP\sum_{j\in\mathbb Z}\widehat\Phi(j/P)
+              \sum_{w\bmod c}L(w)\overline{L(w-j)} .                \tag{4}
+\]
+对每个 p 为 u 或 r，\(\rho_p=\overline{c/p}\bmod p\)。定义射影线上
+\[
+ f_{m,p}(x)=
+ \begin{cases}
+   \mathrm e_p(\rho_p m\bar x),&x\in\mathbb F_p^\times,\\
+   0,&x=0,\\
+   1,&x=\infty .
+ \end{cases}
+\]
+定义 \(\widetilde L(x_u,x_r)=\sum_\mu z_\mu f_{m_\mu,u}(x_u)f_{m_\mu,r}(x_r)\)；
+延拓平移 \(x\mapsto x-j\) 固定 \(\infty\)。去掉 \((\infty,\infty)\) 整个单点轨，保留其余三轨。有限×有限为原函数。单 \(\infty\) 的轨上，设剩余素数为 \(p\asymp M\)（\(M=N\) 或 S）；固定另一素数后，各非零 x 上仍有 \(\widetilde L=|T'|^2-B'\) 的同表表示，横坐标 \(\rho_p A\bar x\) 跑遍单位。若剩余为 u，表删掉固定的 r；若剩余为 r，表本来就排除分母 r。两者均可用 #573 一阶得到
+\[
+ \sum_{p\asymp M}\sum_{x\bmod p}^*|T'|^2\lesssim(M^2+SH)SH\lesssim M^2 SH.
+\]
+由 #585 §2 的逐点 \(|T'|\lesssim S,\ B'\lesssim SH\)，故两轨的平方和总计
+\[
+ \lesssim\sum_{M=N,S}\frac{C}{M}M^2\big(S^2 SH+(SH)^2\big)
+       \lesssim D_4\left(\frac1H+\frac{S}{N H}\right)
+       \lesssim D_4 A^{-.1118}.                                    \tag{5}
+\]
+每个 j 上用平移不变及 Cauchy，(4) 的额外两轨费用至多 \(O_\epsilon(C D_4 A^{-.1118+\epsilon})\)，也可由它们的 Fourier 正平方看出全和增量非负。此处必须排除双 \(\infty\)：其逐 j 贡献为 \(\left|\sum_\mu z_\mu\right|^2\)，不能据 #585 在零类使用同界。
+
+## 4. 剩下的单个中心化 Kl 和
+
+截取 \(P A^{-.007}<|j|\le P A^{.00001}\)。其下小位移（含 0）按 (4) 的真实有限轨及 Cauchy 相对 \(C D_4\) 付 \(\lesssim A^{-.007}\)，其上尾按 \(\widehat\Phi\) 衰减任意小。所留均有 \(|j|<\min(u,r)\)，故 \((j,c)=1\)。逐 p，有限 \(x\ne0,j\) 作 \(t=(x-j)/x\)，则 \(t\ne0,1\)，并有
+\[
+ \frac m x-\frac{m'}{x-j}=\frac{m+m'-m t-m'/t}{j}.
+\]
+补 \(x=\infty\) 恰补 \(t=1\)。故两个完整射影相关的 CRT 积再扣一个双无穷点，正是
+\[
+ K_c(m,m';j)=
+    \mathrm e_c((m+m')\bar j)\,S(-m\bar j,-m'\bar j;c)-1.             \tag{6}
+\]
+利用 S 对称性已交换两指标。即使 m 或 \(m'\) 非单位仍成立。原有限相关逐素应各自扣 1，并非 (6)；二者只靠 (5) 在合计后接通。
+
+故所需的一个充分输入为
+\[
+ \boxed{
+ \Re\sum_{c=u r}\frac{c}{P C}
+   \sum_{P A^{-.007}<|j|\le P A^{.00001}}\widehat\Phi(j/P)
+   \sum_{\mu,\mu'}z_\mu\overline{z_{\mu'}} K_c(m_\mu,m_{\mu'};j)
+           \ \lesssim\ D_4 A^{-.0068}.}                             \tag{7}
+\]
+只需单侧上界。保留 \(r\notin\{s,t,s',t'\}\)，以及原钟形帽、两频率符号与真实 \(u,r\) 的素性。完整相位中两项同号；例如
+\[
+ \mathrm e_c(m_\mu\bar j)
+ =\mathrm e_{|j|Q_\mu}(-\operatorname{sgn}(j) A k_\mu\bar c)
+          \mathrm e\!\left(\frac{A k_\mu}{j Q_\mu c}\right).
+\]
+实参数按 \(A H/(P S C)\asymp_{\log}1\) 至多 \(O_{\log}(P/|j|)\)，在短 j 端不能当作常数。式 (7) 是中心化跨模相关，不允许把 \(-1\) 当作逐项的小误差。保留全周期范数只能到 \(D_4\)；本文没有证得 (7) 的净省。
+
+### 有限符号复验（不代替解析估计）
+
+逐 \((u,r)=(2,3),(2,5),(3,5),(3,7),(5,7)\)、每 \(0<|j|<u\)、每 \(m,m'\bmod u r\)，将两条单无穷点轨加回有限轨后，统计相位分子模 \(u r\) 的整数直方图。它与 (6) 展开后去掉 \(t=1\bmod u r\) 的直方图在 12,736 组全部相同，含 7,256 组至少一指标非单位。不用浮点数或素模假设。
+
