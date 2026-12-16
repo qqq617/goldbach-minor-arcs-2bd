@@ -247,3 +247,5 @@
 近 \(N\) 的非主壳还可去掉[双对偶小矩形](2026-12-16-first-box-near-n-rectangular-fringe.md)：在补全 \(g\) 之前插入共同光滑帽，若 \(|y|\ll Y,|J|\ll X\) 且 \(YX\lesssim KS^3 A^{-.032}\)，正平方的对角体积同幅下降，非主最坏指数由 \(+.0254475\) 降到 \(-.0065525\)。这同时包含任一单边小的情形；仍不估大面积的平衡主块。[端点复验](check_first_box_near_n_rectangular_fringe.py)已运行。
 
 近 \(N\) 非主特征还可在[仿射前收缩 Möbius 截点](2026-12-16-first-box-affine-twisted-mobius-cut.md)：在光滑 \(m\) 倍区间先对 \(\mu(m)\bar\chi(m)\) 作 GRH 下的 Mellin 合计，保留右斜率表，再做两对大筛。阈值从 \(A^{.032}\) 降到 \(A^{.0212}\)，中段最坏 \(-.0063525\)。该字符平均在 \(t\) 锁出现**之前**才合法，不能带到 \(m=1\) 或小公因子主项上。[复验](check_first_box_affine_twisted_mobius_cut.py)核字符放缩及角点。
+
+第一盒原权八素数迹另有一个[完整保留中心核的短对偶式](2026-12-16-first-box-physical-schatten-dual-table.md)。在原 \(\mathcal R_G\) 先付统一低帽，混合 \(H,H_0\) 尺度下既付低重数预算仍成立。四个物理单位投影在同一个式中，八个对偶坐标均不可能为零；全识别项对固定模数的短素数八元组占比上界 \(A^{-.00864+o(1)}\) 只是稀疏性（有秩一项时只计权质量）。它没有控制振幅和联合符号，不能当成八素数迹的幂节省。[有限核查](check_first_box_physical_schatten_dual_table.py)已运行。
