@@ -31,7 +31,7 @@
 \]
 在这个非负投影上放掉 \(z_r\) 的单位限制，付 \(\#\mathcal G/r\lesssim F/S\)。\(x_u\) 每个 \(l\)（须为单位）只占一类，且在截断的 \(l\) 窗内没有重数。原位置到 \((c,x_u,x_r)\) 的加权总支持大小 \(\lesssim C L_o S=C^2/F\)，所有 \(x\ne0\bmod c\)。
 
-用 [585(1)](../codex/585-fourth-moment-with-composite-moduli.md) 的非零位置整数分母四次矩（\(m=2\)），完整平滑表有
+用 [585(1)](../codex/585-mixed-moments-off-the-zero-class.md) 的非零位置整数分母四次矩（\(m=2\)），完整平滑表有
 \[
             \sum_{c,x\ne0}|T(c,x)|^4\lesssim (C^2+C S^2)(SH)^2 .
 \]
