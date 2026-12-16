@@ -77,3 +77,34 @@ if __name__ == "__main__":
     print("full parent corners and margins:", corners())
     print("lift identities / shared c,b:", lifting())
     print("reduced rational and unit masks:", reduced_differences())
+
+
+
+def direct_axis():
+    A=10**6
+    X,Y,W,PI,E=(186035,186237),(266975,267177),(273431,273633),(498325,498527),(61649,61851)
+    for x,p,e in product(X,PI,E):
+        def interval(t):
+            assert t<250000
+            z=500000-2*t
+            return 4*t+e+2*p+z-1999800,min(t-e-200,999800-3*t-e-z)
+        lo,hi=interval(x); lo2,hi2=interval(x+e)
+        assert lo<0<hi and lo2<hi and 3*hi2>p
+        assert 3*165608<=p-1500 and p<=2*249264
+    expected={"A":(20124,11971,52932), "C":(80,18451,104652),
+              "J":(17711,77923,151835,110594,57863,5055)}
+    for name,Ds,ns in [("A",(165608,185000),Y),("C",(185000,211500),W),
+                       ("J",(211500,249264),Y)]:
+        rows=[]
+        for n,p,e,d in product(ns,PI,E,Ds):
+            q=p+e;l=d+(e if name!="J" else 0)
+            f=n-l;h=2*q+f-A;s=q-l
+            assert 529000<=q<=562500 and n>133600 and 0<f<133600 and 3*(n+s)<2*A
+            rows.append((f,s-2*h,2*n-3*h) if name!="J" else
+                        (f,133600-f,2*A-3*(n+s),s-h-e,s+e-2*h,2*n-3*h))
+        assert tuple(map(min,zip(*rows)))==expected[name]
+    return expected
+
+
+if __name__ == "__main__":
+    print("direct D-axis bypass:", direct_axis())
