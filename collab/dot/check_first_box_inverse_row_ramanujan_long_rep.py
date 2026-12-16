@@ -43,4 +43,17 @@ assert out==tuple(map(F,["-.000610","-.024845","-.121895","-.000630",
 print('normalized long periodization, congruence product bins and all corners verified',
       tuple(map(float,out)))
 
-
+from fractions import Fraction as F
+from itertools import product
+corners=[]
+for z,s,q in product(map(F,('.28995','.29005')),map(F,('.29989','.300185')),map(F,('.5624','.5625'))):
+    h=z+s+q-1;p=q-s
+    L=h+2*s
+    corners.append((2*h-s-F('.006'),2*h-s+p-z+F('.0215'),
+                    L+2*h-2*z-2*s,F('.902')+2*h+p-3*z-2*s,
+                    h+p+L-z-F('.902'),h+2*L-2*F('.902'),
+                    L+h-2*z-3*s,L+s+h+p-3*z-3*s))
+bounds=tuple(max(col) for col in zip(*corners))
+assert bounds[:2]==(F('-.000715'),F('-.00095'))
+assert all(x<0 for x in bounds)
+print('long representative joint shells:',tuple(map(float,bounds)))
