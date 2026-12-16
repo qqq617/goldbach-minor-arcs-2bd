@@ -19,6 +19,10 @@ for u,r,G in product((89,97,101,103,107,109), (7*13,11*17,13*19), (1,2,3)):
             continue
         X=A*g*pow(d,-1,c)%c
         assert X%u==-A*pow(l,-1,u)%u
+        # For the native physical pair, A enters through X exactly once.
+        s,t,a,b=23,29,2,3
+        kappa=a*t-b*s
+        assert (X*(a*pow(s,-1,c)-b*pow(t,-1,c))-kappa*A*g*pow(d*s*t,-1,c))%c==0
         E.append((g,d,l,X))
     assert len({e[-1] for e in E})==len(E)
     fibres=defaultdict(set)
