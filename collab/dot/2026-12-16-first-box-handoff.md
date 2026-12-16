@@ -150,3 +150,14 @@ B_Q(y)=\sum_{\substack{r\asymp S\\k_a=ry}}
 * 若至少一个 \(t_i\ne0\)，先固定 \(p,p'\)。有非零项必有 \(D\ll H\)。对一个固定 \(t\ne0\)，置 \(g=(p,t)\)。由 \(p'a-pa'=st\) 得 \(g\mid a\)，随后 \(a'\) 在模 \(|t|/g\) 的一个类内；对固定 \(a\)，要求 \(s\asymp S\) 又把 \(a'\) 限在长 \(O(D|t|)\) 的区间。于是即使把素数 \(s\) 扩为整数，总数仍为 \(O((1+H/g)(1+Dg))=O(DH)\)，因为 \(g\le |t|\ll H/D\)。当 \(t=0\) 时，比例项连同自由的 \(s\) 也至多 \(O(DH)\)。四个 \(t_i\) 受零和限制，至多 \(O((H/D)^3)\) 组；每对 \(p,p'\) 因而至多 \(O(DH^7)\) 组标签。二进求和 \(\sum_P O(P^2 DH^7)\lesssim S^2H^7\)。最后补回 \(d\) 的除数损失与 \(O(S^2)\) 权重。
 
 这个估计保留了系数的实际丢番图约束，但在对所有 \(Q\) 平均后才达到该尺度。第 586 篇式 (4) 还要求 \(B_Q(y)\) 与依赖同一个 \(Q\) 的 Fejér–Kloosterman 核作带符号配对；本节没有给出那一步的抵消。
+
+## 可复用的短差补注：529–530
+
+在 [529](../codex/529-a-residue-on-one-divisor-of-the-inner-product.md) 中可把 \(S^{7/25}\lesssim H\) 换成 \(1\lesssim H\)，保留其余条件和原式 (1) 的结论。办法不是逐外位置加强 529 式 (3)，而是先合计其二范数。固定 \(m\asymp M\)，置 \(R=S/M,\ K=HR/D_1\)。对 \(u,v\asymp R\)、\(0<|a|,|b|\lesssim H\)、\(0<|av-bu|\ll K\) 计数。若 \(H\le R\)，固定 \(a,b\)，设 \(d=(|a|,|b|),\,T=\max(|a|,|b|)\)。非零差至多 \(O(K/d)\) 个，每条直线至多 \(O(1+Rd/T)\lesssim Rd/T\) 个点；合计利用 \(\sum_{a,b}T^{-1}\lesssim H\)，得到 \(\lesssim HRK\) 个四元组。若 \(H>R\)，交换两对变量，结论相同。
+
+回到实际互素 \(u,v\)，单差表示数 \(\lesssim1+H/R\lesssim M\)。按 529 第 2 节，每对 \(s,t\) 的标签及 \(g\) 重数至多 \(\lesssim\sqrt M\)。令 \(P_M=S^2/\sqrt M\)；合计 \(m\) 后
+\[
+\sum_{\rm pos}\|\beta\|_2^2\lesssim P_M M H^2/D_1,\qquad
+\#\mathrm{pos}\lesssim P_M .
+\]
+故 Cauchy 给 \(\sum_{\rm pos}D_1^\vartheta\|\beta\|_2\lesssim P_M H\sqrt M\)，因 \(\vartheta=7/64<1/2\)、\(D_1\gtrsim1\)。同一 \(M,J,K,G\) 块的其余谱因子用原 529 的统一界，零差与零频处理不变。因此在 [530](../codex/530-a-left-prime-with-one-right-factor-removes-036.md) 式 (1) 可删 \(7\sigma<25h\)，保留其他假设和书面依赖。它确实扩大独立判据的低 \(q\) 参数区，但对目前丙组的 31.18 和 47.20 不生效；不据此宣称新的全局覆盖。
