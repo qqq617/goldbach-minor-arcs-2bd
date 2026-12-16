@@ -142,3 +142,5 @@
 
 **余项是四活跃槽的短逆元掩码。** 若将 (4) 同样用于第四槽并丢掉短掩码，归一仅有 \(1+S/N\)，
 没有幂节省；不能把 (5) 套给全四活跃。有限指数式及尺度检查见 [配套检查](check_first_box_integer_r_three_active.py)。
+
+[局部 Lean 复验](RightActivePhaseCancellation.lean)核对有限 Fourier 中心、CRT 两侧的精确频率和非零除数，为六条局部引理；独立在固定 Lean 4.36.0 环境启用告警即错误通过，只依赖通常的 `propext`、`Classical.choice` 与 `Quot.sound`。Poisson、矩界及四活跃解析余项没有在这一文件中形式化。
