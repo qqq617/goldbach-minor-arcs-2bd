@@ -245,3 +245,5 @@
 补充：七素数稿 §5 的[原权吸收](2026-12-16-first-box-physical-schatten-seven-absorption.md#5-原权版本随机着色噪声不需未知的一致界)消除了上一段“一致控制未知色权族”的附加要求。把实际色表拆成原表系数与中心随机选择器；误差的四次迹至少有四个带标槽，若有标素数单现则期望恰为零。因此七、八素数形状都从噪声能量消失，低重数已有一致预算。对**同一原帽、原权**的完整迹得到 \(M\ll |D_8(\alpha,\beta)|+L\)，反向比较也成立。未给原权八素数有号项界；[概率核查](check_first_box_physical_schatten_seven_coloring.py)已运行。
 
 近 \(N\) 的非主壳还可去掉[双对偶小矩形](2026-12-16-first-box-near-n-rectangular-fringe.md)：在补全 \(g\) 之前插入共同光滑帽，若 \(|y|\ll Y,|J|\ll X\) 且 \(YX\lesssim KS^3 A^{-.032}\)，正平方的对角体积同幅下降，非主最坏指数由 \(+.0254475\) 降到 \(-.0065525\)。这同时包含任一单边小的情形；仍不估大面积的平衡主块。[端点复验](check_first_box_near_n_rectangular_fringe.py)已运行。
+
+近 \(N\) 非主特征还可在[仿射前收缩 Möbius 截点](2026-12-16-first-box-affine-twisted-mobius-cut.md)：在光滑 \(m\) 倍区间先对 \(\mu(m)\bar\chi(m)\) 作 GRH 下的 Mellin 合计，保留右斜率表，再做两对大筛。阈值从 \(A^{.032}\) 降到 \(A^{.0212}\)，中段最坏 \(-.0063525\)。该字符平均在 \(t\) 锁出现**之前**才合法，不能带到 \(m=1\) 或小公因子主项上。[复验](check_first_box_affine_twisted_mobius_cut.py)核字符放缩及角点。
