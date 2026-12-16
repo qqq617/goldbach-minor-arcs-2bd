@@ -26,17 +26,13 @@ for u in (7,11,13,17,19,23,29):
         checks+=1
 print("signed zero-spike / Parseval tests:",checks)
 corners=list(product(map(F,(".28995",".29005")),map(F,(".29989",".300185")),map(F,(".5624",".5625"))))
-def vals(m):
-    out=[]
-    for z,s,q in corners:
-        p=q-s
-        h=z+s+q-1
-        b=s+m/2+q-3*z/2-F(".5")
-        out.append((b,b+2*h-s,z+3*s+2*h-(p+5*s+h)))
-    return tuple(max(x[j] for x in out) for j in range(3))
-a=vals(F(".1340"));b=vals(F(".1338"))
-assert a[:2]==tuple(map(F,("-.00524","-.000105")))
-assert b[:2]==tuple(map(F,("-.00534","-.000205")))
-assert a[2]<0
-assert b[0]+F(".005285")==F("-.000055")
-print("exact corners .1340/.1338:",[float(x) for x in a],[float(x) for x in b])
+m=F(".1342")
+out=[]
+for z,s,q in corners:
+    p=q-s
+    h=z+s+q-1
+    ex=m/2+s/2+q-z-F(".5")
+    out.append((ex,ex+2*h-s,z+h-p-2*s))
+a=tuple(max(x[j] for x in out) for j in range(3))
+assert a==tuple(map(F,("-.0102575","-.0050725","-.4199")))
+print("sharp unit opposite .1342 corners:",[float(x) for x in a])
