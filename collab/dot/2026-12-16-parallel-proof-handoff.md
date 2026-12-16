@@ -363,3 +363,8 @@
 
 - [同权真倒数行的短外频](2026-12-16-first-box-physical-inverse-row-short-outer-frequency.md) (`4e6b0470`，[核查](check_first_box_inverse_row_short_outer_frequency.py))。同一 GRH 下先将短 \(\ell\) 的真非主系数和跨真素数 \(u\) 的乘积桶合并，再合三个内素数。原 \(N^2S^5\) 归一，相对费用 \(LJ\sqrt{PH}/(NS^{5/2})\)，\(L\) 是原 \(K\) 长、\(J\) 是每个固定 \(K,p',t'\) 的 outer \(j=X/p'\) 掩码 \(\ell^1\) 长；全 \(L=HS^2\) 时 \(J\le A^{.079}\) 节省 \(.0008825\)。\(j\) 短窗可随 \(t'\) 移动，不扩大到整个外频。不转移到 D8 或原线性 \(d\)。
 - [near-N 宽斜率双中心](2026-12-16-first-box-wide-two-center.md) (`449832ec`，[有限核查](check_first_box_wide_two_center.py))。在真本原层保留完整第一表的零均值，正权宽度 \(S/F\)，仍付所有共享右素数（最坏 \(-.006265\)）。同一双边核的对角部分截 \(\kappa-\kappa'\)，负秩一分别截 \(\kappa,\kappa'\)，尺度均 \(F\)；可以在另一个合法 Cauchy 分配中同时保留真 \(u\) 和两个 \(\ell\) 模式。六异有号主项未估；不叠加旧未中心化近峰估计。
+
+### 03:10 CST — 真倒数行既约分母与 near-N 全 \(t\) 锁
+
+- [真行径向 \(K,g\) 联合切分](2026-12-16-first-box-physical-inverse-row-radial-denominator.md)（3c381bdd，[核查](check_first_box_inverse_row_radial_denominator.py)）在已合法排去 \(|K|\lesssim A^{.298}\)、\(g\gtrsim A^{.291}\) 的同一真中心残差中，**将可删的既约分母推到 \(b\le A^{.254}\)**，最坏节省 \(.00042\)。此处 \(g<S\)，用同一 GRH 对平滑 \(g\) 作第二普通字符和，保持 \(j_1+K_0t'/H\) 剪切的完整外频；不能先加锋利小 \(j\) 掩码。要与 .079 一起删，先做径向，再由短外频估计加剩余 \(b\) 掩码。大 \(K\)、小 \(g\)、\(b>A^{.254}\) 的真有号余项及 D8 仍未证。
+- [near-N 双中心 §4](2026-12-16-first-box-wide-two-center.md#4-可选真-u-的总平方改用全-t-锁)（ff69b3d3）把完整第二正平方改为全 \(t\) 锁时，真主特征的系数通过原 \(\ell\) 帽精确折叠为 \(|L_{u,0}|^2/[u(u-1)]\)。三个新增共享画像已复算付款，最坏 \(-.104395\)，故可在**整体**正上界先增主项再容斥共享；六异全锁仍未估，不能在六异项直接删主特征。
