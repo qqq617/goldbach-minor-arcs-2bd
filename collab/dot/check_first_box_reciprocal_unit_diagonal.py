@@ -83,6 +83,7 @@ def check():
         assert sg-2*h<=-4590
         assert 2*h-z0-sg<=-284765
         assert z0+2*h-2*sg<=-4850
+        assert 2*z0+2*h-3*sg<=-14690
         assert Fraction(z0+2*h-2*sg,2)<=-2425
     print(dict(counts), len(unions), "full block patterns, 8 exact corners")
 
