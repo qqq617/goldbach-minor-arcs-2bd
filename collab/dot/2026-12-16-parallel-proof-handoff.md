@@ -354,3 +354,7 @@
 在同一原 Dirichlet GRH 下，第一盒倒数行的[光滑左权与双短特征](2026-12-16-first-box-physical-inverse-row-large-gcd-grh.md)将真公因子已付范围推进到 \(g\gtrsim A^{.291}\)。单素数支用真实非主正交处理短整数 \(\ell,\gamma\)，右素数 \(p,q\) 保留系数只用 Parseval；同一平滑左权下重核 \(K\le A^{.298}\)、小 \(b\) 及交集。新区单素数支最坏 \(-.0721725\)，并未控制小 \(g\)、大 \(K\) 的四异带号主项或原 D8。[有限复验](check_first_box_inverse_row_gcd_GRH.py)已运行。
 
 第一盒近 \(N\) 的[真本原直线峰位间隔](2026-12-16-first-box-primitive-line-peak-gap.md)在这一个六异平方中，可排除任一跨侧实际整数峰 \(a_i-d_i v_i\) 的差 \(\le A^{.27}\)（取绝对距离）。正常与退化斜率分别为 \(-.015375,-.0741075\)；完整模 \(u\) 锁及减主项分开支付。远离的六素数带号项仍开，不可移入旧仿射或物理迹路线。[有限复验](check_first_box_primitive_line_peak_gap.py)已运行。
+
+### 02:55 CST — 47.18 native linear W, independent of the adaptive J/J_Q routes
+
+[Note](2026-12-16-4718-native-linear-w-exclusive-peaks.md) and [finite audit](check_4718_native_linear_w_exclusive_peaks.py) (`87e4b198`, 457,758 checks). In #476 §2's physical row after the true m-period compensation, use (X=Ag/d\bmod ur), keep (x=-A/l\bmod u) and actual outer mass (N^2S). At the original threshold (N^2S^3), remove (|k|\le (S/H)A^{-.01}) from (n'-n=ur\,k) and all four cross divisibilities. True hats (H/s\cdot w((A+ln)/(uM))) and all signs remain. The fully active branch has disjoint denominators and unit CRT columns, but the remaining signed two-slot W is **not bounded**. Neither this result nor the earlier eight-peak result settles 47.18.
