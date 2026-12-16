@@ -414,3 +414,7 @@
 - [同一混合首色平方](2026-12-16-first-box-hybrid-first-fourier.md)（374dda64）用同一两真帽的精确低 Fourier 空窗和实际窄首斜率窗，在同一平方兼有有限 \(b\)-Parseval 的全部共享色付款、保留非零 \(b\) 实加性大筛后的高 gcd/交叉分母付款；两条真短 \(\ell\) 权的版本完整新增主平方已付。只剩低 gcd 六异有号核心。有限加权 Cauchy 和无零别名 [Lean](HybridFirstFourier.lean) 已独立通过固定 Lean 4.36 与 warnings-as-errors，只有标准公理；解析估计未形式化。
 - [长代表 §5](2026-12-16-first-box-physical-inverse-row-ramanujan-long-rep.md)（9997bf63）在同一真实 \(K\sim L\) 壳取 \(W=S^3/L\)、\(M=L/D\)，四 \(L^4\) 的联合窗 \(DJ\le A^{.902},J\ge A^{.003}\sqrt M,J\ge A^{-.0215}M\)，更大 \(DJ\) 用两 \(L^2\)；所有真实壳按其条件，未付 \(M,J\asymp1\) 顶部。
 - [单频 §5](2026-12-16-4718-native-shear-one-frequency.md)（c6ea3459）Poisson 得短差能量后，真实 \(b\mid n\) 用非负频窗投影付（不在每个有号短差绝对取值），超小 \(n\) 另付。剩单位 \(n\) 的真实两极差核与两份有理系数协方差仍未估。
+
+### 04:52 CST — 窄混合中心内真实近峰推进至 .254
+
+[自适应整周期与中心峰差](2026-12-16-first-box-hybrid-central-gap.md)（7702fbb8，[核查](check_first_box_hybrid_central_gap.py)）。在同一窄混合正平方中按真 d 壳，以 \(a\) 的逐 \(d\) 周期平移得到可付的非中心 Fourier 瓣（\(-.0662225\)）；中心保留真实 \(D_d\) 乘子、同一共享/高 gcd/双方分母单位付款与完整短 t 主方差补偿。物理 lag 真衰减加右短进程，九对**其它三加三右峰**中任意一对距离 \(\le A^{.254}\) 真可付，实际全 t 正常项最坏 \(-.0063075\)。不对首 \(p_0\) 的精确同峰作此推断，也不把删近峰后的 Fourier 变换当作未掩状态；分离六异有号主项仍未证。
