@@ -83,7 +83,53 @@ def corners():
     return tuple(map(float,m))
 
 
+def pinned_mixed():
+    count=0
+    for p in (3,5,7,11):
+        for a,b,omega in product(range(1,p),range(1,p),range(p)):
+            accum=[F(0)]*p
+            for m in range(p):
+                u=kl2(p,a*m%p)
+                v=kl2(p,b*m%p)
+                for x,y in product(range(p),repeat=2):
+                    accum[(x-y+omega*m)%p]+=u[x]*v[y]
+            rhs=[F(0)]*p
+            if omega:
+                inv=pow(omega,-1,p)
+                g=kl2(p,a*b*inv*inv%p)
+                for x in range(p):
+                    rhs[(x-(a+b)*inv)%p]+=p*g[x]
+                rhs[0]-=p
+            else:
+                rhs[0]=p*p*int(a==b)-p
+            assert len({u-v for u,v in zip(accum,rhs)})==1
+            count+=1
+    return count
+
+
+def h_first_corners():
+    r=F(".303")
+    vals=[]
+    for z,s,q in product(map(F,(".28995",".29005")),
+                         map(F,(".29989",".300185")),
+                         map(F,(".5624",".5625"))):
+        h=z+s+q-1
+        f=z+s-q
+        P=z+3*s+h-r
+        assert P>2*z+s          # a zero local m-frequency impossible for d≠d′
+        assert P>z+2*s          # m locks uniquely for a given left frequency pair
+        assert P<2*z+2*s        # offdiag frequency grid upper estimate
+        assert z+f<2*s          # two coinciding w locks force same d,g,v if d same
+        assert (z-s)/2<=F("-.00492")
+        vals.append((h+(z+r-s)/2,(3*h+s-z)/2,2*h-z,f+2*h-2*z))
+    bounds=tuple(max(x) for x in zip(*vals))
+    assert bounds[:2]==tuple(map(F,(".2991675",".23417")))
+    return tuple(map(float,bounds))
+
+
 if __name__=="__main__":
     print(complete_correlations(),"local correlation cases with exact subtractions")
     print(near_coordinates(),"right-shift coordinates")
     print(corners(),"outer exponents")
+    print(pinned_mixed(),"exact separately pinned m transforms")
+    print(h_first_corners(),"h-first offdiagonal, diagonal, and d-hole bounds")
