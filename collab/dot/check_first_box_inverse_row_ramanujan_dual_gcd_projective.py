@@ -20,6 +20,7 @@ for z,s,q in product(map(F,['.28995','.29005']),map(F,['.29989','.300185']),map(
        s+3*h-3*z/2-F('.161')-F('.163')))
 mx=tuple(max(r[i] for r in rows) for i in range(len(rows[0])))
 assert mx==tuple(map(F,['.441695','-.14854','-.21213','-.164265','1.050865','-.001975','-.000425','-.42979','-.023135','-.000685']))
+assert mx[4]-F('1.052')==F('-.001135')
 for u,b,a in product((7,11,13),range(1,35),range(-50,51)):
     if gcd(a,b)==1 and a%u:
         c=u*b
