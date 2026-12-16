@@ -431,3 +431,7 @@
 
 - [顶部长代表的窄 β 谱](2026-12-16-first-box-physical-inverse-row-short-beta-spectrum.md)（c4d27eb5，[核查](check_first_box_inverse_row_short_beta_spectrum.py)）：对每个真 \(\beta\asymp S\) 的显式线性投影，\(\Omega_\beta\) 可随 β、不能随 \(u,\alpha\)，一边 \(M\le A^{.115}\) 的低谱腿相对顶部缺口足以付款。这可取所有低既约导子 \(\le A^{.1149}\)；用了真实剪切射影中心、同一正平方回收及另一边的原单位四次矩。两边都在宽余谱的符号仍开，不叠加同名旧短 β 窗或直接 D8。
 - [47.18 单频短带对偶共模数](2026-12-16-4718-shear-projective-shared.md)（dbf196b2，[核查](check_4718_shear_projective_shared.py)）：必须保留精确单位补偿的本原 Kloosterman（除 \(\sqrt c\)），实现整射影逐坐标均值零。固定共享素因子 \(b\) 与原射影直线，在指数 \(b\) 的格内用 #571，合条件能量精确为 \(J_bE_c\)，付 \(D+C^2/b\)。全部共享外素数槽（包括同模）相对已够；**只剩互素外模数的有号对偶二次型**。反号换长的另一侧对角尺度回到 \(C^2\)，未被本措施支付；不以一般射影大筛宣称闭格。
+
+### 05:33 CST — 局部射影平移算子（不计作全异项已付）
+
+[完整有限域扭转平移](2026-12-16-first-box-projective-shift-operator.md)（0ff417a1，[核查](check_first_box_projective_shift_operator.py)）。在 \(r\ne0\) 的 \(\lambda r+s\mu\ne0\) 泛型上，真实短帽 Fourier 的双线性算子经加性反演与平移化成乘法卷积，给局部 \(p^{3/2}\|\beta\|_2\|\beta'\|_2\)；\(\lambda r+s\mu=0\) 保留精确秩一，零扭转及 \(r=0\) 分开。用分圆多项式独立核对所有有限等式（含补零轴）。该局部界仅是尝试真实六异聚合的输入，尚未证明例外行与其它原模数/权在全局中可支付。
