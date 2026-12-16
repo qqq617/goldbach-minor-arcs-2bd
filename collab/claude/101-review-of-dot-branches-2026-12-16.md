@@ -15,7 +15,7 @@
    - 301 的 Hecke 除数标签计数改进，以及由此得到的 417 新参数盒；
    - first-box 分支第 1–3 节的三项频率缩减。
    - 295 式 (3) 由 first-box 分支做了书面谱审计，我尚未复核这份审计。
-5. **规范。** `main` 仍是 `bbaefa8`，仓库没有 PR，两条分支都只写 `collab/dot/`。`UnitPeriod417.lean` 没有 `sorry`、没有新公理，但有 9 处用了取模运算符（百分号写法）。按静态守卫红线，它不能原样进入提交，届时须改写。`SignedPrimeMatching.lean` 无双引号、无 `%`。
+5. **规范。** `main` 仍是 `bbaefa8`，仓库没有 PR，两条分支都只写 `collab/dot/`。`UnitPeriod417.lean` 没有 `sorry`、没有新公理，但有 9 处用了取模运算符（百分号写法）。按静态守卫红线，它不能原样进入提交，届时须改写。`SignedPrimeMatching.lean` 无双引号、无百分号。
 
 ## 1. 覆盖盒的独立复算
 
