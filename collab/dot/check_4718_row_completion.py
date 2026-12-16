@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""Check the finite unit-centering identities in the 47.18 row reduction."""
+import cmath
+from itertools import product
+from math import gcd, pi
+
+
+def ep(n,q):
+    return cmath.exp(2j*pi*(n%q)/q)
+
+
+def close(z,w):
+    assert abs(z-w)<1e-7,(z,w)
+
+
+def ram(n,q):
+    return sum(ep(n*x,q) for x in range(q) if gcd(x,q)==1)
+
+
+def check_ramanujan():
+    n=0
+    for p,q in ((5,7),(5,11),(7,11),(7,13)):
+        r=p*q
+        for d in range(-2*r,2*r+1):
+            ans=1-p*(d%p==0)-q*(d%q==0)+r*(d%r==0)
+            close(ram(d,r),ans)
+            for x in (1,2,3,r-1):
+                if gcd(x,r)==1:
+                    close(ram(d*x,r),ans)
+                    n+=1
+    return n
+
+
+def check_completion():
+    n=0
+    for p in (5,7,11,13,17,19):
+        w=[((4*l+7*l*l)%19)/10 for l in range(p)]
+        w[0]=0.0
+        R=sum(w)
+        W=[sum(v*ep(-k*l,p) for l,v in enumerate(w))
+                                for k in range(p)]
+        SS={(a,k):sum(ep(a*pow(l,-1,p)+k*l,p) for l in range(1,p))
+                            for a,k in product(range(p),repeat=2)}
+        for a in range(p):
+            mean=ram(a,p)*R/(p-1)
+            lhs=sum(w[l]*ep(a*pow(l,-1,p),p) for l in range(1,p))-mean
+            if a==0:
+                close(lhs,0)
+            else:
+                rhs=sum(W[k]*(SS[a,k]+SS[0,k]/(p-1)) for k in range(1,p))/p
+                close(lhs,rhs)
+            n+=1
+    return n
+
+
+def check_projection_and_gram():
+    n=0
+    for u,r in ((17,35),(19,55),(23,77)):
+        A=2
+        for l in (1,2,3,4,5,7):
+            if gcd(l,u)!=1: continue
+            xs=[]
+            for g in range(1,5):
+                if gcd(g,r)!=1 or gcd(u-l*g,r)!=1: continue
+                xs.append(A*g*pow(u-l*g,-1,r)%r)
+            assert len(xs)==len(set(xs))
+            G=[sum(ep(omega*pow(u,-1,r)*x,r) for x in xs) for omega in range(r)]
+            close(sum(abs(z)**2 for z in G),r*len(xs))
+            B=[complex(((x+3)**2+3*l)%11, (x+3*l)%7) for x in range(r)]
+            Bstar=[v if gcd(x,r)==1 else 0 for x,v in enumerate(B)]
+            U=[sum(v*ep(-omega*pow(u,-1,r)*x,r) for x,v in enumerate(Bstar))/r
+                   for omega in range(r)]
+            close(sum(w*g for w,g in zip(U,G)),sum(B[x] for x in xs))
+            close(sum(abs(w)**2 for w in U),sum(abs(v)**2 for v in Bstar)/r)
+            n+=1
+    return n
+
+
+if __name__=="__main__":
+    print("scaled unit Ramanujan identities:",check_ramanujan())
+    print("exact mean-zero completions:",check_completion())
+    print("unit projections and full G Parseval:",check_projection_and_gram())
+
