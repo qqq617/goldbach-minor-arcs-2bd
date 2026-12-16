@@ -6,9 +6,9 @@
 
 固定 \(c=u v_0p_0=q d_*\) 的一个真约导子类型：q 由保留的原素数槽乘成，\(d_*\ne1\) 由缺失的槽乘成；\(D\) 为其尺度、\(C=NS,\ Q_0=C/D\) 为 q 的尺度。已经在原槽内倍区化 \(u,v_0,p_0\)；故每个缺失槽型、每个 b 槽型的 D,B 都由这些固定尺度的子乘积给出（至多七种真约导子及各自至多八个 b，若再作 dyadic 只多对数）。真实角色是 \(\chi_q\times 1_{U_{d_*}}\)，\(\chi_q\) 在 q 本原（q=1 为常数）。顺着上一稿 (3) 之后的精确公式，单位 Gauss 因子为
 \[
- \tau_q(\bar\chi_q)\chi_q(A\kappa\,\overline{Qd_*})\,c_{d_*}(\kappa).
+ \tau_q(\bar\chi_q)\chi_q(\kappa\,\overline{Qd_*})\,c_{d_*}(\kappa).
 \]
-这里 Q 仍是内分母 \(st\)，勿与尺度 \(Q_0\) 相混；\((Q,c)=1\) 保留。\(c_{d_*}(\kappa)=\sum_{b\mid d_*}\mu(d_*/b)\,b\,1_{b\mid\kappa}\)。对缺失槽中固定子集的 b（包括空集），记尺度 B。固定 \(d_*,b\) 后，将 \(\kappa=b\kappa'\)，则 \((\kappa',Q)=1\)、\(\kappa'\ne0\)，\(|\kappa'|\ll SH A^\epsilon/B\)，以及 \(\chi_q(\kappa\,\overline Q)=\chi_q(b)\chi_q(\kappa'\,\overline Q)\)；\((q,b)=1\)。\(\chi_q(Ab\overline {d_*})\) 和 \(\mu(d_*/b)\) 都是全外有界因子。未将真约导子的 Gauss 和换成本原 c 的公式。
+这里 Q 仍是内分母 \(st\)，勿与尺度 \(Q_0\) 相混；\((Q,c)=1\) 保留。\(c_{d_*}(\kappa)=\sum_{b\mid d_*}\mu(d_*/b)\,b\,1_{b\mid\kappa}\)。对缺失槽中固定子集的 b（包括空集），记尺度 B。固定 \(d_*,b\) 后，将 \(\kappa=b\kappa'\)，则 \((\kappa',Q)=1\)、\(\kappa'\ne0\)，\(|\kappa'|\ll SH A^\epsilon/B\)，以及 \(\chi_q(\kappa\,\overline Q)=\chi_q(b)\chi_q(\kappa'\,\overline Q)\)；\((q,b)=1\)。\(\chi_q(b\overline {d_*})\) 和 \(\mu(d_*/b)\) 都是全外有界因子。未将真约导子的 Gauss 和换成本原 c 的公式。
 
 对固定 \(d_*,b\)，令 \(b^{(d_*,b)}_{Q,\kappa'}=b_{Q,b\kappa'}1_{(Q,d_*)=1}\)，其中 \(b_{Q,\kappa}\) 为上一稿的**同一个**双帽系数，独立 q。q 部分的 \((Q,q)=1\) 由角色零值承担。调用 [#578 §1](../codex/578-rational-differences-in-primitive-characters.md) 的一般有理数帽（最大分母 \(S^2\)，相对长度 \(H/(SB)\)），其输出平方量 \(\ll A^\epsilon\bigl((C/D)^2+S^3H/B\bigr)\|b^{(d_*,b)}\|_2^2\)。这也包括 q=1（#578 §1 末明确纳入模 1：角色与 Gauss 因子皆取 1）；对数幂与可预留小幂同前。由于 \(D\ge B,\ D\gtrsim R\)，
 \[
