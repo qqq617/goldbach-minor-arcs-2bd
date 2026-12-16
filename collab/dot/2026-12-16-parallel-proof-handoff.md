@@ -422,3 +422,7 @@
 ### 05:06 CST — 长代表中自适应角窗的真一色密度
 
 [长代表角窗一色矩](2026-12-16-first-box-physical-inverse-row-angular-m1.md)（40316c91，[核查](check_first_box_inverse_row_angular_m1.py)）。在 \(D\asymp HS^2,k\asymp1\) 的真实中心，允许每个 \((u,\beta)\) 各选实 \(\alpha\) 窗中心及模周期的角窗中心；宽分别 \(X\Delta,\delta\), \(\Delta\ge A^{-.14},\delta\ge A^{-.20}\)。固定 \(\beta\) 和角模 \(j\) 后真短数字给 \(B=jQ+\beta\nu\)，用同一剪切射影筛保持一色加权密度；主项有 \(\rho\delta P/N\) 与明确绝对误差，不是任意逐点掩码的估计。还未证明四色高值能集中到这些窗，未付真正带符号四异。
+
+### 05:08 CST — 窄中心真实峰商的小行列式
+
+[峰商行列式](2026-12-16-first-box-hybrid-quotient-determinant-cut.md)（d185bc74，[核查](check_first_box_hybrid_quotient_determinant.py)）按 18 个真实双槽配对，支付 \(|m_{11}m_{22}-m_{12}m_{21}|\le A^{.099}\)，其中每个 \(m_{ij}=(a_i-d_i v_{ij})/p_{ij}\) 是真实非零整数。借实际本原性、固定画像的仿射整数线、首色的单位矩及非单位锚；三个归一最坏 \(-.007225,-.0063825,-.082965\)。这与真实峰邻近不等价，且与前稿仅在同一个窄中心实际物理核内可合用；全秩六异带符号主项仍未估。
