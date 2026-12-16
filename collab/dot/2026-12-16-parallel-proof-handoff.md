@@ -316,3 +316,5 @@
 第一盒[完整提升的整数斜率与物理零点](2026-12-16-first-box-physical-complete-integer-slope-scalar.md)只在完整 \(d,e\)、四右素数互异、原正帽分解和同一外正权中处理：完整外素数均值支精确为零，真整数斜率的显式求和相对真正物理 \(z=0\) 的上差有固定负幂。余下 \(p'\mid X,\ X/K\notin\mathbb Z\) 的有号和仍开，且同乘积的正二次量也未由此支付。结论不适用于截短 \(d,e\) 或 D8。[有限复验](check_first_box_integer_slope_scalar.py)已运行。
 
 47.18 [原采样的全右加性归约](2026-12-16-4718-native-additive-coprime-pairs.md)利用旋转后真短样本的 \(l p_0\) 乘积重数 \(\ll R/F\)，付清新增零条带的原样本四次量和同权平方误差。在同一个固定原采样权下控制两外加性主频、重跑已付素数重合后，剩余右核可精确取 \(r\mathbf1_{r\mid\Delta}\)（乘原 \(S/r\)），每对 \(\kappa\) 在外 \(r\) 本原；没有要求在左 \(u\) 本原，也没有抹掉剩余左相位。外短相同或全异的真正有号相关仍未估。[有限复验](check_4718_native_additive_coprime_pairs.py)已运行。
+
+第一盒[完整非整数支的两个窗口](2026-12-16-first-box-physical-complete-noninteger-cuts.md)只在四异、完整 \(d,e\) 及原 \(p'\mid X,\ X/K\notin\mathbb Z\) 的正指示支上：可删 \(0<|K|\le Y A^{-.026}\) 或 \(\gcd(K,X)\ge A^{.026}\)。前者用同一实窗的两份正二次，后者先保留 \(p'\mid X/\gcd(K,X)\) 限制才用本原射影平均；相对原 \(N^2S^5\) 最窄 \(-.000445\)。余下大 \(K\)、小公因子的真有号项、同乘积正二次、硬大提升和 D8 仍开。[有限复验](check_first_box_complete_noninteger_cuts.py)已运行。
