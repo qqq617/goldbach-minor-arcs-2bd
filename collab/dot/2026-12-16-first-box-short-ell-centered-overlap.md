@@ -60,7 +60,7 @@
 \[
  (1)\ \lesssim S^3 S^2\,N^2S^2(SH)^2=N^2S^9H^2 .
 \]
-正规化为 \(S/H^2\le A^{-.00459+o(1)}\)。恰一重合同至少两重合的容斥项合计仍 \(\lesssim N^2S^8H^4\)，足够接乘性投影。现在只余 \(r\ne r'\) 且两组右素数完全不交的真正中心协方差，未给它负幂。
+正规化为 \(S/H^2\le A^{-.00459+o(1)}\)。恰一重合同至少两重合的容斥项合计仍 \(\lesssim N^2S^8H^4\)，足够接短行的单射 Cauchy。现在只余 \(r\ne r'\) 且两组右素数完全不交的真正中心协方差，未给它负幂。
 
 有限容斥与同一单位横坐标中心的检查见 [配套检查](check_first_box_short_ell_centered_overlap.py)。
 
@@ -88,6 +88,6 @@
  \sum_{u,r,r',\mathbf s,\mathbf s',\mathbf a,\mathbf a'}
   \omega_r\omega_{r'}\,b_{\mathbf s,\mathbf a}\overline{b_{\mathbf s',\mathbf a'}}
     \mathcal V_r(n)\mathcal V_{r'}(n')\mathcal K_u(\xi,\xi')
-       \ \lesssim\ N^2S^8H^4 A^{.012+o(1)} .
+       \ \lesssim\ N^2S^8H^4 A^{.015+o(1)} .
 \]
 也可以先一致采用全 \(y\) 并依上一稿把零轴的中心范数支付，再走 §§1–4，届时 \(\mathcal V_r(n)\) 统一换成 \(r\mathbf1_{r\mid n}\)。不能只在本双交叉中择机舍掉 \(-1\) 或 \(\mathcal K_u\) 的常数减项。这里没有给出剩余估计。
