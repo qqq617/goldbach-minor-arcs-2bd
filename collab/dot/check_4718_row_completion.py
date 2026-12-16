@@ -3,6 +3,7 @@
 import cmath
 from itertools import product
 from math import gcd, pi
+from fractions import Fraction as F
 
 
 def ep(n,q):
@@ -76,8 +77,39 @@ def check_projection_and_gram():
     return n
 
 
+def check_reduced_pairs_and_corners():
+    n=0
+    Qs=[p*q*v*w for p,q in ((5,7),(5,11),(7,13))
+        for v,w in ((31,37),(31,41),(37,41),(43,47))]
+    for Q1,Q2 in product(Qs,repeat=2):
+        g=gcd(Q1,Q2)
+        for k1,k2 in product(range(-16,17),repeat=2):
+            if gcd(k1,Q1)!=1 or gcd(k2,Q2)!=1: continue
+            D=(k1*Q2-k2*Q1)//g
+            assert (k1*Q2-k2*Q1)==g*D
+            assert (Q2//g-D*pow(k1,-1,Q1//g))%(Q1//g)==0
+            assert (k1*(Q2//g)-D)==k2*(Q1//g)
+            n+=1
+    mx=[-10**9,-10**9]
+    ncorner=0
+    for y,p,e,d,c in product((266975,267177),(498325,498527),
+                            (61649,61851),(211499,215501),(0,1965)):
+        q=p+e
+        sig=q-d-c
+        h=y+sig+q-1000000
+        A=4*h-F(y,2)-2*(p-d)
+        B=470000+2*h-2*sig-F(y,2)
+        assert A==F(7*y,2)+6*p+8*e-2*d-4*c-4000000
+        assert B==470000+F(3*y,2)+2*q-2000000
+        mx=[max(mx[0],A),max(mx[1],B)]
+        ncorner+=1
+    assert tuple(mx)==(F(-3817,2),F(-16957,2)),mx
+    return n,ncorner,tuple(map(str,mx))
+
+
 if __name__=="__main__":
     print("scaled unit Ramanujan identities:",check_ramanujan())
     print("exact mean-zero completions:",check_completion())
     print("unit projections and full G Parseval:",check_projection_and_gram())
+    print("reduced pairs and exact maxima in millionths:",check_reduced_pairs_and_corners())
 
