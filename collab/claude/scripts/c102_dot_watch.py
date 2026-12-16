@@ -68,14 +68,20 @@ def md_names(md):
     return keep
 
 
+def own_dir(branch):
+    # each collaborator writes only under collab/<branch prefix>/
+    return 'collab/' + branch.split('/')[0] + '/'
+
+
 def check_branch(branch):
     ref = 'origin/' + branch
+    home = own_dir(branch)
     print('==', branch, git('rev-parse', '--short', ref).strip(),
           'commits since base:', git('rev-list', '--count', BASE + '..' + ref).strip())
     outside = [p for p in git('diff', '--name-only', BASE, ref).splitlines()
-               if not p.startswith('collab/dot/')]
-    print('   paths outside collab/dot:', outside if outside else 'none')
-    files = git('ls-tree', '-r', '--name-only', ref, 'collab/dot').splitlines()
+               if not p.startswith(home)]
+    print('   paths outside', home, ':', outside if outside else 'none')
+    files = git('ls-tree', '-r', '--name-only', ref, home.rstrip('/')).splitlines()
     for f in [p for p in files if p.endswith('.lean')]:
         raw = show(ref, f)
         text = raw.decode('utf-8', 'replace')
@@ -131,9 +137,42 @@ def first_box_exponents():
         print(f'    {name:18s} max {float(m):+.8f} claimed <= {float(bound):+.8f} {tag}')
 
 
+def c528_pass_intervals(slots, pi, eta):
+    # 528 (1) with one left slot U (exponent u) and outer column l in {D, De, V, Ve},
+    # D the right divisor with exponent j: pass iff lo(u) < ell < u, where
+    # lo(u) = max(2u + 3q - 2, u/3 + 2q - 1).  Returns open j-intervals.
+    q = pi + eta
+    out = []
+    for u in slots:
+        lo = max(2 * u + 3 * q - 2, u / 3 + 2 * q - 1)
+        if lo >= u:
+            continue
+        out += [(lo, u), (lo - eta, u - eta), (pi - u, pi - lo), (pi + eta - u, pi + eta - lo)]
+    return out
+
+
+def antigravity_528_gaps():
+    # antigravity 002 sec 3: gap midpoint distance to the nearest 528 (1) pass interval
+    pts = [
+        ('#4 sym', ('.198', '.198', '.272', '.332'), '.5', '.0625', ('.21164', '.22586'), '.00925'),
+        ('#5 witness', ('.14563', '.23380', '.31027', '.31030'), '.49825', '.06241',
+         ('.17852', '.18138'), '.00800'),
+    ]
+    print('== antigravity 002: 528 (1) distance at gap midpoints (single-slot U)')
+    for name, slots, pi, eta, gap, claimed in pts:
+        sl = [Fr(t) for t in slots]
+        iv = c528_pass_intervals(sl, Fr(pi), Fr(eta))
+        lo, hi = Fr(gap[0]), Fr(gap[1])
+        mid = (lo + hi) / 2
+        inside_gap = any(a < hi and b > lo for a, b in iv)
+        dist = min(max(a - mid, mid - b, Fr(0)) for a, b in iv)
+        print(f'    {name:10s} gap free of 528: {not inside_gap}  distance {float(dist):.5f} claimed {claimed}')
+
+
 def main():
     heads0 = remote_heads()
-    dots = sorted(b for b in heads0 if b.startswith('dot/'))
+    fixed = {'main', 'claude/collab', 'codex/endpoint-dispersion'}
+    dots = sorted(b for b in heads0 if b not in fixed)
     if '--fetch' in sys.argv:
         for b in dots:
             git('fetch', '-q', 'origin', b + ':refs/remotes/origin/' + b)
@@ -144,6 +183,7 @@ def main():
     for b in dots:
         check_branch(b)
     first_box_exponents()
+    antigravity_528_gaps()
 
 
 if __name__ == '__main__':
