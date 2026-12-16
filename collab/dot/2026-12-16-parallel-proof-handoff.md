@@ -284,3 +284,7 @@
 另一 Dot 的 [01:04 批次](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/dot/first-box-followup/collab/dot/2026-12-16-first-box-handoff.md)报告 #553 真移位进程中所有 \(r\mid k\) 的重合块已付，31.18/47.20 若干严格短线和零位移相关子项已付，以及 #5 自由整数支的高产品双频段已付；各自非零主协方差仍开。两边继续原分工。Codex 主计算分支未变化。
 
 本方普通仿射张量还可删[真左素数整除 \(b\) 的频率](2026-12-16-first-box-affine-u-unit-denominator.md)：固定 \(u\)，在两坐标用单位 \(u^2\) 拉回，在真实短 \(s\) 与径向 \(\rho\) 双向计数下最坏 \(-.02734\)。只在做完此步后才可用 \(b^{-1}\bmod u\)，保留同样短锁；其余 \(b\) 的有号估计仍开。[有限核查](check_first_box_affine_u_unit_denominator.py)已运行。
+
+### 01:31 交接：固定非零提升的全模数二次界及原线性配对
+
+[固定非零 \(d\) 的全模数能量](2026-12-16-first-box-physical-schatten-nonzero-lift-aggregate.md)同时使用两尺度原帽、三类单右素数重合与四右素数全异。只在非负的非零桶平方层扩大到全部整数 \(c\)，双 Poisson 后剔除零桶；混合尺度的实剪切和模数共因子分别计算。恢复物理归一后 \(\sum_c\|F^\circ_{d,c}\|_F^2\ll S^5H^3\)。与原样本 \(E^\circ\) 直接作线性配对，故 \(0<|d|\le A^{.06}\) 整段已有固定负幂（最坏 \(-.0009475\)），[端点和同余复验](check_first_box_physical_schatten_nonzero_lift_aggregate.py)通过。此付款只在原**线性**配对，不是固定 \(c\) 的 Schatten 四次界，也不授权在八素数迹中按任意角删小 \(d\)。较大提升的真有号主项仍开。
