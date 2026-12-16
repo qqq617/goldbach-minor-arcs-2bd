@@ -169,6 +169,44 @@ def antigravity_528_gaps():
         print(f'    {name:10s} gap free of 528: {not inside_gap}  distance {float(dist):.5f} claimed {claimed}')
 
 
+def t_star_445(x, y, z, pi, eta):
+    # 445 sec 2: right end of the connected component containing 0 of
+    # [0, .07] and the intervals (3), all intersected with [0, pi/3]
+    w = 1 - x - y - z
+    ivs = [(Fr(0), Fr('.07'))]
+    for a in (x, y, z, w):
+        for r in (Fr(0), eta):
+            T = a + r
+            if T > Fr('.30'):
+                continue
+            zz = max(Fr(0), Fr('.5') - 2 * T)
+            lo = max(Fr(0), 4 * T + eta + 2 * pi + zz - Fr('1.9998'))
+            hi = min(T - eta - Fr('.0002'), Fr('.9998') - 3 * T - eta - zz, pi / 3)
+            if lo <= hi:
+                ivs.append((lo, hi))
+    ivs.sort()
+    t = Fr(0)
+    for a, b in ivs:
+        if a > t:
+            break
+        t = max(t, b)
+    return t
+
+
+def antigravity_j0_check():
+    # global_5d_cover.py adds t* <- max(t*, min(x, pi/3)), which is not in 445 sec 2
+    pts = [('#5 high q', ('.14591', '.23190', '.31102', '.49974', '.06224')),
+           ('#1 high', ('.220', '.220', '.220', '.5', '.0625')),
+           ('dot new box', ('.2004', '.2007', '.2686', '.4998', '.0624'))]
+    print('== 445 j0 = t* - .0005: original rule vs the extra line in global_5d_cover.py')
+    for name, v in pts:
+        x, y, z, pi, eta = (Fr(t) for t in v)
+        t = t_star_445(x, y, z, pi, eta)
+        t2 = max(t, min(x, pi / 3))
+        print(f'    {name:12s} original j0 {float(t - Fr(5, 10000)):.5f}'
+              f'  with extra line {float(t2 - Fr(5, 10000)):.5f}')
+
+
 def main():
     heads0 = remote_heads()
     fixed = {'main', 'claude/collab', 'codex/endpoint-dispersion'}
@@ -184,6 +222,7 @@ def main():
         check_branch(b)
     first_box_exponents()
     antigravity_528_gaps()
+    antigravity_j0_check()
 
 
 if __name__ == '__main__':
