@@ -31,3 +31,10 @@
 - 第一盒真实样本：已推[斜条](2026-12-16-first-box-slanted-strips.md)和[整数近频带、CRT 类](2026-12-16-first-box-integer-frequency-bands.md)；可保留两条独立频率并严格付清这些切块，补集仍无所需抵消。
 - Lean：已复验[匹配、单射、删选、剪切](SignedPrimeMatching.md)及[带符号分母的倒数能量有限界](ReciprocalEnergyLCM.md)。只证明有限接口，不算解析矩或整体证明。
 - 乙组：[31.16 的小差商](2026-12-16-31-16-short-quotients.md)可从 45/444 的非零频率方差删除，(g>F A^{-.0026}) 尚待估；47.18 继续单独做原样本和外层因子。
+
+## 19:18 后续：缩短三个待估的互反窗
+
+- 第一盒：真实样本另行 [互反、删非单位对偶频率](2026-12-16-first-box-reciprocity-nonunit.md)，[固定内素数对对角](2026-12-16-first-box-reciprocity-unit-diagonal.md) 有余量。可用 [正性伸长](2026-12-16-first-box-short-dual-lift.md) 将剩余对偶窗上端缩到 .580920（原约 .590235）。真正待证是不同内素数对在短窗的带符号相关，不把完整周期正交当短窗估计。
+- 31.16：45 与 444 的 [互反固定积对角](2026-12-16-31-16-reciprocity-diagonal.md) 和 [更短窗](2026-12-16-31-16-short-dual-lift.md) 同样可做，窗上端 .567581。444 允许复合内列，一组四素数的有限种拆法都计入对角。
+- 47.18：[逆元行的中间频带](2026-12-16-47-18-row-band.md) 可限 [四枚互异素数](2026-12-16-47-18-distinct-primes.md)、[原频率本原](2026-12-16-47-18-primitive-frequencies.md) 和 [完整单位指标](2026-12-16-47-18-unit-kloosterman-level.md)。另有独立 [互反短窗](2026-12-16-47-18-short-dual-lift.md)，上端 .562793；两条路线各自的带符号主块仍未估。
+- 已独立复跑 [CleanFourierMask](CleanFourierMask.md)、[CollisionNumerator](CollisionNumerator.md)，都是有限接口，不是完整谱论证明。
