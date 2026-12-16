@@ -41,3 +41,11 @@
 作为单纯逐项 Weil 的校对，先按 \(u\asymp N\) 合计 \((m,y,u)^{1/2}\)（上界 \(\lesssim N\)），再按 \(r\mid k\) 的除数计数，归一所得 \(S H^2/\sqrt N\)，最坏 \(+.46063\)。这比 586(3) 的既有矩界还弱，也不是其他归约链中所报相对于 Weil 的约 \(A^{.015}\) 缺口。要从当前相对尖点公式推进，需要共享右素数组合或不同 \(Q\) 的真正符号平均，不能只靠减小谱异常指数。
 
 有限归一与双陪集检查：运行 check_first_box_586_opposite_cusps.py。
+
+有限部分亦由 FejerOppositeCusp.lean 核验，适用于任意正复合模数。integral_reduce / integral_lift 是双向整数行列式归约，integral_lift_same_label 检查左右两个平移恰给同类，opposite_cusp_naturalLevel 给实际自然数层 (Q) 的有限指数和。仓库连同固定的 Lean/Mathlib 下，从 lean/ 运行：
+
+```sh
+lake env lean -DwarningAsError=true ../collab/dot/FejerOppositeCusp.lean
+```
+
+6 条 #print axioms 仅依 Lean/Mathlib 标准公理；谱不等式及其书面量纲不在 Lean 文件内。
