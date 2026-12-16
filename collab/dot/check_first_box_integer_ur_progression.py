@@ -103,3 +103,33 @@ for z,s,q in corners:
 print(f'{fibres} progression representatives ({noncoprime} noncoprime), '
       f'{exponents} exponent fibres, {means} unit centres, {crts} CRT tests, '
       f'{len(corners)} exact parameter corners')
+
+reducers = 0
+D = 47*53*59*61
+for u in range(2, 44):
+    for v in range(2,u+1):
+        if u % v:
+            continue
+        g = u//v
+        for A0 in units(v):
+            A = g*A0
+            assert gcd(A,u) == g
+            hist = {x:0 for x in units(v)}
+            for x in units(u):
+                hist[(A//g*x) % v] += 1
+            assert set(hist.values()) == {len(units(u))//len(units(v))}
+            assert max(hist.values()) <= g
+            for r in range(2, 6):
+                assert gcd(D,u*r) == 1
+                x = next(iter(hist))
+                for h in range(r):
+                    X = g*(x+v*h)
+                    assert (X*pow(D,-1,u*r)) % (u*r) == \
+                           g*((x+v*h)*pow(D,-1,v*r) % (v*r))
+                    reducers += 1
+for z,s,q in corners:
+    f=z+s-q
+    eta=F('.017')
+    assert max(-2*eta,s-z-eta,-f-eta,s-z-f) <= F('-.006765')
+    assert F('.02447') <= 3*s+2*q-2 <= F('.025555')
+print(f'{reducers} gcd reductions and 8 large-gcd / uncancelled-axis corners')
