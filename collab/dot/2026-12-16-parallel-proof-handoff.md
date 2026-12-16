@@ -384,3 +384,8 @@
 ### 03:22 CST — 第一盒真行的大内部除数换长
 
 [两轴换长及薄 \(\beta\) 列](2026-12-16-first-box-physical-inverse-row-ramanujan-thin-beta.md)（2114fe29，[核查](check_first_box_inverse_row_ramanujan_thin_beta.py)）。固定内部 Ramanujan 除数的共同光滑壳，先**按壳绝对支付**实物理 \(x=0\) 补偿，再作全 \(x\) 与 \(d\) 的两轴换长；不能把全 \(b\) 的精确零误用于截壳。右有限变换 \(Q\) 与左 Gauss \(u\) 因子精确配平，保留真同权中心 \(1_{\ell\alpha\equiv A\eta gn\ (u)}-1/(u-1)\)。对系数独立的每行 \(\beta\) 薄列 \(J_*\le A^{.027}\) 可付；在 \(D\ge A^{.4575}\) 另支付完整 \(\beta\) 的确切整数等号层。稠密 \(\beta\) 的非零锁差仍未证；不宣称填满低壳到高壳之间的区间、不转为原 D8 的估计。
+
+### 03:27 CST — 两个剩余矩的附加付款
+
+- [真行大对偶公因子](2026-12-16-first-box-physical-inverse-row-ramanujan-dual-gcd.md)（030e02c8，[核查](check_first_box_inverse_row_ramanujan_dual_gcd.py)）。在完整 \(j\) 两轴换长、共同光滑内部壳 \(D\ge A^{.516}\) 内，支付 \(k=(|\alpha|,|\beta|)\gtrsim A^{.291}\)，最坏单针 \(-.00058\)；另有无人工右针的次 \(N\) 选择性子窗。真实中心保留，放宽本原性只发生在非负单色二次。不是原 \(g\) 截止，不能与任意锋利 \(\beta\) 掩码交换，不闭合稠密小对偶公因子。
+- [47.18 整本原谱的 Schatten-4 与重复整分母](2026-12-16-4718-native-schatten-equal-denominators.md)（d22531eb，[核查](check_4718_native_schatten_equal_denominators.py)）。真实样本矩阵秩至多 \(L\)，先在**未按振幅逐元素截断**的原同一 \(c\) 矩阵给充分条件，再在四次矩精确容斥去掉所有 \(Q_i=Q_j\) 的整分母相等。联合原始格短向量、矩阵锚与归一已核，付款最坏归一 \(-.01092775\)。不同整分母但共享部分素因子、只相同矩阵坐标或全异的有号矩形仍开；不混用旧 \(J\) 两外行。
