@@ -290,3 +290,5 @@
 [固定非零 \(d\) 的全模数能量](2026-12-16-first-box-physical-schatten-nonzero-lift-aggregate.md)同时使用两尺度原帽、三类单右素数重合与四右素数全异。只在非负的非零桶平方层扩大到全部整数 \(c\)，双 Poisson 后剔除零桶；混合尺度的实剪切和模数共因子分别计算。恢复物理归一后 \(\sum_c\|F^\circ_{d,c}\|_F^2\ll S^5H^3\)。与原样本 \(E^\circ\) 直接作线性配对，故 \(0<|d|\le A^{.06}\) 整段已有固定负幂（最坏 \(-.0009475\)），[端点和同余复验](check_first_box_physical_schatten_nonzero_lift_aggregate.py)通过。此付款只在原**线性**配对，不是固定 \(c\) 的 Schatten 四次界，也不授权在八素数迹中按任意角删小 \(d\)。较大提升的真有号主项仍开。
 
 近 \(N\) 真 \(u\) 的[稀疏素数对平均](2026-12-16-first-box-near-n-sparse-character-cuts.md)在固定非共线位置先分开 \(Q=Q'\) 的对角及非零 \(Q-Q'\) 的素数除数，再用两帽的有效 \(V\) 控制右对权。非主平衡窗最坏上界从 \(+.0254475\) 降到 \(+.0101775\)，仍是正幂。两个真实可删的范围扩大到 \(XY\le KS^3 A^{-.0162}\)，及仿射前可用 GRH 作有号平滑平均的 Möbius 壳 \(M\ge A^{.0108}\)；两者最坏均为 \(-.0060225\)。平衡小 \(m\) 的短锁协方差仍未估，[有限复验](check_first_box_near_n_sparse_character_cuts.py)已运行。
+
+第一盒的[四异右素数全提升二次展开](2026-12-16-first-box-physical-nonzero-lift-triple-divisible.md)可付 \(p'\mid k\) 的对偶素因子支。在完整 \(d,e\) 和固定分色下，原实位移与 \(\mathbf1_{p'\mid X}-1/p'\) 一起保留；整斜率用完整平移精确消掉，其他两支相对二次尺度的指数为 \(-.1396,-.1398575\)。[有限核查](check_first_box_physical_nonzero_lift_triple_divisible.py)已复算。\(p'\nmid k\) 的有号项和上游物理零标量仍另论；这不是原线性大提升总和，也不是八素数迹的裁剪。
