@@ -224,3 +224,7 @@
 
 - 第一盒近 \(N\) 的[仿射对偶](2026-12-16-first-box-affine-dual-projected-tensor.md)对带切割的表重新作局部本原投影，单独支付均值差、人工共线和 \(m\ge A^{.032}\) 的 Möbius 尾。仅在保留真素数 \(u\) 的版本中，CRT–Gauss 变换精确取消右侧 \(\chi(D)\)，原短 \(\ell\) 生成 \(h\xi\equiv A m t\pmod u\) 的加性锁；留下真正的跨右对仿射四次矩，单色周期计数不能估计它。[有限复验](check_first_box_affine_dual_projected_tensor.py)检查等式和尾，未解决剩余非主项。
 - 47.18 的[原半素数内表](2026-12-16-4718-uniform-semiprime-right-l2.md)在固定真实左单位位置下也满足右二次矩 \(\ll_\epsilon S^3 H A^\epsilon\)。将人工坏短素数的格均值限制在其正确的分母带，真合法表的小分母频率单独经 AP Poisson 衰减；自带短素数的倍频由前一长素数二次矩扣除。[有限复验](check_4718_uniform_semiprime_right_l2.py)已运行。这仍不能支付有权的全异第四矩。
+
+### 00:26 交接：第一盒原物理矩形只余七、八素数类型
+
+六素数中的[三重公共素数](2026-12-16-first-box-physical-schatten-triple-star.md)与[两条单独重边](2026-12-16-first-box-physical-schatten-six-edges.md)在同一原帽下均已归入迹预算。前者的最坏相对指数 \(-.01453\)；重边不相交者不损幂，共享一角者最多 \(+.005285\)，低于充分条件的 \(+.016\)。常数帽、单位秩一项及仿射双窗均在原矩形中计入。合并已付双边子类，剩余只含七枚或八枚不同右素数、四个有理谱互异且 \(\Delta\ne0\) 的真实有号中心矩形；未估计这个主块，未证明原第一盒或冻结命题。
