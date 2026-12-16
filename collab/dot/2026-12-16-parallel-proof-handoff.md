@@ -358,3 +358,8 @@
 ### 02:55 CST — 47.18 native linear W, independent of the adaptive J/J_Q routes
 
 [Note](2026-12-16-4718-native-linear-w-exclusive-peaks.md) and [finite audit](check_4718_native_linear_w_exclusive_peaks.py) (`87e4b198`, 457,758 checks). In #476 §2's physical row after the true m-period compensation, use (X=Ag/d\bmod ur), keep (x=-A/l\bmod u) and actual outer mass (N^2S). At the original threshold (N^2S^3), remove (|k|\le (S/H)A^{-.01}) from (n'-n=ur\,k) and all four cross divisibilities. True hats (H/s\cdot w((A+ln)/(uM))) and all signs remain. The fully active branch has disjoint denominators and unit CRT columns, but the remaining signed two-slot W is **not bounded**. Neither this result nor the earlier eight-peak result settles 47.18.
+
+### 03:05 CST — 两个相互独立的缩减（都未关闭第一盒）
+
+- [同权真倒数行的短外频](2026-12-16-first-box-physical-inverse-row-short-outer-frequency.md) (`4e6b0470`，[核查](check_first_box_inverse_row_short_outer_frequency.py))。同一 GRH 下先将短 \(\ell\) 的真非主系数和跨真素数 \(u\) 的乘积桶合并，再合三个内素数。原 \(N^2S^5\) 归一，相对费用 \(LJ\sqrt{PH}/(NS^{5/2})\)，\(L\) 是原 \(K\) 长、\(J\) 是每个固定 \(K,p',t'\) 的 outer \(j=X/p'\) 掩码 \(\ell^1\) 长；全 \(L=HS^2\) 时 \(J\le A^{.079}\) 节省 \(.0008825\)。\(j\) 短窗可随 \(t'\) 移动，不扩大到整个外频。不转移到 D8 或原线性 \(d\)。
+- [near-N 宽斜率双中心](2026-12-16-first-box-wide-two-center.md) (`449832ec`，[有限核查](check_first_box_wide_two_center.py))。在真本原层保留完整第一表的零均值，正权宽度 \(S/F\)，仍付所有共享右素数（最坏 \(-.006265\)）。同一双边核的对角部分截 \(\kappa-\kappa'\)，负秩一分别截 \(\kappa,\kappa'\)，尺度均 \(F\)；可以在另一个合法 Cauchy 分配中同时保留真 \(u\) 和两个 \(\ell\) 模式。六异有号主项未估；不叠加旧未中心化近峰估计。
