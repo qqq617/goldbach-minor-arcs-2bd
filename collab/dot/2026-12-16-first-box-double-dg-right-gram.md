@@ -70,3 +70,71 @@
 这是固定右对右核重新接回的短窗上界；第一项是对角代价，第二项来自完整的右逆元 Fourier 相关。两项最坏指数分别为 \(+.47449750,\ +.61445500\)。按原角点仍为正幂，且弱于其他路线的 \(H\sqrt R\)，不证明第一盒。可用之处在于它允许 \(d\) 与右核的真实相依，解决了左相位稿第 3 节“不能直接乘回”的局部问题，不是乘一个点态上界后把右核错误移出 \(d\) 和。
 
 有限坐标、中心扣项和角点可运行 check_first_box_double_dg_right_gram.py；相关估计的平方根界仍依赖所引原始定理。
+
+## 4. 改进：先合并 \(M=nk\)，再作 h 补全；右端用**逐点固定**的混合相关
+
+这一节使用 A 线算出的右素数局部精确式。它是上面固定 \(n,k\) 的一般右 Gram 的**另一种**合法排序：先在各项上分别完成 \(h\) 后，两个右 \(w,w'\) 坐标都被钉住；此处绝不能再用第 1 节对公共 \(w\) 的完整相关 \(C_{d,d'}(j)\)。
+
+固定[短差商投影稿](2026-12-16-first-box-double-gcd-projection.md)所述的共同分离模式（同时分离实相位中的 \(d/N,g/G\)，使内 \(a,b\) 帽与两者无关）、右对 \(B=st\) 和 \(g\asymp G\)。第一个原帽已在 \(h/X\) 尺度光滑。把第二个原帽 \(\widehat\omega(Rn/(dB))\) 在 \(d/N\) 上作光滑 Fourier 分离，频率系数对 \(n/Y\) 有一致 Schwartz 界，固定模态的绝对和可吸收。这样每份系数把 \(n\) 依赖留在 \(b_n\)，\(d\) 依赖留在外行 \(a_{d,g}\)。固定 \(B\) 后 \(k=at-bs\ne0\)，模 \(s,t\) 各恢复一个短频率，故该表的频率系数 \(c_k\) 满足 \(\sum_k|c_k|^2\lesssim H^2\)。在整数 \(M=nk\ne0\) 上设 \(b^*_M=\sum_{nk=M}b_n c_k\)。每个非零 \(M\) 的整数分解只至多除数级，故
+\[
+ \sum_M |b^*_M|^2\lesssim Y H^2,\qquad
+ P_M:=Y S H\asymp N S^3 H/R
+\]
+是允许放大的整数 \(M\) 窗长。实际右单位条件保留作 \((M,B)=1\)；\(d\) 的单位条件另处理。后面用 \(P_M\gg N^2 S,\ P_M\gg N B,\ P_M\ll N^2 B\)，三者都有固定余量。
+
+### 4.1 左右 Fourier 坐标和 \(h\) 的两个独立锁
+
+左 \(d\) 局部在 \(hM\) 为单位上可写为
+\[
+ \operatorname{Kl}_{3,d}(c h M)
+  =\sum_{v,\lambda\bmod d}^{*}
+        e_d(h v+M\lambda+c\overline{v\lambda}),\qquad c=-A\bar B^3 .
+\]
+若将变量 \(v\) 换成 \(v\bar B\)，恰与上面 \(\theta_i\) 的记号一致。左系数现在是单位相位，不用固定 \(n\) 时的 \(d^{1/2}\) 上界。一枚素数 \(p\mid B\) 上的右 \(h\)-Fourier 输入用
+\[
+ U_{a,p}(w,M)=
+ \begin{cases}
+  \operatorname{Kl}_{2,p}(a M/w)& w\ne0,\\
+  1/(p-1)& w=0
+ \end{cases}
+\]
+表示 primitive 扩零坐标。这里 \(a=-A\bar d^3\,\overline{B/p}^{\,2}\) 为单位，不依赖 \(M\)。正文刻意把这个输入定义在所有 \(M\) 剩余类，以便平方放宽；原表只在 \(M\) 为单位位置使用。
+
+固定 \(d,g,v,w\)，对整数 \(h\) 作光滑补全。因 \(\theta_i+w/B\) 是全 \(h\) 频率，只有 \(\|\theta_i+w/B\|\lesssim A^\epsilon/X\) 留下，每份 \(h\)-补全除以 \(g\) 后权 \(\lesssim X/G\)。乘 \(B\) 得必要条件 \(\|B\theta_i\|\lesssim A^\epsilon/G\)，因此每个 \(d,g\) 只留 \(O(A^\epsilon N/G)\) 个左 \(v\)，每个 \(v\) 只留 \(O(A^\epsilon)\) 个右 \(w\)。这里是**各自**补全后权重，不是差频 \(w-w'\) 的单一锁。
+
+### 4.2 A 线的固定右坐标局部式
+
+设 \(w,w'\ne0\)，把 \(a/w,b/w'\) 写成 \(\alpha,\beta\)。对 \(\Omega\ne0\) 的无归一化完整变换，
+\[
+\begin{split}
+ D_p(w,w';\Omega)
+  &:=\sum_{M\bmod p}e_p(\Omega M)
+           U_{a,p}(w,M)\overline{U_{b,p}(w',M)}\\
+  &=p\left(e_p\!\left(-\frac{\alpha+\beta}{\Omega}\right)
+             \operatorname{Kl}_{2,p}\!\left(\frac{\alpha\beta}{\Omega^2}\right)-1\right)
+   \ll p^{3/2}.
+\end{split}
+\]
+证明：开两次 \(\operatorname{Kl}_2\)，写开和变量 \(x,y\)；\(M\) 正交强制 \(y=\beta x/(\alpha+\Omega x)\)。置 \(z=x+\alpha/\Omega\)，则 \(x-y=z-(\alpha+\beta)/\Omega+\alpha\beta/(\Omega^2 z)\)。除了 \(z=0\) 还遗漏 \(z=\alpha/\Omega\)，该点相位为零，故正好多 \(-1\)。若仅一边 \(w=0\)，补的是 \(1/(p-1)\) 乘一次普通 \(\operatorname{Kl}_2\) Fourier（其绝对值至多 \(p\)）；若两边均零，则非零扭转下完全消失。
+
+\(\Omega=0\) 时，若 \(w,w'\ne0\)，完整 Gram 是 \(p^2\mathbf1_{\alpha=\beta}-p\)，包括 \(M=0\) 项。若仅一边 \(w=0\)，普通 \(\operatorname{Kl}_2\) 在全 \(M\) 的均值为零，故相关为零；两边均零的值 \(p/(p-1)^2\)。因此在同一 \(d\) 时，零扭转的完整相关只有 \(w=w'\bmod p\) 才可能达到 \(O(p^2)\)，其余均为 \(O(p)\)。这些是固定 \(w,w'\) 的有限恒等式，并未把两者合并成一个平移差相关。
+
+### 4.3 m 短标签计数及归一
+
+对 \(M\) 作 Cauchy 时，用 \(\|b^*\|_2\lesssim H\sqrt Y\)，另一范数以 \(P_M\) 长的光滑非负帽放宽（可以在平方里放掉 \((M,B)=1\)）。固定两个左模式的 \(\lambda,\lambda'\)，设 \(\phi=\lambda/d-\lambda'/d'\)。右 \(M\)-补全给尺度 \(P_M/B\)，至多一个满足 \(\|\phi+\Omega/B\|\lesssim A^\epsilon/P_M\) 的 \(\Omega\bmod B\)。
+
+* \(d\ne d'\) 时，\(\phi\) 在步长 \(1/(dd')\) 的网格上且 \((\lambda,\lambda')\) 注入。满足 \(\|B\phi\|\lesssim A^\epsilon B/P_M\) 的对数 \(\lesssim A^\epsilon N^2B/P_M\)。若 \(\Omega\) 可被任一右素数 \(p\) 整除，必要条件改为 \(\|q\phi\|\lesssim A^\epsilon q/P_M\)（\(q=B/p\)）。因为 \(P_M\gg N^2S\)，在该网格上只能恰为零，又因 \(d,d'\) 不同、\(\lambda,\lambda'\) 单位且 \(q\) 互素，这不可能。故 \(\Omega\) 在两枚右素数上都非零，CRT 完整相关 \(\lesssim B^{3/2}\)。独立 \(h\) 锁的标签对总量 \(\lesssim N^4\)，得到 \(M\) 平方范数
+\[
+ \lesssim (X/G)^2(P_M/B) \,(N^2B/P_M)\,N^4 B^{3/2}
+   = X^2 N^6 B^{3/2}/G^2.
+\]
+* \(d=d'\) 时，\(\|B\phi\|\lesssim B/P_M\ll1/N\) 强制 \(\lambda=\lambda'\) 和 \(\Omega=0\)。两个右坐标都不同（对两枚右素数而言）的情况有 \(\lesssim N^4\) 个标签乘积、相关 \(\lesssim B\)。恰一右坐标相等时，差频条件使 \(\|q(\theta_i-\theta_{i'})\|\lesssim A^\epsilon/(pG)\)，固定 \(d,g,g'\) 至多一个除小幂外的 \(v-v'\bmod d\)；各 \(h\) 锁只余 \(N/G\) 个 \(v\)，故含 \(\lambda\) 的总量 \(\lesssim N^3G\)，相关 \(\lesssim B^{3/2}\)。两个都相等时，原左频率间距（同 \(d\)）强制 \(g=g',v=v'\)，总量 \(\lesssim N^3\)，相关 \(\lesssim B^2\)。这三个贡献乘 \((X/G)^2(P_M/B)\) 后皆由最后一项 \(X^2P_M N^3 B/G^2\) 控制，因 \(N/B\ll1,\ G/\sqrt B\ll1\)。
+
+单位 \(h\) 不能在 \(h\)-Poisson 前硬丢。右边的补零条件用 \(P_0\mid h,\ P_0\mid B\) 容斥。若 \(P_0>1\)，在这些素数上 \(M\) 是单位，局部三阶扩展为 \(1+1/(p-1)\) 常数；只余右调和模 \(B'=B/P_0\)。新 \(h\) 窗 \(X/P_0\)，乘 \(B'\) 后仍是同一个 \(B\theta_i\) 锁。\(P_M\gg N^2B'\) 已强制异 \(d,d'\) 的 \(M\)-配对不存在，同 \(d\) 用粗上界 \(X^2P_M N^4 B'/(P_0^2G^2)\)，是前一对角 \(O(N/P_0^3)\) 倍。左条件 \(d\mid h\) 或 \(d\mid M\) 用独立绝对校正：左开式在两者之一为零、另一个非零时值为 1；两者同时为零时值为 \(-(d-1)\)。若 \(d\mid M\ne0\) 而 \(h\) 任意，只有除数级个 \(d\)，每个差商只留 \(O(1)\) 个右 \(w\)，右系数 \(O(S)\)；归一 \(\lesssim G H^2/N^2\)。若 \(d\mid h\)，在 \(h=di\) 上补全，右 \(w\) 至多 \(O(d/G)\) 个，补全因子 \(X/(dG)\)；在同时 \(d\mid M\) 的例外，虽左可达 \(d\)，仍只有除数级个 \(d\)。二者归一都 \(\lesssim H^2/N\)。左 primitive 常数加项也按前一单位量级支付。这些论证允许 \(h,n\) 的 Schwartz 尾，但不把其他任意硬掩码带入补全。
+
+取两个 \(M\) 平方范数的平方根，乘 \(H\sqrt Y\)、补全前因 \(R/(NB^2)\)，总计 \(O(B)\) 个有序右对，除 \(\mathcal D=N^2S^3\)，得此固定模式下
+\[
+ \boxed{\displaystyle
+ H\sqrt{NR/S}\ +\ H\sqrt{SH/N}\ +\ (G H^2/N^2+H^2/N).}
+\]
+当 \(R=A^{.303}\)，前两项最坏指数 \(+.2991675,+.2341700\)（分别是 \(h+(z+.303-\sigma)/2\) 与 \(3h/2+\sigma/2-z/2\)）。第一项较固定模 Mellin 的 \(H\sqrt R\) 小 \(\sqrt{N/S}\le A^{-.00492+o(1)}\)，是此处实际的幂改进。它仍是正幂，不证明第一盒；不声称在不同 \(B\) 的右对之间获得联合消去。需要时，短差商高公因子的完整 signed 删选可按原独立投影链处理；此节先处理完整允许的单位和，不把该硬掩码塞进逐项 \(h\)-Poisson。
