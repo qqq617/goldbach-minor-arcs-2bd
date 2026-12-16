@@ -30,7 +30,7 @@ $$
 
 在最初的互反分离中，对 $d/N,g/G$ 也分别分离光滑实相位，使其单位模式随 $u,r$ 共同提到内平方之外；固定模式的内表只依 $s,a$。这是允许的，因为 $u/N,r/S,d/N,g/G,s/S,a/H$ 都在固定紧盒内（正分母远离 0），导数仅有固定对数损失。释放同余后，投影 $(d,g,m,u',r)$ 按模长权 $|\gamma_g(m)|/m$ 控制含同素数的非负平方，再另外扣同素数（同素数仍逐点 $\lesssim SH$）。
 
-我们说明为何此处允许用 [573 (1)](../codex/573-even-moments-for-integer-denominators.md) 的**单位类、同一**帽。对 $|r|\ge S A^{-\delta}$、$u'\asymp N$，按 $r$ 的倍区间重新互反回普通 $T(c,x)$，$c=|u'r|$；实校正相位再在 $d/N,g/G,u'/N,r/|r|_{\rm scale},s/S,a/H$ 分离。新阶段的固定阶导数多至 $A^{O(\delta)}$，取 $\delta$ 足够小；$d,g,u',r$ 的各自模式均可提到平方之外。一份模式内只剩共用的 $s,a$ 平滑表。正负 $r$ 分开；盒中 $c$ 至多固定倍数的 $C'=NR$。$|r|<S A^{-\delta}$ 时，除 $u'r\mid Ag$ 外用 [长举稿](2026-12-16-first-box-reciprocal-lift.md) 的逐点 $\lesssim S$；所付 $\lesssim A^{-\delta}$。零例外按固定 $d,g$ 的除数级多个 $u',r$ 粗界，仍有固定节省。
+我们说明为何此处允许用 [573 (1)](../codex/573-even-moments-for-integer-denominators.md) 的**单位类、同一**帽。对 $|r|\ge S A^{-\delta}$、$u'\asymp N$，按 $r$ 的倍区间重新互反回普通 $T(c,x)$，$c=|u'r|$；实校正相位再在 $d/N,g/G,u'/N,r/|r|_{\rm scale},s/S,a/H$ 分离。新阶段的固定阶导数多至 $A^{O(\delta)}$，取 $\delta$ 足够小；$d,g,u',r$ 的各自模式均可提到平方之外。一份模式内只剩共用的 $s,a$ 平滑表。正负 $r$ 分开；盒中 $c$ 至多固定倍数的 $C'=NR$。$|r|<S A^{-\delta}$ 时，除 $u'r\mid Ag$ 外用 [长举稿](2026-12-16-first-box-short-dual-lift.md) 的逐点 $\lesssim S$；所付 $\lesssim A^{-\delta}$。零例外按固定 $d,g$ 的除数级多个 $u',r$ 粗界，仍有固定节省。
 
 按 $c=u'|r|$ 计，$u',r$ 分解的重数为除数级。分组 $b=(c,Ag)$。若 $b\ge A^{.004}$，固定 $g$ 后 $b\mid Ag$，且 $b\mid c$，所以这样的 $c$ 至多 $\lesssim C' A^{-.004}$ 份；由逐点界归一费用 $\lesssim (R/S)A^{-.004}\le A^{-.00089+o(1)}$，零例外另计。对 $b<A^{.004}$，写
 $$
