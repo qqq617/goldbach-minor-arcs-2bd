@@ -775,3 +775,793 @@ B_Q(y)=\sum_{\substack{r\asymp S\\k_a=ry}}
 
 另已读并行分支 [47.18 最新共享长因子付款](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/761629dd8cc685e74fccc18bda7b33c8ae920d4b)。同频反向配对与特定高公因子 Gram 子块已有界，不把它当作任意未配对项或全异质主块的界。原分工仍有效。
 
+## 23:34 交接：短素数新域及 #6 原初始外盒
+
+本批有两项新的书面解析输入：取整逆元的成对公因子截断给出原短素数父格的新线性通过域；在真实共有层上引入 #394 的三分之八矩，改进 #389 的最后一项。第一项直接穿过 Antigravity #005（#5、#6）和 #007 两个见证的四个连续邻域。二者与已有同一筛权下的估计相合后，覆盖 Antigravity Component #6 的整个**初始外盒排序截面**，不只有限采样点。下面给证据、完整适用域和可执行的连续证书；未证明外盒以外的整个连通分量、第一盒、丙组高核或冻结引理。所有结果均依赖列出的书面谱输入，未在 Lean 中形式化。
+
+并行分支更新核对至 [23:30 的交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/cd5502122a393c1b0d8d60bbe56b0b53e4717e7d)：共同 \(d\) 的有限算子只适用于其指定标记补全，不能直接用于原未匹配中心；同模数局部引理与全四活跃联合抵消保持分开。继续原分工：其负责 47.18 和第一盒物理中心化，我方负责 #468/#553 独立谱线与 31.18/47.20 真实掩码高频，不把任何低频节省借给这三条未解主和。#1 高的 .22125 仍未由上一批证书解决。下面这份 #6 外盒证明不是 47.18 主项的结论。
+
+### 跨模数读回取整逆元：短素数的双谱端改进
+
+本稿的原始输入为 codex/endpoint-dispersion 的 5cde371d12f8a39f4681a1241292b40035bdb077。新增步骤是下列取整碰撞计数，及其在 #454 的两块加法大筛、#452 的单侧特殊倍数中的使用。#449–461 的原始解析输入仍按书面条件采用；不作 Lean 或冻结引理声明。\(\lesssim\) 允许任意预定的小幂，#449 的支撑伸缩、#450 的分部积分及后文谱高截断误差按其约定预先取小。
+
+#### 1. 逐个固定非零行列式的读回
+
+记号同 #449 §1。\(p,v\) 正整数且 \((p,v)=1\)，\(X=vR,\ R\ge1\)，两列非零整数分子 \(\kappa_1,\kappa_2\)，所有参数及倒数在 \(A\) 的固定幂内。取 \(d\asymp D,\ L\asymp V,\ u=dL,\ U=DV\)，\(D,V\gtrsim1,\ \max|\kappa_i|U\lesssim p X\)。\(D,V\) 在本节仅为二进长度。给定 \(d,L\)，第 \(i\) 列的标签为
+\[
+ 0<|r|\lesssim R,\quad(vr,p)=1,\quad
+ t\equiv\kappa_i\overline{vr}\pmod p,\quad |da-u t/p|\lesssim1 .
+\]
+\(t\) 固定取 \([0,p)\) 的代表。加标签子集或有界权不影响碰撞上界。记 \(E(u,d)\) 是两列标签对的乘积 \(a_1a_2\bmod L\) 之间的有序碰撞数，取
+\[
+ W=\frac{X^2R^2}{D^2V},\qquad Z\ge1 .
+\]
+则有平均界
+\[
+ \boxed{\quad\frac1{DV}\sum_{d\asymp D,L\asymp V}\frac{E(dL,d)}{R^2}
+      \lesssim 1+\frac WZ+\frac{W R^2 Z^9}V.\quad}                 \tag{1}
+\]
+这里无须 \((v,L)=1\)，也不要求四个 \(r\) 互素或不同。
+
+沿 #449(4)，置
+\[
+ b=(vr t-\kappa_i)/p,\quad z=vr a-Lb,\qquad
+ pz-\kappa_i L=vr(pa-Lt),\qquad |z|\lesssim X/D.                   \tag{2}
+\]
+对一碰撞标签，依次记 \(r_1,r_2,r_3,r_4\)，其中第 1、3 个用 \(\kappa_1\)，第 2、4 个用 \(\kappa_2\)。按 (2) 与乘积同余，有
+\[
+ z_1 z_2 r_3 r_4-z_3 z_4 r_1 r_2=kL,\qquad |k|\lesssim W.         \tag{3}
+\]
+本节先固定 **一个 \(d\)**。给定四个 \(r_i\)、固定非零 \(k\)，令
+\[
+ h_0=(L,v),\quad h_i=(L,|r_i|),\quad w_i=(v,|r_i|).
+\]
+先计所有 \(h_i,w_i,h_0\le Z\) 的好位置。\(h_0,h_i\) 可先作为对应的 \(v,r_i\) 的除数固定，代价仅除数级。对 (3) 乘 \(p^2\) 后模 \(v\)，用 (2) 得
+\[
+   p^2 k \equiv \kappa_1\kappa_2 L(r_3r_4-r_1r_2)\pmod {v/h_0}.
+\]
+这一步只用 \(v\mid L[p^2 k-\kappa_1\kappa_2 L(r_3r_4-r_1r_2)]\)。因 \(p\) 是模 \(v\) 的单位，有解时右边的乘子与模数的公因子必除 \(k\)。故 \(L\bmod v\) 至多 \(h_0(k,v)\) 类，包含 \(r_3r_4=r_1r_2\) 或 \(v=1\) 的情形。
+
+固定一类后，每个 \(z_i\bmod v\) 已由 (2) 确定。再将 (3) 乘 \(p\) 模 \(|r_1|\)，得
+\[
+       \kappa_1 z_2 r_3 r_4\equiv kp\pmod{|r_1|/h_1}.
+\]
+因 \((p,r_1)=1\)，有解时至多 \((k,r_1)\) 类。两同余相容时每组给出模 \([v,|r_1|/h_1]\ge v |r_1|/(h_1 w_1)\) 的一类。在 **实际长度** \(O(A^\epsilon X/D)\) 内，故 \(z_2\) 的选择数
+\[
+    \lesssim (k,r_1)\left(1+\frac{R Z^2}{D |r_1|}\right).
+\]
+交换同侧两个位置，再交换两侧并把 \(k\) 换成 \(-k\)，得到 \(z_1,z_4,z_3\) 的另外三条界。四个 \(z_i\) 固定后，非零 \(k\) 由 (3) **唯一读回整数 \(L\)**；没有把一个剩余类当成一个整数。然后每个 \(a_i\) 由 (2) 中 \(z=vr a-L b\) 唯一确定。固定 \(k\) 时
+\[
+  \sum_{0<|r|\lesssim R}(k,r)\left(1+\frac{R Z^2}{D|r|}\right)
+       \lesssim R Z^2
+\]
+由展开 \((k,r)\le\sum_{b\mid(k,r)} b\) 及调和和。又 \(\sum_{0<|k|\lesssim W}(k,v)\lesssim W\)，故每个 \(d\) 所有好位置的非零行列式总数至多
+\[
+                          \lesssim W R^4 Z^9.                        \tag{4}
+\]
+
+#### 2. 坏公因子及零行列式
+
+逐个 \(d,L\)，#449(2)–(7) 的斜率法还给出以下不等长版本：若两列标签数为 \(M_1,M_2\)，且只取非零 \(z_i\)，总碰撞数
+\[
+         \lesssim(1+W)M_1M_2,
+\]
+其中 \(k=0\) 的至多 \(\lesssim M_1M_2\)。确实按相同乘积余类分组，每类不同有理斜率 \(z_1z_2/(r_1r_2)\) 的个数 \(\lesssim1+W\)，同斜率用 #449(3) 对两列各出现两次。每个非零 \(z_i/r_i\) 重数为除数级，由 \((z_i,r_i)\mid \kappa_i L\) 即得。\(z_i=0\) 时 \(vr_i\mid\kappa_i L\)，这样的标签只有除数级，含零的对至多 \(\lesssim R\)，它们自己的碰撞数 \(\lesssim R^2\)。
+
+固定 \(d\)，满足 \(h_0>Z\) 的 \(L\) 只有 \(\lesssim V/Z\) 个，按 \(v\) 的除数计正倍数；这里逐模用全长版本。其余 \(L\) 下，任一列内 \(h_i>Z\) 或 \(w_i>Z\) 的标签数 \(\lesssim R/Z\)，按 \(L,v\) 的除数计 \(r_i\)，每个 \(r_i\) 的 \(a_i\) 至多小幂个。将**标签对**分为含零、非零但第一列坏、非零第一列好而第二列坏、非零全好四组；各组的乘积余类计数向量用平方三角不等式，故不用把好坏之间的交叉项当成零。坏组用不等长界计，非零全好组的 \(k=0\) 用 #449(3)，\(k\ne0\) 用 (4)。合计每个 \(d\) 至多
+\[
+                  \lesssim V R^2(1+W/Z)+W R^4 Z^9 ,
+\]
+即 (1)。全程没有扣除 \(r_i\) 重复、\(p\mid\kappa_i L\) 或 \((r_i,v)>1\) 的情形。
+
+#### 3. #454 的首项：哪里用平均，哪里仍须逐模
+
+沿用 #450 §§1–3，\(1\le B\le C,\ T\ge1,\ U\lesssim T/C,\ |\kappa|T\lesssim pX\)。此时 \((\kappa_1,\kappa_2)=(\kappa B,-\kappa C)\)，另有 \((p,\kappa)\lesssim1\)。#450(4) 的实 Fourier 参数固定后，#454 §2 的式子为（外因子 \(1/(BTR)\) 暂省）
+\[
+ \sum_{d_1,L}\frac1L\sum_{h\bmod L}^* F_{d_1,L}(\bar h)\,S_0(\sigma h/L),
+ \quad S_0(\theta)=\sum_n c_n\mathrm e(n\theta).
+\]
+\(d_1\asymp D_1\lesssim X,\ L\asymp V_1,\ D_1 V_1\asymp U\)，\(|n|\lesssim N_0,\ \#\mathrm{supp}(c_n)\lesssim M\)。\(S_0\) 对所有 \(d_1,L,h\) 共用。固定 \(g=(\sigma,L)\)，用带 \(1/L\) 权的 Cauchy。第一因子平方由 #450(6) 同一正交同时有两界：
+\[
+ \lesssim D_1 V_1\,\overline E,\qquad
+ \lesssim (D_1 V_1/g)\,E_*,
+\]
+其中 \(\overline E\) 是 (1) 的块平均（不除 \(R^2\)），\(E_*\) 是当前子块的上确界。第一界只将正交后的能量放宽到全部 \(L\)；第二界保留 \(g\mid L\)。第二因子平方照 #454(3) 以前用加法大筛，得
+\[
+              \lesssim (D_1/V_1)g\big((V_1/g)^2+N_0\big)M.
+\]
+分配平方根，\((V_1/g)^2\) 配平均，\(N_0\) 配上确界。计入 \(1/(BTR)\)，二者合计至多
+\[
+ \frac{\sqrt M}{BT}\left[
+  \frac U{\sqrt g}\frac{\sqrt{\overline E}}R
+       +D_1\sqrt{N_0}\frac{\sqrt{E_*}}R\right].                    \tag{5}
+\]
+\(g\) 仅遍历 \(\sigma\) 的除数。第一项不须付任何 \(g\)，以 \(W=X^2R^2/(D_1^2V_1)\) 用 (1)，方括号首项至多
+\[
+       \lesssim U+XR\sqrt{U/Z}+X R^2 Z^{9/2}.                     \tag{6}
+\]
+确切地，第二项原有 \(D_1^{-1/2}\)，第三项由 \(U\sqrt{WR^2 Z^9/V_1}=X R^2 Z^{9/2}\)。这两项均来自同一个正交后的能量，不要求任何对 \(c_n\) 的额外平均。
+
+#### 4. #452 本原反演及 #460 的第一项
+
+接 #453 §§2–3 后的 #452 §§2–4，记
+\[
+ S=N^2,\quad P=S/G,\quad Y=T/S,\quad
+   \ell\lesssim JT/S^2\lesssim Y,\quad c=q_0t\ell .
+\]
+允许 \(q_0\) 已经除掉 #453 式 (2) 的对数幂因子；仍含 \(s=p_1p_2\)。\(1\lesssim Y\lesssim X=vR,\ 1\le G\lesssim R,\ S\lesssim T\lesssim SX\)。按 #458 延用至 \(X\le S A^{-c_1}\)，不使用旧约束 \(X\le N\)。以下 \(D,b,d\) 是 #452 的反演整数，不是 \(D_1,d_1\)：
+\[
+ \begin{gathered}
+ D\mid c,\ b,d\mid c/D,\quad k_*=(c/D,bd),\quad K=D k_*,
+ \quad B=Db,\ C=Dd,\ B\le C,\\
+ r_0=(K,q_0),\qquad \tau=(K/r_0,t),\qquad
+ \ell_0=K/(r_0\tau)\mid\ell,\qquad a=BC/(r_0\tau),\\
+ P_\tau=\#\{t:\tau\mid t\},\quad M=P_\tau Y^2/a,\quad
+                N_0=S Y^2/(a\tau).
+ \end{gathered}
+\]
+**关键整除：** 由 \(d\mid c/D,\ d\mid bd\)，有 \(d\mid k_*\)，故 \(C\mid K\) 且 \(C/(r_0\tau)\le\ell_0\lesssim Y\)。记 \(J_*=(r_0\tau)/(Dbd)\) 为调和计数权。则
+\[
+ \frac1{b\sqrt{a C}}=\frac{J_*}{\sqrt{B r_0\tau}},\qquad
+ \frac1{b\sqrt a}=J_*\sqrt{\frac{C}{B r_0\tau}}\lesssim J_*\sqrt Y .
+\]
+将 (6) 乘 \(D/P\) 和 (5) 的前因子，\(U\lesssim T/C\)，得到
+\[
+ \lesssim J_*\frac{Y\sqrt{P_\tau}}{PT}
+  \left[\frac{T+XR\sqrt{T/Z}}{\sqrt\tau}
+   + X R^2 Z^{9/2}\sqrt{\frac{C}{B r_0\tau}}\right].              \tag{7}
+\]
+最后一项仍需保留 \(\tau^{-1/2}\) 才能用 \(\sum_\tau\sqrt{P_\tau/\tau}\lesssim\sqrt P\)。因此不在此处仅用 \(C\mid K\) 把 \(C/(r_0\tau)\) 换为 \(Y\)。以下只在 \(v\le G\lesssim R\) 一侧用本法。固定小量 \(\epsilon_*=.001\)。
+
+* 若 \(C/B\le R^2 A^{\epsilon_*}\)，(7) 末根号至多 \(R A^{\epsilon_*/2}/\sqrt\tau\)。依 #452(5) 后的调和合计，对固定 \(r_0,\tau\)，所有 \(D,b,d,K\) 的 \(J_*\) 权之和 \(\lesssim1\)；\(r_0\mid q_0\)，\(\sum_\tau\sqrt{P_\tau/\tau}\lesssim\sqrt P\)。故这一支 (7) 合计再除以 \(v\)，不超过
+\[
+ \frac{Y}{v\sqrt P}
+  \left(1+\frac{XR}{\sqrt{TZ}}+\frac{X R^3 Z^{9/2}A^{\epsilon_*/2}}T\right)
+ \lesssim
+ \frac{R\sqrt G}{\sqrt S}
+  +\frac{R^2\sqrt{XG}}{S\sqrt Z}
+  +\frac{R^4\sqrt G\,Z^{9/2}A^{\epsilon_*/2}}{S^{3/2}}.           \tag{8}
+\]
+用 \(X=vR,\ Y=T/S\le X\)。这是 (5) 首项的回代，未使用第二项的任何收益。
+
+* 若 \(C/B>R^2 A^{\epsilon_*}\)，**在进入 (5) 之前**直接处理 #452(3) 的整个行列式和，见下一节。原有 \(\ell\lesssim Y\) 在这里不必另外使用。
+
+#### 5. 大比例的行列式：先沿直线求和
+
+在 #452(3) 以后的本原反演中，固定 \(t,\ell,m,D,b,d,K\)，右端 \(\sigma n=(c/K)m'\ne0\)。内和有
+\[
+           U' W'-I J'=\sigma n,\quad
+       0<|U'|\lesssim T/C,\quad J'\asymp T/C,\quad
+       I\asymp T/B,\quad |W'|\lesssim T/B .
+\]
+这里 \(J'\) 是整数坐标，和 #453 的平滑短长度 \(J\) 不同。两列为 \(C_1(BI),\overline{C_2(CJ')}\)，若作交换已相应交换两列及分子符号。实权对四坐标的归一尺度光滑。\(U'=0\) 从未加入；对 \(W'\) 可先补回零点再扣除，该轴按 #452 §3 只费 \(Y/R\)，除以 \(v\) 后 \(\lesssim1\)。
+
+固定 \(U',J'\)，令 \(g_1=(U',J')\mid\sigma n\)。若有解，全部解为
+\[
+       I=I_0+(U'/g_1)j,\qquad
+       W'=W'_0+(J'/g_1)j,\qquad j\in\mathbb Z .
+\]
+因 \(J'\asymp T/C\)，在 \(j\) 上为长 \(\lesssim L_*=C g_1/B\) 的光滑帽，平移无关紧要，各固定阶归一导数 \(\lesssim1\)。对 \(C_1(BI)\) 的每项先沿 \(j\) 作 Poisson，有任意负幂尾以外必须
+\[
+  a_*\equiv\kappa B (U'/g_1)\overline{v r}\pmod p,\qquad
+            |a_*|\lesssim p/L_* ,
+\]
+符号可改。由于 \(|\kappa| T\lesssim p X\)，\(X=vR\lesssim R^2\)，
+\[
+ |v r a_*|+|\kappa B U'/g_1|
+                  \lesssim p X B/(C g_1)\le p A^{-\epsilon_*+o(1)}.
+\]
+截断损失足够小时，故有整数等式
+\[
+                 v r a_*=\kappa B U'/g_1\ne0 .                    \tag{9}
+\]
+由 (9)，给定 \(U',g_1\) 后只有除数个 \(r,a_*\)，且强迫 \(v\mid\kappa B (U'/g_1)\)。可选 \(U'\) 至多
+\(\lesssim (T/(C g_1))(\kappa B,v)/v\)，因为只计非零倍数。\(J'\) 至多 \(\lesssim T/(C g_1)\) 个。每列 \(j\) 和费用 \(\lesssim Cg_1/B\)，第二逆元列逐点 \(\lesssim R\)。合计 \(g_1\mid \sigma n\)，本行总量
+\[
+      \lesssim \frac{T^2 R}{BC}\,\frac{|\kappa| B}{v}.
+\]
+不要求 \(U',J'\) 本身与 \(p\) 互素。仍按 #452 逐固定反演标签，\((t,\ell,m)\) 个数 \(\lesssim P_\tau Y^2/a\)，反演重数 \(\le D\)。除以 \(P T^2R\,v\)，因 \(D/(a B C)=J_*/(BC)\)，费用至多
+\[
+    \lesssim J_*\,\frac{P_\tau}P\,\frac{|\kappa|Y^2}{v^2 C}
+          \lesssim J_*\,\frac{P_\tau}P\,\frac{R^2}C .
+\]
+最后用 \(|\kappa|Y\lesssim X,\ Y\lesssim X\)。按 \(\sum_\tau P_\tau\lesssim P\) 与同一 \(J_*\) 调和合计，故该支 \(\lesssim1\)。
+
+#### 6. 首项单独能得到什么
+
+仍按 #460 记 \(S=A^{2x},\ R=A^r,\ r=x+1-2\pi-\eta,\ F=A^f,\ f=x-\eta,\ G\lesssim F,\ a_0=3x+\pi+\eta-1\)。\(v\ge G\) 用 #459；\(v<G\) 时 (8) 的中项记作 \(E_Z\)，则
+\[
+ E_Z^2\,G/v=R^5G^2/(S^2 Z).
+\]
+用 #459 另一端即得与此项对应的损失 \(\lesssim 1+(R^5 F^2/(S^2 Z))^{1/3}\)。取 \(Z=A^{.006}\)。在
+\[
+  |x-.14591|\le.00001,\quad |\pi-.49974|\le.00001,\quad
+  |\eta-.06224|\le.00001                                      \tag{10}
+\]
+上，\(2a_0\le-.00048,\ 5r+2f-4x\le.00485,\ 2r+f-2x\le-.03961\)。 (8) 末项指数 \(4r+f/2+.027+.0005-3x<-.031\)。因此 (5) **首项**及 #459 的交接已不额外损幂。但若将 (5) 第二项原封不动采用 #458 的 \(E'=R X\sqrt G/S\)，则与 \(G/v\) 取小后在中点仍有
+\[
+             2a_0+(2r+3f/2-2x)/2=+.0004525 .
+\]
+故截至本节仅为首项改进，不是整盒结论；下一步必须另估第二项。
+#### 7. 第二项另算：特殊倍数先固定一层
+
+本节独立支付 (5) 的第二项或改在另一位置支付**整块**，不把 (1) 的平均节省搬到逐模上确界。沿同一 \(v\le G\lesssim R,\ X=vR\lesssim R^2\)；再要求
+\[
+                          R X\lesssim S,\qquad R^2\lesssim S.       \tag{11}
+\]
+#450(5) 的 \(d_1\lesssim X\) 小除数块，按 \(p\mid\kappa B L,\ p\mid\kappa C L\) 是否成立分成四类，分别称两列为例外或通常。划分只依赖已经固定的参数、补全模数 \(L\)，在固定 \(D,b,d,K,\tau\) 后不依赖 \(n\)；若固定 \(t\) 则不依赖余下 \(n'\)。以下仍按 \(D_1,V_1\) 二进。
+
+**甲：两列通常，或 \(D_1\le R\) 且至少一列通常。** 每列有 \(\lesssim R\) 个标签，通常列由 #449(5) 至多 \(\lesssim 1+R/D_1\) 个。由标签对数的平方直接控制 \(E_*\)，得
+\[
+                        D_1\sqrt{E_*}/R\lesssim R .
+\]
+确切地 \(D_1\le R\) 时左端 \(\lesssim D_1+R\)；否则两列通常，左端 \(\lesssim D_1/R\lesssim X/R\lesssim R\)。用 (5) 第二项，仍按原本的 \(M,N_0\)，乘 \(D/P\)，该支至多
+\[
+ \lesssim \frac{Y\sqrt{P_\tau}}{PT}\frac{\sqrt S\,Y R}{b a\sqrt\tau}
+ \le J_*\frac{Y\sqrt{P_\tau}}{PT\sqrt\tau}\sqrt S\,Y R.
+\]
+用 \(1/(b a)=J_*/B\)。调和合计并除以 \(v\) 后至多
+\[
+          \frac{Y}{v\sqrt P}\frac{R}{\sqrt S}
+                       \lesssim R^2\sqrt G/S                         \tag{12}
+\]
+（\(T=SY\)）。这比 (8) 第一项小或相当。
+
+**乙：其余块。** 至少一列例外；若第一列通常，则 \(D_1>R\)。这里不再用 (8) 对此支的首项。依 #452 §3 对大除数所用的同一重组，固定**实际 \(t\)**，写
+\[
+ n=(t/\tau)n',\quad n'=(\ell/\ell_0)m'\ne0,\qquad
+ \sigma'=(q_0/r_0)(t/\tau),\qquad M'=N'_0=Y^2/a .
+\]
+\(n'\) 的支撑、长度和除数重数同 #452(3) 后：\(\ell m\) 的长度积 \(\lesssim Y^2\)，\(a=\ell_0\Delta\)。内权分离仍在 #450(4) 的同一个 Fourier 模式上做，先前保留的倍数与反演条件只进 \(n'\) 的系数，对 \(d_1,L,h\) 共用。令 \(g=(\sigma',L)\)。因 \(p,q_0\) 都含 \(s=p_1p_2,\ (p,\kappa)\lesssim1\)，且 \(B,C\mid K\)，有
+\[
+                          s\mid g r_0 .                            \tag{13}
+\]
+事实上 \(p_i\nmid\kappa\)；若 \(p_i\mid K\) 则 \(p_i\mid r_0\)，否则例外条件强迫 \(p_i\mid L\) 且 \(p_i\mid q_0/r_0\)。这是逐模的整除，不是关于 \(t\) 的均值假设。#453 §2 若已把 \(q_0\) 除掉一个对数幂因子，\(s\mid q_0\) 仍成立。
+
+用 #454(3) 前的两根式，但**首项保留 \(1/g\)**，两项均用上确界。第一因子平方至多 \(D_1 V_1 E_*/g\) 乘小幂，第二因子平方至多 \((D_1/V_1) g ((V_1/g)^2+N'_0) M'\) 乘小幂。因此每个 \(t\) 的 #450 归一化项至多
+\[
+        \lesssim \frac{\sqrt{M'}}{B T}
+           (U/g+D_1\sqrt{N'_0})\,\frac{\sqrt{E_*}}R .
+\]
+\(g\) 只遍历固定非零 \(\sigma'\) 的除数。对这项乘 \(D/v\)，用 \(U\lesssim T/C\)，再除以 \(J_*Y/(vR)\)，费用至多
+\[
+ \lesssim
+ \left(\frac{R}{g\sqrt{BC r_0\tau}}+
+       \frac{R D_1}{B S}\right)\frac{\sqrt{E_*}}R .                 \tag{14}
+\]
+因为 \(K\mid BC\) 且 \(r_0\mid K\)，有 \(\sqrt{BC r_0\tau}\ge r_0\)。首项用平凡 \(\sqrt{E_*}/R\lesssim R\) 和 (13)，至多 \(\lesssim R^2/S\)。
+
+第二项若第一列例外，则 \(p\mid\kappa B L\) 给 \(V_1\gtrsim S/B\)。直接用 #454(4) 的逐模界
+\[
+ \frac{\sqrt{E_*}}R\lesssim 1+\frac{X R}{D_1\sqrt{V_1}};
+\]
+故第二项至多 \(\lesssim R X/S+X R^2/S^{3/2}\)，用 \(D_1\lesssim X,\ B\ge1\)。若第一列通常，\(D_1>R\) 意味着第一列标签 \(\lesssim1\)，故 \(\sqrt{E_*}/R\lesssim1\)，只需 \(R X/S\)。由 (11)，(14) 合格。对 \(D,b,d,K,r_0\) 作相同的 \(J_*\) 调和合计，此时 \(\tau\mid t\)，再对所有 \(t\) 平均除以 \(P\)，费用 \(\lesssim1\)。
+
+本节的乙支只是保留了短补全模数频率 \(\sigma'h/L\) 的实际约分分母；并未把系数改为对任意 \(t\) 共同。取完 \(t\) 外平均前允许 \(n'\) 系数依赖于固定的 \(t\)，这是先固定 \(t\) 的理由。
+
+#### 8. 接回有符号谱和
+
+以下为条件性书面推论。令 \(Z=A^\zeta,\ \epsilon_*=.001\)，以 #461 的原父格及 #335(2) 原中心为目标。只看两个连续带：
+
+| 带 | \(x\) | \(\pi\) | \(\eta\) | \(\zeta\) |
+|---|---|---|---|---|
+| 5 | [.14590,.14592] | [.49973,.49975] | [.06223,.06225] | .006 |
+| 6 | [.14406,.14408] | [.49075,.49077] | [.06242,.06244] | .0035 |
+
+即第一带是 (10)。这里仅取满足原左右窗口、单位和标签要求的真实父格；\(x\) 为一枚左短素数的指数，不再细分 \(b\)。**不**套用 #460(1)、#461(1) 的结论；两条旧上界在带 5 都失效，带 6 的旧斜线也未在全带成立。下文只复用那些证明中不依赖旧上界的步骤，并重算所需参数。
+
+##### 8.1 稀疏谱均方的输入
+
+先取 #453(1) 的 \(\mathfrak E\)，按 #455(4)–(5) 用 \(s,t\) 为两枚互异素数的积，各素数 \(\asymp N\)。\(p=s\) 或 \(a's\)，\(q_0=a's\) 或 \(s\)，\(a'\) 为对数幂以内的辅助素数或 1，分子 \(\lambda\) 为与 \(p\) 互素的固定整数，模长至多对数幂；\((v,p)=1\)。\(G\lesssim F\lesssim R,\ T\lesssim SX\)，\(S=N^2,\ R=S/H,\ X=vR\)。在 \(v\le G\) 下有 \(X\le F R\) 至小幂，\(X R/S\lesssim R^2 F/S\)，而非估为 \(R^3/S\)。两带的 \(2r+f-2x\le-.00618\)，故 (11) 有余量，\(X\le S A^{-.005}\) 也成立。
+
+对于 #453(2)，#453 §§2–3 的正谱截断、光滑帽和两次 Poisson 支撑只用 \(T\gtrsim S,\ T\lesssim SX,\ J\lesssim S,\ X\le S A^{-.005}\)，列的二范数按 \(p/(p,\kappa)\) 的完整周期正交，需 \((p,\kappa)\lesssim1,\ |\kappa|T\lesssim pX\)。零行列式照 #458(3)–(5)；非零行列式的补轴和 #449 截断以外的大除数照 #452 §§3–4 及 #458 §3，均在除 \(v\) 后只付 \(\lesssim 1\)。#452 若交换两方向，需在两次本原限制反演后才补上零轴：固定 \(t,\ell,m\) 时 \(ik=-cm\) 除数级，\(|U'|\lesssim T/C,\ D\le C\)，两份权至多 \(R^2\)，总费用 \(\lesssim YR/S\le Y/R\)；此处 \(m\ne0\)。其余非零行列式由 §§3–7 处理，结果为 (8) 加 (12) 和常数。
+
+回到 #453(1) 时，对 Hecke 公因子 \(h'\ge \sqrt{JT}/S\) 的合并列仍用 #453 §4 的二范数和普通谱大筛。其余以 \(J/h',T/h'\) 重做上段，\(T/h'\gtrsim S,\ \kappa=\lambda h',\ (h',q_0t)=1\)，故 \((\kappa,p)\lesssim1,\ |\kappa| T/h'\lesssim pX\)。每个 \(h'\) 用实际 \(t\) 的子集，除去与 \(st\) 不互素的短指标先逐层在原层支付，按 #458 §4 在除 \(v\) 后至多 \((1+X)/(vN)\lesssim1\)，其余小因子反演只在 #453(2) 引入对数幂的 \(e\mid q_0/s\)。最终在二范数中以 \(1/h'\) 调和合计。得
+\[
+ \frac{\mathfrak E}v\lesssim
+ 1+\frac{R^2\sqrt{XG}}{S\sqrt Z}
+          +\frac{R^4\sqrt G\,Z^{9/2}A^{\epsilon_*/2}}{S^{3/2}}
+ \qquad(v\le G),                                                   \tag{15}
+\]
+因为 (11) 下 \(R\sqrt G/\sqrt S\lesssim1\)（此处用 \(R^2 G\lesssim R^2 F\lesssim S\)）。(15) 不要求 \(t\) 的第二个原始因子可以任意换层，只用 #453 对实际层的正平方。
+
+同一谱均方还有 #459(1)，可用于 \(v\le H\) 全段；这里 \(Rv\le S,\ T\lesssim S^2,\ R<N\) 有幂余量（最后一项），相位分母满足 #459 §1。#459 扩大全层前先在实际层去掉非单位短列，和上段的扩大方式不同，但二者估计的是同一个非负均方。\(v>G\) 时 #459 已给 \(\lesssim 1\)；\(v\le G\) 时 \(E_Z=R^2\sqrt{XG}/(S\sqrt Z)\)，用
+\[
+           \min(E_Z,G/v)\le(E_Z^2G/v)^{1/3}
+                    =\left(\frac{R^5G^2}{S^2 Z}\right)^{1/3}.
+\]
+故 #460(4) 的费用统一不超过小幂乘
+\[
+ \mathcal B=1+\left(\frac{R^5 F^2}{S^2 Z}\right)^{1/3}
+             +\frac{R^4\sqrt F\,Z^{9/2} A^{\epsilon_*/2}}{S^{3/2}} . \tag{16}
+\]
+
+##### 8.2 #460 §§2–4 的实际参数
+
+记 \(\theta=7/64,\ q=\pi+\eta,\ f=x-\eta,\ h=x+2\pi+\eta-1,\ r=2x-h,\ a_0=3x+q-1\)。\(S,F,H,R\) 的指数依次为 \(2x,f,h,r\)。以下各项均由八个端点组合验得：
+
+| 上界（首两行为范围） | 带 5 | 带 6 |
+|---|---:|---:|
+| \(f\) | [.08365,.08369] | [.08162,.08166] |
+| \(r\) | [.08415,.08423] | [.10008,.10016] |
+| \(r-x=x-h\) | −.06169 | −.04392 |
+| \(f-r\) | −.00050 | −.01846 |
+| \(1+f-8x\) | −.08353 | −.07084 |
+| \(2\theta(h+2x)-h\) | −.0983484375 | −.083833125 |
+| \(2h-\pi\) | −.08441 | −.11465 |
+| \(2r+f-2x\) | −.03969 | −.00618 |
+| \(r+f-2x\) | −.12392 | −.10634 |
+
+由此 #460(3) 逐条仍成立。具体对应：
+
+1. \(F H\lesssim S,\ H\ll S,\ R<N\) 且 \(N<H\)。四枚互异时 \(k=a t h_1-a's h_2\)；同放大素数先提出公因子改 \(B_*\) 为 \(Aga\)，否则 \(B_*=Ag\)。因 \(H<S\) 有幂余量且 \((a t,a's)=1\)，#455(3) 的标签二范数成立。连续谱与全纯谱在 #460 §2 仍用实参数、整权核及 \(D^{2\theta}(1/H+1/D)\lesssim1\)，这里 \(D\lesssim S H\) 至固定对数幂；只用表中 \(2\theta(h+2x)-h\) 项。不把实参数核估计套到例外 Maaß 谱。
+2. 低位 Maaß 第一份按 #455(4a)，\(\max(1,F/G)\,B_*/v\lesssim AF\ll S^4\)，且 \((B_*,st)=1\)。层内部分 \(b_*>1\) 时 \(b_*\gtrsim N\gg F/G\)，故 \((F/G)^{\rho_f}\) 能留在第一份，不出额外 \(\theta f\) 损失。\(J_0\le S\) 的小量仍由 \(\sqrt{J_0}\) 吸收。
+3. 第二份中 \(v>H\) 或扣回坐标轴仍由 #455 §3 那两条原层界支付，需 \(D^{2\theta}\lesssim\min(D,H)\)。对于 \(v\le H\) 在相同低谱截断上先合回全部 \(k\) 块和两个符号，再按 #455 §§3–4 的顺序升层及用 #351 的共同有符号核。\(0<|\ell|\lesssim R<N\) 保证 \((\ell,s)=1\)，逆元分母 \(p=a's/(\ell v,a's)\)，相位为 #455(4)。若约去 \(a'\) 则保持分母 \(s\)，其余情况 \((a v,p)=1\)。\(\ell=0\) 由 \(Rv\le S\) 及 #455 §5；\(\ell\ne0,\ T\le S\) 的逐层费用 \(\lesssim R^{4\theta-1}v^{2\theta-2}\lesssim1/v\)。余下即 (16)，因 \(1-2\theta>0,\ T\lesssim SX\)。这些旧步骤的尺度条件已列出，无需 \(21x+.0001\le1+4\pi+\eta\)。
+4. 固定 \(g,a,a'\) 后用 \(v\mid B_*\) 的除数界，对偶长度及共同 Fourier 模式按原法合计。每份投影 \(\lesssim S/G\)，故 #460(2) 的右侧可改为 \((S/G)^2\sqrt S H\sqrt{\mathcal B}\) 乘小幂。乘回 #335(8)–(9) 的 \(B\sqrt{r_0}\asymp B\sqrt S\)（此处 \(B\) 已回到原右素数尺度）及 \(G\) 个位置，除以 \(B^2 S^2/G\)，相对费用 \(\lesssim(S H/B)\sqrt{\mathcal B}\)。其**平方**三项指数的全带上界如下：
+
+| 指数 | 带 5 | 带 6 |
+|---|---:|---:|
+| \(2a_0\) | −.00048 | −.02910 |
+| \(2a_0+(5r+2f-4x-\zeta)/3\) | \( -2830/(3\cdot10^6)\) | −.00108 |
+| \(2a_0+4r+f/2+9\zeta/2+\epsilon_*/2-3x\) | −.032055 | −.00370 |
+
+这一步没有在 \(k\) 的单个远零段上使用双符号变换，也没有将 #459 扩大的层集引入 (15) 的稀疏均值。
+
+##### 8.3 重合位置、原窗口及结论
+
+按 #335 §§1–3 及 #461 §§2–4，\(A\) 逐个为充分大偶数，\(p,b\) 是不整除 \(A\) 的真素数，\(\lfloor A^{111/256}\rfloor<b\le\lfloor\sqrt A\rfloor\)，\(1\le e\le\lfloor A^{1/16}\rfloor,\ (e,A)=1\)。\(pm\) 仍在先前去端带后的原物理区间，原比较及分列先分离，\(p\asymp N,m\asymp M,b\asymp B,e\asymp P,\ MN\asymp_{\log}A\)；左槽 \(p\) 可取子区间并作分部求和，\(m\) 有固定次除数幂和对数幂包络，\(b,e\) 为独立对数幂包络（包括 \(\log b,\mu(e)\)）。此处 \(p\) 不再是 §§1–8.2 的逆元分母。
+
+\(T_0=L^{C_0},\ L=\log(2A)\) 为辅助素数长度。两带均有 \(PT_0/N\ll A^{-.07}\)，\(BP/M\lesssim A^{-.29}\)，\(N\ll B\)，\(p>e\) 至固定幂余量。故 #335 §2 的模 \(ea\) 完整周期、混合与双中心、删相同真乘积仍照原法。\(m\) 上 Poisson 取 \(H=L^4 PB^2/M\)，\(AH/(NPB^2)\asymp_{\log}1\)。后对 \(g,b_1,b_2\) 作 Cauchy，按 #335(5) 归一。零差 \(s=t\) 用 \(L^{O(1)} B^2/(A T_0)\)，\(s\ne t\) 但共享一枚素数时用 \(H/S\)，指数至多 −.08415、−.10008；互素则不可能有零差。补全零频 \(H^2/B\) 由表中 \(2h-\pi\) 支付。
+
+非零差且共享素数时按 #461 §3，若仅右交叉素数重合先互反，实相位尺度由 \(A F H/(S B^2)\asymp_{\log}1\) 控制。模数含共享素数 \(p_*^2\)，第一指标为 \(p_*\) 的倍数，平移强迫 \(p_*\mid j\)，给第一列二范数 \(\lesssim\sqrt{J_0/N}\)。因 \(GK\lesssim FHS\lesssim S^2\)，第二列以 \(g|k|\) 放入谱大筛，核的小差损失由 \(2\theta(h+2x)-h<0\) 支付。恰共有一枚、两枚的相对费用分别为 #461(3) 的两式；写 \(\gamma=\log_A G\)，首式在 \(\gamma=0\) 最大，次式在 \(\gamma=f\) 最大：
+
+| 上界 | 带 5 | 带 6 |
+|---|---:|---:|
+| \(a_0+\theta-x+(h-x)/2+\theta f-x/2\) | −.06971859375 | −.090375625 |
+| \(a_0+\theta+f-2x+h/2-x/2\) | −.06816 | −.089705 |
+
+依 #335 的原次序先在有限个严格余量内取足够小的谱高、截断与任意小幂损失，再定 \(C_0\)，最后定完整周期精度。故在所列书面输入下，两带的真实父格均有
+\[
+ \sum_{p,m,b,e}\alpha_m\beta_b\lambda_e
+ \left(\mathbf1_{be\mid A-pm}-\frac{\mathbf1_{(pm,be)=1}}{\varphi(be)}\right)
+        \ll_J A L^{-J}\qquad(J>0).
+\]
+用于原四素数余项时，其余三枚乘积作 \(m\)，原 \(\log v,\log b,\mu(e)\)、整端点、排序、互素、重复和穿格仍按 #400、#461 §5。因未拆 \(b\)，无需选择 \(j\) 或判定素因子数。两带包含第 005 篇 #5、#6 的印出见证；不表示全袋、其余格、冻结引理或形式化已经完成。
+
+### 取整逆元的成对公因子截断：原短素数的线性通过域
+
+承接《跨模数读回取整逆元：短素数的双谱端改进》（下称前稿），底稿仍为 codex 5cde371d12f8a39f4681a1241292b40035bdb077。新步骤只有 §2 的成对截断和 §3 的尺度选择。沿用前稿的书面输入。非 Lean，不涉及任何单符号或例外集估计。
+
+#### 1. 可合并的原格
+
+在 #461 §1 的原右窗、单位中心与权下，\(p,b\) 仍为真素数，\(p\) 的左补积 \(m\) 可有固定除数幂和对数幂包络。\(x\) 是 \(p\) 的指数，\(\pi,\eta\) 是 \(b,e\) 的指数，\(q=\pi+\eta\)。只在已按原法得到的独立物理格上取代表。若
+\[
+ .14284\le x,\qquad .529\le q,\quad
+    \pi\le.5,\quad \eta\le.0625
+\]
+且下列五个不等式有一致正余量，
+\[
+ \boxed{\begin{aligned}
+ 3x+\pi+\eta&<1,\\
+ 15x+3&<10\pi+5\eta,\qquad
+ 21x+2<10\pi+3\eta,\\
+ 57x+1&<18\pi+7\eta,\qquad
+ 63x<18\pi+5\eta ,
+ \end{aligned}}                                                   \tag{L}
+\]
+则有前稿 §8.3 的原短素数结论，即逐充分大偶数 \(A\) 的 #461(2)，任意对数精度。这是直接在原 \(b,\mu(e)\) 父格可用的充分条件，和 #445 的 \(j\) 轴无关。原四素数格能取任一左素数满足 (L) 时，另一列仍保留实际原标签、排序、端点及中心，照 #461 §5 先处理穿格、重复等费用。不要在已改变成合数的 \(b\) 或任意右联合权上直接套用 (L)。
+
+#### 2. 把前稿式 (1) 的 \(Z^9\) 改为 \(Z^2\)
+
+仍取前稿 §1 的 \(d\asymp D,\ L\asymp V,\ W=X^2 R^2/(D^2 V)\)。令
+\[
+ h_0=(L,v),\qquad d_i=(vL,|r_i|),\quad i=1,2,3,4 .
+\]
+对一侧标签对改用好条件 \(h_0 d_1 d_2\le Z\)，另一侧用 \(h_0 d_3 d_4\le Z\)。精确公倍数为
+\[
+         [v,|r_i|/(L,|r_i|)]=\frac{v |r_i|}{d_i}.                 \tag{A}
+\]
+所以前稿 §1 在固定 \(L\bmod v,k,r_i\) 及各相关公因子（每个只取 \(v\) 或 \(|r_i|\) 的除数，仍为除数级）后，与 \(r_i\) 配对的另一枚 \(z\) 有
+\[
+       \lesssim (k,r_i)\left(1+\frac{R d_i}{D |r_i|}\right)
+       \le (k,r_i)d_i\left(1+\frac{R}{D|r_i|}\right)
+\]
+种，第二式同样允许小幂。第一步为确定 \(L\bmod v\) 只付 \(h_0(k,v)\)。好位置上，四列再乘此前因子所需的公因子损失
+\[
+                    h_0 \prod_i d_i\le Z^2/h_0\le Z^2.
+\]
+先对实际相容的除数组合使用此界，再放宽 \(r_i,k\) 求和；不要求 \(d_i\) 与 \(L\) 无关。非零 \(k\) 时 \(L\) 仍由前稿 (3) 唯一读回，故前稿 (4) 改为 \(\lesssim W R^4 Z^2\)。
+
+逐固定 \(d,L\)，前稿 §2 的含零及同斜率部分仍按原法。对其余坏标签对，先按 \(d_1,d_2\mid vL\) 分组，两个列长度各 \(\lesssim R/d_i\)（只计非零倍数）。该组的碰撞平方由前稿 §2 不等长界至多
+\[
+        \lesssim (1+W)R^2/(d_1d_2)
+          \le (1+W)R^2 h_0/Z .
+\]
+用乘积余类计数向量的平方三角不等式与除数界合计，允许任意小幂。即使 \(h_0>Z\)，右端仍合法。最后
+\[
+       \sum_{L\asymp V}(L,v)
+         \le\sum_{c\mid v}c\#\{L\asymp V:c\mid L\}
+         \lesssim V.
+\]
+这里 \(L>0\)，无须另计加一项。由此
+\[
+      \boxed{\frac1{DV}\sum_{d,L}\frac{E(d L,d)}{R^2}
+                  \lesssim 1+W/Z+W R^2 Z^2/V.}                  \tag{B}
+\]
+原来的 \(k=0\)、非单位、两列长度不等、同素数重合均未删去。
+
+#### 3. 让大比例与小比例共享同一个阈值
+
+记
+\[
+  a_0=3x+q-1,\quad f=x-\eta,\quad h=x+2\pi+\eta-1,\quad r=2x-h,
+ \qquad S=N^2,\quad (N,F,H,R)=(A^x,A^f,A^h,A^r)
+\]
+至对数幂。仍取 \(v\le G\lesssim F,\ X=vR\) 才应用稀疏侧；其余只用 #459。令
+\[
+       Z=A^\zeta,\quad \zeta\ge0,\qquad
+       \Omega=A^\omega,\quad \omega>r+f
+\]
+且最后一式有固定幂余量。
+
+* 小比例 \(C/B\le\Omega\)：前稿 (6) 最后一项由 (B) 改为 \(X R^2 Z\)。前稿 (7) 末根号以 \(\sqrt{\Omega/\tau}\) 控制（\(r_0\ge1\)），其余不变。于是 (8) 改成
+\[
+ \frac{R\sqrt G}{\sqrt S}
+       +\frac{R^2\sqrt{XG}}{S\sqrt Z}
+       +\frac{R^3\sqrt{G\Omega}\,Z}{S^{3/2}}.                    \tag{C}
+\]
+* 大比例 \(C/B>\Omega\)：因 \(X\lesssim F R\) 仍比 \(\Omega\) 小固定幂，前稿 §5 的 Poisson 真等式 (9) 原样成立。这里不把 \(R^2/C\) 估为常数；按实际 \(C\ge\Omega\) 计为 \(\lesssim R^2/\Omega\)。Poisson 没有零整数解：\(U'\ne0\) 原先即成立（另一轴按 #452 原账扣回），故 \(v r a_*=\kappa B U'/g_1\ne0\)，而非零小余数的导数损失可在 \(\omega-r-f\) 的余量内取小。
+* 前稿 §7 只放宽 (11) 的 \(RX\lesssim S\) 一项。记 \(\mathcal U=R^2 F/S\)。\(R\lesssim\sqrt S\) 不变，\(X\lesssim R^2\) 仍由 \(v\le G\lesssim F\lesssim R\)。前稿 (14) 的实际费用 \(R^2/S+RX/S+XR^2/S^{3/2}\lesssim1+\mathcal U\)，因为 \(v\le F\) 至小幂；(12) 和 (C) 首项至多 \(\sqrt{\mathcal U}\)。不论 \(\mathcal U\) 大小，统一计 \(1+\mathcal U\)。
+* 沿用前稿 §8.1 的同一层均方，#459(1) 给 \(1+\mathcal U+G/v\)，且 \(v>G\) 时第三项已被常数吸收。在 \(v\le G\) 时再与 (C) 中项取小，故前稿 (16) 可改为
+\[
+ \mathcal B'=1+\frac{R^2F}{S}+\frac{R^2}{\Omega}
+      +\frac{R^3\sqrt{F\Omega}\,Z}{S^{3/2}}
+      +\left(\frac{R^5 F^2}{S^2 Z}\right)^{1/3}.                  \tag{D}
+\]
+本式不使用 \(v>G\) 时的 \(X\lesssim F R\)，也不把 (B) 的均值用于前稿 (5) 的第二项。
+
+#### 4. 消去阈值
+
+乘回前稿 §8.2 的相对平方尺度 \(A^{2a_0}\)。五项指数依次为
+\[
+ 2a_0,\quad 7x-2\pi-\eta,\quad 2a_0+2r-\omega,\quad
+ 2a_0+3r+f/2+\omega/2+\zeta-3x,\quad
+          (21x-1-4\pi-\eta-\zeta)/3.                             \tag{E}
+\]
+要求一致负余量。令 \(D_0=21x-1-4\pi-\eta\)，取
+\[
+  \omega=\max(r+f,2r+2a_0)+\delta,\qquad
+  \zeta=\max(0,D_0)+\delta
+\]
+其中 \(\delta>0\) 充分小且固定。则第四项为
+\[
+ \max\left(\tfrac{15}2 x-5\pi-\tfrac52\eta+\tfrac32,\
+           \tfrac{21}2 x-5\pi-\tfrac32\eta+1\right)
+            +(D_0)_+ +3\delta/2 .
+\]
+不计 \(3\delta/2\) 时，四个线性分支正是 (L) 的后四个条件，各除以 2。首项是 (L) 第一行；(L) 的 \(57x+1\) 行给 \(x<8.4375/57<.149\)，\(15x+3\) 行给 \(2\pi+\eta>3x+.6>7x\)，故 (E) 第二项自动严格。实际可先取 (L) 各差的统一下限 \(\lambda_0>0\)，令 \(\delta=\lambda_0/8\)；第四项 \(\le-5\lambda_0/16\)，末项 \(\le-\lambda_0/24\)。这也是在本篇 (D) 和给定阈值机制下按幂余量消去 \(\omega,\zeta\) 的准确投影，不是原命题的必要条件。
+
+#### 5. 原短素数参数检查
+
+从 \(.14284\le x<.149,\ .529\le q\le.5625,\ \eta\ge.029,\ 2\pi+\eta>3x+.6\) 得
+\[
+ \begin{aligned}
+  .08034&\le f\le r,\qquad r-x<-.02852,\qquad f+r-2x\le-.058,\\
+  1+f-8x&=1-7x-\eta\le-.02888,\\
+  2\theta(h+2x)-h&=-11x/32-25(2\pi+\eta-1)/32<-.06,\qquad
+                           \theta=7/64,\\
+  2h-\pi&<2/3+7\pi/3+4\eta/3-2\le-1/12 .
+ \end{aligned}
+\]
+最后两行分别用 \(h=x+2\pi+\eta-1\) 和 \(3x+q<1\)。故 #460(3) 仍成立，\(X\le S A^{-.005}\) 在稀疏侧有足够余量。原尺度相等时 \(FH\lesssim S\) 用实际 \(B\le\sqrt A\)；\(G\lesssim F\lesssim R\) 保持。前稿 §8.2 前三步全部适用。#461 重合两项的最大指数分别
+\[
+ a_0+\theta-3x/2+(h-x)/2+\theta f<-.059,\qquad
+ a_0+\theta-x+\pi-\tfrac12-\eta/2<-.047
+\]
+由 \(a_0<0,\ h-x\le.0625,\ f<.12\)（\(x<.149,\eta\ge.029\)）。\(BP/M\lesssim A^{q+x-1}\lesssim A^{-.28}\)，\(PT_0/N\ll A^{-.07}\)；其余完整周期、混合、零差、两色、重合、譜截断及中心全按前稿 §8.3。\(H/S=A^{-r}\) 至对数因子，\(H^2/B\) 指数见上表。故 (E) 的严格负余量即足够。固定所有幂余量后，再取各谱高、辅助支撑、Poisson 尾及 \(\lesssim\) 的任意小幂损失；\(T_0=L^{C_0}\) 及最终完整周期的精度仍按 #335 原次序在后选择。
+
+#### 6. 原判据真正失效的两个点
+
+Antigravity 第 007 篇的两个严格见证均通过 (L)。下列为 \(10^{-6}\) 单位，\(x,\pi\) 及 \(\eta\) 为各自中心上下 10，并交 \(\eta\le62500\)，\(\zeta,\omega\) 在各盒内固定。其余左槽只需原物理格条件。这次核算不用缩短人工余量。
+
+| \((x,\pi,\eta)\) 中心 | \((\zeta,\omega)\) | \(r+f-\omega\) 最大 | (E) 五项的最大值，依次 |
+|---|---|---:|---|
+| (144070,490560,62430) | (6000,183200) | −980 | −29500，−34960，−11660，−21710，−4940/3 |
+| (143500,486000,62500) | (8700,190800) | −740 | −41920，−29900，−14700，−780，−480 |
+
+第二行原来 \(21x-1-4\pi-\eta=.007\)，且 \(2r+f-2x=.012>0\)，故不能只套用前稿 (11)；这里已按 (D) 单收 \(\mathcal U\)。这些都是同一个原短素数判据的应用，不额外宣称整个连通分量或全域。
+
+#### 7. 四小盒的同一判据交接校验
+
+下表沿用 §6 的半宽及单位。前三列坐标只含本判据所需参数；其余左槽仍交真实有序格。每一项给出 (L) 的右端减左端，逐行五个最小值可分别取不同角点。
+
+| 对应见证 | 中心 \(x,\pi,\eta\) | 五个最小差 |
+|---|---|---|
+| Antigravity 005 #5 | 145910,499740,62240 | 240,119650,119670,113310,113330 |
+| Antigravity 005 #6 | 144070,490760,62430 | 14550,58400,69080,57880,68560 |
+| Antigravity 007 低 | 144070,490560,62430 | 14750,56400,67080,54280,64960 |
+| Antigravity 007 高 | 143500,486000,62500 | 20960,19700,33660,5180,19140 |
+
+上两行也可直接使用前稿，不需 (L) 附加的优化。后两行在 979e539f1dcae5591dfe4f0e7df58cb4aeaffdee 的 collab/antigravity/007-comp6-algebraic-obstacle-analysis.md 及 scripts/verify_comp6_obstacle.py 取四槽 \(x,y,z,w\) 分别为 (144070,202170,326880,326880)、(143500,190000,333250,333250)。该脚本输出的 #470 超额是 \((1.5y+2.5z-.5\pi+2\eta-1)/2\)，即 +17.5 与 +62.5 微单位，未除二的原式分别 +35、+125。两处 \(z=w\) 指指数相等，不要求两枚素数相同；低缝和高缝并非同一种右除数轴区间。(L) 取最小左素数为 \(p\)，在 §1 的实际原格直接使用，不要求先作右除数改写。四点不作整连通分量结论。
+
+整数复核（JavaScript，全部中间量在 \(2^{53}\) 内）：
+
+```js
+function linearBox(x,p,e,r=10){
+ const cs=[];for(const X of [x-r,x+r])for(const P of [p-r,p+r])for(const E of [e-r,Math.min(e+r,62500)])cs.push([
+   1000000-3*X-P-E,10*P+5*E-15*X-3000000,10*P+3*E-21*X-2000000,18*P+7*E-57*X-1000000,18*P+5*E-63*X]);
+ const margins=cs[0].map((_,j)=>Math.min(...cs.map(c=>c[j])));
+ if(Math.min(...margins)<=0)throw Error('failed');
+ return margins;
+}
+[[145910,499740,62240],[144070,490760,62430],
+ [144070,490560,62430],[143500,486000,62500]]
+ .forEach(v=>console.log(linearBox(...v)));
+```
+
+### 把三分之八逆元矩放进带共有因子的右内列
+
+固定 codex/endpoint-dispersion 5cde371d12f8a39f4681a1241292b40035bdb077。用 #387–389 的原右内平方自由组及 #394 的书面输入，另按 #396 §2 的提升后处理，不把其五素数结论当作四素数估计。本篇仅改进 #389(1) 的最后一项，不涉及 Lean、冻结引理或全域覆盖。
+
+#### 1. 精确适用层与保留权
+
+仍在 #389 §§1–2 对已经分离好的物理格使用同一中心
+\[
+   D_{l r_0 s_0}(u m_1)=
+   \mathbf1_{l r_0 s_0\mid A-u m_1}
+    -\frac{\mathbf1_{(u m_1,l r_0 s_0)=1}}{\varphi(l r_0 s_0)}.
+\]
+\(u\) 为一个或两个原左素数槽之积，\(s_0\) 为平方自由右内列，\((u,A)=(l r_0 s_0,A)=1\)，其余区间、标签、权和端点同 #389。尤其 \(s_0=D e\) 时先按 #389 §1 处理 \(D,e\) 的共同素数：粗糙 \(D\) 的该素数 \(>z_0\)，真项给 \(p^2\mid A-n\ne0\)，中心逐模按 \(1/\varphi\) 与除数矩，同样有任意对数精度。不是把各右列普遍假定互素。两次平方、中心、混合和相同左素数的处理不变；小 \(\delta\) 约去后两内标签仍平方自由，长度只差对数幂。
+
+#387(2) 的 \(g=(f,c),u=f/g\) 此处是差商变量，不是上式左短积。先在 \((u,c_1)=1\) 上换元，保留 \((s_0,g)=1\)，直到出现非负平方才能加入非单位 \(u\)。仍按 #387(3) 留下 \(\mathrm e\) 相位中的 \(A k\) 与另一列 \(ju\)。两份内标签为 \(m s,m t\)，\(Q=m s t,\ m\asymp M_0\)，\(m,s,t\) 两两互素且平方自由。共同右权只在位置 \((m,s,t)\) 上，作为允许的外标量。因为 \((A,Q)=1\)，在 #389 §3 的层外反演中固定的 \(v\mid A\) 有 \(\mu(v)\ne0\)，故 **\(v\) 平方自由且 \((v,Q)=1\)**。下述替换只声明在这一条件下成立。
+
+#### 2. 所需的差值第四矩
+
+#388(1) 可改成
+\[
+  (\mathbb E\mathscr Q_\pi^4)^{1/4}
+   \lesssim M_0^{3/4}\max\bigl(1,\sqrt{R_0/S^{3/8}}\bigr),
+        \qquad R_0=S/H,\quad \sqrt S\lesssim H\lesssim S .       \tag{1}
+\]
+\(\mathbb E\) 是按 \(Q_*=S^2/M_0\) 归一化的位置与旧层权。这里保持 \(k=h_1t-h_2s\) 两种符号在同一尖点变换中，\(h_i\ne0\)，\(k=vn\ne0\)。先按 #388 §§2–3：\(v\ge\sqrt H\)、轴项、\(\ell=0\)、短列、以及 \(md\gtrsim\sqrt{R_0}\) 的 #388(5) 各自已有 \(\lesssim M_0^{3/4}\)，不使用 \(6/17\)。对余下项
+\[
+  d=(\ell,s),\quad p=s/d,\quad
+  S'=\frac{S}{md},\quad R'=\frac{R_0}{md},\quad V=mdv,\quad
+  X_*=VR'=v R_0,\quad Q=p\,m d\,t .
+\]
+因此 \(m,d,p,t,v\) 两两互素且平方自由，\(p\asymp S',\ t\asymp dS'\)，\(R'\gtrsim1,\ (R')^2\lesssim S'\)，\(X_*/S'=mdv/H\lesssim1\)。最后一步用 \(md\lesssim\sqrt{R_0}, v\le\sqrt H\)。取 \(S'\lesssim T\lesssim S'X_*\)，\(\gamma=T/(S'X_*)\)。固定 \(m,d,v\) 后按 #388(3)–(4) 先作共同 Fourier 分离，逆元列为
+\[
+  c_n=G(n/T)\sum_{\substack{0<|r|\lesssim R'\\(r,p)=1}}
+         z_r\,\mathrm e_p(\pm n\overline{V r}),\qquad |z_r|\le1 .
+\]
+这里 \(G,z_r\) 对所有 \(p,t\) 共用。可有外部有界位置和谱标量，不能换成随 \(p\) 任意改变的 \(z_r\)。双符号在作该变换时未分开；变换后对偶指标才按符号取块。每个 \((m,s,t)\) 的 \(d\) 只有除数个，可以在四次方内按 \(d\) 分组。
+
+#### 3. 在实际层 \(p m d t\) 的提升后估计
+
+令
+\[
+ W=\max\{S' V^2,(S')^{1/4}X_*^2\}.
+\]
+断言
+\[
+   \sum_{p,t}\langle\mathscr A_\pi(c;T R')^4\rangle_{p m d t}
+       \lesssim d S'\left(W+(S')^2R'/T\right).                  \tag{2}
+\]
+不能直接把 \(md\) 作 #396 §2 的额外层因子并假设 \(t\asymp md S'\)；实际只有 \(t\asymp d S'\)。也不把 \(m t\) 当作与 \(V\) 互素的变量。
+
+先看 \(R'\gtrsim(S')^{1/7}\)。#352 §4 及 #380 §2 处理原层短列、大缩放只用 \(Q\gtrsim(S')^2\) 及 \((p,V)=1\)。其逐层项 \(\lesssim V^2+S'R'/T\)，乘 \(O(d(S')^2)\) 个位置即合格。具体地，对旧缩放 \(D\) 用完整周期的 \(N_D\) 界；\(T/D\le S'\) 用原层大筛，\(T/D>S'\) 时 \(N_D\lesssim V\)，Hecke 公因子 \(h_0\) 使 \(Y=T/(D h_0)\le S'\) 的短卷积合并；\(Y>S'\) 而 \(D h_0>R'\) 的范数逐项 \(\lesssim V/h_0\)。余下唯一写成
+\[
+ D=D_p b_0 b_1,\quad D_p\mid p,\quad b_0\mid t,\quad b_1\mid m d,
+ \qquad d_*=D_p b_0 b_1h_0\lesssim R',\quad Y=T/d_*>S'.
+\]
+\(b_0\) 平方自由且 \((b_0,p V)=1\)。原卷积是 #352(2) 中以 \(d_*\) 缩放的 \(B_n/h_0\)，固定 \(D_p,b_0,b_1,h_0\) 后不依赖 \(t\)。
+
+先将未缩放本原向量提升回 \(Q\)，不动部分取 \(p b_0\)，余下 \(m d t/b_0\asymp m d^2 S'/b_0\)。另乘
+\[
+          j\asymp \frac W{m d^2 S'}\ge1 ,
+\]
+尺度有界时可取 1。#349 §2 的未缩放提升及 Bessel 不等式，范数平方倍率至多 \(j^{1+o(1)}\)，\(\sum 1/j\asymp1\)，同一乘积的分解只费除数界。扩大非负谱平方和后正好得到
+\[
+   \sum_{p:D_p\mid p}\ \sum_{u\asymp W/b_0}\ \sum_f
+         \left|\sum_n B_n R_f^{(p b_0 u)}(n)\right|^2 .           \tag{3}
+\]
+对 \(R'\lesssim(S')^{2/7}\)，有 \(W=S'V^2\) 至小幂，#352(2) 提升后证明逐 \(p\) 给 \(\lesssim W/b_0\)，极点采用 #363 的修正。对 \(R'\gtrsim(S')^{2/7}\)，采用 **#394 §§2–4 的提升后证明**，并非直接应用其 \(s,t'\asymp S'\) 的原层结论。其符号 \(s,v,b_0,D_s,h_0\) 对应该处 \(p,V,b_0,D_p,b_1 h_0\)。现在 \(D_p b_0\mid d_*,\ d_*R'\lesssim S',\ d_*Y\lesssim S'X_*\)，
+\[
+       L_0=Y^2/(S'W)\lesssim
+              \min(R',(S')^{3/8})^2/d_*^2.
+\]
+\(b_1\) 可与 \(V\) 有公共素因子，只在 \(d_*\) 中；#392(2) 的 \(D=d_* b_i\) 正允许此事。#394 §3 的共同公因子 \(u\)（第一次换层后产生的另一个变量）仍留在和内，和 \(p\) 的单位限制按各自独立着色；逆元列的模数、两次缩放的非单位及 Euler 因子依 #392–394，不在提升前删去。此后不再使用原 \(t\) 的长度或下层。故两段均给 (3) \(\lesssim S' W/(D_p b_0)\)。按 #380 §2 的次序把 **实际的** \(1/h_0\) 在二范数中调和合计，\(D_p,b_0\) 在平方和中调和合计，\(b_1\mid md\) 只费除数界，不取 \(1/b_1\)。
+
+最后 \(R'\lesssim(S')^{1/7}\) 时 \(md\lesssim R'\)，\(V\lesssim\sqrt{S'R'}\)，\(V(R')^3\lesssim S'\)。因而 \(X_*R'\lesssim S'\) 且
+\[
+ \max(S',S'V^2,\sqrt{S'}\,X_*^2,X_*^3)\lesssim S'V^2=W.
+\]
+此时完全沿 #388 §4 的小段，#349(2) 的提升后证明在 \(d_*\lesssim X_*\) 下逐 \(p\) 处理，分拆 \(D\) 和 (3) 同上。证得 (2)。
+
+#### 4. 权重回代与两顶帽
+
+固定 \(m,d\)，(2) 除以 \(Q_*\) 后为
+\[
+ \lesssim\frac1{md}
+  \left[V^2\max(1,(R')^2/(S')^{3/4})+\frac1{\gamma V}\right].
+\]
+按 #388(4) 乘 \(\gamma^{2-4\theta}/(d v)^2\)，\(\theta=7/64\)。第一项不超过
+\[
+ \frac{m^2}{md}\max(1,R_0^2/S^{3/4}),
+\]
+因为 \((R')^2/(S')^{3/4}= (R_0^2/S^{3/4})(md)^{-5/4}\)。第二项 \(\lesssim 1/(md)\)，由 \(1-4\theta>0\)。对 \(m,d\) 求和开四次根，只须 \(M_0^{1/2}\max(1,\sqrt{R_0/S^{3/8}})\)；加入已处理诸项得 (1)。
+
+原 #389(1) 前六式不变。三份谱范数仍取 \(2,4,4\)，固定大指标、第一列、差值列依次付 \(M_0^{1/2}A^{(.25-\sigma)_+}\)、\(M_0^{1/12}\) 和 (1)。与 \(M_0^{-3/2}\) 合出 \(-1/6\)；连续和全纯仍 \(-1/2\)，\(g\) 调和。非零项相对于 \(B_{\rm ar}^2 S^3\)（\(B_{\rm ar}=NR\)）的费用
+\[
+  \lesssim \frac{H\sqrt{F S}}{B_{\rm ar}} A^{(.25-\sigma)_+}
+      \max(1,\sqrt{R_0/S^{3/8}}).
+\]
+故 #389(1) 的末式可改为
+\[
+  \beta+q+4\sigma+2(.25-\sigma)_+
+             +(5\sigma/8-h_*)_+<2,\qquad h_*=\beta+\sigma+q-1 .    \tag{4}
+\]
+这里 \(H\lesssim S\) 已由 \(F H/S\) 的严格余量和 \(F>1\) 保证。零差、补全零频仍按 #387 §3 用 \(2\beta+\sigma<1,\ 2\beta+q+2\sigma<2\)。在 #445(7)–(8) 用 \(B=.9998\) 时，(4) 的正部分展开为四个上界：
+\[
+ 4\sigma\le1+B-\beta-q,\quad
+ 2\sigma\le .5+B-\beta-q,\quad
+ 29\sigma/8\le B,\quad 13\sigma/8\le B-.5.
+\]
+因此 **只替换 #445(8) 末两帽** 为 \(8B/29,8(B-.5)/13\)，其他条件以及取 \(\sigma\) 后减 \(g\)、镜射、同一 #445(3) 的连通起点全部保留。以上是书面条件下的解析充分判据，并非由任何有限覆盖倒推。
+
+#### 5. 提升后的余量边界
+
+#394 的输入本身是 \(\lesssim\) 估计，不另声称各项逐项有固定幂节省。记 \(S_1=S',\ R_1=R',\ R_*=\min(R_1,S_1^{3/8})\)；下列指数以 \(S_1\) 为底。短列、大缩放、原层低位截断、提升倍率都只需有界至小幂；\(W/(md^2S')\ge1\) 可取等号。#394 §2 大 \(U\) 支 \(R_*^2/U^3\) 最坏为 0（\(U=S_1^{1/4}\)）；\(d_* U R_1/S_1\) 在需用的一支至多 \(-1/8\)。单极点 \(R_*^2/S_1,\ R_*^3/(S_1\sqrt{R_1})\) 至多 \(-1/4,-1/56\)，双极点只需有界。短对偶支 \(R_*^2 R_1^2/S_1^2,\ R_*^4 R_1/S_1^2\) 至多 \(-1/4,0\)；两种常数项按 \(V=S_1^{1/4}\) 左右分别用 \(V R_*^2/S_1,\ R_*^4/(S_1 V^2)\)，也允许等号。长对偶支 #394(3) 的四项除去 \(\Omega,\Omega^2\) 及那里明确的非增因子后，依次由
+\[
+  \frac{R_*^{10} U}{S_1^4},\quad
+  \frac{R_*^2 R_1^2}{S_1^2},\quad
+  \frac{R_*^4 R_1}{S_1^2},\quad
+  \frac{R_*^4 U^2}{S_1^2}
+\]
+给 \(0,-1/4,0,0\)。第一项中 \(b_0^3D_p/d_*^4\le1\)，不要求 \(b_1\) 与 \(V\) 互素。最后严格余量取自实际格的 (4)、对角、零频及第一次方差；预定有限次小幂均取在其内。
+
+这里只给 #445 原 \(\mu(e)\) 的应用。若改成非平方自由 \(e\) 的任意权，不能据此断言 \(D e\) 仍平方自由；若权把两列耦合，也不能据此断言 #388 的共同帽或 #394 的共同系数仍在。下面的 31.06 亦只在 \(V,e\) 分列时使用。
+
+### Antigravity #6 初始外盒的整段覆盖证书
+
+条件性使用 codex 5cde371d12f8a39f4681a1241292b40035bdb077、dot 79664fdf1970bfc4deeff23757560e3bdc128ef9 的 collab/dot/2026-12-16-first-box-handoff.md 中“丙组更新：31.06 的内因子转移”、短素数线性判据 (L)、三分之八逆元矩的 #389 改进（下称 #389+）。这是原筛权下的连续覆盖，不是新的无条件解析输入；没有借用有限覆盖证明谱界。
+
+#### 1. 域与同一筛门槛
+
+取 Antigravity 979e539f1dcae5591dfe4f0e7df58cb4aeaffdee 的 collab/antigravity/scripts/global_5d_zoom.py 中 Component #6 的 **zoom_box 初始外盒**。以下以 \(10^{-6}\) 为一单位，\(w=10^6-x-y-z\)：
+\[
+ \begin{aligned}
+ x&\in[142840,147100],\quad y\in[189000,210200],\quad z\in[320900,334100],\\
+ \pi&\in[485300,498000],\qquad\eta\in[58300,62500],\qquad x\le y\le z\le w.
+ \end{aligned}
+\]
+仅指其内符合 #445 §1 及各输入的独立四左真素数物理格，保持原真素数 \(b\)、\(\mu(e)\)、左分列对数、原整数端点与单位中心；重复、端带、穿格、对数分部求和等原费用照旧。该盒中 \(q=\pi+\eta\in[543600,560500]\)。不另加 #478 的减法、不要求点来自网格，不推断几何连通分量在初始外盒以外的延伸。
+
+先可在**原父格**用两条直接估计。否则按 #445(3)，取 \(a=x,\ r=\eta,\ T=x+\eta\le209600\)。其下端 \(2T+\eta+2\pi-1499800\le-22100\)，上端 \(x-200\) 不被 \(\pi/3\) 或 \(499800-T-\eta\) 收短。故真实 \(j_0\ge x-700\)，在以下稍大的六维多面体上逐点验证：
+\[
+                    x-700\le j\le\pi/2 .
+\]
+没有加额外的 \(t_*\) 下界。取一次 #445(4) 的同一完整筛权和 \(b=DV,\ \log_A D=j,\ \log_A V=\pi-j\)；筛后方程仍为原真项减单位中心，先按 #306 §4 和 #445 §2 分离短除数标签、比较和端点。此时右两因子与 \(e\) 在各模式分列。没有将 \(P^-(b)>z_0\) 改成 \(P^-(b)>A^{j_0}\)。
+
+#### 2. 六行与支撑
+
+代码中行名按如下固定。有一行的所有不等式都非负，就可用该行。
+* P：#470(3) 原父格，\(U=YZ\)，标记 \(Y\)，外模 \(b\)，内列 \(e\)。\(\lambda=.1336,\ m_0=.0001\)，\(\rho=\eta\le.0625\) 自动满足；代码用四个下端逐一比九个上端，存在同一个放大指数。
+* L：原父格短素数 (L)，取 \(X\) 为单短素数，\(YZW\) 为其实际补积。五个严格差统一取至少 100 微单位。
+* D：#445(7) 第一项 #398，\(\beta=x+y,\ r_0=1,\ s_0=D,\ l=V e\)。
+* T：31.06，**只取单个** \(U=Y\)，外 \(l=D\)，内 \(Ve\) 将 \(e\) 转入第二次平方的样本；先分离 \(V,e\) 的权。令 \(v=\pi-j,\ a=y-j,\ b'=2q+a-1\)，要求 \(0<a<.1336,\ y+v+\eta<2/3,\ b'>0,\ v>a,\ v>2b',\ 2(y+\eta)>3b'\)，各差至少 150 微单位。大系数及除数截断对两列各自进行，不加联合截断。
+* I、O：#445(7)–(8) 的 #389+ 行，均取 \(\beta=x+y,\ r_0=1\)。I 取 \(s_0=D e,\ l=V\)，O 取 \(s_0=V,\ l=D e\)。只把两顶帽改成 \(8B/29,8(B-.5)/13\)，\(B=.9998\)。I 中的同列公因子按 #389 §1 先在真项与中心支付。均保持 \(b\) 的实际粗糙平方自由分解和 \(\mu(e)\) 支撑。
+
+这六行不全是同一层上的删项。P、L 的条件与 \(j\) 无关；若整格不能先用这两行，证书只用 D、T、I、O 合并整个筛后轴。待这些行覆盖轴后才能由 #445 恢复原父格。各行是固定余量的闭判据；对允许的非严格条件和物理格 \(o(1)\) 扰动，按 #445 §3、#389 §1 在最终严格负幂中吸收小损失。
+
+#### 3. 有理证书
+
+以下 Node.js 程序只用整数。每个 7 元行代表 \(x,y,z,\pi,\eta,j,1\) 的线性组合非负。分支树刻意在等号时允许两支，因而不会漏掉交界。每叶逐个加入所需结论的严格反式，用 Fourier–Motzkin 消元。每个消元结果来自两个不等式以正整数倍相加；严格行至少参与一次则结论严格。正比例同向的行只留较强者；即使多删行也不会凭空产生矛盾。因而每个成功叶都是非负线性组合矛盾证书，不依赖近似线性规划、顶点求交或抽样。变量构造期所有整数在安全范围内，消元全用 BigInt。
+
+运行输出 20 个叶、204 项验证。几何上这只证明上述外盒内的条件性覆盖，不意味着每个叶均非空，亦不表示整个 \(H_4\) 已消失。
+
+```js
+'use strict';
+// x,y,z,pi,eta,j,constant; all exponents measured in 1e-6. A row means >= 0.
+function rows6() {
+ const M=1000000,B=999800,m=100,g=150;
+ const add=(...fs)=>{const a=Array(7).fill(0); for(const f of fs)if(typeof f==='number')a[6]+=f;else for(let i=0;i<=6;i++)a[i]+=f[i];return a};
+ const mul=(k,f)=>typeof f==='number'?k*f:f.map(v=>k*v);
+ const neg=f=>mul(-1,f),sub=(a,...fs)=>add(a,...fs.map(neg));
+ const [x,y,z,p,e,j]=Array.from({length:6},(_,i)=>Array.from({length:7},(_,h)=>+(i===h)));
+ const w=sub(M,x,y,z), n=add(x,y), q=add(p,e), v=sub(p,j);
+ const box=[[x,142840,147100],[y,189000,210200],[z,320900,334100],
+            [p,485300,498000],[e,58300,62500]];
+ const frame=[...box.flatMap(([a,l,r])=>[sub(a,l),sub(r,a)]),sub(y,x),sub(z,y),
+     sub(w,z),sub(j,x,-700),sub(p,mul(2,j))];
+ const L=[sub(M,mul(3,x),p,e,m),sub(add(mul(10,p),mul(5,e)),mul(15,x),3*M,m),
+     sub(add(mul(10,p),mul(3,e)),mul(21,x),2*M,m),sub(add(mul(18,p),mul(7,e)),mul(57,x),M,m),
+     sub(add(mul(18,p),mul(5,e)),mul(63,x),m)];
+ const f=sub(add(y,z),p), h=sub(add(mul(2,q),f),M);
+ const lo=[add(m),sub(add(mul(2,f),h,m),y),
+     add(mul(5,f),mul(8,h),mul(-4,q),M,mul(-2,y),4*m),
+     add(mul(4,q),mul(5,f),mul(2,y),-3*M+4*m)];
+ const hi=[[sub(f,m),2],[add(133500),3],[sub(2*M,mul(3,add(q,f,m))),3],
+     [sub(q,mul(2,h),m),1],[sub(y,m),8],[sub(h,m),4],[sub(mul(25,h),mul(7,y),25*m),25],
+     [sub(mul(9,sub(y,h)),16*m),23],[sub(mul(8,q),4*M,y,4*m),6]];
+ const P=[sub(430000,y),f,sub(133500,f),sub(1999800,mul(2,q),mul(2,f),mul(3,y)),
+    ...lo.flatMap(l=>hi.map(([u,d])=>sub(u,mul(d,l))))];
+ const common=t=>[sub(B,n,q),sub(add(n,t),q,g),sub(B,mul(2,n),t),
+    sub(M+B,mul(2,n),q,mul(2,t))];
+ const D=[...common(j),sub(995000,n,q),sub(250000,j)];
+ const right=t=>[...common(t),sub(add(t,mul(2,n),mul(2,q)),2*M),
+     sub(mul(3,q),mul(3,n),mul(2,t)),sub(M+B,n,q,mul(4,t)),
+     sub(1499800,n,q,mul(2,t)),sub(8*B,mul(29,t)),sub(8*499800,mul(13,t))];
+ const I=right(add(j,e)), O=right(v), a=sub(y,j), b=add(mul(2,q),a,-M);
+ const T=[sub(a,g),sub(133600,g,a),sub(2*M,mul(3,add(y,v,e,g))),
+     sub(b,g),sub(v,a,g),sub(v,mul(2,b),g),sub(mul(2,add(y,e)),mul(3,b),g)];
+ const out={frame,P,L,D,T,I,O};
+ for(const [k,rs] of Object.entries(out))out[k]=rs.map(r=>{
+     if(!r.every(Number.isSafeInteger))throw Error('unsafe');
+     return r.map(BigInt);
+ });
+ return out;
+}
+// Positive combinations only. strict=true means the row is >0, otherwise >=0.
+function impossible(rows) {
+ const gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a<0n?-a:a};
+ let cs=rows;
+ for(let dim=6;dim>=0;dim--){
+   const map=new Map();
+   for(const [r,strict] of cs) {
+     const d=r.slice(0,dim).reduce(gcd,0n), c=r[dim];
+     if(!d){if(c<0n||(c===0n&&strict))return true; continue;}
+     const key=r.slice(0,dim).map(x=>x/d).join(','),old=map.get(key);
+     if(!old||c*old[2]<old[0][dim]*d||(c*old[2]===old[0][dim]*d&&strict))
+       map.set(key,[r,strict,d]);
+   }
+   if(!dim||!map.size)return false;
+   cs=[...map.values()];
+   let axis,score=Infinity;
+   for(let i=0;i<dim;i++){
+     let u=0,v=0;for(const [r]of cs){if(r[i]>0n)u++;if(r[i]<0n)v++;}
+     if(u*v<score){score=u*v;axis=i;}
+   }
+   const plus=[],minus=[],next=[];
+   for(const [r,s]of cs){
+     const a=r[axis],t=r.filter((_,i)=>i!==axis);
+     if(a>0n)plus.push([t,s,a]);else if(a<0n)minus.push([t,s,-a]);else next.push([t,s]);
+   }
+   for(const [x,s,a]of plus)for(const [y,t,b]of minus){
+      const z=x.map((v,i)=>b*v+a*y[i]),d=z.reduce(gcd,0n)||1n;
+      next.push([z.map(v=>v/d),s||t]);
+   }
+   cs=next;
+ }
+ return false;
+}
+function verify(){
+ const {frame,P,L,D,T,I,O}=rows6(), neg=r=>r.map(x=>-x);
+ let leaves=0,checks=0;
+ function certify(h,rs,name){
+   leaves++;
+   for(const [i,r] of rs.entries()){
+      checks++;
+      if(!impossible([...frame,...h].map(t=>[t,false]).concat([[neg(r),true]])))
+          throw Error('failed: '+name+':'+i);
+   }
+ }
+ certify([P[13]],P,'470');
+ const a=[neg(P[13])];
+ certify([...a,L[1],L[2],L[3]],L,'L');
+ for(const i of [1,2,3]){
+   const b=[...a,neg(L[i])];
+   certify([...b,D[1]],D,'398');
+   const c=[...b,neg(D[1])];
+   certify([...c,T[0],T[5]],T,'31.06');
+   for(const u of [0,5]){
+     const d=[...c,neg(T[u])];
+     certify([...d,I[8]],I,'389+ De');
+     certify([...d,neg(I[8])],O,'389+ V');
+   }
+ }
+ return [leaves,checks];
+}
+
+console.log(verify());
+```
