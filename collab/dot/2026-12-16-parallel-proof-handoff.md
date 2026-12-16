@@ -392,4 +392,4 @@
 
 ### 03:29 CST — 对偶公因子付款加深（仍不是整个壳）
 
-[原本原方向矩的加固](2026-12-16-first-box-physical-inverse-row-ramanujan-dual-gcd-projective.md)（5d22db55，[核查](check_first_box_inverse_row_ramanujan_dual_gcd_projective.py)）。同一完整 \(j\) 变换：在**真正**本原 \((u|\beta_0|,\alpha_0)\) 上用 #572，\(k\gtrsim A^{.291}\) 的内部 \(D\) 下界从 .516 推到 .442，最坏 \(-.000305\)。最大 \(D\ge A^{.752}\) 的无针壳，按 \(|\beta_0|\) 尺度 .163 分带，并在较宽带合法用 #573，可付 \(k\ge A^{.161}\) 的该子窗；保留书面条件与尾。未支付剩余小公因子或所有中间壳，更不推出原 \(g\)、直接 D8 或冻结目标闭合。
+[原本原方向矩的加固](2026-12-16-first-box-physical-inverse-row-ramanujan-dual-gcd-projective.md)（881c4b35，[核查](check_first_box_inverse_row_ramanujan_dual_gcd_projective.py)）。同一完整 \(j\) 变换：在**真正**本原 \((u|\beta_0|,\alpha_0)\) 上用 #572，\(k\gtrsim A^{.291}\) 的内部 \(D\) 下界从 .516 推到 .442，最坏 \(-.000305\)。无针壳按 \(|\beta_0|\) 尺度 .163 分带，并在较宽带合法用 #573；当 \(J\ge A^{.161}\)、\(DJ^2\ge A^{1.052}\) 且 \(J\lesssim A^{.291}\) 时可付，其中包括最高 \(D\ge A^{.752}\) 的 .161 窗。保留书面条件与尾。未支付剩余小公因子或所有中间壳，更不推出原 \(g\)、直接 D8 或冻结目标闭合。
