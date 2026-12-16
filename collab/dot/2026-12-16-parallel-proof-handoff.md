@@ -389,3 +389,7 @@
 
 - [真行大对偶公因子](2026-12-16-first-box-physical-inverse-row-ramanujan-dual-gcd.md)（030e02c8，[核查](check_first_box_inverse_row_ramanujan_dual_gcd.py)）。在完整 \(j\) 两轴换长、共同光滑内部壳 \(D\ge A^{.516}\) 内，支付 \(k=(|\alpha|,|\beta|)\gtrsim A^{.291}\)，最坏单针 \(-.00058\)；另有无人工右针的次 \(N\) 选择性子窗。真实中心保留，放宽本原性只发生在非负单色二次。不是原 \(g\) 截止，不能与任意锋利 \(\beta\) 掩码交换，不闭合稠密小对偶公因子。
 - [47.18 整本原谱的 Schatten-4 与重复整分母](2026-12-16-4718-native-schatten-equal-denominators.md)（d22531eb，[核查](check_4718_native_schatten_equal_denominators.py)）。真实样本矩阵秩至多 \(L\)，先在**未按振幅逐元素截断**的原同一 \(c\) 矩阵给充分条件，再在四次矩精确容斥去掉所有 \(Q_i=Q_j\) 的整分母相等。联合原始格短向量、矩阵锚与归一已核，付款最坏归一 \(-.01092775\)。不同整分母但共享部分素因子、只相同矩阵坐标或全异的有号矩形仍开；不混用旧 \(J\) 两外行。
+
+### 03:29 CST — 对偶公因子付款加深（仍不是整个壳）
+
+[原本原方向矩的加固](2026-12-16-first-box-physical-inverse-row-ramanujan-dual-gcd-projective.md)（5d22db55，[核查](check_first_box_inverse_row_ramanujan_dual_gcd_projective.py)）。同一完整 \(j\) 变换：在**真正**本原 \((u|\beta_0|,\alpha_0)\) 上用 #572，\(k\gtrsim A^{.291}\) 的内部 \(D\) 下界从 .516 推到 .442，最坏 \(-.000305\)。最大 \(D\ge A^{.752}\) 的无针壳，按 \(|\beta_0|\) 尺度 .163 分带，并在较宽带合法用 #573，可付 \(k\ge A^{.161}\) 的该子窗；保留书面条件与尾。未支付剩余小公因子或所有中间壳，更不推出原 \(g\)、直接 D8 或冻结目标闭合。
