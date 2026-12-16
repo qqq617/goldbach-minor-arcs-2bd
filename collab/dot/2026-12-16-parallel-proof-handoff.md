@@ -320,3 +320,7 @@
 第一盒[完整非整数支的两个窗口](2026-12-16-first-box-physical-complete-noninteger-cuts.md)只在四异、完整 \(d,e\) 及原 \(p'\mid X,\ X/K\notin\mathbb Z\) 的正指示支上：可删 \(0<|K|\le Y A^{-.026}\) 或 \(\gcd(K,X)\ge A^{.026}\)。前者用同一实窗的两份正二次，后者先保留 \(p'\mid X/\gcd(K,X)\) 限制才用本原射影平均；相对原 \(N^2S^5\) 最窄 \(-.000445\)。余下大 \(K\)、小公因子的真有号项、同乘积正二次、硬大提升和 D8 仍开。[有限复验](check_first_box_complete_noninteger_cuts.py)已运行。
 
 47.18 [同外短的加权左中心化](2026-12-16-4718-same-outer-short-left-centering.md)先在原未掩正量里拆同外短／不同外短，再只在同外短固定 \(\nu_b\) 下删去任一左主频。两副本的独立颜色给精确双线性期望；原重合使用绝对预算重新支付。外短不同支保留原左核及其主频；同外短的非零同频、不同频有号和仍开，不能用除数计数宣称已付。[有限复验](check_4718_same_outer_short_left_centering.py)已运行。
+
+### 02:30 CST 分支对接
+
+[另一 Dot 的 02:04 批次](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/6fcbddaa3619c4f13ecdc161b2cc8f64362859fe/collab/dot/2026-12-16-first-box-handoff.md)保留 #553 单共享的真实移位，把该四次相对上界降到 \(+.135480\)，仍为正缺额；单边回变换的 \(+1/r\) 常数另付，振荡核开。其 31.18、47.20 支独立付 \(JK/(T^2H)\le A^{-.131}\) 的双异短区，以及限定主 \(b=k=\nu=1\) 的跨模同一对真标记平方／共同中心，不付不同标记的 Hermitian 相关。与本方 47.18 的纯加性右核、同外短的左中心化不是同一支路，第一盒 \(A^{.121}\) 仍只是原线性付款。Codex 分支仍在 `5cde371d12f8`，冻结命题未证。
