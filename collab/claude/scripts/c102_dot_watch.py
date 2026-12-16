@@ -84,7 +84,12 @@ def check_branch(branch):
         md = show(ref, md_path).decode('utf-8', 'replace') if md_path in files else ''
         claimed = re.findall(r'[0-9a-f]{64}', md)
         actual = hashlib.sha256(raw).hexdigest()
-        sha = 'no md' if not md else ('ok' if actual in claimed else 'MISMATCH')
+        if not md:
+            sha = 'no md'
+        elif not claimed:
+            sha = 'none declared'
+        else:
+            sha = 'ok' if actual in claimed else 'MISMATCH'
         missing = sorted(n for n in md_names(md)
                          if not re.search(r'(theorem|lemma|def|abbrev)\s+([A-Za-z0-9_]+\.)*'
                                           + re.escape(n.split('.')[-1]) + r'\b', text))
