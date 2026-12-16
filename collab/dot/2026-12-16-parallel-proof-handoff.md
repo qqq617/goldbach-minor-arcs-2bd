@@ -350,3 +350,5 @@
 第一盒真倒数行的[大公因子壳换外素数](2026-12-16-first-box-physical-inverse-row-large-gcd-rotation.md)把已付门槛从 \(g\gtrsim A^{.363}\) 降到 \(g\gtrsim A^{.326}\)。先在固定人工整除支完成全斜率和，验证换外角色保持同一 \(c_b(B)\) 及原带号频率；随后把一条原右腿留在左尖频补全之后，再用射影二次平均。新区最坏 \(-.000355\)，仍只付原中心真倒数行，未证大 \(K\)、大 \(b\)、小 \(g\) 的联合项，也不影响 D8。[有限复验](check_first_box_inverse_row_large_gcd_rotation.py)已运行。
 
 第一盒真本原直线的 [Lean 有限代数接口](PrimitiveLinePullback.lean)核验整参数的唯一性、本原互素等价、坡度拉回公式、无穷远固定以及全有限射影线求和不变。固定 Lean 4.36.0 / Mathlib 以 warnings-as-errors 独立通过，六项 `#print axioms` 仅有标准基础公理。未形式化解析 Bessel、全异有号项或冻结证明。
+
+在同一原 Dirichlet GRH 下，第一盒倒数行的[光滑左权与双短特征](2026-12-16-first-box-physical-inverse-row-large-gcd-grh.md)将真公因子已付范围推进到 \(g\gtrsim A^{.291}\)。单素数支用真实非主正交处理短整数 \(\ell,\gamma\)，右素数 \(p,q\) 保留系数只用 Parseval；同一平滑左权下重核 \(K\le A^{.298}\)、小 \(b\) 及交集。新区单素数支最坏 \(-.0721725\)，并未控制小 \(g\)、大 \(K\) 的四异带号主项或原 D8。[有限复验](check_first_box_inverse_row_gcd_GRH.py)已运行。
