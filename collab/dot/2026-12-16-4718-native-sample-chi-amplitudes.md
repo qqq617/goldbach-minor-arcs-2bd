@@ -14,7 +14,7 @@
 
 先减两内分母共享任一长或短因子的原二槽（没有乘法特征掩码）。点态包络 \(\sum_v|T_v|^2\ll SH A^\epsilon,\ \sum_p|T_p|^2\ll S V A^\epsilon=S^2 R^{-1}A^\epsilon\) 来自[原共享标签稿 §1](2026-12-16-4718-original-adaptive-weighted-overlaps.md)及固定 p 的 \(|T_p|\ll V\)、\(\sum_p |T_p|\ll S\)。两个不同帽用组标签 Cauchy，同短长交集用 \(\sum_s|Z_s|^2\ll SH A^\epsilon\)，故外量 \(O(N^2 S A^\epsilon)\) 乘这些包络，归一相对 \(H/S,\ R^{-1}\) 均有固定节省。然后恰只留 \((s,t)=1\)；没有把已付共享项偷放在后来选的谱段内。保险的实际顺序是先固定原共同模式及 g 子块，再去共享，再对所剩未作整数峰掩码的原实项作第 2 节完整 Fourier。
 
-取 \(Q=st\), \(\kappa=a t-b s\)（若每槽相位已有 A，按原式只算一次 A）。各内频自身本原及 \((s,t)=1\) 保证 \((\kappa,Q)=1\)、\(\kappa\ne0\)。\(Q\asymp S^2,\,|\kappa|\lesssim SH A^\epsilon\)；给定 \((Q,\kappa)\) 有 \(O(1)\) 有序半素数分法，一旦划分，\(a,b\) 各由自己模数下的类唯一恢复（原短频窗小于各分母）。合并为与 c 无关的 \(b_{Q,\kappa}\)，\(\sum |b|^2\ll (SH)^2 A^\epsilon\)。#578 的有理帽长参数 \(S/H\) 容许前述小幂（Dyadic 加细），只用其 §1 一般形式，不把该文两整素分母的例子硬套到本半素数。
+取 \(Q=st\), \(\kappa=a t-b s\)（此处 A 已计入真实样本 X，右相位不再乘 A）。各内频自身本原及 \((s,t)=1\) 保证 \((\kappa,Q)=1\)、\(\kappa\ne0\)。\(Q\asymp S^2,\,|\kappa|\lesssim SH A^\epsilon\)；给定 \((Q,\kappa)\) 有 \(O(1)\) 有序半素数分法，一旦划分，\(a,b\) 各由自己模数下的类唯一恢复（原短频窗小于各分母）。合并为与 c 无关的 \(b_{Q,\kappa}\)，\(\sum |b|^2\ll (SH)^2 A^\epsilon\)。#578 的有理帽长参数 \(S/H\) 容许前述小幂（Dyadic 加细），只用其 §1 一般形式，不把该文两整素分母的例子硬套到本半素数。
 
 ## 2. 真样本乘法能量及两边的确切正规化
 
@@ -39,20 +39,20 @@
 \]
 其中 \(G_i\asymp G^2,\ |j|\ll G^2N/S\)（尺度对数项照前）。先定前两个合法 \((d,g,l)\)，共 \(\ll(LG)^2 A^\epsilon\)，再定 j（含 j=0）。**这里使用真 \(d_1,d_2\) 为 \(N\)-尺度素数，因而 \((D_1,G_1)=1\)**，\(G_2D_1\equiv-cj\bmod G_1\) 给 \(G_2\) 一个类及 \(O(1)\) 候选。继而 \(D_2\) 唯一，分解 \(G_2,D_2\) 及 \(l=(u-d)/g\) 只付除数级；不需要把原单位/AP 过滤改成完整类，且剩余本可空。因 χ 正交的系数是 \(\varphi(c)\asymp c\)，得到 (2)。其对所有角色成立，而非只对本原者。
 
-给去共享后的表写 \(U_c(X)=\sum b_{Q,\kappa} e_c(A\kappa X\overline Q)\)，仍逐项要求 \((Q,c)=1\)。定义 \(D_c(\chi)=\sum b_{Q,\kappa}\chi(\kappa)\overline{\chi(Q)}\)。为避免符号错，设 \(\widehat U_c(\chi)=\sum_X U_c(X)\overline{\chi(X)}\)，则本原 \(\chi\bmod c\) 有精确
+给去共享后的表写 \(U_c(X)=\sum b_{Q,\kappa} e_c(\kappa X\overline Q)\)，仍逐项要求 \((Q,c)=1\)。定义 \(D_c(\chi)=\sum b_{Q,\kappa}\chi(\kappa)\overline{\chi(Q)}\)。为避免符号错，设 \(\widehat U_c(\chi)=\sum_X U_c(X)\overline{\chi(X)}\)，则本原 \(\chi\bmod c\) 有精确
 \[
-   \widehat U_c(\chi)=\tau_c(\bar\chi)\chi(A)D_c(\chi),\qquad |\tau_c(\bar\chi)|=\sqrt c.
+   \widehat U_c(\chi)=\tau_c(\bar\chi)D_c(\chi),\qquad |\tau_c(\bar\chi)|=\sqrt c.
  \tag{3}
 \]
 其在非单位 \(\kappa\) 上的 Gauss 和真为零；不必任意删去 \(\kappa\) 的非单位子表。原求和若写成 \(\sum_X \overline{E_c(X)}U_c(X)\)，便是 \(\varphi(c)^{-1}\sum_\chi \widehat U_c(\chi)\overline{\widehat E_c(\chi)}\)。若原外权在式 (1) 中不取共轭，先将定义中的 \(\omega\) 共轭即可；(1),(2) 不受影响。原实部只需单侧上界，本文对删段 **各自绝对估计**。
 
 明确其余诱导成分：若 \(c=q d_*\), \(\chi=\chi_q \times 1_{U_{d_*}}\) 且 \(\chi_q\) 本原（可 q=1），完整局部因子一般为
 \[
- \sum_{X\in U_c}\overline{\chi(X)}e_c(A\kappa X\bar Q)
-   =\tau_q(\overline{\chi_q})\chi_q(A\kappa\,\overline{Qd_*})\,
+ \sum_{X\in U_c}\overline{\chi(X)}e_c(\kappa X\bar Q)
+   =\tau_q(\overline{\chi_q})\chi_q(\kappa\,\overline{Qd_*})\,
             c_{d_*}(\kappa).
 \]
-这是 CRT 下的全 Gauss 因子，\((Q A,c)=1\)；绝非一律等于 (3) 或零。本文不凭 (2) 单独付这些系数；它们原先若有兼容的付款即可并用，否则都原样留在不足项中。即便只保留已验证的本原枝，这仍不控制其常规振幅区。
+这是 CRT 下的全 Gauss 因子，\((Q,c)=1\)；绝非一律等于 (3) 或零。本文不凭 (2) 单独付这些系数；它们原先若有兼容的付款即可并用，否则都原样留在不足项中。即便只保留已验证的本原枝，这仍不控制其常规振幅区。
 
 ## 3. 本原大、弱振幅段的绝对付款
 
