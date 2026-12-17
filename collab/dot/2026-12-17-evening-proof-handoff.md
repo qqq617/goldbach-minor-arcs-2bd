@@ -396,3 +396,11 @@ For the genuine balanced Z≈1 finite-root disjoint energy with both Hecke divis
 ### #478 balanced lifted neutral-zero extension
 
 Keep actual Hecke tags δb<A^.002, signed address gcd and simultaneous true neutral congruences. In the canonical lifted chart, δ·gcd(J,J′)>1 makes its exact zero neutral integral nonstationary for the full nonzero digit aperture. If the lift factor is one, the signed small-digit estimate survives any gcd of k with A and actual allowed b. Nonzero neutral frequencies resonate at the explicitly shifted center; none are paid by relabeling. [Note](2026-12-17-478-native-holo-uncut-common-two-address-neutral-lift.md) · [checks](check_478_uncut_common_two_address_neutral_lift.py).
+
+### Independent direct Type I comparison: sparse dilated d modes
+
+The actual direct positive W norm admits an exact real-weighted two-coordinate Poisson lift. The d-principal term reverses to a positive centered unit variance and the exact complete c pair means bound it, including both the d|k and constant companion. Any prescribed ≤A^.105 dilated residues a/Q mod d share that positive envelope. Generic dilation frequencies remain; this is not a deletion in the earlier high-pass Gram. [Note](2026-12-17-first-box-type-i-direct-gram-d-principal.md) · [checks](check-first-box-type-i-direct-gram-d-principal.py).
+
+### #478 genuine shifted nonzero neutral modes with large effective gcd
+
+In the same balanced lifted chart with actual simultaneous neutral modulus t₂|J|/gcd(gcd(J,J′),κ), count the shifted product rather than assuming a small unshifted frequency. This controls the full digit aperture for effective gcd Γ≥S A^.004, or |h|≤A^.006 for Γ≥A^.0805, retaining arbitrary true k and the actual Hecke tags. Smaller effective gcds and generic resonances remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-gcd.md) · [checks](check_478_uncut_common_two_address_nonzero_gcd.py).
