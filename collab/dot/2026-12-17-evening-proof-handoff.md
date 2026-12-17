@@ -116,3 +116,7 @@ Within the alternative one-table E2 only, pool genuine r before estimating the c
 ### #478 central true t-new: stronger native E wedge, including original leading κ=2
 
 The absolute mixed-cusp comparison can retain the actual fixed-d g column and combine its true r,r′-pooled energy with the separately r,s-pooled short h energy; the k-side integer gcd is spent only once. This pays all dyads satisfying both d_*+e_*≥.331000 and 1.5d_*+e_*≥.347000, with d_*=log_A D₀ and e_*=log_A E₀, at exact worst branch exponents −.00112175 and −.00039725. This includes leading κ=2 within this wedge, not the small-E complement or a hard q_b cut. [Note](2026-12-17-478-native-holo-central-E-wedge-mixed-weil.md) · [corner checks](check_478_central_E_wedge_mixed_weil.py).
+
+### Type I pure elliptic trace: matched pair sums or products paid
+
+On genuine dominant-prime Q with B≤A^.110, the exact normalized discriminant Gram of the pure trace has O(1) transport norm along fixed pair sum or fixed pair product. True u equality intersections, all six witness overlaps (opposite pairs) and singular subtraction are included on the original two measures. Same original exponent −.003205. The generic nonsingular all-distinct term now also excludes every matched pair sum or product. [Note](2026-12-17-first-box-type-i-matched-trace.md) · [finite checks](check_first_box_type_i_matched_trace.py).
