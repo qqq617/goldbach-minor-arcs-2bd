@@ -1,8 +1,6 @@
-# First-box reciprocal peaks: short difference of the two reconstructed real positions
+# First-box reciprocal peaks: equality of the two reconstructed real positions
 
-> **范围更正：** 真共轭位置满足 `D₁ | (b m′_s − a m′_t)`，因为两侧原关系分别给 `D₁ | (c₀m′_s−aA)` 与 `D₁ | (c₀m′_t−bA)`，而 `(c₀,D₁)=1`。此处 `D₁≈A^.200`，所以 `|w|≤A^.060` 不含任何非零 `w`。已支付的是精确 `w=0`，严格余量 `.069390`；没有新的非零真实位置差范围。
-
-Scope: a further absolute sector in the true ordinary, centered, unequal-amplifier double-Poisson comparison of 6490794f. Only a short difference of its **actual synthesized \(m'\) positions** is cut; this is not a bound from the old signed variance or any \(V\)-expanded source.
+Scope: a further absolute sector in the true ordinary, centered, unequal-amplifier double-Poisson comparison of 6490794f. Only equality of its **actual synthesized real positions** is cut; this is not a bound from the old signed variance or any \(V\)-expanded source.
 
 ## 1. Actual caps and integer positions
 
@@ -34,10 +32,13 @@ Both \(m_s',m_t'\) are integers even on the principal monomials where \(a\) or \
 \]
 and \(g\ll F_*\ll p_X,s\) gives \((g,p_Xs)=1\). The identities for \(t\) are identical with its own symbols.
 
-## 2. The actual short-difference count
+## 2. Exact numerator divisibility and the equality count
 
-Set \(w=b m'_s-a m'_t\), a signed integer, and retain \(|w|\le A^{.060}\). This measures \(m'_s/a-m'_t/b\) in the exact original scales and includes equality. For fixed \((a,b,w)\), \(m'_s\) is pinned in one class modulo \(a\) because \(b\) is invertible there. Thus there are \(O(1+M_1/a)=O(M)\) choices for \(m'_s\) on its actual support, and \(m'_t\) is determined. This bound includes both signs of \(w\) and does not require \(m'_s\) itself to be an \(a\)-multiple.
-
+Set \(w=b m'_s-a m'_t\). The two first congruences give \(D_1\mid c_0 w\). Since \((c,P_0)=1\) and \(D_1\mid P_0,\ c_0\mid c\), this implies the exact stronger relation
+\[
+                              D_1\mid w .
+\]
+In particular there are **no nonzero** \(w\) with \(|w|\le A^{.060}\), since the compact enlarged \(D_1\) support has \(D_1\asymp A^{d_{\log}+o(1)}\), \(d_{\log}\ge.199815\). The paid branch here is exactly \(w=0\), not a nonzero short-\(w\) sector. At \(w=0\), because \(a,b\) are distinct prime labels, \(m'_s/a=m'_t/b\) is one common integer. There are \(O(M)\) such positions on the actual \(|m'_s|,|m'_t|\ll PM\) support.
 At fixed \(c_0,m'_s,m'_t,a,b\), the integers \(c_0m'_s-aA\) and \(c_0m'_t-bA\) are both nonzero: \(c_0\) is a unit at \(A\), much larger than \(a,b\), and cannot divide either \(aA\) or \(bA\). Therefore the positive \(k_s,k_t\) are divisor-level choices from those integers, with their actual caps and signs. If \(s\ne t\), subtracting the two defining equations of \(k_s,k_t\) gives
 \[
              g(k_s-k_t)=p_X(t-s).
@@ -46,11 +47,11 @@ Since \(p_X\) is prime and \((g,p_X)=1\), it **must** divide \(k_s-k_t\); the di
 
 If \(s=t\), the original two peak congruences are modulo the same \(P_0s\); hence \(s\mid (b y_s-a y_t)/P_0\). The physical quotient cap is \(O_*(P S/H)\ll S\), so this is precisely the already paid reciprocal-zero sector (and also \(w=0\)). No \(p_X\)-divisor count is used there.
 
-There are \(O_*(N M P^2 A^{.060})=O_*(A P^2 A^{.060})\) labels in the short-\(w\) sector with distinct \(s,t\). The exact product of the two h-Poisson amplitudes is \(O_*(H^2)\). Dividing by the unchanged \(C D_* S^2/G\) with \(D_*=C/S\), and using \(G\ll F/P\), gives exponent
+There are \(O_*(N M P^2)=O_*(A P^2)\) labels in the equality sector with distinct \(s,t\). The exact product of the two h-Poisson amplitudes is \(O_*(H^2)\). Dividing by the unchanged \(C D_* S^2/G\) with \(D_*=C/S\), and using \(G\ll F/P\), gives exponent
 \[
- 1+2\alpha+2h+.060-\big(2q+f+y+\alpha\big)
-                      =h+\alpha-y+.060\le-.009390
+ 1+2\alpha+2h-\big(2q+f+y+\alpha\big)
+                      =h+\alpha-y\le-.069390
 \]
-at the exact correlated corners. The literal synthesized-equality slice has exponent \(h+\alpha-y\le-.069390\). These may be used with disjoint priority after the already paid actual \(m\)-bands, since the enumeration here is absolute on the unchanged true labels. The remaining long real difference is not bounded.
+at the exact correlated corners. This equality slice may be used with disjoint priority after the already paid actual \(m\)-bands, since the enumeration is absolute on the unchanged true labels. No nonzero real difference is bounded by this note.
 
 [Finite reconstructed-position and exact corner audit](check-first-box-short-real-position.py).
