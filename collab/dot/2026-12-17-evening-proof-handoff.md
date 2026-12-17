@@ -162,3 +162,7 @@ Canonical extreme cusps give raw Kloosterman modulus R_c f and geometric Peterss
 ### Type I independent positive split: genuine input gcd before expanding the fourth
 
 In the same true-unit outputs and low bDρ² comparison, actual g=(h₀ν₀,R₀)≥A^.0015 is paid by exact squarefree-unitary divisor assignments and inverse scale normalization. Smaller exact g admits a new representation by two smooth genuine unit factors at the true reduced modulus; old signed Frobenius graph cuts are not transferred there. A signed estimate of the new small-g weighted term is still needed. [Note](2026-12-17-first-box-type-i-input-gcd.md) · [checks](check_first_box_type_i_input_gcd.py).
+
+### First-box #517 improvement: all original digits divisible by the true marked P₀
+
+Using original 446/531 support ℓ=D₅·j₀·P₀, the exact quotient ℓ/b,k/b and lifted g′=gb (b=P₀) keeps the genuine sample, with only divisor-level preimages. The original #516 projective fourth therefore controls the full P₀|k range at strict linear exponent −.026085, including the former e|k top boundary, without an assumption on its diagonal. D₅ cannot divide a retained nonzero digit. Along with the earlier disjoint low-digit cut, the native long bulk is now unit at both marked primes; it is not estimated. [Note](2026-12-17-first-box-marked-prime-digit.md) · [checks](check-first-box-marked-prime-digit.py).
