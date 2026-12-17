@@ -576,3 +576,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒原左 X：同时小 Type I 的上段
 
 [上段证明](2026-12-17-first-box-upper-tiny-left-fixed-index.md)与[精确检查](check-first-box-upper-tiny-left-fixed-index.py)把额外的单位 Hecke 因子合并进真实固定指标（仍 ≤ Ag），而不是取其点态上界。保留两个谱 Cauchy 的整除记录，消去异素支的 b^θ 损失。对全部实际 b，控制原左因子 A^.002740≤a_L<A^.003200、右因子 a_R<A^.0005 的同时小 Type I 上段。此分解只剩 a_L<A^.002740 且 a_R<A^.0005；非其它正比较、非 Lean 化的分析结论，冻结界未闭合。
+
+### #478 修正坐标：共享素幂的可约因子支
+
+[共享素幂证明](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-reduced-modifier.md)与[精确检查](check_478_uncut_common_two_address_third_shared_prime_reduced_modifier.py)先完成原 α+n 的全周期再作 CRT。将 c 的真公共素幂归入 c_R，只有 c_R/u 整除 ℓA_e 时，才可在实际加权相位中把双极点化为逆平方。真实修正导子 r_R|u，外侧费用为 c_E√r_R，八行严格范围成立；无此整除时仍是未估的随模数移动的双极点。此段不包含一般高频。
