@@ -170,3 +170,7 @@ Using original 446/531 support ℓ=D₅·j₀·P₀, the exact quotient ℓ/b,k/
 ### #478 ordinary residual: exact primitive cofactor and near-coprime selectors
 
 After the same full mixed Poisson, f carrying any genuine true active prime is paid, as are the displayed large integer gcds (including gcd(ξ,η)≥A^.004 after the earlier gcd(f,nℓ) cut). Uses original x units and common h/g caps, true pair multiples for t before factoring, independent centered passive weighting where authorized, and the true integer +1 interval cost. Only the near-coprime ordinary signed residual remains here; neither coprimality alone nor a new q_b cutoff supplies its bound. [Note](2026-12-17-478-native-holo-ordinary-primitive-selectors.md) · [checks](check_478_ordinary_primitive_selectors.py).
+
+### First-box #517: full native gcd cut with the physical row integer
+
+On exact original rows, remove (k,A(u−d))≥A^.0079, including the genuine marked-prime sector. The distortion-free quotient k=bj,g′=gb works for any b from a polynomial-size row integer, without b|ℓ or changing the common modulus by division. Exact divisor-level fibres and the #516 projective fourth retain strict linear margin .000095 in the native normalization. The remaining long small-gcd digits are not estimated. [Note](2026-12-17-first-box-original-row-gcd-digit.md) · [checks](check-first-box-original-row-gcd-digit.py).
