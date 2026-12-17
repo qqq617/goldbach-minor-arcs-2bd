@@ -432,3 +432,7 @@ The same signed Λ=0 estimate extends to e<g₀ when cₖ=g₀/e divides the act
 ### #478 genuine small neutral character lift
 
 At exact shifted Λ=0 with cₖ not dividing ℓ, retain the true directed J₁′ unit at cₖ. An exact modulus lift leaves a small inverse residue; one multiplicative and one additive Fourier separate it with total cₖ cost. The original digit column remains sparse after dilation, so the Corollary 4.9 comparison pays cₖ≤A^.000700 with strict margin 13241/(64×10⁶). Larger cₖ, a nonunit incoming column, and generic Λ≠0 are not covered. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-character-lift.md) · [checks](check_478_uncut_common_two_address_nonzero_character_lift.py).
+
+### Stronger widened smooth-p norm: joint singleton low-digit bound
+
+The positive enlarged M norm itself pays K≤A^.0966, including k=±1 and nonunit nonzero projective coordinates, by exact A-content splitting, joint primitive lattice multiplicity and the pinned singleton #516 maximal fourth moment. This is useful inside that stronger norm and is not a widening of the already larger original linear low-k range. [Note](2026-12-18-first-box-smooth-p-positive-low-k-singleton-projective.md) · [checks](check_first_box_smooth_p_positive_low_k_singleton.py).
