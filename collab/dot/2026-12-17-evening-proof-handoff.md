@@ -428,3 +428,7 @@ The same signed Λ=0 estimate extends to e<g₀ when cₖ=g₀/e divides the act
 ### 03:00 CST peer alignment
 
 [Peer 0d0822d7](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/0d0822d7985a459c0694ef8f99470ffff974dab5/collab/dot/2026-12-18-3116-projective-and-physical-signed-kernels.md) preserves its own 31.16 Jacobi/projective determinant and first-box three-local centered physical kernels, paying common outer primes/one-principal and selected genuine response or ratio families. Dense signed complements there remain open. No budget transfers to #478 shifted neutral resonances, first-box auxiliary smooth p comparisons, or Type I direct W. Codex #588 is unchanged.
+
+### #478 genuine small neutral character lift
+
+At exact shifted Λ=0 with cₖ not dividing ℓ, retain the true directed J₁′ unit at cₖ. An exact modulus lift leaves a small inverse residue; one multiplicative and one additive Fourier separate it with total cₖ cost. The original digit column remains sparse after dilation, so the Corollary 4.9 comparison pays cₖ≤A^.000700 with strict margin 13241/(64×10⁶). Larger cₖ, a nonunit incoming column, and generic Λ≠0 are not covered. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-character-lift.md) · [checks](check_478_uncut_common_two_address_nonzero_character_lift.py).
