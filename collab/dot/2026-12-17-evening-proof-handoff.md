@@ -612,3 +612,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 真位移共享素幂：三种真实标记的完整高度
 
 [标记谱分解](2026-12-17-478-native-holo-uncut-common-two-address-third-induced-neutral-marks.md)和[有限几何与角点检查](check_478_uncut_common_two_address_third_induced_neutral_marks.py)在实际 w>1 源中控制 p 或 P 单标记以及双标记，在自然 V 和原完整 T*，没有 w 的上限。p² 几何消失、真移动标签、降层全谱及 P-old 复 Gram 分开计算，不将旧 exact cusp 归一化硬套。未标记的稠密高频保持未证。
+
+### #478 三种真实标记：统一至全部原 u 分裂
+
+[单 cusp 边界说明](2026-12-17-478-native-holo-uncut-common-two-address-third-induced-neutral-marks-w1-patch.md)直接从完整 CRT 覆盖 w=1（含 c_R=1、u=c、互素混合、可约共享素幂）；诱导范数只有一个坐标，P-old 的实际基底与原完整高度不变。连同 w>1 的结果，在固定明确所用原门下，p 或 P 任一为真标记的非零第三模在全 h、自然 V、原完整 T* 都已控制，不要求 w 的限制。真正未标记的稠密高频未证。
