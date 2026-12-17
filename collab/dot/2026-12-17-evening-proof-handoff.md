@@ -512,3 +512,11 @@ On the unchanged high-right projected positive square, exact t-Poisson at the ge
 ### #478 nonclean c=1: entire doubly marked neutral term
 
 On the previously missing t₂|ν branch, the exact crossed-prime division retains the complete modes and geodesic scale. At q/t₂ the opposite neutral prime is handled by actual P-new coefficients and the canonical P-old inverse Gram with the exact Atkin–Lehner swap (also the continuous old fiber); all five native exponents are strict. With the separate corrected zero and t₂-unit bounds, this pays the whole double-neutral mark in c=1. Both whole single marks were paid separately; generic unmarked high and c>1 high remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-double-mark.md) · [checks](check_478_uncut_common_two_address_third_double_mark.py).
+
+### #478 actual unmarked c=1: every true prime divisor axis of the third frequency
+
+At unmarked Θ the exact raw-prime rotation or opposite normalized old/new projection pays third ν divisible by any of the four true primes, with full original h, effective Θ and natural V. The old right-index division charges its own fixed-index cost; a split by literal Bessel scale controls the exceptional portion. The remaining genuine unmarked ν is a unit at all four true primes. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-axes.md) · [checks](check_478_uncut_common_two_address_third_unmarked_axes.py).
+
+### High-right physical contraction: small nonzero combined Farey lift
+
+In the existing genuine t-Poisson comparison, the exact integer D=jrr′−u(νr′−ν′r) fixes both reduced residues and j at true distinct right primes. Pay 0<|D|≤A^.1119 even for wide j, with zero D occurring only at the already controlled same-right zero. Full-scale D remains a signed problem. [Note](2026-12-18-first-box-k-inside-small-combined-farey-lift.md) · [checks](check_first_box_k_inside_small_combined_farey_lift.py).
