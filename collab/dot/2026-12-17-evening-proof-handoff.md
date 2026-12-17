@@ -568,3 +568,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒独立 t 正比较：高 right 的单极点范围
 
 [推导](FirstBoxHighRightOnePole.md)与[精确相位检查](check_first_box_high_right_one_pole.py)在不同真右素的完整 D 和中保留两侧高频投影。单极点互反后从 D-Poisson 读出真移位整除；覆盖两侧任一分子绝对值不超过 A^.4096，或真差比 |h|≤A^.1196 的并集，严格余量分别为 .000165/.000115。漏逆元或零整除数按真例外单独计数。这不是往先前 j/D 截断中再叠区间；宽分子、宽差比的高 right 和冻结逐点界仍开。
+
+### #478 修正坐标：高频的真正互素混合块
+
+[混合块证明](2026-12-17-478-native-holo-uncut-common-two-address-third-coprime-block.md)与[精确检查](check_478_uncut_common_two_address_third_coprime_block.py)覆盖 u 与 v=c/u 均非平凡且互素的实际未标记支。u 端保留真二次单位门，v 端保留全模 Kloosterman/Gauss，外层代价为 v 而非 c。混合 cusp 的 Atkin–Lehner 只反转 v 端角色；共轭后的实际合并仍保留 u 端的角色。十二行参数范围有严格余量，不增设 ν/c 或 A/k 单位条件；最高频以及 u 与 v 共享素因子的块仍开。
