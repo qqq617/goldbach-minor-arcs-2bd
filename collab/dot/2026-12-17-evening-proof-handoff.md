@@ -202,3 +202,7 @@ In the unit-b/no-aux/trivial-terminal/Hecke-one ordinary rank-one scope, the exa
 ### First-box four-distinct native band: genuine low cofactor directions and large content
 
 In the same unmasked four-distinct (z,w) Poisson lift, all four cofactors are nonzero. Actual primitive four-vector height ≤A^.073 is paid; with equal real left atom sets the two-cofactor height ≤A^.024 is paid by exact resultants, both orientations. Independently actual gcd(z,w)≥A^.754 (or ≥A^.377 when coprime to A) is paid by a primitive centered lattice count. These are absolute Poisson packet counts on these masks, not old row selectors or a bound on the generic four-distinct residual. [Rank note](2026-12-17-first-box-four-distinct-cofactor-rank.md) · [Content note](2026-12-17-first-box-four-distinct-poisson-content.md) · [checks](check-first-box-four-distinct-rank-gcd.py).
+
+### #478 formal rank-one: truly sparse nonprincipal g modes
+
+In the exact two-neutral finite unit-root character expansion, at most A^.012 selected characters independent of individual g are paid using the project's Dirichlet GRH on the actual smooth normalized g column. All justifiable missing digit axes and the one possible explicit g-hole are retained; r/r′ are allowed freely only with their genuine φ normalizations. Full/high-order g-character covariance remains open. [Note](2026-12-17-478-native-holo-rankone-sparse-g-chars.md) · [checks](check_478_rankone_sparse_g_chars.py).
