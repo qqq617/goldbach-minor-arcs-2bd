@@ -134,3 +134,7 @@ On the complement of the paid E wedge, both unit/small-nonunit b and original le
 ### 00:00 CST branch coordination (Dec 18)
 
 Peer [1e6c3758](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1e6c3758fc7255aa1603ffb5019a16d2aac89b1f/collab/dot/2026-12-17-3116-cross-level-and-geometric-resonance.md) now shares a 31.16 genuinely moving-level signed kernel and geometric controls. Its first-box original comparison retains a two-sided full-rank primitive W direction above A^.1035, and an independent nonconstant-frequency target. Neither is our alternative E2 or Type I packet; no transfer or merge taken. Codex #588 base remains [5cde371d](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/5cde371d12f8a39f4681a1241292b40035bdb077). All three lanes active, no global/Lean closure.
+
+### #478 κ=2 central unit/no-aux leaf: genuine high-geometry and large-Hecke sectors
+
+Before any geometric cut, compare the entire true-new raw packet with the full level by paying old and both full-level mean corrections. At canonical same cusp, exact Hecke plus double Poisson recovers the four primes through genuine integer carriers, pays the missing unit digit axes with exact counts, and gives a high-X radial saving. Thus X≥A^.002 or Hecke divisor ℓ≥A^.002 is paid in this original κ=2 unit-b no-aux/trivial-terminal leaf. Ordinary X and small ℓ (including 1) remain; no extension to other terminal tags or nonunit b. [Note](2026-12-17-478-native-holo-same-cusp-high-x.md) · [checks](check_478_same_cusp_high_x.py).
