@@ -642,3 +642,5 @@
 - 原 J 双中心短频 Gram 已[支付两个非单位轴与物理差 δ 的非单位部分](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/2b51f0198079ecb573ab3668538e1638d3b5233c)。带标记 p 的余项只剩 δ 是单位、p 标签及左右有效局部标签均不同的有号协方差。冻结命题仍未证。
 
 - 第一盒的[指定双侧依赖偶纯块](2026-12-16-first-box-physical-schatten-full-u-paired-even-pure-z.md)现含整数射线：先保留同一个有号物理移位，再用同一测度的两条 Frobenius 平方界支付两种混合及射线×射线。仅此正左投影的八异素数、四非零角块，不能转给未约分 PPP 或一般重复素数。
+
+- 第一盒的[同一右素数出现在四个角的重复星形](2026-12-16-first-box-physical-schatten-full-u-repeated-four-star.md)在共享 X 变换前估计，保留真互素模层；其他四槽可按任意相等模式重复。统一余量至少 .009840；最大重数 ≤3 与整盒余项未证。
