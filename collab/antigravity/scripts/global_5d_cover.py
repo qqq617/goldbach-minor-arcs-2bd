@@ -2,15 +2,18 @@ r"""Standalone exact-integer certified 5D continuous coverage prover for H_4^(47
 
 Zero third-party dependencies, zero imports from goldbach-minor-arcs-2bd.
 Every feasibility and coverage decision uses exact integer arithmetic (M = 10^6 * 2^20);
-a 5D box is marked COVERED only if every real point in it is proved covered.
-
-Criteria included:
+a 5D box is marked COVERED only if every real point in it is proved covered under the
+explicitly specified Codex criterion library:
   - Direct: 391, 397(1) Part I [all 6 beta choices], 457, 461,
             417(2), 418(2) [both min-branches], 470(3), 474(1)
-  - j-axis: 445 §2 j0 + 445 §3 (417, 398, 307, 389) + 528(1) + 470(3)/471(1)
+  - j-axis: PURE 445 §2 j0 (default, NO unguarded min(x, pi/3) inflation;
+            optional guarded 398 §2 available only when x <= .1884)
+            + 445 §3 (417, 398, 307, 389) + 528(1) + 472(1)-(2) [470(3)/471(1) w/ reflection]
 
-Also verifies exact-Fraction witnesses, j-axis gaps, and 446-style e-divisor spectra
-for the newly discovered Components #4 and #5 and the Component #1 high-w spine.
+Errata (Phase 7, addressing Claude 103/105/106 & dot):
+  - Removed the spurious unguarded `t_star = max(t_star, min(xl, cap))` line in box_j0_lower_M.
+  - Added exact verification of Claude 105 t_star_445 witnesses, dot's 12 sample points,
+    and unified margin (.00015/.00010) gap/slack tables.
 """
 from fractions import Fraction as F
 from math import gcd
@@ -536,10 +539,22 @@ J_SPECS_FULL = build_j_interval_specs(use_528=True, use_471=True)
 J_SPECS_EXTRA = J_SPECS_FULL[len(J_SPECS_FAST):]
 
 
-def box_j0_lower_M(box):
+C_1884 = to_M(1884, 10000)
+
+
+def box_j0_lower_M(box, use_398_sec2=False):
+    """Exact certified lower bound on j0 = t* - .0005.
+
+    Default (use_398_sec2=False): strictly implements PURE 445 §2 (connected component
+    containing 0 of [0, .07] U union_{T<=.30} 445(3) intersected with [0, pi/3]).
+    Optional (use_398_sec2=True): additionally uses 398 §2 (T0 = min(x, pi/3)) ONLY when
+    the entire box satisfies the exact 398 §2 line 18 hypothesis x <= .1884.
+    """
     xl, xh, yl, yh, zl, zh, pl, ph, el, eh = box
     cap = pl // 3
     ivs = [(0, min(to_M(7, 100), cap))]
+    if use_398_sec2 and xh <= C_1884:
+        ivs.append((0, min(xl, cap)))
     for g_T, los, his in J0_SPECS:
         if not form_max_le_zero(g_T, box):
             continue
@@ -555,7 +570,6 @@ def box_j0_lower_M(box):
                 t_star = b
         else:
             break
-    t_star = max(t_star, min(xl, cap))
     return t_star - to_M(5, 10000)
 
 
@@ -601,7 +615,7 @@ def check_j_cover(box, j_lo, j_hi, specs_list, prev_ivs=None):
     return False, ivs
 
 
-def box_covered_all(box, use_471=True):
+def box_covered_all(box, use_471=True, use_398_sec2=False):
     for _, conds in DIRECT_397:
         if all(form_max_le_zero(c, box) for c in conds):
             return True, "397I"
@@ -611,7 +625,7 @@ def box_covered_all(box, use_471=True):
     for _, conds in DIRECT_418:
         if all(form_max_le_zero(c, box) for c in conds):
             return True, "418"
-    j_lo = box_j0_lower_M(box)
+    j_lo = box_j0_lower_M(box, use_398_sec2=use_398_sec2)
     j_hi = (box[7] + 1) // 2
     if j_lo >= j_hi:
         return True, "j0>=pi/2"
@@ -624,20 +638,20 @@ def box_covered_all(box, use_471=True):
     if use_471:
         ok2, _ = check_j_cover(box, j_lo, j_hi, J_SPECS_EXTRA, ivs)
         if ok2:
-            return True, "445+528+471"
+            return True, "445+528+472"
     return False, None
 
 
-def exact_point_gaps(x_s, y_s, z_s, pi_s, eta_s):
-    """Exact-integer point verification returning (in_domain, direct_covered, j0, gaps, e_gaps)."""
+def exact_point_gaps(x_s, y_s, z_s, pi_s, eta_s, use_398_sec2=False):
+    """Exact-integer point verification returning (in_domain, covered, why, j0, gaps, e_gaps)."""
     x, y, z, pi, eta = [F(s) for s in (x_s, y_s, z_s, pi_s, eta_s)]
     w = 1 - x - y - z
     slots = [x, y, z, w]
     pt_M = [to_M(v.numerator, v.denominator) for v in (x, y, z, pi, eta)]
     pbox = (pt_M[0], pt_M[0], pt_M[1], pt_M[1], pt_M[2], pt_M[2], pt_M[3], pt_M[3], pt_M[4], pt_M[4])
     in_dom = not box_disjoint_from_domain(pbox)
-    covered, why = box_covered_all(pbox, use_471=True)
-    j_lo = box_j0_lower_M(pbox)
+    covered, why = box_covered_all(pbox, use_471=True, use_398_sec2=use_398_sec2)
+    j_lo = box_j0_lower_M(pbox, use_398_sec2=use_398_sec2)
     j_hi = (pbox[7] + 1) // 2
     _, ivs = check_j_cover(pbox, j_lo, j_hi, J_SPECS_FULL)
     ivs.sort()
@@ -692,7 +706,7 @@ def exact_point_gaps(x_s, y_s, z_s, pi_s, eta_s):
     return in_dom, covered, why, j_lo / M, gaps, e_gaps
 
 
-def run_global_cover(min_width_f=0.0025):
+def run_global_cover(min_width_f=0.0025, use_398_sec2=False, verbose=True):
     t0 = time.time()
     root = (
         to_M(14284, 100000), to_M(25000, 100000),
@@ -714,7 +728,7 @@ def run_global_cover(min_width_f=0.0025):
         if tbox is None or box_disjoint_from_domain(tbox):
             stats["empty"] += 1
             continue
-        ok, why = box_covered_all(tbox, use_471=True)
+        ok, why = box_covered_all(tbox, use_471=True, use_398_sec2=use_398_sec2)
         if ok:
             stats["covered"] += 1
             reasons[why] = reasons.get(why, 0) + 1
@@ -737,7 +751,12 @@ def run_global_cover(min_width_f=0.0025):
         stack.append(tuple(b1))
 
     elapsed = time.time() - t0
-    print(f"=== Certified 5D Global Cover (min_w={min_width_f}) ===", flush=True)
+    tag = "445 §2 + guarded 398 §2 (x<=.1884)" if use_398_sec2 else "PURE 445 §2"
+    total_vol = sum(((b[1]-b[0])/M)*((b[3]-b[2])/M)*((b[5]-b[4])/M)*((b[7]-b[6])/M)*((b[9]-b[8])/M) for b in uncovered)
+    if not verbose:
+        return stats, reasons, len(uncovered), total_vol
+
+    print(f"=== Certified 5D Global Cover ({tag}, min_w={min_width_f}) ===", flush=True)
     print(f"Elapsed: {elapsed:.2f}s | Stats: {stats}", flush=True)
     print(f"Cover breakdown: {reasons}", flush=True)
 
@@ -775,7 +794,6 @@ def run_global_cover(min_width_f=0.0025):
     for i in range(n):
         comps.setdefault(find(i), []).append(uncovered[i])
 
-    total_vol = sum(((b[1]-b[0])/M)*((b[3]-b[2])/M)*((b[5]-b[4])/M)*((b[7]-b[6])/M)*((b[9]-b[8])/M) for b in uncovered)
     print(f"Uncovered leaf boxes: {n}, total 5D outer volume: {total_vol:.3e}, connected components: {len(comps)}", flush=True)
 
     for cid, boxes in enumerate(sorted(comps.values(), key=len, reverse=True), 1):
@@ -791,32 +809,63 @@ def run_global_cover(min_width_f=0.0025):
             mp = tuple((b[2*i] + b[2*i+1]) // 2 for i in range(5))
             pbox = (mp[0], mp[0], mp[1], mp[1], mp[2], mp[2], mp[3], mp[3], mp[4], mp[4])
             if not box_disjoint_from_domain(pbox):
-                ok_p, _ = box_covered_all(pbox, use_471=True)
+                ok_p, _ = box_covered_all(pbox, use_471=True, use_398_sec2=use_398_sec2)
                 if not ok_p:
                     gen.append(tuple(v / M for v in mp))
         print(f"\n  Component #{cid}: {len(boxes)} boxes ({len(gen)} interior-uncovered midpoints), outer_vol={cvol:.3e}")
-        print(f"    x in [{mins[0]:.5f},{maxs[0]:.5f}] y in [{mins[1]:.5f},{maxs[1]:.5f}] z in [{mins[2]:.5f},{maxs[2]:.5f}] w in [{w_min:.5f},{w_max:.5f}]")
-        print(f"    pi in [{mins[3]:.5f},{maxs[3]:.5f}] eta in [{mins[4]:.5f},{maxs[4]:.5f}] q in [{q_min:.5f},{q_max:.5f}]")
+        print(f"    outer box: x=[{mins[0]:.5f},{maxs[0]:.5f}] y=[{mins[1]:.5f},{maxs[1]:.5f}] z=[{mins[2]:.5f},{maxs[2]:.5f}] w=[{w_min:.5f},{w_max:.5f}]")
+        print(f"               pi=[{mins[3]:.5f},{maxs[3]:.5f}] eta=[{mins[4]:.5f},{maxs[4]:.5f}] q=[{q_min:.5f},{q_max:.5f}]")
         if gen:
+            gmins = [min(t[i] for t in gen) for i in range(5)]
+            gmaxs = [max(t[i] for t in gen) for i in range(5)]
+            gw = [1.0 - t[0] - t[1] - t[2] for t in gen]
+            print(f"    midpoints: x=[{gmins[0]:.5f},{gmaxs[0]:.5f}] y=[{gmins[1]:.5f},{gmaxs[1]:.5f}] z=[{gmins[2]:.5f},{gmaxs[2]:.5f}] w=[{min(gw):.5f},{max(gw):.5f}]")
             p = max(gen, key=lambda t: t[3] + t[4])
-            print(f"    witness: ({p[0]:.5f}, {p[1]:.5f}, {p[2]:.5f}, {1-p[0]-p[1]-p[2]:.5f}; {p[3]:.5f}, {p[4]:.5f})")
+            print(f"    witness:   ({p[0]:.5f}, {p[1]:.5f}, {p[2]:.5f}, {1-p[0]-p[1]-p[2]:.5f}; {p[3]:.5f}, {p[4]:.5f})")
 
-    print("\n=== Exact Point Verification of Newly Discovered Pockets & High-w Spine ===")
-    witnesses = [
-        ("Comp #4 symmetric (.198,.198,.272,.332; .5,.0625)", (".198", ".198", ".272", ".5", ".0625")),
-        ("Comp #4 interior  (.19645,.20066,.26865,.33424; .49895,.06145)", (".19645", ".20066", ".26865", ".49895", ".06145")),
-        ("Comp #5 sliver    (.14563,.23380,.31027,.31030; .49825,.06241)", (".14563", ".23380", ".31027", ".49825", ".06241")),
-        ("Comp #1 high-w    (.220,.220,.220,.340; .5,.0625)", (".220", ".220", ".220", ".5", ".0625")),
+    print("\n=== Exact Verification of Claude 105 j0 Witnesses, Core Pockets & 12 Sample Points (PURE 445 §2) ===")
+    claude105_checks = [
+        ("#5 high-q",   (".14591", ".23190", ".31102", ".49974", ".06224"), 0.16608),
+        ("#1 high-w",   (".220",   ".220",   ".220",   ".5",     ".0625"),  0.15680),
+        ("dot new box", (".2004",  ".2007",  ".2686",  ".4998",  ".0624"),  0.14850),
+        ("#4 sym",      (".198",   ".198",   ".272",   ".5",     ".0625"),  0.15530),
+        ("Box I ctr",   (".15",    ".26",    ".29",    ".5",     ".0625"),  0.15680),
     ]
-    for label, args in witnesses:
-        in_dom, cov, why, j0, gaps, e_gaps = exact_point_gaps(*args)
+    for label, args, exp_j0 in claude105_checks:
+        in_dom, cov, why, j0, gaps, e_gaps = exact_point_gaps(*args, use_398_sec2=False)
         assert in_dom and not cov and len(gaps) > 0, (label, in_dom, cov, why, gaps)
-        print(f"  {label}:")
-        print(f"    in_domain={in_dom}, covered={cov}, j0={j0:.5f}")
-        print(f"    j-gaps: {[(round(a,5), round(b,5)) for a,b in gaps]}")
-        print(f"    e-gaps: {[(round(a,5), round(b,5)) for a,b in e_gaps]}")
+        assert abs(j0 - exp_j0) < 1e-5, (label, j0, exp_j0)
+        print(f"  {label:12s}: j0={j0:.5f} (matches {exp_j0:.5f}), j-gaps={[(round(a,5), round(b,5)) for a,b in gaps]}")
+
+    # Check the 12 samples from Claude 099 / 101 / 103
+    samples_12 = [
+        ("31.02", (".156487", ".263809", ".287852", ".499765", ".057595")),
+        ("47.12", (".156726", ".261480", ".286514", ".497557", ".059996")),
+        ("47.01", (".169787", ".275153", ".275774", ".497324", ".061073")),
+        ("47.02", (".179523", ".272348", ".274010", ".495144", ".058057")),
+        ("47.23", (".178707", ".270045", ".274678", ".495735", ".059214")),
+        ("47.27", (".171105", ".272110", ".276421", ".497401", ".060041")),
+        ("47.03", (".227715", ".228899", ".232175", ".483967", ".061830")),
+        ("31.06", (".212645", ".230791", ".233802", ".495385", ".061754")),
+        ("31.16", (".166098", ".275288", ".275554", ".499582", ".061696")),
+        ("47.18", (".186136", ".267076", ".273256", ".498426", ".061750")),
+        ("31.18", (".224441", ".225708", ".232719", ".495896", ".061750")),
+        ("47.20", (".221976", ".224603", ".228222", ".494399", ".061438")),
+    ]
+    print("\n=== Status of Claude 099/101 12 Sample Points under Codex Library (Pure 445 §2 vs +Guarded 398 §2) ===")
+    for nm, args in samples_12:
+        _, c0, w0, j0, g0, _ = exact_point_gaps(*args, use_398_sec2=False)
+        _, c1, w1, j1, g1, _ = exact_point_gaps(*args, use_398_sec2=True)
+        print(f"  {nm:5s} (x={args[0]}): pure445={'COV('+str(w0)+')' if c0 else 'OPEN '+str([(round(a,5),round(b,5)) for a,b in g0]):38s} | +398s2={'COV('+str(w1)+')' if c1 else 'OPEN'}")
+
+    # Side-by-side comparison with guarded 398 §2
+    st_g, rs_g, n_g, vol_g = run_global_cover(min_width_f=min_width_f, use_398_sec2=True, verbose=False)
+    print(f"\n=== Guarded 398 §2 (x<=.1884 only) Comparison (min_w={min_width_f}) ===")
+    print(f"  Pure 445 §2:             uncovered_leaves={n}, outer_vol={total_vol:.3e}")
+    print(f"  445 §2 + guarded 398 §2: uncovered_leaves={n_g}, outer_vol={vol_g:.3e}, diff_leaves={n - n_g}")
     print("\nALL GLOBAL 5D COVERAGE & WITNESS CHECKS PASSED")
+    return stats, reasons, n, total_vol
 
 
 if __name__ == "__main__":
-    run_global_cover(min_width_f=0.0025)
+    run_global_cover(min_width_f=0.0025, use_398_sec2=False, verbose=True)

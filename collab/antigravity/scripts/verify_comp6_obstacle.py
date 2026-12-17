@@ -1,5 +1,7 @@
 r"""Exact algebraic verification proving Component #6 is a genuine zero-margin (m0 -> 0)
-5D obstacle rather than a decimal-padding artifact of 417(2)/470(3)/528(1).
+5D obstacle RELATIVE TO THE SPECIFIED CODEX CRITERION LIBRARY
+(391, 397I, 417(2), 418(2), 445, 457, 461, 470(3), 471(1), 472(1)-(2), 474(1), 476(1), 528(1)),
+tested under BOTH pure 445 §2 j0 (default) AND guarded 398 §2 (x <= .1884).
 
 Standalone (Python 3.10+ stdlib + sibling global_5d_cover.py & global_5d_zoom.py).
 Usage:
@@ -161,27 +163,34 @@ def verify_zero_margin_witnesses():
         assert not box_disjoint_from_domain(pb)
         for nm, conds in all_direct:
             assert not all(form_max_le_zero(c, pb) for c in conds), f"Unexpected direct hit {nm} at {lbl}"
-        j_lo = box_j0_lower_M(pb)
+        j_lo_pure = box_j0_lower_M(pb, use_398_sec2=False)
+        j_lo_398 = box_j0_lower_M(pb, use_398_sec2=True)
         j_hi = (pb[7] + 1) // 2
-        ok_j, ivs = check_j_cover(pb, j_lo, j_hi, j_0)
-        assert not ok_j, f"Unexpected j-cover at {lbl}"
-        ivs.sort()
-        gaps = []
-        cur = j_lo
-        for a, b in ivs:
-            if a > cur:
-                gaps.append((round(cur / M, 6), round(a / M, 6)))
-            if b > cur:
-                cur = b
-        if cur < j_hi:
-            gaps.append((round(cur / M, 6), round(j_hi / M, 6)))
+        for tag, j_lo in (("pure445", j_lo_pure), ("+398s2(x<=.1884)", j_lo_398)):
+            ok_j, ivs = check_j_cover(pb, j_lo, j_hi, j_0)
+            assert not ok_j, f"Unexpected j-cover ({tag}) at {lbl}"
+            ivs.sort()
+            gaps = []
+            cur = j_lo
+            for a, b in ivs:
+                if a > cur:
+                    gaps.append((round(cur / M, 6), round(a / M, 6)))
+                if b > cur:
+                    cur = b
+            if cur < j_hi:
+                gaps.append((round(cur / M, 6), round(j_hi / M, 6)))
+            if tag == "pure445":
+                gaps_pure = gaps
+            else:
+                gaps_398 = gaps
         exc_461 = 21 * x - (1 + 4 * pi + eta)
         exc_470 = (F(3, 2) * y + F(5, 2) * z - pi / 2 + 2 * eta - 1) / 2
         exc_gap = pi - 2 * x - y
         assert exc_461 > 0 and exc_470 > 0 and exc_gap > 0
         print(f"  {lbl}:")
         print(f"    460/461 excess = {float(exc_461):+.6f}, 470(yz,y,b) excess = {float(exc_470):+.6f}, pi-2x-y = {float(exc_gap):+.6f}")
-        print(f"    uncovered j-gaps (at m0=1e-7) = {gaps}")
+        print(f"    pure445 j0={j_lo_pure/M:.6f} gaps={gaps_pure}")
+        print(f"    +398s2  j0={j_lo_398/M:.6f} gaps={gaps_398}")
     print("ALL COMPONENT #6 ZERO-MARGIN ALGEBRAIC OBSTACLE CHECKS PASSED")
 
 

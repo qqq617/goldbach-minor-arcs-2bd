@@ -1,11 +1,17 @@
-r"""Phase 2 exact-integer 5D zoom (adding 476(1)) and exact-Fraction classification
-(476(1), 530(1), rough-b 3-prime feasibility, and e-divisor spectra) for all 6 pockets
-of H_4^(478) \cap {w < .3546}, including the newly discovered 6th pocket (Component #6).
+r"""Phase 2 (Corrected in Phase 7) exact-integer 5D zoom (adding 476(1)) and exact-Fraction
+classification (476(1), 530(1), truncated-Mobius M_{F0}(b) support check, and e-divisor spectra)
+for all 6 pockets of H_4^(478) \cap {w < .3546} under PURE 445 §2 (NO unguarded t* raise).
+
+Errata (Phase 7, addressing Claude 105/106 & dot):
+  - Inherits fixed pure 445 §2 box_j0_lower_M from global_5d_cover.py.
+  - Retracts the invalid 3-prime-b exclusion (`3 * min_g <= pi`) that conflated
+    445(4)'s P^-(b) > z_0 with P^-(b) > A^{j0}; explicitly verifies truncated-Mobius
+    M_{F0}(b) != 0 counterexamples for both 3-prime and 4-prime b.
 
 Standalone (Python 3.10+ stdlib + sibling global_5d_cover.py; zero imports from goldbach-minor-arcs-2bd).
 Usage:
-  python -B -X utf8 collab/antigravity/scripts/global_5d_zoom.py              # ~2s: exact witness/476/530/rough-b audit
-  python -B -X utf8 collab/antigravity/scripts/global_5d_zoom.py --full-zoom  # ~5m: full certified 5D zooms on Comp #6,#5,#4
+  python -B -X utf8 -W error collab/antigravity/scripts/global_5d_zoom.py              # ~2s: exact witness/476/530/M_F0 audit
+  python -B -X utf8 -W error collab/antigravity/scripts/global_5d_zoom.py --full-zoom  # ~5m: full certified 5D zooms on Comp #6,#5,#4
 """
 from fractions import Fraction as F
 from pathlib import Path
@@ -74,7 +80,7 @@ J_SPECS_476 = build_476_j_specs()
 J_SPECS_ALL = J_SPECS_FULL + J_SPECS_476
 
 
-def box_covered_with_476(box):
+def box_covered_with_476(box, use_398_sec2=False):
     for _, conds in DIRECT_397:
         if all(form_max_le_zero(c, box) for c in conds):
             return True, "397I"
@@ -84,7 +90,7 @@ def box_covered_with_476(box):
     for _, conds in DIRECT_418:
         if all(form_max_le_zero(c, box) for c in conds):
             return True, "418"
-    j_lo = box_j0_lower_M(box)
+    j_lo = box_j0_lower_M(box, use_398_sec2=use_398_sec2)
     j_hi = (box[7] + 1) // 2
     if j_lo >= j_hi:
         return True, "j0>=pi/2"
@@ -96,11 +102,47 @@ def box_covered_with_476(box):
             return True, name.split("(")[0]
     ok2, ivs2 = check_j_cover(box, j_lo, j_hi, J_SPECS_EXTRA, ivs)
     if ok2:
-        return True, "445+528+471"
+        return True, "445+528+472"
     ok3, _ = check_j_cover(box, j_lo, j_hi, J_SPECS_476, ivs2)
     if ok3:
-        return True, "445+528+471+476"
+        return True, "445+528+472+476"
     return False, None
+
+
+def truncated_mobius_squarefree(prime_exps, f0_exp):
+    """Exact truncated Mobius sum M_{F0}(b) = sum_{l0 | b, log_A l0 <= f0_exp} mu(l0)
+    for squarefree b = prod p_i with log_A p_i = prime_exps[i].
+    """
+    total = 0
+    k = len(prime_exps)
+    for r in range(k + 1):
+        sign = -1 if (r % 2 == 1) else 1
+        for comb in itertools.combinations(prime_exps, r):
+            if sum(comb) <= f0_exp:
+                total += sign
+    return total
+
+
+def verify_truncated_mobius_counterexamples():
+    """Verify Claude 105/106 & dot counterexamples proving 445(4) does NOT exclude
+    3-prime or 4-prime b support (since 445(4) only requires P^-(b) > z_0, not > A^{j0}).
+    """
+    # Counterexample 1: 3-prime b = p1 p2 p3 hitting Box I gap [.19990, .20015] via D = p1 p2 = .20
+    exps_3p = [F(1, 10), F(1, 10), F(3, 10)]
+    f0_box1 = F(1568, 10000)
+    m_3p = truncated_mobius_squarefree(exps_3p, f0_box1)
+    assert sum(exps_3p) == F(1, 2) and max(exps_3p) < F(1, 2) - f0_box1
+    assert m_3p == -1  # 1 - 1 - 1 = -1 != 0!
+
+    # Counterexample 2 (dot, Claude 106 §1): 4-prime b = p1 p2 p3 V_b with p_i ~ .073333, V_b = .28, F0 = .157
+    exps_4p = [F(11, 150), F(11, 150), F(11, 150), F(28, 100)]
+    f0_dot = F(157, 1000)
+    m_4p = truncated_mobius_squarefree(exps_4p, f0_dot)
+    assert sum(exps_4p) == F(1, 2) and max(exps_4p) < F(1, 2) - f0_dot
+    assert m_4p == 1  # 1 - 3 + 3 = +1 != 0!
+    print("=== Truncated-Mobius M_{F0}(b) Multi-Prime Support Check (445(4) Correction) ===")
+    print(f"  3-prime b (.10,.10,.30) at F0=.1568: M_F0(b) = {m_3p} != 0 (NOT excluded by 445(4))")
+    print(f"  4-prime b (.07333x3,.28) at F0=.1570 (dot): M_F0(b) = {m_4p} != 0 (NOT excluded by 445(4))")
 
 
 def check_530_eq1(q, nu, x, rho_l, rho_r, margin=F(15, 100000)):
@@ -121,20 +163,20 @@ def check_530_eq1(q, nu, x, rho_l, rho_r, margin=F(15, 100000)):
 
 
 def verify_all_six_pockets():
+    verify_truncated_mobius_counterexamples()
     pockets = [
-        ("Comp #1 high-w (.220,.220,.220,.340;.5,.0625)", (".220", ".220", ".220", ".5", ".0625"), False),
-        ("Comp #1 mid-w  (.226,.226,.226,.322;.5,.0625)", (".226", ".226", ".226", ".5", ".0625"), True),
-        ("Comp #2 corner (.175,.275,.275,.275;.5,.0625)", (".175", ".275", ".275", ".5", ".0625"), False),
-        ("Comp #3 Box I  (.150,.260,.290,.300;.5,.0625)", (".15", ".26", ".29", ".5", ".0625"), False),
-        ("Comp #4 sym    (.198,.198,.272,.332;.5,.0625)", (".198", ".198", ".272", ".5", ".0625"), True),
-        ("Comp #4 high-q (.19735,.19735,.26573,.33958;.49967,.06198)", (".19735", ".19735", ".26573", ".49967", ".06198"), False),
-        ("Comp #4 dot    (.2004,.2007,.2686,.3303;.4998,.0624)", (".2004", ".2007", ".2686", ".4998", ".0624"), False),
-        ("Comp #5 high-q (.14591,.23190,.31102,.31117;.49974,.06224)", (".14591", ".23190", ".31102", ".49974", ".06224"), False),
-        ("Comp #6 high-q (.14407,.20217,.32688,.32688;.49076,.06243)", (".14407", ".20217", ".32688", ".49076", ".06243"), True),
+        ("Comp #1 high-w (.220,.220,.220,.340;.5,.0625)", (".220", ".220", ".220", ".5", ".0625")),
+        ("Comp #1 mid-w  (.226,.226,.226,.322;.5,.0625)", (".226", ".226", ".226", ".5", ".0625")),
+        ("Comp #2 corner (.175,.275,.275,.275;.5,.0625)", (".175", ".275", ".275", ".5", ".0625")),
+        ("Comp #3 Box I  (.150,.260,.290,.300;.5,.0625)", (".15", ".26", ".29", ".5", ".0625")),
+        ("Comp #4 sym    (.198,.198,.272,.332;.5,.0625)", (".198", ".198", ".272", ".5", ".0625")),
+        ("Comp #4 high-q (.19735,.19735,.26573,.33958;.49967,.06198)", (".19735", ".19735", ".26573", ".49967", ".06198")),
+        ("Comp #4 dot    (.2004,.2007,.2686,.3303;.4998,.0624)", (".2004", ".2007", ".2686", ".4998", ".0624")),
+        ("Comp #5 high-q (.14591,.23190,.31102,.31117;.49974,.06224)", (".14591", ".23190", ".31102", ".49974", ".06224")),
+        ("Comp #6 high-q (.14407,.20217,.32688,.32688;.49076,.06243)", (".14407", ".20217", ".32688", ".49076", ".06243")),
     ]
-    print("=== Exact Verification of All 6 Pockets (incl. 476(1), 530(1), rough-b 3-prime test) ===")
-    names = ["x", "y", "z", "w"]
-    for label, coords, expect_3p in pockets:
+    print("\n=== Exact Verification of All 6 Pockets under PURE 445 §2 (incl. 476(1) & 530(1)) ===")
+    for label, coords in pockets:
         x, y, z, pi, eta = [F(s) for s in coords]
         w = 1 - x - y - z
         q = pi + eta
@@ -142,15 +184,11 @@ def verify_all_six_pockets():
         pt_M = [to_M(v.numerator, v.denominator) for v in (x, y, z, pi, eta)]
         pbox = (pt_M[0], pt_M[0], pt_M[1], pt_M[1], pt_M[2], pt_M[2], pt_M[3], pt_M[3], pt_M[4], pt_M[4])
         in_dom = not box_disjoint_from_domain(pbox)
-        cov_476, why_476 = box_covered_with_476(pbox)
-        _, _, _, j0, gaps, e_gaps = exact_point_gaps(*coords)
+        cov_476, why_476 = box_covered_with_476(pbox, use_398_sec2=False)
+        _, _, _, j0, gaps, e_gaps = exact_point_gaps(*coords, use_398_sec2=False)
         assert in_dom and not cov_476 and len(gaps) > 0, (label, in_dom, cov_476, why_476, gaps)
 
-        min_g = min(a for a, _ in gaps)
-        can_3p = (3 * min_g <= float(pi) + 1e-9)
-        assert can_3p == expect_3p, (label, can_3p, expect_3p)
-
-        # Best 530(1) slack across all 2-prime midpoints
+        # Best 530(1) slack across all 2-prime midpoints (note: 530(1) applies only to 2-prime b=p1*p2)
         worst_530 = []
         for a, b in gaps:
             p1 = F(int(round((a + b) / 2 * 100000)), 100000)
@@ -174,9 +212,9 @@ def verify_all_six_pockets():
             assert best < 0, f"Unexpected 530(1) hit at {label}: {float(best)}"
             worst_530.append(round(float(best), 5))
         print(f"  {label}:")
-        print(f"    in_dom={in_dom}, cov(with 476)={cov_476}, j0={j0:.5f}, 3-prime_b={can_3p}")
-        print(f"    j-gaps={[(round(a,5), round(b,5)) for a,b in gaps]}, best_530_slack={worst_530}, e-gaps={[(round(a,5), round(b,5)) for a,b in e_gaps]}")
-    print("ALL 6-POCKET EXACT WITNESS / 476(1) / 530(1) / ROUGH-b CHECKS PASSED")
+        print(f"    in_dom={in_dom}, cov(with 476)={cov_476}, pure445_j0={j0:.5f}")
+        print(f"    j-gaps={[(round(a,5), round(b,5)) for a,b in gaps]}, best_530_slack(2p)={worst_530}, e-gaps={[(round(a,5), round(b,5)) for a,b in e_gaps]}")
+    print("ALL 6-POCKET EXACT WITNESS / 476(1) / 530(1) / M_F0 CHECKS PASSED")
 
 
 def zoom_box(name, bounds_1e5, min_width_f):
