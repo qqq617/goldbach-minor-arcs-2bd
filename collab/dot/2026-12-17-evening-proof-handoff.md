@@ -124,3 +124,5 @@ On genuine dominant-prime Q with B≤A^.110, the exact normalized discriminant G
 ### Separate first-box ingredient: signed paired quadratic trace for fixed unit squarefree parameters
 
 Uniform A^(-.0075+ε) over the two smooth odd coordinates of the quadratic trace factor at fixed squarefree c=ur and fixed unit even coordinates, using joint shifted-multiplicity and the exact CRT-local paired moment. This is not a bound on the full representation kernel or the true pooled E2: the latter still needs a way to retain the signed mixed right labels. [Note](2026-12-17-paired-quadratic-trace-smooth-shifts.md) · [checks](check-paired-quadratic-trace-smooth-shifts.py).
+
+The fixed-parameter two-smooth trace estimate now holds for arbitrary **odd squarefree** c≍NS, including small prime factors, by genuine divisor strata of y and an exact mixed local matching count in the completed moment. This still has no squarefull/proper-divisor or dense pooled E2 transfer. [Extension](2026-12-17-paired-quadratic-trace-odd-squarefree.md) · [checks](check-paired-quadratic-trace-odd-squarefree.py).
