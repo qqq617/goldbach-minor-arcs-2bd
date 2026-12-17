@@ -292,3 +292,15 @@ Extend the simultaneous raw product class to actual aQ₁≡dQ₂ modulo both u 
 ### #478 whole new deep-Z branch with weighted exceptional sieve
 
 In the genuine final common mixed-cusp geometry, the actual smooth f-window reopens via same-sign Kuznetsov, with precise extreme-cusp width, one additional outside-level Hecke inverse, and weighted exceptional sieve at both actual column lengths. This pays every Z≤A^−.115 dyad (strict −.002202), all f₀ and unit/nonunit arguments, including full regular/continuous/holomorphic terms. Together with new high-Z≥A^.002, the remaining unselected common transition is between those scales; not a transfer of the former deep-X or high-X estimates. [Note](2026-12-17-478-native-holo-uncut-common-deep-Z.md) · [checks](check_478_uncut_common_deep_Z.py).
+
+### #478 whole common deep-Z range extended to A^−.094
+
+In the same original mixed-cusp geometry, keep a genuine fixed Maaß index after the third Hecke join and merge the unramified variable Hecke factor into the other cusp sequence. Pascadi’s fixed-index weighted bound and the exact length budget give worst exponent −.001640625. The sparse left nonunits and other spectra have their own bounds. This leaves A^−.094 < Z < A^.002 for generic larger unselected f₀; it does not touch the frozen statement. [Note](2026-12-17-478-native-holo-uncut-common-deep-Z-fixed-index.md) · [checks](check_478_uncut_common_deep_Z_fixed_index.py).
+
+### Type I actual zero-left phase: signed primitive numerator ratios
+
+Pay the true zero-left frequency when the primitive ratio of the two raw numerators has height ≤ A^.159, even without simultaneous denominator-product equality. Recover both moduli from the full nonzero determinant, without dividing out its numerator gcd. Worst exponent −.0003575; the full left axis and generic signed complement remain open. [Note](2026-12-17-first-box-type-i-left-axis-numerator-ratio.md) · [checks](check_first_box_type_i_left_axis_numerator_ratio.py).
+
+### Peer branch alignment
+
+[Peer ff95f97b](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/ff95f97b6268de6ff5376b43315771a208fdcbe2/collab/dot/2026-12-18-3116-geometric-roles-and-outer-arc-feedback.md) has separate 31.16 geometry/short-line estimates and first-box shared-source affine zero-lift and prescribed source positions, with the general affine bound still positive. No scope transferred to our wide unmatched native or #478 signed transition terms; Codex #588 remains the fixed upstream.
