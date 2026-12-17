@@ -5778,3 +5778,159 @@ if '--zoom' in sys.argv:
 
 逐 \((u,r)=(2,3),(2,5),(3,5),(3,7),(5,7)\)、每 \(0<|j|<u\)、每 \(m,m'\bmod u r\)，将两条单无穷点轨加回有限轨后，统计相位分子模 \(u r\) 的整数直方图。它与 (6) 展开后去掉 \(t=1\bmod u r\) 的直方图在 12,736 组全部相同，含 7,256 组至少一指标非单位。不用浮点数或素模假设。
 
+
+
+## 08:04 交接：47.18 指定原盒闭合；31.16 真双素的四角主项
+
+- **47.18（同一指定局部盒，按书面输入）。** 已读并接受[并行分支对 J/I 的原 34 支独立核对及整个 #445 D 轴交叉检查](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/be731aca25bdee672326aa84c1cf571b2c9ef77f/collab/dot/2026-12-16-4718-asymmetric-j-34-closure.md)。原权、单位中心和 \(\mu(e)\) 都保留；独立复算其正文 16 个端点，关键余量 .110594、.057862、.005052，归一线性指数在小损失前为 −.001263。整个原轴的复核是同一盒的一次交叉检查，不增计第二盒。旧 W 路线不再是此盒的必要任务；不据此认定其他诊断点、全局或 Lean 通过。
+- **31.16 真二素。** 下附以 \(U=XY,l=Qe,t=P\) 在原权下导出的 \(F\times J\) 四角稿，且 \(J=P^2/H<P\)。独立复核交叉重复的 \(H+P\)、两个单中心、正迹后的增行和重复真标记；只剩式 (6) 的四枚互异素数。另一条 \(U=Y\) 短 Kl 路线中，全周期范数只能在 \(j_0>.172784\) 且留固定余量的高端给节省：\(2h-\sigma\le .172784-j_0\)。低段仍为主任务，不用它与四角相加。
+- **分工。** 真三素继续优先满大素数层、或实际共同平移方向的有号项；未认证其旧谱候选。已读并行分支 \(\texttt{cb53afb16e}\) 的五素数实际修正子域与单偶槽分支，不移作我方 31.16 或投影 D8 结论。第一盒继续原有号估计；抽样删类与直接共同表在重新加权后都未给净省。
+
+
+# 31.16 真双素：把原位第一方差化为单一矩阵的四角
+
+本稿是《31.16 的原始格：整数提升后的无尾二素数和三素数》中 \(\mathcal P_2\) 的另一条独立路线。不同于 \(U=Y\) 的反样本短 Kl 核，也不使用两个自由整数的改写。保留真 \(X,Y,p,Q\) 和原中心，**不将四角充分式当作已证**。使用 #417 §§2–4、#476 §2、#572(1) 书面输入；第 3 节的逐投影六矩与《31.16 三素支的两个真实射影》同法，但本处有真实余类重数 F。
+
+## 1. 一个严格短于右素数的物理窗
+
+在 \((x,y,z,\pi,\eta)=(.166098,.275288,.275554,.499582,.061696)\) 各 \(\pm.000010,\ w=1-x-y-z\) 代表盒，右 \(b_{\rm orig}=p Q\) 两枚真素数，\(j_0=\log_A p\in(.166050,.172850)\)。起初 \((n b_{\rm orig}e,A)=1\)，\(n=XYZW\)，原对数、\(\mu(e)\)、格端点和 \(D_{b_{\rm orig}e}(n)\) 不变。按 #306 §4 先分离所需比较。取
+\[
+ U=XY\asymp K,\quad m_{\rm orig}=Z W\asymp M_0,\quad
+ l=Q e\asymp L,\quad p\asymp P,\quad
+ F=K/L,\quad H\asymp_{\log}L P^2/M_0,\qquad J=P^2/H .
+\]
+以 \(\nu=x+y,\ q=\pi+\eta,\ f=\nu-q+j_0,\ h=\nu+j_0+q-1,\ r=2j_0-h\) 记指数，\(\lesssim\) 允许任意小幂。各盒端的宽界为
+\[
+\begin{gathered}
+ .441366\le\nu\le.441406,\qquad .046118\le f\le.052998,\qquad
+ .168674\le h\le.175554,\qquad .163346\le r\le.170226,\\
+ .002624\le h-j_0=j_0-r\le.002704,\quad
+ 1+f-6j_0\ge.015818,\qquad 3r-f\ge.443880 .
+\end{gathered}                                                     \tag{1}
+\]
+因此 \(H>P\)，而 \(F,J<P\) 均有固定幂余量。\(K^2 J\asymp_{\log}A F\)，\(K^2P^2=(K P)^2\)。
+
+沿用 #417 §§2–4 的分步证明，不用该文 (2) 的整格范围。两枚左槽均为真素数，\(.529<q<.5625,\ 0<f<.1336,\ q+f<2/3\)，足以覆盖第一次 Cauchy、单位类方差、混合与双中心、大公因子和相同左积。右内列是单素数，故小公因子即 1。交换副本后，左两份 \(c,D\asymp K\) 为两枚真素数的乘积，
+\[
+                c-D=l g,\qquad 1\le g\ll_{\log} F,\qquad(c,D)=1 .
+\]
+若有共同素数，它只能整除 g，矛盾。右两份 p 槽重新记作 \(b,t\)（均在 P 尺度），互异，原单位为 \((D t,c b)=1\)。\(c,D,b,t\) 都与 A 互素。Poisson 非零频率后按 #476 §2 在 \(b/P,t/P,a/H\) 分离实相位及帽，因 \(A H/(K L P^2)\asymp_{\log}1\)。每模式需估
+\[
+ \sum_{D,l,g}\alpha_{D,l,g}
+ \sum_{b,t:(D t,c b)=1}\lambda_b\gamma_t
+       \sum_{a\ne0}\psi(a/H)\mathrm e_{c b}(A g a\overline{D t})
+                 \ \lesssim\ K^2 P^2 A^{-\epsilon_0}                 \tag{2}
+\]
+的模，某 \(\epsilon_0>0\) 即够。这里 \(D,l,g\) 是真实外位置，\(c=D+l g\)，外重数为除数级。\(l\) 已过第一次 Cauchy，并非仍带真实 \(Q e\) 分解；不会在符号和里再强加分解。各真素数槽先分离，全实轴光滑紧支帽 \(\psi\) 及固定阶导数代价至多对数幂，\(\lambda_b,\gamma_t\) 对所有位置共用。真小列可用分部及原模式恢复；不能在这里使用任意的 b,t 联合权。
+
+## 2. 交叉重复及两枚真掩码
+
+原单位并不排除 \(b\mid c\) 或 \(t\mid D\)，先单独处理。固定一个 b 后，对每 t 在 a 上补零并 Poisson。命中的整数 n 满足
+\[
+               t n\equiv A g\bar D\bmod c b,\qquad
+                  |t n|\lesssim cb\,P/H .
+\]
+这里可先以任意充分小幂加宽，余尾按 Schwartz 衰减任意负幂。因 \((A g,c b)=1\)，\(t n\ne0\)，且由 (1) 只可能有常数个整数 \(t n\)，每个只付除数重数。故固定 b 后全部 t 的绝对模费用至多 \(\lesssim H+P\)，后一项来自扣零频。固定 t 时先用
+\[
+ \mathrm e_{c b}(A g a\overline{D t})
+   =\mathrm e_{D t}(-A g a\overline{c b})
+      \mathrm e(A g a/(c b D t)).
+\]
+实移位在 \(a/H\) 尺度至多固定对数幂，仍有 \(b n\equiv-A g\bar c\bmod D t,\ |b n|\lesssim Dt\,P/H\) 的同界。对原外位置 \(O_{\log}(K^2)\) 个（或除数幂费用），每份交叉只有 \(O(1)\) 枚可能素数。其并集及交集均可按此删去，归一化 \((H+P)/P^2\lesssim A^{-.16334}\)。
+
+现在 X 的两份及 b,t 四枚全异，Y 的尺寸明显更大。对素数独立三染色，X 的两份取第一色，b 第二色，t 第三色，再取期望乘 \(3^4\)。在每个结果中，b,t 不再需要依赖 \(c,D\) 的排除；b,t 仍取不整除 A 的真素数。
+
+由 \((D,l)=1\)，取
+\[
+ 0\le Y_0<D,\quad l Y_0\equiv A\bmod D,\quad m_0=(A-lY_0)/D,\quad
+ m_i=m_0-l i,\quad Y_i=Y_0+D i,\quad
+ Z_{g,i}=g m_i-Y_i=Z_{g,0}-c i .
+\]
+\(Y_i,m_i\) 此处是新坐标，不是左槽 Y 和原 \(m_{\rm orig}\)。逐行有
+\[
+  Dm_i+lY_i=A,\qquad cY_i+D Z_{g,i}=Ag,\qquad
+                           Y_i+Z_{g,i}=g m_i .                       \tag{3}
+\]
+在每个真实位置，\(Z_{g,0}\equiv A g\bar D\bmod c\)。全部 \(a\in\mathbb Z\) 的 Poisson 为
+\[
+ H\sum_{i\in\mathbb Z}\mathbf1_{b\mid Y_i}\mathbf1_{t\mid Z_{g,i}}
+          \widehat\psi\big(H(i-Z_{g,0}/c)/(bt)\big).
+\]
+确实 \(Z=t n,\ n\equiv A g\overline{D t}\bmod c b\) 与两整除等价，且 \(-Hn/(cb)=H(i-Z_{g,0}/c)/(bt)\)，采用 \(\widehat\psi(\xi)=\int\psi(x)\mathrm e(-\xi x)\,dx\)。
+
+令 \(D_p(v)=\mathbf1_{p\mid v}-1/p\)。以 \(D_b+1/b,D_t+1/t\) 分别展开；双均值由 Poisson 恰等于 \(\psi(0)\)，因 \(bt/H\to\infty\) 且 \(\psi\) 紧支，完全抵去补零。只剩两条单中心和一条双中心。取任意充分小的固定 \(0<\xi<.0002\)，\(M=\lceil J A^\xi\rceil,\ I=[-M,M]\cap\mathbb Z\)；\(|Z_{g,0}|/c\ll_{\log}J\)，尾可任意小。在 \(b/P,t/P,Z_{g,0}/(cJ)\) 上加矩形光滑截断作 Fourier 反演，剩下 i 的系数 \(w(i/J)\) 与 g 分离，各模式上界及沿 i 的总变差至多固定对数幂乘可积包络。因为 \(\widehat\psi\) 是 Schwartz，所有需要的导数及 i 方向多一次导数有同样界。以下固定模式，仍用 \(\lambda_b,\gamma_t\) 记共同权。
+
+## 3. 两条单中心
+
+两条单中心中，另一素数的调和权总费至多对数幂。第一方向由 \((D,Y_0)\) 读出 \(l\equiv A\bar Y_0\bmod D\)，长度 \(L<D\)，故真实重数至多 \(\lesssim F\)。第二方向由 \((c,Z_{g,0}\bmod c)\) 读出 \(l\equiv -A\overline{Z_{g,0}}\bmod c\)，因为 \(D\equiv -gl\bmod c,\ (g,c)=1\)，同样有 \(\lesssim F\) 的真实重数。这里没有声称逐点重数为除数级。
+
+每方向用 \(n\asymp K,\ 0\le z<n,\ (z,n)=1\)，并取
+\[
+ B(n,z)=\max_{I'\subset[-C_1 M,C_1 M]}
+       \left|\sum_{i\in I'}\sum_{\substack{p\asymp P\\p\nmid n}}
+                  \theta_p D_p(z+n i)\right|
+\]
+其中 \(I'\) 为整数区间。通过分部求和及 \(Z_{g,0}\) 的整平移、i 的换号，它覆盖两个单中心。固定 \(C_1\) 足够大，真实行上的 \(p\nmid n\) 由染色保证。按《31.16 三素支的两个真实射影》逐投影六矩同法，
+\[
+                 \sum_{n\asymp K}\sum_{z\bmod n}^* B(n,z)^6
+                              \lesssim K^2 M^3 .                    \tag{4}
+\]
+为核尺度，取 \(z'=z+j n,\ 0\le j<M\)，扩大区间固定倍数后每份最大值仍覆盖。固定子区间长 V，在模 p 的有限斜率上，函数
+\(\sum_{i\in I'}\theta_p D_p(z'+n i)\) 只看 \(z'/n\bmod p\)，无穷远置零；i 的模 p 类互异，故本原且平方均值 \(O(V/P)\)。以 \({\rm diag}(\sqrt M,1/\sqrt M)\) 取半径 \(O(K\sqrt M)\)，#520(2)、#572(1) 的 \(m=3\) 给六次和
+\(\lesssim(K^2 M+P^6)V^3\lesssim K^2 M V^3\)，末步用 (1)。每层 \(O(M/V)\) 个二分节点，先同层六次相加再对层求和，除以 M 个代表，得 (4)。
+
+Hölder、总真实位置 \(\lesssim K^2\)、重数 F 后，每条单中心除以 \(K^2P^2\) 至多
+\[
+        \lesssim\frac{F^{1/6}\sqrt M}{J}
+              =A^{-(3r-f)/6+\xi/2+o(1)}\lesssim A^{-.0738}.
+\]
+
+## 4. 唯一一个有真素数掩码的矩阵
+
+对每个 \(D,l\) 定义
+\[
+ V(z)=\sum_{t\asymp P}\gamma_t D_t(z),\quad
+ \mathsf M_{g,i}=V(Z_{g,i}),\qquad
+ \mathcal G_{D,l}=\{\,1\le g\le F_*:(D+gl,A)=1\,\},\quad i\in I ,
+\]
+\(F_*\ll_{\log}F\) 取足够大的上界。矩阵可先只取真实的行。另一端 \(\sum_b\lambda_b D_b(Y_i)\) 只依赖 i 和 \(D,l\)；\((Y_0,D)=1\) 保证 \(Y_i\ne0\)，故它至多除数级。实帽已分离，所有真实外权在 g 端。由矩阵算子范数及 \(\|\mathsf M\|_{\rm op}^4\le\mathrm{tr}((\mathsf M\mathsf M^*)^2)\)，式 (2) 双中心的模除以 \(K^2P^2\) 至多
+\[
+ \lesssim \sqrt{\frac{M}{J}}\left(
+ \frac{\displaystyle\sum_{D\asymp K,\ l\asymp L\atop (D,l)=(D,A)=1}
+     \mathrm{tr}((\mathsf M\mathsf M^*)^2)}
+                       {K L F^2 J^2}\right)^{1/4}.                 \tag{5}
+\]
+核算时先取 \(H\sqrt{F M}\sum_{D,l}\|\mathsf M\|_{\rm op}\)，再用 \(K L F=K^2\)、\(H J=P^2\)。此处 (5) 右侧可把 \(D,l\) 放到全部所示整数，原行扩到 \(\mathcal G_{D,l}\)，因为加行使 \(\mathsf M^*\mathsf M\) 按半正定序增大。没有在原有符号和中丢掉 \(\lambda_D,\lambda_c\)。扩表仍有 \(Z_{g,i}\ne0\)：否则 \((D+gl)m_i=A\) 与 \((D+gl,A)=1,\ D+gl>1\) 矛盾。故 \(V(Z_{g,i})\lesssim1\)。
+
+对固定 \(D,l,t\)，条件 \(t\mid Z_{g,i}\) 在 \(\mathcal G_{D,l}\times I\) 是一个部分置换，每行及每列至多命中一次。同一行两次命中，由 \(2M<t\) 得 \(t\mid D+g l\)，再用 \((D+g l)m_i-l Z_{g,i}=A\) 矛盾。同列由 \(F_*<t\) 得 \(t\mid m_i,Y_i\)，也与 \(t\nmid A\) 矛盾。并且四角行列式为
+\[
+  Z_{g,i}Z_{g',i'}-Z_{g,i'}Z_{g',i}=A(g-g')(i-i').
+\]
+
+展开 (5) 的迹。\(g=g'\) 或 \(i=i'\) 先按逐点界支付；除以 \(K L F^2 J^2\) 为
+\(\lesssim (M/J)^2(1/F+1/M)\)。
+其余矩形，任意指定的两角 \(v,v'\) 共用同一 t 时，
+\[
+ \sum_t |D_t(v)D_t(v')|
+       \lesssim \#\{t:t\mid v,\ t\mid v'\}+P^{-1}.
+\]
+另外两角各用 \(\sum_t|D_t|\lesssim1\)。相邻角的共同命中为零；对角先定一角及其常数枚 t，再定另一行，则另一列唯一。故所有重标记合计相对费用
+\(\lesssim(M/J)^2(P^{-1}+1/M)\)，重合类型的并集用绝对值覆盖即可。与 (5) 的额外 \(M/J\) 费用合并后仍有固定幂余量。
+
+**尚需估的单侧核心**仅为
+\[
+ \boxed{\displaystyle
+ \Re\!\!\sum_{D\asymp K,\ l\asymp L\atop (D,l)=(D,A)=1}
+ \sum_{g\ne g'\in\mathcal G_{D,l}}\ \sum_{i\ne i'\in I}
+ \sum_{t_1,t_2,t_3,t_4\ {\rm 两两不同}}
+ \gamma_{t_1}\overline{\gamma_{t_2}}\gamma_{t_3}\overline{\gamma_{t_4}}
+  \prod_{\alpha=1}^4 D_{t_\alpha}(z_\alpha)
+ \ \lesssim K L F^2 J^2 A^{-\delta},\qquad
+ \delta>2\xi .}                                                     \tag{6}
+\]
+这里 \(z_\alpha=(Z_{g,i},Z_{g',i},Z_{g',i'},Z_{g,i'})_\alpha\)，四枚 t 均为 P 尺度的真素数、与 A 互素。正性放宽已在 (5) 完成；不能在 (6) 再去掉 g、i 或 t 的限制而沿用同一上界。式 (6) 待证。
+
+### 复验
+
+以 \(30\le A\le90\) 的偶数、\(3\le D\le13,\ 1\le l<D,\ (D,l A)=1\)，取 \(t\in\{5,7,11,13\},\ t\nmid A\)，逐 \(1\le g\le4,\ -2\le i\le2\) 核了 3,716 个矩阵的 14,864 行，部分置换全部成立。再取同组另一枚 b，保留 \(b\nmid A,\ (D t,c b)=1,\ (c,A D)=1\)，逐个 \(i\bmod bt\) 比较物理两整除和 \(Z_{g,i}/t\equiv A g\overline{D t}\bmod c b\) 的唯一性，16,727 组均过。所有范围和指数用 \(10^{-6}\) 整数单位在 \(x,y,\pi,\eta,j_0\) 的 32 个盒端计算。未以有限测试代替解析 (6)。
+
