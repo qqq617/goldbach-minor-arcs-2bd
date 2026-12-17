@@ -710,3 +710,9 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒真实分解 ℓ 比较：可逆剩余类四矩升级
 
 [可逆类四矩](FirstBoxFactoredEllUnitMoment.md)及[精确检查](check_first_box_ell_unit_moment.py)利用实际 `(A,j)=1`，先在原 `x` 单位类上置换为 `A/x` 才能用 #522，真实全能量从 N²S⁶K² 降到 N³S⁵K²。三条独立比较分别改进到实际 δ≥A^.0054、线性 |H_p|≥A^.0007√G、二次局部短位移 ≤A^.2291；不把三者掩膜叠加。δ=1 的全 Parseval 对其真实短窗仍有 K²/S 的剩余损失，平响应和大位移未闭合。
+
+### 第一盒两条独立比较：完整双整除商和较大频率 gcd
+
+[全部双整除商](2026-12-17-first-box-reciprocal-full-double.md)及[检查](check-first-box-reciprocal-full-double.py)：在原普通异放大因子的中心化比较，覆盖全部真实非零 ab|m，不再限制约化 r 为旧短带；先恢复真整数位置及除数，再区分真实开启门与其非主常项幅度，严格余量 .006240。单整除一般长商和两者都不整除的一般商仍开。
+
+[真实移后 gcd](FirstBoxFactoredEllLargeGcd.md)及[检查](check_first_box_ell_large_gcd.py)：在独立的分解 ℓ 线性表上覆盖 (v,p)≥A^.0054。真局部素幂递降、限制乘积的完整单位提升和固定排除素数后的 #522 给出 .0000575 最小余量。δ>1 时限制的是实际移后频率 v，不是 ν，且不把该线性掩膜用于二次位移式。单位与小 gcd 的稠密短窗仍开。
