@@ -436,3 +436,11 @@ At exact shifted Λ=0 with cₖ not dividing ℓ, retain the true directed J₁�
 ### Stronger widened smooth-p norm: joint singleton low-digit bound
 
 The positive enlarged M norm itself pays K≤A^.0966, including k=±1 and nonunit nonzero projective coordinates, by exact A-content splitting, joint primitive lattice multiplicity and the pinned singleton #516 maximal fourth moment. This is useful inside that stronger norm and is not a widening of the already larger original linear low-k range. [Note](2026-12-18-first-box-smooth-p-positive-low-k-singleton-projective.md) · [checks](check_first_box_smooth_p_positive_low_k_singleton.py).
+
+### #478 actual mixed neutral prime-power lift without a globally unit column
+
+Split the genuine c lift into whole prime powers based on which J quotient is locally a unit. Both columns remain sparse and the true density unchanged. This proves the exact Λ=0 shifted nonzero mode for c≤A^.000700 with H≤A^.006 g₀^(4/3), or any actual c with the separate H≤A^.006 e^(4/3) constraint. No global unit requirement and no bound for the generic Λ≠0 bulk. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-mixed-lift.md) · [checks](check_478_uncut_common_two_address_nonzero_mixed_lift.py).
+
+### Native primitive positive smooth-p: exact signed Ramanujan weights
+
+At the initial positive enlargement retain the true original (p,k)=1 gate. Actual p completion then compresses the digit band to a signed Ramanujan-weighted three-factor product. In this different norm both zero/nonprimitive positions and every expanded local multiplicative principal term are paid, with literal ±1 handled by the independent M-only short range. Generic true-unit m with all three centered factors stays open; no mask transfer. [Note](2026-12-18-first-box-smooth-p-ramanujan-primitive-principal.md) · [checks](check_first_box_smooth_p_ramanujan_primitive_principal.py).
