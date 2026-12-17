@@ -18,3 +18,7 @@
 
 - [原线性大素数整除轴](2026-12-17-first-box-native-j-pre-cauchy-digit.md)、[同真长/短素数交集](2026-12-17-first-box-native-j-unit-gamma-overlaps.md)、[GRH 下的真大素数乘法主项](2026-12-17-first-box-native-j-unit-gamma-principal.md) 分别独立核对。
 - [同一真表 own/opposite 联合缩减](2026-12-17-first-box-native-j-joint-ordinary-markers.md) 保持小尾真实类。尚余两类真素数均不同、两物理频率均在 cP₀P₁P₂ 为单位的非主有号相关。此结论不移到另一个 R=P₀ ridge。
+
+### A：实际 r 局部的单行极点门
+
+[真六环的个别模块 r 行极点为零](2026-12-17-first-box-prime-column-individual-r-poles.md)可在已核对的同一真全存、全中心比较中同时排除。真秩一短格的余量 .002295；与真左右有理分母选择均用严格混合矩形细分。未估模块 u 轴、合计极点为零或各局部系数均非零的有号主件。
