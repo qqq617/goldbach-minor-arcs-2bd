@@ -248,3 +248,7 @@ In the same specific unit/noaux/trivial-terminal/Hecke-one moderate-Hankel near-
 ### First-box output-projected route: exact reconstruction of the original marked-unit residual
 
 All local correction branches after double physical output projection are paid through their own true projective moduli, with simultaneous k-unit selection by exact P₀-multiple subtraction. The sole remaining branch is both genuine marked left equalities and both true hits, precisely the original marked-unit #517 nonzero term; this is a rigorous return to the genuine raw residual, not a new estimate or an import of previous covariance masks. [Note](2026-12-17-first-box-centered-branch-reconstruction.md) · [checks](check-first-box-centered-branch-reconstruction.py).
+
+### #478 scoped right completion: joint marked index and effective conductor
+
+In the identical ordinary unit/noaux trivial-terminal Hecke-one moderate-Hankel row, true D=(k,mL) simultaneously shortens the nonzero k count and removes squarefree local factors; the original g wave has genuinely reduced period rr′/(D,rr′). Retaining the partial period pays m/D≤A^.190 or, independently, D≥A^.223 for all m. This extends the separate smaller-conductor and large-D cuts but does not touch genuine unit-k larger-m sign. [Note](2026-12-17-478-native-holo-rankone-effective-f-joint-marked-right.md) · [checks](check_478_rankone_effective_f_joint_marked_right.py).
