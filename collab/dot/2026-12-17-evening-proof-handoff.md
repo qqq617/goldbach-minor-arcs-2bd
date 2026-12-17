@@ -284,3 +284,7 @@ In the actual 0968/ecff Gram, after the verified repeated/zero, near determinant
 ### #478 whole new common high-Z branch
 
 Reopening the two actual common columns with full κ2 Bessel weights and both Hecke joins gives genuine integer carriers and a large-argument radial cap on h₁h₂−A_b. Preserve every left unit-digit inclusion-exclusion arm, including uniquely recovered omitted coordinates and two distinct nonzero-product zero-carrier tests. The whole final common mixed high-Z≥A^.002 branch is paid, including f that shares r or t and all arguments/characters. This is independent of older high-X and f₀ cuts. Ordinary new Z with large unselected final f₀ remains open. [Note](2026-12-17-478-native-holo-uncut-common-high-Z.md) · [checks](check_478_uncut_common_high_Z.py).
+
+### Type I independent physical Gram: short primitive rational product ratios
+
+Extend the simultaneous raw product class to actual aQ₁≡dQ₂ modulo both u and R with primitive signed pair height ≤A^.038, in the same disjoint old order. Factor the exact left axis rather than paying T² there, and use the genuine last-digit lattice for nonzero left phase; worst strict linear margin .000360. The genuine high-height complement and other Gram norms are not transferred. [Note](2026-12-17-first-box-type-i-product-ratio.md) · [checks](check_first_box_type_i_product_ratio.py).
