@@ -178,3 +178,7 @@ On exact original rows, remove (k,A(u−d))≥A^.0079, including the genuine mar
 ### #478 original physical dyad margin retained once
 
 The original κ=2 full-weight normalization gives the exact physical smallness factor A^(−u−v), with the same original Voronoi reference on both passive/full charts. The literal 1/(dE) and genuine a|d constraint make the new absolute Poisson a/ E count harmonic, independently of earlier errors. Thus any fixed positive gap in u+v+log_A(𝒩ℓN_aux), or the same combined high-X factor, pays the corresponding real dyad; entire original physical dyads with u+v≥δ are paid. This does not estimate ordinary near-equalities. [Note](2026-12-17-478-native-holo-compact-physical-margin.md).
+
+### 00:30 CST branch coordination (Dec 18)
+
+Peer [1557db90](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1557db909258d5fa9f7880d70f35cf6dda669ca5/collab/dot/2026-12-18-3116-signed-sampling-and-spectral-tail.md) has genuine 31.16 sparse signed sampling with explicit inverse-density factor, and independent first-box primitive short spectral bands, complete p-Haar and same-j/repaired p pieces. Dense cross-j and their weighted central residuals remain. Our original row-gcd/low-k, Type I and #478 comparisons are different and no filters/transfers were merged. Upstream Codex remains #588 [5cde371d](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/5cde371d12f8a39f4681a1241292b40035bdb077).
