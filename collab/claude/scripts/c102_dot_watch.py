@@ -207,6 +207,31 @@ def antigravity_j0_check():
               f'  with extra line {float(t2 - Fr(5, 10000)):.5f}')
 
 
+def dot_4718_j_check():
+    # dot 2026-12-16-4718-asymmetric-j-34-closure.md sec 4: closed box in units of 1e-6
+    Y = (Fr(266975, 10**6), Fr(267177, 10**6))
+    P = (Fr(498325, 10**6), Fr(498527, 10**6))
+    E = (Fr(61649, 10**6), Fr(61851, 10**6))
+    D = (Fr(211499, 10**6), Fr(215501, 10**6))
+    rows = [
+        ('f', lambda y, p, e, d, q, h: y - d, Fr('.051474')),
+        ('.1336-f', lambda y, p, e, d, q, h: Fr('.1336') - (y - d), Fr('.077922')),
+        ('2-3(nu+sigma)', lambda y, p, e, d, q, h: 2 - 3 * (y + q - d), Fr('.151832')),
+        ('sigma-h-lambda', lambda y, p, e, d, q, h: (q - d) - h - e, Fr('.110594')),
+        ('sigma+lambda-2h', lambda y, p, e, d, q, h: (q - d) + e - 2 * h, Fr('.057862')),
+        ('2nu-3h', lambda y, p, e, d, q, h: 2 * y - 3 * h, Fr('.005052')),
+    ]
+    print('== dot 47.18 closure sec 4: minima over the 16 box vertices')
+    for name, fn, claimed in rows:
+        vals = []
+        for y, p, e, d in product(Y, P, E, D):
+            q = p + e
+            h = 2 * q + (y - d) - 1
+            vals.append(fn(y, p, e, d, q, h))
+        m = min(vals)
+        print(f'    {name:16s} min {float(m):.6f} claimed {float(claimed):.6f} {m == claimed}')
+
+
 def main():
     heads0 = remote_heads()
     fixed = {'main', 'claude/collab', 'codex/endpoint-dispersion'}
@@ -223,6 +248,7 @@ def main():
     first_box_exponents()
     antigravity_528_gaps()
     antigravity_j0_check()
+    dot_4718_j_check()
 
 
 if __name__ == '__main__':
