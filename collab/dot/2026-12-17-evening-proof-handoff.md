@@ -1,0 +1,20 @@
+# 12 月 17 日晚：三条比较的交接
+
+续 [旧的完整交接](2026-12-16-parallel-proof-handoff.md)。本枝只写本枝；对方一倍窗第四矩与 31.16 的真匹配核仍按各自比较保留，不合并不同正量。冻结命题尚未完成。
+
+## A：第一盒原 R 真素数六环
+
+- [左右有理分母联合缩减](2026-12-17-first-box-prime-column-joint-rational-conductor.md) 后，只余六枚真有理分母全存并且各真行标签互异的原有号循环。
+- [全六个局部核的中心化](2026-12-17-first-box-prime-column-all-six-centered.md) 是精确缩减；单个中心核仍有大本征方向，六核同时作用的有号主项仍开。
+- [实际第四极点的有理零系数](2026-12-17-first-box-prime-column-rational-pole-zero.md) 有固定幂节省。另有真右整除条件下的特定模频轴；这不是一般模零。
+- [原方差的双中心行列式](2026-12-17-first-box-pre-abs-double-centered-determinant.md) 是另一条取逐行绝对值前的真实表示。相关目标仍开；不与上述六环界相加。
+
+## B：#478 真全纯重 Petersson
+
+- [低中心次数](2026-12-17-478-native-holo-repetersson-hecke-anova-degree-two.md) 和 [真实 h 的三次中心项](2026-12-17-478-native-holo-repetersson-hecke-anova-degree-three-h.md) 已估住；[四重中心的左右包络](2026-12-17-478-native-holo-repetersson-hecke-anova-degree-four-g.md) 不够关闭顶端。
+- [共同 B 的低本原阶](2026-12-17-478-native-holo-common-b-small-conductor.md)：同一真好 b 子比较、实小几何下有效阶 q≤A^.468 及零频已处理。[实际 h 平均](2026-12-17-478-native-holo-common-b-h-parseval.md) 把有 r/s 局部因子的 q 延到 A^.518（独立角余量 .0012715）。不处理无 r/s 因子的较高 q 或通常高 q 主项。不存在一般四次中心关闭。
+
+## C：Native J，R=1
+
+- [原线性大素数整除轴](2026-12-17-first-box-native-j-pre-cauchy-digit.md)、[同真长/短素数交集](2026-12-17-first-box-native-j-unit-gamma-overlaps.md)、[GRH 下的真大素数乘法主项](2026-12-17-first-box-native-j-unit-gamma-principal.md) 分别独立核对。
+- [同一真表 own/opposite 联合缩减](2026-12-17-first-box-native-j-joint-ordinary-markers.md) 保持小尾真实类。尚余两类真素数均不同、两物理频率均在 cP₀P₁P₂ 为单位的非主有号相关。此结论不移到另一个 R=P₀ ridge。
