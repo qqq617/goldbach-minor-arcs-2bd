@@ -6121,3 +6121,303 @@ function cert(){
 console.log(cert());
 ```
 
+
+
+## 09:04 交接：31.16 二素、三素各有当次正平方的实质分支界
+
+- **真二素的新辅助素数路线。** 在第一次平方前按 #335 选模 \(a\) 的左类，第二平方时把真 \(a\) 和左标记 \(s\) 都留在内部。独立复核后，均值、同 \(a\)、同 \(s\) 及交集均有幂余量。扩大到 #417 只发生在全类非负平方，\(J_0=P G\)；相对最弱指数 −.007797。双异的主项仍保留 \(s\equiv ct/(db)\pmod a\)，右 \(b,t\) 的真实标签不能删。
+- **真三素把 \(g\) 移入第二平方。** 保留实际真长素数 \(t\)，独立复核后同 \(g\)、同 \(t\) 的整支均可付，归一相对第二平方至多 \(A^{-.001984}\)，包括右两素数等尺度。关键是从指定 CRT 数 \((U,\rho)\) 而非按斜率重数猜省，固定 \(\gamma\) 背靠完整模 \(u\) 的正交和真实 \(k\bar\ell^3\)。这不是原线性整支余量；异 \(g\) 且异 \(t\) 的实际主项未证。
+- 两稿是各自支集上的新平方，不能把对角支付移到前一批 XY 转置或 PQR 另一正平方。第一盒仍攻不同放大素数下的真实联合相位；并行分支仍以 \(\texttt{5cdd0c8bd}\) 为目前核过的末端，没有新分工冲突。47.18 的条件闭合状态不变。
+
+# 31.16 真双素：把辅助素数和左标记一起放进第二平方
+
+这是《31.16 的原始格：整数提升后的无尾二素数和三素数》中真双素项的独立路线；不使用双自由整数或 XY 反向补全，不是 #440 的同时放大。依赖 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 下 #335 §§2–3、#404 §2、#417 §§2–5、#301、#295、#306 §4 的书面输入。**只证下面正平方中同一辅助素数、同一左标记及一个均值的付款；双异项待证。**
+
+## 1. 尺度
+
+固定大偶数 A，\(x,y,z,\pi,\eta\) 为 \((.166098,.275288,.275554,.499582,.061696)\) 各 \(\pm.000010,\ w=1-x-y-z,\ q=\pi+\eta\)。原右双素为 \(p Q,\ j=\log_A p\in(.166050,.172850)\)，小素数 p 和长素数 Q 都是真素数。取
+\[
+ U=X Y\asymp N,\quad m=Z W\asymp M,\quad
+ l=e Q\asymp L,\quad p\asymp R,\quad
+       D=A^x,\quad S=A^y,\quad N=D S .
+\]
+等号按物理格的实际尺度取，代表指数有一致 \(o(1)\)，以下 \(L\) 不是对数。原 \((\log(pQ))\mu(e)\)、左端权、端点及指定标签按 #306 §4 在第一次平方前分离，保持 \((m U l p,A)=1\)和
+\(D_{lp}(mU)=\mathbf1_{lp\mid A-mU}-\mathbf1_{(mU,lp)=1}/\varphi(lp)\)。各列实际表示数至多除数级。记
+\[
+ F=N/L,\quad H\asymp_{\log}L R^2/M,\quad
+ C=N R,\quad D_*=D R=C/S,\quad
+ f=x+y-q+j,\quad h=2q+f-1,\quad
+ \alpha=.035,\qquad P=A^\alpha .
+\]
+用 \(\lesssim\) 允许任意预定小幂，仅在有固定余量处使用。逐端有
+\[
+\begin{gathered}
+ .046118\le f\le .052998,\quad .168674\le h\le .175554,\\
+ f-\alpha\ge .011118,\quad 2\alpha-f\ge .017002,\quad
+                  1-\alpha-\tfrac32(q+f)\ge .043616 .
+\end{gathered}                                                     \tag{1}
+\]
+所以 \(P<F<P^2,\ H<S,\ P R\) 可以大于 D，不作 \(R<D\) 的假设。
+
+## 2. 第一次平方
+
+对每个 l，在 \(P<a\le 2P\) 中对不整除 \(A l\) 的素数 a 取等权平均，按 \(U\bmod a\) 分组。因
+\(\sum_a(a-1)/(\#\mathcal A_l)^2\ll\log P\)，外 Cauchy 平方费用 \(\ll M L(\log A)^{O(1)}\)。用 #417 §2 的单位解放大到 \(l\) 与 \(m\) 光滑大权，保留 \(a\nmid l\)；\(a\) 小于所有真素数 \(X,Y,p\)，不必再删交叉。方差目标为 \(M N^2/L\) 乘任意负对数幂。
+
+这里列出三处条件核对，避免将 #404 的指数窗直接搬来。
+
+* 两份右内素数 t,b 相异时，#417(3) 给出每个 \(U\bmod a\) 类内模 l 的单位均值方差。先不删与 t 或 b 有公因子的左标签；逐行减均值后求和至多模 \(al\) 的单位类全方差。由 \(P L/N\le A^{-.011118+o(1)}\)，且 \(al\) 的表示数 \(O(1)\)，#417 §2 的大筛及小导子法适用。恢复删除时一列至多损 \(\lesssim N A^{-.16605}\) 个标签（t 与 X 可能同尺度），每模 \(al\) 的一类至多 \(\lesssim 1+N/(PL)\) 个；用全类平方范数和 Cauchy 即有固定幂节省。也可在模 l 上按 #417 的删项估计额外乘 \(P\)，仍有固定幂节省。
+* 相同右素数时 \(l t\gg N\)，相容必有两份左积相同。相同左积的真项按 #417 §3 在 \(A-mU\ne0\) 上数除数，真周期按调和和，最多另费 \(P\)；相对费用 \(\lesssim P/F\)。相同 t 的完整周期中三个中心的费用 \(\lesssim P/R\)。混合与双中心的非零误差可逐 a，混合项相对 \(\lesssim P R\sqrt{N R}/M\)，指数 \(\alpha+1.5(q+f)-1<0\)；双中心 \(\lesssim P/M\)。混合项上的 \(a\nmid l\) 由容斥写成两条倍数列，a 与 #417 §3 所用模数 \(U_1t'\) 互素；\(U_1\equiv U_2\bmod a\) 只减标签，不改变补全。
+* 对剩余真乘积减真周期，两份左积写成 \(u>d_0s\)，\(d_0\asymp D,\ s\asymp S\)，并有 \(u-d_0s=l a g\)；反向交换。此时在这个差式下可补进 \(a\mid l\)。按 #404 §2，真项固定 \(m,u\) 先取 \(l\mid A-mu\) 再取 \(a\mid l\)，第二份左积至多 \(O_{\log}(1+N/(PL))\) 个，其他真标签仍按移位除数合计。周期按 \(a\mid l\) 的 \(O(L/P)\) 个 l 和同样的相容数。两者相对 \(\lesssim 1/F+1/P\)。补入的只是差为 \(al\) 倍数的项，并未使用 \(a\mid l\) 时原 CRT 自动给出该差的说法。
+
+因此 \((u,d_0s)=1\)，否则共同素因子须整除 \(ag\ll F\)，与 (1) 矛盾。写 \(c=u b,\ d=d_0 t\)，单位限制由 #417 §4 恰为 \((c,d s)=1\)，允许 \(b\mid u\) 或 \(t=d_0\)。在 m 上 Poisson，非零模式只须在 \(C^2\) 上省幂。相位是
+\[
+                {\rm e}_c(A g a h_1\overline{d s}),\qquad h_1\ne0.
+\]
+把 \(g\asymp G\ll F/P\) 分块。依 #417 §4，\(l=(u-d_0s)/(ag)\) 给出的条件、实相位及帽在 s 上总变差为至多对数幂，在 \(h_1/H\) 上保留同样的固定阶光滑性。对 s 使用长度 \(O(S)\) 的离散 Fourier 分离，系数在每个频次至多固定对数幂乘 \(1/(1+|k|)\)，来自有界变差的分部；随 \(h_1/H\) 的固定阶导数亦同。在频率轴上先乘固定光滑截断再按共同模式分离，故每模式的左标记权 \(\lambda_s\) 及全实轴光滑帽 \(\psi(h_1/H)\) 对下文全部外标签和全部 a 共用。离散分离可只做在光滑部分及区间指示上，真素性另留。其余有界系数 \(z_{\xi,a}\) 只依赖 \(\xi=(u,d_0,b,t,g)\) 与 a。各固定实模式和任意小幂的包络按 #417、#404 恢复。下式 \(\Lambda\) 只记这种共同的 s 和频率权：
+\[
+ \Lambda_{\xi,a,s}=\lambda_s\sum_{h_1\ne0}\psi(h_1/H)
+              {\rm e}_c(A g a h_1\overline{d s}) .
+\]
+在 \(s\) 上只保留真 \(s\nmid A c\) 及 \(s\equiv u\overline{d_0}\bmod g\)，记为 \(s\in\mathcal S_\xi\)。所有固定标签均保留 \((c,d)=1\)，\(t,b\) 不同，a 不整除 A。由 \(G<P\)，\((a,g)=1\)。
+
+## 3. 把 a 留在平方内
+
+外标签个数 \(\lesssim G C D_*\)，因为 \(u,d_0,b,t\) 已经确定 c,d，反向只有除数级种选法。对 \(\xi\) 用 Cauchy。只须
+\[
+ \mathscr W=\sum_\xi\left|\sum_a z_{\xi,a}
+     \sum_{s\in\mathcal S_\xi}\mathbf1_{a\mid u-d_0s}\Lambda_{\xi,a,s}\right|^2
+        \ll \mathscr D\, A^{-\delta},\qquad
+ \mathscr D=\frac{C^4}{G C D_*}=\frac{D_*^2 S^3}{G}.                  \tag{2}
+\]
+特别 \(a\) 未计入外标签。若先对 a 作 Cauchy，此好处即消失。
+
+设 \(J_0=P G\ll F\)，考虑同 a 的全类大权
+\[
+ \mathscr U=
+ \sum_{g,a}\sum_{(c,d)=1}w_1(c/C)w_2(d/D_*)
+ \sum_{i\bmod ag}\left|\sum_{\substack{s\equiv i\bmod ag\\ s\nmid A c}}
+                            \Lambda_{\xi,a,s}\right|^2.             \tag{3}
+\]
+在这里 \(\Lambda\) 只依赖 \(c,d,ag\)，\(\xi\) 的分解不再需要。每个 \(ag\asymp J_0\) 只有除数级重数，故可在非负和内扩大到 #417 §4 的所有类和全部 \(ag\) 整数。注意这一步**只用于 (3) 这种全类正平方**。同样定义 \(\mathscr U_s\)，在 (3) 中先对每个 s 取模方再求和。
+
+对 \(\mathscr U,\mathscr U_s\) 分别应用 #417 §5 的分步估计，以 \(D_*^2S^3/J_0\) 归一，未要求该文 (2) 原判据已经过线。\(J_0\ll F\) 的短端按其 \(J_0(F/J_0)^{7/64}\lesssim F\) 及带两次 \(J_0\) 的同式。用 \(y=\log_A S\)，正部 \(10y-27h,20y-67h\) 均为负，\(y<.314\)。改以 (2) 的 \(\mathscr D\) 归一，五项分别至多下列指数，末两行为同一项的两个分支：
+\[
+\begin{array}{c|c}
+ 2f+h-y-\alpha&-.028788\\
+ 2h-q-\alpha&-.245190\\
+ 3q+3.25f-1.75-y/2-\alpha&-.0666315\\
+ q+f+1.5y-1-\alpha&-.007797\\
+ q+1.25 f+y/2-.75-\alpha&-.0198455 .
+\end{array}                                                        \tag{4}
+\]
+\(\mathscr U_s\) 只需前三行。这里所有的 \(-\alpha\) 都来自 \(G/J_0=1/P\)，不是对 \(h_1\) 或 \(s\) 标签另加等分布假设。由此
+\[
+                 \mathscr U+\mathscr U_s\lesssim\mathscr D A^{-.007797}.
+                                                                    \tag{5}
+\]
+
+## 4. 先付均值，再同时去掉两种重复
+
+定义
+\[
+ B_a(\xi,s)=\mathbf1_{a\mid u-d_0s}-\frac1{a-1}.
+\]
+令 \(\mathscr W^0\) 将 (2) 中指示换成 \(1/(a-1)\)，\(\mathscr W^\circ\) 则换成 \(B_a\)。有 \(\mathscr W\le2\mathscr W^0+2\mathscr W^\circ\)。对 \(\mathscr W^0\)，固定 \(\xi\)，每个 a 上的和是对模 a 的 \(a-1\) 个单位类的平均。先在 a 上 Cauchy 付 \(O(P)\)，再按这些单位类取均方，系数 \(1/(a-1)\) 恰好付回。模 g 的类先固定，再扩大到所有类，故 \(\mathscr W^0\lesssim\mathscr U\)。
+
+在 \(\mathscr W^\circ\) 展开中：
+1. \(a=a'\) 的整组由 \(|V-\bar V|^2\le2|V|^2+2|\bar V|^2\) 和上面的均方界，至多 \(\lesssim\mathscr U\)。在此 \(V\) 指选中类的和，\(\bar V\) 指所有单位类的平均，不是复共轭。
+2. \(s=s'\) 的整组是按 s 合计的正平方。因为 \(s\nmid c\)，\(u-d_0s\ne0\)，故 \(\sum_a |B_a(\xi,s)|\lesssim1\)，按这个绝对值作加权 Cauchy。再用 \(|B_a|\le\mathbf1_{a\mid u-d_0s}+1/(a-1)\)，扩大到所有类，即得 \(\lesssim\mathscr U_s\)。
+3. 交集 \(a=a',s=s'\) 是非负和，只扣一次，亦有 \(\mathscr U_s\) 上界。
+
+因此给出一个真正保留规定类的充分目标：
+\[
+ \boxed{\ \Re\sum_\xi\sum_{a\ne a'} z_{\xi,a}\overline{z_{\xi,a'}}
+    \sum_{\substack{s,s'\in\mathcal S_\xi\\s\ne s'}}
+       B_a(\xi,s)B_{a'}(\xi,s')
+       \Lambda_{\xi,a,s}\overline{\Lambda_{\xi,a',s'}}
+               \ll\mathscr D A^{-\delta}.\ }                          \tag{6}
+\]
+这里 a 与 \(a'\) 都是真辅助素数，\(s,s'\) 都是真左标记。\(u,d_0\) 不能擅自换成 c,d；事实上规定类在模 a 上是
+\(s\equiv c t\,\overline{d b}\)，依赖 b 与 t 的真实因子标签。直接在不同 a 间作 Cauchy 只能给 \(P\,\mathscr U\)，第 4 行重新变成 \(+.027203\)，所以 (5) 不是 (6) 的证明。本文不把 (6) 和另一条 XY 轨道路线的对角付款相加。
+
+## 5. 端点复验
+
+以下程序按单位 \(10^{-6}\) 检查 32 个角及两个 j 端点。只验 (1)、(4) 的仿射算术，不是解析证明。
+
+~~~js
+function cert(){
+ let arr=[];
+ for(let i=0;i<32;i++){
+  let [x,y,z,p,e]=[166098,275288,275554,499582,61696].map((v,k)=>v+(i>>k&1?10:-10));
+  for(let j of [166050,172850]){
+   let n=x+y,q=p+e,alpha=35000,f=n+j-q,h=2*q+f-1000000,sg=y;
+   arr.push([f,h, f-alpha,2*alpha-f,1000000-alpha-1.5*(q+f),
+     133600-f,1000000*2-3*(q+f), sg-h, 27*h-10*sg,67*h-20*sg,
+     sg+alpha-2*f-h,q+alpha-2*h,1750000+sg/2+alpha-3*q-3.25*f,1000000+alpha-q-f-1.5*sg,750000+alpha-q-1.25*f-sg/2]);
+  }
+ }
+ return {min:arr[0].map((_,i)=>Math.min(...arr.map(a=>a[i]))),max:arr[0].map((_,i)=>Math.max(...arr.map(a=>a[i])))}
+}
+console.log(cert());
+~~~
+
+
+# 31.16 真三素支：把 g 移入第二平方，同一内长素数的整支
+
+承接《31.16 无尾三素支：在真实一类上去掉全部低阶中心》第 1 节 (1)，**直接从该式出发**，不先删除任何双中心或限制频率的单位性。本稿仅声称在下面这个新正平方内，同 g 或同 t 的全部项可付，异 g 异 t 仍未估完。使用 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #417 §§2–4、#476 §2、#306 §4 和前稿第 1 节的书面输入。
+
+## 1. 原权和新平方
+
+逐个固定充分大偶数 A，仍取
+\[
+ (x,y,z,\pi,\eta)=(.166098,.275288,.275554,.499582,.061696),
+        \qquad\text{每轴半宽 } .000010,\quad q=\pi+\eta .
+\]
+原无尾三素数 \(P<Q<R_{\rm p}\) 的指数都在 \([.166050,.167492]\)（容许一致 \(o(1)\)），\(p=\log_A P\)。这里重排字母：两份 \(Q,R_{\rm p}\) 分别写成 \(s,t\) 和 \(r,b\)，\(s,r\asymp T,\ t,b\asymp B,\ B\ge T\)（常数倍调整无关紧要），\(v=s t,\ w=r b,\ S=T B\)。取
+\[
+ N=A^y,\quad L\asymp P A^\eta,\quad F=N/L,\quad C=NS,\quad
+ H\asymp_{\log} L S^2/(A/N),\quad R=S/H,\quad K=N/R .
+\]
+L 是 \(\ell=P e\) 的尺度，不是对数；R 从此仅指 \(S/H\)。以 \(\sigma=\log_A S=\pi-p,\ \tau=\log_A T,\ \beta=\log_A B\) 记指数，舍去一致 \(o(1)\) 得
+\[
+ \begin{gathered}
+ .332080\le\sigma\le .333542,\quad .046080\le f=y-p-\eta\le .047562,\quad
+ .168616\le h=y+\sigma+q-1\le .170138,\\
+ .163404\le r_0=\sigma-h=1-y-q\le .163464,\qquad
+ \sigma-y-f\ge .009220 .
+ \end{gathered}                                                       \tag{1}
+\]
+下文 \(\lesssim\) 容许任意小固定正幂，作有界次变换后仍可小于最终余量。
+
+仍令 \(u>d\asymp N\) 为不整除 A 的真素数，\(d=d_g=u-\ell g,\ 1\le g\ll F\)，另一方向交换副本。两份 QR 的大公因子在前稿第 1 节已经付掉；因此 \((v,w)=1,\ (d_g v,u w)=1,\ (A,u w)=1\)。并有 \((u,\ell)=1\) 及 \(g\) 小于每个真素数。保留原中心处理后的同一非零频，真实比较与实帽模式按前稿共同分离，**在正负频相加后**记
+\[
+ T_{g,t}=\sum_{k\ne0}\psi(k/H)
+              {\rm e}_{u w}(A g k \overline{d_g s t}) .
+\]
+这里 \(\psi\) 是前稿的整条实轴光滑帽；导数和截断至多损对数幂。每个外模式可把真实权留作 \(a_{u,\ell,w,s,g,t}\)，不在支持者置零；以下同指标界仅需其绝对值 \(\lesssim1\)，但对异指标余项仍保留真实权。给定整数 \(\ell,w\) 的因数标签仅除数级，可保留在相应外坐标。对 \(u,\ell,w,s\) Cauchy，仅有 \(\lesssim NLST\) 个外标签，故所需正平方是
+\[
+ \mathcal E=\sum_{u,\ell,w,s}
+       \left|\sum_{g,t} a_{u,\ell,w,s,g,t} T_{g,t}\right|^2 ,
+ \qquad \mathcal D=NLST(FB)^2=C^2 F B.                               \tag{2}
+\]
+确实 \((NLST)\mathcal D=C^4\)，原目标是 \(C^2\) 上省幂。
+
+## 2. 同 g、常数与命中
+
+整条 k 轴 Poisson 给出
+\[
+ T_{g,t}=H\!\!\sum_{\substack{z\in\mathbb Z\\ d_g v z\equiv A g\ (u w)}}
+                 \widehat\psi(-H z/(u w))-\psi(0),                    \tag{3}
+\]
+此处 \(\widehat\psi(\xi)=\int\psi(x){\rm e}(-\xi x)\,dx\)。可截 \(|z|\lesssim N R\)，尾任意负幂；因 \(R<S\) 至多一个 z。固定 \(u,\ell,w,s,g\)，有
+\(t z\equiv A g\overline{d_g s}\pmod {u w}\)，且 \(|t z|\lesssim C B/H\ll C A^{-.002586+o(1)}\)，右边非零。因此仅除数多个 t 可命中。由此
+\[
+ \frac{|\mathcal E_{g=g'}|}{\mathcal D}
+     \lesssim\frac{(H+B)^2}{F B^2}\le A^{-.037904+o(1)}.
+\]
+在 \(g\ne g', t=t'\) 内，含任一常数的总相对费用
+\(\lesssim (B+H)/B^2\le A^{-.161962+o(1)}\)。剩余须数同 t 的双命中，每个费用 \(\lesssim H^2\)。
+
+## 3. 双命中：两个整数的压缩与真正的同斜率重数
+
+写
+\[
+ g=d_0 a,\quad g'=d_0 a',\quad (a,a')=1,\quad G=a-a'\ne0,\quad
+ d=u-\ell g,\quad d'=u-\ell g'.
+\]
+令 \(z,z'\) 为两份命中。模 u 同有
+\(v z\equiv v z'\equiv-A\bar\ell\pmod u\)，故
+\(z-z'=u j,\ |j|\lesssim R\)。两同余交叉相减给
+\[
+     w\mid A d_0 G-dd'v j .
+\]
+若 \(j=0\)，则 \(w\mid A d_0G\)，与 \((A,w)=1,\ d_0|G|<\min(r,b)\) 矛盾。再由 \(d v z\equiv Ag\pmod w\) 得
+\[
+ X=\frac{G z-a d' j}{w}\in\mathbb Z,\quad
+ |X|\lesssim M:=\frac{N F}{d_0 H},\quad
+ X\equiv\gamma j\pmod{|G|},\qquad \gamma=-a d'\bar w\bmod |G|.          \tag{4}
+\]
+这里 \(G\) 可带符号，\((a d',G)=1\)，因 \(d'\) 是大真素数；\(\gamma\) 为单位，\(|G|=1\) 按唯一类。保留
+\[
+ U=vj,\quad |U|\lesssim SR,\qquad
+ W=w\bar\ell\bmod u,\quad \rho=X\bar j\bmod u .
+\]
+由 (4) 与 \(v z\equiv-A\bar\ell\) 得
+\[
+ U\equiv A d_0 G\overline{d d'}\pmod w,\qquad
+ \ell^2(d_0 a a'-W\rho)\,U\equiv A G\pmod u.                           \tag{5}
+\]
+第二式可先乘 j 写成
+\(\ell(\ell d_0a a' j-w X)U\equiv A G j\pmod u\)。
+右边模 u 非零，故极点无命中。
+
+固定 \(u,g,g'\) 和 \(\gamma\)，取集合
+\[
+ \mathcal R_\gamma=
+ \{X\bar j\bmod u:0<|j|\lesssim R,\ |X|\lesssim M,\
+                         X\equiv\gamma j\bmod |G|\},\quad
+ |\mathcal R_\gamma|\lesssim R M/|G|=:D_\rho .                          \tag{6}
+\]
+因为 \(M/|G|\gg N/H\) 可直接数；集合不带重数。**不是**说给定斜率仅除数多对 \((X,j)\)：而是给定 \((U,\rho)\) 之后，真实 \(U\ne0\)，故 \(j\mid U\) 仅除数多种；\(v=U/j\) 恢复 \(s,t\) 至除数重数，\(|X|\ll u\) 使 \(\rho j\) 唯一确定 X，再由 (4) 恢复 \(z,z'\)。这也包含 \(X=0\) 和所有比例相同的标签。因此按 (5) 数 \((U,\rho)\) 可以正性放大到全 U 区间；不必保留 \(j\mid U\)，也没有把所有表示重加一次。
+
+## 4. 非零频：在同一 W 上作模 u 正交
+
+对固定 \(u,g,g'\)，记 \(P_{u,g,g'}\) 为对真实 \(\ell,w,s,t\) 求和的同 t 双命中数。用 (6) 放大后，以公共非负光滑帽覆盖 \(|U|\lesssim SR\)。由 CRT 在模 \(u w\) 上以 (5) 作 Poisson，前因子 \(\lesssim1/K\)，频率 \(|k|\lesssim K\)；零频总费用 \(\lesssim LS D_\rho/K\)。非零频的每个 \(\ell,w,k\) 有模 w 相位
+\({\rm e}_w(k A d_0G\overline{u d d'})\) 和实帽
+\(\widehat\Phi(k S R/(u w))\)（容许上述截断微损），二者均**不含** \(\rho\)。只有此时对 \(\ell,w,k\) 取绝对值，保留同一 \(\rho\) 内和
+\[
+   \left|\sum_{\substack{\rho\in\mathcal R_\gamma\\ d_0aa'\ne W\rho\ (u)}}
+       {\rm e}_u\!\left(k A G\,\bar\ell^{\,3}
+                      \overline{\,W(d_0aa'-W\rho)\,}\right)\right| .     \tag{7}
+\]
+三次方中两份来自 (5)，另一份来自 CRT 的 \(\bar w=\bar W\bar\ell\bmod u\)。
+
+固定 \(\ell\) 与 \(\gamma\) 后，\(w\equiv -a d'\bar\gamma\bmod |G|\)，给定 \(W\) 还指定模 u 的一类，重数
+\(\lesssim 1+S/(u|G|)\lesssim S/(u|G|)\) 由 (1) 的 \(\sigma-y-f>0\) 得到。故在 (7) 的非负和内可以先把 W 放大全部模 u 单位，随后把 \(\ell\) 放到 \(\ell\asymp L\) 全部整数，代价为上述重数；原来 \(d,d'\) 的素性及帽不再跟随内和。因 \(L<u,\ K<u\)，每个固定 \(0<|k|\lesssim K\) 下 \(k\bar\ell^3\) 的每个模 u 值至多三种 \(\ell\)；合 k 仅 \(\lesssim K\) 重。固定 W 后 \(\rho\mapsto AG\overline{W(d_0aa'-W\rho)}\) 在非极点上单射。于是 Cauchy 与全部模 u 频率的正交给出
+\[
+ \begin{split}
+ P_{u,g,g'}&\lesssim
+  \frac{LS D_\rho}{K}
+    +\frac1K\sum_{\gamma\bmod |G|}^{*}
+       \frac{S}{u |G|}(L u K)^{1/2}(K u^2 D_\rho)^{1/2}\\
+ &\lesssim LS\left(\frac{D_\rho}{K}+\sqrt{F D_\rho}\right).            \tag{8}
+ \end{split}
+\]
+未要求 \((a a',u)\) 以外的额外逆元，不需将任一 \(\rho\) 依赖的实权移到正交之外；真实权在 (3) 后数命中时已经取绝对值。
+
+## 5. 小差、大公因子与最坏端点
+
+(2) 中 \(u\) 有 N 个尺度，\((g,g')\) 总尺度 \(F^2\)。将 (8) 乘 \(H^2\) 后逐位置对标 \(LS\cdot S B\)，用 \(S=R H=T B\) 得
+\[
+ \frac{H^2}{S B}\left(\frac{D_\rho}{K}+\sqrt{F D_\rho}\right)
+ =
+ \frac{F}{d_0|G|}\frac{T}{H}
+ +\sqrt{\frac{F}{d_0 |G|}\frac{F N H}{B^2 R}} .                         \tag{9}
+\]
+固定 \(d_0,\ |G|\asymp D\lesssim F/d_0\)，仅 \(\lesssim F D/d_0\) 对，故第一项的额外因子按 \(F^2\) 平均至多 \(\lesssim\sum_{d_0}d_0^{-2}\)，第二项同样成立（按 D 求几何和）。这一步没有先假设 \(|g-g'|\asymp F\)。
+
+最后
+\[
+ \tau-h=r_0-\beta\le-.002586,\qquad
+ \frac{f+y+h-2\beta-r_0}{2}
+ \le\frac{4y-p+2\pi+\eta-2}{2}
+ \le\frac{4(.275298)-.166050+2(.499592)+.061706-2}{2}
+ =-.001984 .
+\]
+第一不等式用 \(\beta\ge.166050\)，第二行用 \(2\beta\ge \sigma\)。故在 (2) 内，
+\[
+      |\mathcal E_{g=g'}|+|\mathcal E_{g\ne g',\,t=t'}|
+                 \lesssim\mathcal D\, A^{-.001984}.
+\]
+这是第二平方的余量，不是原线性和的幂。特别它对两枚尺寸相同也成立。
+
+仍须估同一 (2) 展开中的
+\[
+ \sum_{u,\ell,w,s}
+ \sum_{\substack{g\ne g'\\t\ne t'}}
+ a_{u,\ell,w,s,g,t}\ \overline{a_{u,\ell,w,s,g',t'}}\
+              T_{g,t}\overline{T_{g',t'}} .
+\]
+这时命中只推出 \(t z-t' z'=u j\)，其 j 长多 B；上面的同 t 压缩并不能照搬。不同平方中的对角节省也不能相乘。
+
