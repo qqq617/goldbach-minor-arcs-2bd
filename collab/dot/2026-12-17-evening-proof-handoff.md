@@ -628,3 +628,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒实际离散共振：全整数范围恢复与精确中心化
 
 [真实格点主项](FirstBoxHighRightCenteredClock.md)与[有限检查](check_first_box_high_right_centered_clock.py)利用实际 n₀≤O(G) 恢复短 z/z′/h 并另付真零整除数，原 b/K 的紧支撑使完整整数 hat 和恰为零。两真右素槽分别减去 1/r，原帽、真实素系数和离散共振权原样保留；物理同右对角独立控制。剩下正加权的中心化素数表平方，所需抵消在每个格点的素数和内；此式还没有估计，且不处理无大方向的偏移支。
+
+### #478 未标记：联合 Poincaré 范数内一段真对齐峰
+
+[对齐峰界](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-peak-diagonal.md)及[有限检查](check_478_uncut_common_two_address_third_unmarked_induced_peak_diagonal.py)仅控制真 c_E=1、谱测试有界时展开右范数的 Δ=0 非平移部分。在真实双高度约束下同时附上右平移类与 h′ 模 rs；大/小分母公因子分拆支付自然 V、完整 T* 且 h≤A^.075000 的该部分。它不是原 signed trace 一个可直接相减的项；非对齐矩阵、高谱高度、一般 c_E 仍开。
