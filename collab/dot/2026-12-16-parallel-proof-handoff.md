@@ -803,3 +803,8 @@
 ### 19:14 CST — 真实 near-product 壳
 
 [#478 非零 near-product](2026-12-17-478-native-holo-repetersson-near-product.md) 对 \(|bJ|=|A+\epsilon r'\lambda j_0|\le A^{1-\tau}\) 用双曲线周围真实窄窗获得幂节省，包含权二小几何的首项对应子域。保留实际 \(j_0\) 上界，不能把相对小 \(|gb|/B\) 当成本切片。通常小公因子、非近积的有号区域仍开。
+
+
+### 19:17 CST — #470/#471 原层等放大全纯
+
+[同放大素数的原层全纯投影](2026-12-17-first-box-470-equal-amplifier-holomorphic.md)在保持真实有符号差、Fricke 尖点和原 Bessel 尺度时，对带 \(\lambda_f(a)\) 的主行做共同 Hecke 列合并，系数能量由 \(P^2\) 降至 \(P\)。两真实修正分别利用 \(a\mid(s-t)\) 和 \(ae\mid k_0\)，相对幂余量为 .008765 / .017765 / .008765。包括原层新、旧全纯，不移用于不同放大素数或 native \(J\)。
