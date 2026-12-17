@@ -198,3 +198,7 @@ Restart at the exact pre-absolute signed phase with an unmasked smooth k band. I
 ### #478 equivalent partial x-Poisson row, all genuine digit arms
 
 In the unit-b/no-aux/trivial-terminal/Hecke-one ordinary rank-one scope, the exact finite p-unit digit coefficient recombines all four h arms. Partial x-Poisson cancels the arch reciprocity carrier exactly, leaving one common shifted inverse mod fL, with gamma a true unit at the four L primes and literal common η₀ inverse and g shift. This is an equivalent orientation only and is not a signed bound. [Note](2026-12-17-478-native-holo-rankone-partial-x-poisson.md) · [checks](check_478_rankone_partial_x_poisson.py).
+
+### First-box four-distinct native band: genuine low cofactor directions and large content
+
+In the same unmasked four-distinct (z,w) Poisson lift, all four cofactors are nonzero. Actual primitive four-vector height ≤A^.073 is paid; with equal real left atom sets the two-cofactor height ≤A^.024 is paid by exact resultants, both orientations. Independently actual gcd(z,w)≥A^.754 (or ≥A^.377 when coprime to A) is paid by a primitive centered lattice count. These are absolute Poisson packet counts on these masks, not old row selectors or a bound on the generic four-distinct residual. [Rank note](2026-12-17-first-box-four-distinct-cofactor-rank.md) · [Content note](2026-12-17-first-box-four-distinct-poisson-content.md) · [checks](check-first-box-four-distinct-rank-gcd.py).
