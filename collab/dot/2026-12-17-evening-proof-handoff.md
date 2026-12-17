@@ -520,3 +520,7 @@ At unmarked Θ the exact raw-prime rotation or opposite normalized old/new proje
 ### High-right physical contraction: small nonzero combined Farey lift
 
 In the existing genuine t-Poisson comparison, the exact integer D=jrr′−u(νr′−ν′r) fixes both reduced residues and j at true distinct right primes. Pay 0<|D|≤A^.1119 even for wide j, with zero D occurring only at the already controlled same-right zero. Full-scale D remains a signed problem. [Note](2026-12-18-first-box-k-inside-small-combined-farey-lift.md) · [checks](check_first_box_k_inside_small_combined_farey_lift.py).
+
+### First-box original varying left Type II row widened by exact gcd split
+
+The sharper unit identity at the common left factor gives the whole large-gcd shell a genuine extra sample saving. In the small-gcd branch, average the actual local phase only in the positive marked-prime norm, enforce the resulting b|k through genuine lcm Hecke divisors, and keep the sparser original geometric count. Together under the pinned written analytic estimates this extends the actual ordered Vaughan factor interval .0032–.04675. Balanced and smallest left rows and earlier dense right terms remain. [Small-gcd marked proof](2026-12-17-first-box-417-split-left-gcd.md) · [large-gcd annex](2026-12-17-first-box-528-left-gcd-tail.md) · [checks](check-first-box-528-split-left-gcd.py).
