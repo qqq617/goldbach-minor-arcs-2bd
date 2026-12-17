@@ -664,3 +664,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 未标记：c_E=1 的相关短 h、内除数楔形已闭合
 
 [完整右范数证明](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-nonaligned.md)与[精确算术和角点检查](check_478_uncut_common_two_address_third_unmarked_induced_nonaligned.py)补齐真非对齐 Δ≠0 和平移，在两种高度图保留双模数 CRT 并以实际先固定 c 再数 Δ 的次序估。全部谱仅在 c_E=1、H_flat≤A^.024000 且 2 log_A H_flat+log_A d≤.048500 的原自然 V / 完整 T* 支闭合；这里 d 是内部傅里叶算术除数，不是已固定为 1 的原物理 d。最小原余量 .000171250。较大 h、内部 d 或 c_E>1 的一般未标记源仍开，冻结引理未证。
+
+### 第一盒普通异放大因子：真零商与两段小非零商
+
+[互反后的真实双峰](2026-12-17-first-box-reciprocal-zero-quotient.md)与[精确检查](check-first-box-reciprocal-zero-quotient.py)在另一个合法原正放宽中保留真中心门。零数字轴使用 Dirichlet GRH 的原素数进程估计；全双 Poisson 后零商及两段真小商用整数同余、共同层 Bézout 和真实外层 D₁ 倍数计数支付。一般非零商未估，不能移到原有符号 V 展开或旧未放宽比较。
