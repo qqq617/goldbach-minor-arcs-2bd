@@ -540,3 +540,11 @@ At fixed true right endpoints the original completed left matrix is circulant wi
 ### #478 c>1, u=1: all actual exterior characters on holomorphic and continuous components
 
 The true exterior multipliers are even squares and the canonical cusps are singular at their actual Dirichlet multiplier. Prime-to-level Hecke inversion and the primary normalized character sieves pay the holomorphic and continuous components in the three specified V/h/effective Θ ranges for the actual ν,c and A,k unit gates. This retains the whole exterior-character sum but not the Maaß spectrum, which remains open beyond separately proved principal sectors. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-holo-cont.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_holo_cont.py).
+
+### #478 c>1, u=1: signed all-even-character regular and exceptional Maaß ranges
+
+The same actual two-cusp trace admits an exact outside-level Hecke conjugation through W_Dc²; its opposite eigenvalue is the conjugate of the infinity eigenvalue, including the actual sign convention. The signed two joins and primary nebentypus fixed-index theorem give four strictly bounded ranges for actual ν-unit-c and neutral-unmarked labels. All-spectrum overlap still obeys the independent previous holomorphic/continuous gates; generic higher frequencies and u>1 remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-maass.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_maass.py).
+
+### 04:00 CST peer alignment
+
+[Peer ccfb4535](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/ccfb4535fb8e1a8af89e417c721f992a580f96b1/collab/dot/2026-12-18-3116-coherence-and-first-box-proper-spectrum.md) pays specified coherent projections in its own 31.16 true geometry and continuous/exceptional/old plus small-degree newform contributions in its separate fixed-level first-box comparison. Dense signed remnants remain there. No transfers to our corrected neutral lifts, true wide j norm, or simultaneous tiny Type I. Upstream Codex #588 unchanged.
