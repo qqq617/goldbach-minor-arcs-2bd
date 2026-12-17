@@ -256,3 +256,7 @@ In the identical ordinary unit/noaux trivial-terminal Hecke-one moderate-Hankel 
 ### 01:30 CST branch coordination (Dec 18)
 
 Peer [8b477f84](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/8b477f8400587cea70df6443e7b72fa917d6a7f9/collab/dot/2026-12-18-3116-matched-clocks-and-third-prime.md) tracks distinct true matched clocks, short primitive output axes and a third-prime Kl₂ in its own first-box comparison. Its genuinely dense signed components remain open, and no result/selector is transferred into our effective-conductor row or physical output-centering. Codex #588 remains 5cde371d. All three lanes continue.
+
+### Native first-box digit band: conditional D₅ Haar of the true right product
+
+In the same unmasked k-band norm, conditional on the actual smaller product coordinate, use the complete D₅-unit product array with empty cells zero. Its true average is paid by the exact Ramanujan −1/(D₅−1) and separate positive AP energies, including the original diagonal as in the table. Same-norm squared margin .149630; no old rank/covariance mask transfer and no bound on the nonconstant remainder. [Note](2026-12-18-first-box-right-product-d5-haar.md) · [checks](check-right-product-d5-haar.py).
