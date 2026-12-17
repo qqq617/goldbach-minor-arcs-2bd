@@ -182,3 +182,7 @@ The original κ=2 full-weight normalization gives the exact physical smallness f
 ### 00:30 CST branch coordination (Dec 18)
 
 Peer [1557db90](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1557db909258d5fa9f7880d70f35cf6dda669ca5/collab/dot/2026-12-18-3116-signed-sampling-and-spectral-tail.md) has genuine 31.16 sparse signed sampling with explicit inverse-density factor, and independent first-box primitive short spectral bands, complete p-Haar and same-j/repaired p pieces. Dense cross-j and their weighted central residuals remain. Our original row-gcd/low-k, Type I and #478 comparisons are different and no filters/transfers were merged. Upstream Codex remains #588 [5cde371d](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/5cde371d12f8a39f4681a1241292b40035bdb077).
+
+### #478 whole matched κ=2 source: exact d/E cancellation to one rank-one row
+
+On the full actual fixed physical b,ν source (all actual d up to the true endpoint, no hard q_b mask), open the exact conductor unit condition before ν-Poisson and group Δ=dE. Every factor other than μ(E) is identical at fixed Δ, leaving δ_{Δ=1}. The formal Möbius-open d=E=1 row still includes physical (ν,C_b)>1, unlike the old primitive d=1 submask. Its actual κ=2 test remains rank one, including the original t and r/s centers. This is an exact reduction, not a bound on the hard ordinary signed rank-one packet or a transfer of arbitrary fixed-d masks. [Note](2026-12-17-478-native-holo-mobius-total-row.md) · [checks](check_478_mobius_total_row.py).
