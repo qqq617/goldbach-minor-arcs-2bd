@@ -620,3 +620,7 @@
 - [低 D 原生远表一个指定配对的非零短带](2026-12-16-478-live-h5-one-pair-short-shifts.md) 也可删，和三种零配对的交集用精确容斥；另外两个带移位配对及一般顶频未估。
 - [第一盒完整加性左投影的两类四活跃项](2026-12-16-first-box-physical-schatten-full-u-projected-four-active-x.md)：正范数的嵌套投影允许只保留这一边，两个秩一减项各带实际 Fourier 权。全奇及每簇一奇一偶的两个块在此同一比较中可估，无需原 n=0 容斥。其他活跃、重复项及原二轴投影的完整界仍开。
 - [原 J 改变 Cauchy 顺序后的物理 l 对角](2026-12-16-first-box-native-j-physical-l-gram.md)：先合并频率的整周期子类，再用真实紧支和 CRT 注入支付对角及稀疏物理移位。不能平移此前对偶 Gram 的有号掩码；稠密物理差仍开。
+
+- 同一正左投影可进一步付[每簇有独立静态门](2026-12-16-first-box-physical-schatten-full-u-independent-static-x.md)及[双侧依赖静态奇门配偶竖门](2026-12-16-first-box-physical-schatten-full-u-dependent-odd-static-x.md)。含真实零升与人工零，后者用实际返回 R 的进程解决两侧回收依赖；不是全动态或任意偶纯门。
+- 原 J [平方传输后的右频稀疏段](2026-12-16-first-box-native-j-transport-aperture.md)在原 W 上可付；[短 g 原方差壳](2026-12-16-first-box-native-j-small-g-shell.md)在两种 Gram 之前可付。不是同一平方的两张遮罩；一般右频和长差仍开。
+- 低 D 改用[真实右采样的双侧正比较](2026-12-16-478-live-h5-two-sided-rational-fejer.md)，其近抵消联合参数、两侧非单位分子及内素数整除联合参数的部分均已估；剩下真单位密集联合 Kloosterman 和。与旧单侧远表不按项互换。
