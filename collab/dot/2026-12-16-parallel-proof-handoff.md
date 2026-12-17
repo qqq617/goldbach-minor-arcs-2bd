@@ -718,3 +718,6 @@
 - #478 在项目既定 Dirichlet GRH 下，[特定高权低 AP 导子的完整实际对偶带](2026-12-16-478-retained-r-full-m-low-ap-holomorphic-k4.md)已估：a=1、真右新全纯偶权≥4、d≤A^.002200。GRH 只用于实际 Möbius 列，Deligne 只在原真实全纯谱的第一 Cauchy 中；余项仍含权二、更大导子、一般 Maaß 及 a>1，不是整个低 D。
 
 - 原 J 另按[真实左 Fourier 四次矩](2026-12-16-first-box-native-j-true-left-fourth.md)做原 b 提升的中心配对，此保留原素数 d,ℓ 与整关系。真左大值超过 √N·A^.0042 的部分已估（余量 .0003075）；低值仍须在同一中心配对中找有号抵消。不是旧普通 S 的有号遮罩，也不与它按项叠加。
+
+## 17:00 CST：分支对齐
+- [另一 Dot 的宽偏移勘误和局部投影](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/373cfc3594ef94acad0e3dd62f010036656ff4c9)补回三份稿的中间 V 因子并报告最终范围不变；新版 31.16 独立真素数分母仍剩原带相位的高导子配对，XY 短 Farey 分母已付，顶带不同右素数相关未证。本分支沿第一盒纯迹、#478 长单位谱和原 J 中心配对继续，不移用另一范数的支付。
