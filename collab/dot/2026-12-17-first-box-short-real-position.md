@@ -1,5 +1,7 @@
 # First-box reciprocal peaks: short difference of the two reconstructed real positions
 
+> **范围更正：** 真共轭位置满足 `D₁ | (b m′_s − a m′_t)`，因为两侧原关系分别给 `D₁ | (c₀m′_s−aA)` 与 `D₁ | (c₀m′_t−bA)`，而 `(c₀,D₁)=1`。此处 `D₁≈A^.200`，所以 `|w|≤A^.060` 不含任何非零 `w`。已支付的是精确 `w=0`，严格余量 `.069390`；没有新的非零真实位置差范围。
+
 Scope: a further absolute sector in the true ordinary, centered, unequal-amplifier double-Poisson comparison of 6490794f. Only a short difference of its **actual synthesized \(m'\) positions** is cut; this is not a bound from the old signed variance or any \(V\)-expanded source.
 
 ## 1. Actual caps and integer positions
