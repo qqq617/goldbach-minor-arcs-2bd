@@ -154,3 +154,7 @@ For actual terminal (N_R=N_{\rm aux}), including valid auxiliary prime powers an
 ### First box #517: true short original digit slices, before row absolute value
 
 On the genuine ℓ=D₅e rows, exact two-wave separation and pooled offdiagonal residue counting pay all 0<|k|≤A^.0271 and, separately, e-divisible digits down from their true cutoff (e|k, |k|≤H A^−.0001), even with p,k-independent row signs. In the generic joint divisor window a weaker positive smooth completion bound remains valid. No transfer to E2, D8, or dense ordinary k. [Note](2026-12-17-first-box-pooled-original-digit.md) · [checks](check-first-box-pooled-original-digit.py).
+
+### #478 leading κ=2: mixed auxiliary cusps, with full auxiliary density
+
+Canonical extreme cusps give raw Kloosterman modulus R_c f and geometric Petersson modulus R_c f√w. Exact double Poisson and stationary normalization retain the product wξη and no extra √w. At every fixed f the carrier lies in one actual class modulo all of N_aux, including when true digit coordinates are omitted. Thus genuine terminal leaves 𝒩 N_aux≥A^.002 are paid in full; after Hecke separation, 𝒩ℓN_aux≥A^.002 or high X are paid on both true cusp types. Ordinary small product remains open. [Note](2026-12-17-478-native-holo-mixed-aux-poisson.md) · [checks](check_478_mixed_aux_same_poisson.py).
