@@ -636,3 +636,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒高 right：保留真实分解的独立正比较
 
 [分解且互素的原支撑](FirstBoxFactoredPrimitiveParent.md)与[检查](check_first_box_factored_primitive_parent.py)在第一次非负放宽前保留 p 与 g 互素以及 t=dp 的真条件。真样本数、非零整除和已有低右频范数给出整个投影差的严格界；已标记格点偏移项另付，从而此独立比较内的整块无标记偏移项被控制。真正离散共振只留 k=±1 和带两个实际因子的 j₀；这部分中心化素数和还未估，不改变旧宽父。
+
+### 第一盒保留放大因子的原比较：条件主项已支付
+
+[真实条件投影](2026-12-17-first-box-retained-amp-principal.md)和[检查](check-first-box-amp-principal.py)在同一物理权上拆出放大因子的常项。a 不整除 g 时是真单位群主角色，a 整除 g 时是原真类上所有由低一级模数诱导的角色，留下真正最高导子。全主项及混合项更换误差有严格余量，同 a 平方保持已估。异 a,b 双非主的带符号协方差仍开；另一份相对 cusp 接口不自动给它估计。
