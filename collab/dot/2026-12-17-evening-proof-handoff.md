@@ -61,3 +61,4 @@
 - 21:30 分支对齐：对方 [31.16／第一盒](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/a7eaf89524b34e051bc0f313d1b3a5ad8e72c657/collab/dot/2026-12-17-3116-native-conductors.md) 是真三素低公共频、真二素低导子和单 y 的短带；其长频四异有号环仍开。不移用不同正比较的局部付款。
 - [共同 B 的中间导子多边形](2026-12-17-478-native-holo-common-b-qb351-horn.md)：在同一真双局部好的实窗，令 `γ=log_A q_b`、`x=−log_A X`，付 `γ=.287+β, 0≤β≤.064, x≥7β/4` 与 `.540` 深窗拼接。因此 `q_b≤A^.351` 在 `X≤A^−.112` 已付；保留两个小非单位税、最小仍有 `.0006074` 余量。更大非深导子和更普通窗口仍未覆盖。
 - [原第一盒 g 方差的小差值带](2026-12-17-first-box-signed-g-variance-low-mu-original-band.md)：固定 `|μ|_r≤A^.131`（`μ=a/p−b/q mod r`）在未截平的原方差中已付。先用一次包矩控制平坦低带，再用固定 band 的 Fourier ℓ¹ 转回完整包，最后精确扣同 g、同右素数交集。真余项为 `|μ|_r>A^.131` 且 `g≠g′, p≠q` 的原有号相关；不声称任意掩码与 clip 可交换。
+- [极小 Type I 的原短行带](2026-12-17-first-box-vaughan-type-i-repeated-lambda.md)：在独立 `U=Z` 比较控制全部重复右剩余类（含交叉重复和 `2μ=0`）及原 `μ=0`，真实复合标签、lift、谱相位换代表与 ρ 分层保留。对这一充分比较，仍需估同一右 Gram 的四个局部类互异项；未解决完整 Type I。
