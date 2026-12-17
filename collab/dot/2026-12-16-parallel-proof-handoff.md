@@ -695,3 +695,5 @@
 
 - 全纯八异的真实交角整除删法现在覆盖[同一个指定目标角的两枚素数](2026-12-16-first-box-physical-schatten-full-u-pure-same-corner-targets.md)，两目标交集逐摆法估，包括两条真筛角帽与相应零角。目标分属不同角时不推断，余下纯迹还开。
 - #478 [真联合 Maaß 谱子块](2026-12-16-478-live-h5-retained-r-maass-joint-alpha-principal.md)：a=1、G≥A^.018、原差值比例≥A^−.005、g 上 k 单位且 AP 主字符，付清双本原长列的指定耦合。固定 p=rs 时列共用，#345 的极点仅平凡源并按原两次换层扣除；不扩张到全纯谱、AP 非主或低 G/n 的子族。
+
+- 原 J [对侧整除和同侧分子同时精确删法](2026-12-16-first-box-native-j-opposite-marker-units.md)支付 p|b′k′、p′|bk、p|k、p′|k′ 四事件及全部所需交集，最紧有效右标签余量 .002265。同侧原提升 p|b/p′|b′ 尚未删，不与其他峰掩码混加；实际有号余项还开。
