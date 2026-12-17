@@ -452,3 +452,7 @@ After recovering the actual shifted integer product and its digit prime divisors
 ### Primitive smooth-p comparison: signed large Möbius divisor under RH
 
 In the actual expansion of the positive (p,k)=1 gate, rescale p=a q and k=a j. The genuine right/AP packet is then a-independent, and RH for ζ gives a Mertens bound on the remaining signed smooth a-weight before absolute values. The rescaled singleton comparison controls a≥A^.0842, with margin .0001225. This is not a physical gcd cut, and the small-a remaining coefficient is a truncated sum, not the original full Ramanujan weight. [Note](2026-12-18-first-box-primitive-p-rh-large-mobius-divisor.md) · [checks](check_first_box_primitive_p_rh_large_mobius_divisor.py).
+
+### #478 true third Poisson on simultaneous nonzero digit and shifted neutral modes
+
+Freeze the actual neutral lift class, then complete the real adjacent J′ progression with its original unit coset. Exact restricted composite Kloosterman and Ramanujan means pay all third ν=0 (even with crossed prime factors of J₁) and nonzero effective u|ν|≤V* when H V*≤√J₀ A^−.006. Both original h and shifted ℓ may already be nonzero. The ordinary high third-frequency spectrum remains unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-poisson.md) · [checks](check_478_uncut_common_two_address_third_poisson.py).
