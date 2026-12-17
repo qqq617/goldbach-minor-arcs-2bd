@@ -1,0 +1,49 @@
+# #478 rank-one: a paid sparse genuine g-character selector
+
+Use the formal \(d=E=1\) original κ2 all-active comparison from the [whole-source Möbius collapse](2026-12-17-478-native-holo-mobius-total-row.md), unit or eligible small-nonunit b, and [double neutral center](2026-12-17-478-native-holo-rankone-double-neutral.md) on its actual mixed/same auxiliary leaves. Keep true primes r,s,r′,t, signed original real modes, fixed allowed A and terminal tags, and the now exact ordinary geometry. This is a **linear spectral selection inside the exact finite g-character decomposition** below; it is not a selection of original raw b,ν,q_b or g frequency support. Project's Dirichlet GRH is used for the smooth g coefficient; no new GL₂ hypothesis.
+
+For each set of fixed outside labels (they may include the actual f,\(\xi_0,\eta,\varkappa,h\), d/E collapse, α/β modes and the four true primes), keep any at most \(A^{.012000}\) character choices from the exact expansion, **independently of the individual g being summed**. This part is small with fixed power in the native norm. In particular, if both relevant characters have order \(\le A^{.003000}\), this condition holds, since the number of characters of order at most J at a prime is \(\le\sum_{j\le J}j\ll J^2\). No claim on the complement's generic character sum or complete κ2 proof.
+
+## Exact retained and omitted-coordinate expansions
+
+Use the original four true carrier forms from the double-neutral note; \(\xi_0=w\xi,\ v_c=(\xi_0\eta-n_\ell)/f\) (this \(v_c\) denotes the earlier \(\varkappa\)), \(D=\epsilon(d_1/d_3)l_2,\ B_0=d_3r_2,\ U_0=C_g g,\ C_g=\pm c_A r_1\). Restrict to true \(f\perp L\) as already paid, and to the r′ unit-root branch of the centered comparison: \(\xi_0,v_c\) both r′-units. Its other terms were paid using the weighted r′-passive piece where the active indicator cannot hold, and the \(\xi=0\) axis was independently paid. Replace r′ mean by \(1/(r'-1)\) exactly with its separately paid O(S⁻²) bias. The actual s test \(s\mid D v_c+\ell h\eta\) (where that h coordinate is present) and the actual t signed test are independent of g. Missing s digit reimburses its free prime by the previously exact \(1/s\); no primitive condition on g attached to it.
+
+When the r digit coordinate is present, its actual g-gate holds precisely at the fixed root
+\[
+    \theta_r=\frac{B_0(D v_c+\ell h\eta)}
+                    {C_g(D\xi_0+f\ell h)}\pmod r.
+\]
+The denominator is unit on this active equation: if it vanishes modulo r, then \((D\xi_0+f\ell h)\eta=D n_\ell+f(D v_c+\ell h\eta)\) and \(r\nmid n_\ell\) imply its numerator cannot also vanish. If the root is zero the active condition is empty (g true r-unit, since \(G\ll_*F\ll S\)). Retain this fixed unit-root domain. The exact r′ unit root is
+\(\theta_{r'}=B_0 v_c/(C_g\xi_0)\bmod r'\). On these roots the active local x-unit holds by the same determinant equation. In particular at r′ the passive term is **not** required to impose active r′ x-unit when g does not hit its root. Precise factor for this branch:
+\[
+ 1_{g=\theta_r\ (r)}
+     \left(1_{g=\theta_{r'}\ (r')}-\frac{1}{r'-1}\right)
+ =\frac1{\varphi(rr')}
+      \sum_{\substack{\chi_r\bmod r,\ \chi_{r'}\bmod r'\\\chi_{r'}\ne1}}
+       \chi_r\chi_{r'}(g)\,
+       \overline{\chi_r(\theta_r)\chi_{r'}(\theta_{r'})}.
+\]
+No r principal removal is assumed: all r characters included. This is an identity for the product of the real active unit gate and r′ center. If the true r x-unit test is retained explicitly alongside the expansion, its complement in the smooth g cap is at most one integer (the congruence \(\eta-f\beta=0(r)\) is linear with unit g coefficient at f,r); the smooth full expansion and its removed hole can be evaluated separately with the same estimate below. The formula without this extra explicit r-unit is already exact because the active root implies it. Any zero-carrier removals that depend on g are **not** imposed inside this expanded g sum: they may be restored at their independently paid absolute size before defining the spectral sub-piece. Fixed zeros in s/t remain prime-selection cases below. This avoids deriving smooth GRH for a g-dependent omitted carrier set.
+
+When the r digit is missing, no fixed h_r value is imposed: after choosing r its local \(\alpha_r\) is uniquely solved by the true unit \(x=\eta-f\beta\). At most one g in the actual g cap violates this unit because \(f,C_g,B_0\) are units at r and \(G<r\). Treat the hole separately; expand only the r′ centered family
+\((r'-1)^{-1}\sum_{\chi_{r'}\ne1}\chi_{r'}(g)\overline{\chi_{r'}(\theta_{r'})}\).
+The exact left digit factor \(1/r\) now reimburses the freely chosen r label. If both digit coordinates are omitted, use the exact \(1/H\) and free r,s count \(O(S^2)\), i.e. \(R=S^2/H\) replacing all h labels, with the same at-most-one g hole. At s the x-unit is just η-unit, independent of the g phase. On a single omitted s arm, keep both right g gates and exact \(1/s\). These are all exact digit arms from the actual geometric expansion, with original signs. A sign of h or of \(C_g\) is kept in its given root; g remains strictly positive in its genuine compact dyad.
+
+## Actual smooth g bound and absolute cost outside the selected spectrum
+
+After the prior legal real-mode separation, the original \(g\)-column is the true smooth \(g\asymp G\) weight with scalar \(1/g\) (strong-left [70d941dd](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/70d941dd) restores this before signed expansion, without an added \((u,g)=1\) condition). Its real dependence includes \(K u/(gP_o)\) in the fixed arch, \(\widehat w_2\) at the actual finite scale and the original modes. Since \(K/(G P_o)\lesssim_*1\), a fixed number of normalized g derivatives are bounded after scalar arch envelopes are extracted. For the same/mixed geometric signed integral, this statement persists on actual \(M,N\) Hankel dyads and in the true large/ordinary X stationary/low-X estimates: g derivatives act only on the original smooth cap/real phase, not the arithmetic congruence or the frequency support. Either separate a bounded Fourier/Mellin mode of its real \(g/G\) variable first with summable coefficients, or keep it as a smooth weight at fixed geometry and use those derivatives. True g dyad cutoffs are smooth; a fixed genuine hard endpoint, if retained, is estimated by the same Dirichlet GRH short-sum consequence via partial summation. No uniform bound on arbitrary moving unit sets of g was assumed. The only explicit gate holes above are O(1) actual integers, whose individual coefficients are \(O_*(1/G)\) and are paid separately. Other selected labels and character families are fixed **before** summing g and do not impose a new g mask.
+
+Each selected \(\chi_r\chi_{r'}\) has nonprincipal primitive source at r′ (possibly also r), with modulus polynomial in A. On g, all true prime units are automatic. Dirichlet GRH in [Codex #127 formula (3)](../codex/127-square-root-bounds-for-every-multiplicative-character.md) with \(u(n)=1\), followed by partial summation against the actual normalized smooth real coefficient (or directly Mellin/Perron on \(1/2+\epsilon\)), for nonprincipal primitive or induced characters and polynomial mode heights gives the actual g coefficient
+\[
+  \left|\sum_{g\asymp G} \frac{w(g/G)}g\,\chi_r\chi_{r'}(g)\right|
+  \ll_* G^{-1/2}
+\]
+uniformly in these fixed modes. Removed O(1) holes each cost \(O_*(G^{-1})\), smaller without applying GRH to a punctured set. Here \(G\ge A^{.028000}\). After summing at most \(A^{.012000}\) modes, the gain over the actual normalized g weight is at least \(A^{-.002000}\) before optional small subpowers.
+
+To see this is a gain at the **native full measure**, not just a pointwise Fourier bound, fix \(f,v_c,\xi_0,\eta\), terminal tags, and the true common short h when one coordinate is presented. Ordinary count \(\#(f,v_c)\) times the arch kernel is \(O_*(F_*+n_\ell/N_{\rm aux})\) on actual dyads, from the mixed auxiliary proof. Factor the nonzero \(n_\ell+f v_c\) once to choose \(\xi_0,\eta\). Recover s via its nonzero carrier when s-coordinate presented, and t via nonzero \(v_c\) on active t. Centered passive t instead is a free O(S) choice with weight \(O(1/S)\). Let r,r′ be freely chosen in the two-character arm, owing to its actual \(1/\varphi(rr')\asymp S^{-2}\); no divisor gain assigned to those now oscillatory gates. In the r-missing arm let r free with \(1/r\) and r′ free with \(1/(r'-1)\). If s omitted its additional \(1/s\) pays its free label. If both omitted, let r,s free with \(1/H\) producing R and no h; r′ is reimbursed by its one nonprincipal normalization. Thus the same one R from the actual h normalization is present, and the mixed proof's auxiliary residue on v_c unchanged. Bounds on exact zero s carrier or \(v_c=0\) (when applicable) follow by their same signed nonzero-right-side hyperbolae at fixed f, allowing the exceptional chosen labels free; do not recover a prime as a divisor of zero. In this unit r′ root domain \(v_c=0\) is in fact absent. Already paid \(\xi=0\) doubly passive fibre is outside the projection to r′ units. Diagonal and far tails were kept separately. In each remaining nonzero case after the actual \(\sqrt n\) cancels and the old physical factor is \(\lesssim_*1\), the relative bound is
+\[
+ \ll_* \big(F_*/A+1/(\mathcal N\ell N_{\rm aux})\big)\,A^{.012000}G^{-1/2},
+\]
+with optional losses well below .002. Real g holes obey the stronger \(A^{.012000}G^{-1}\) gain. Terminal/Hecke tags and actual axis terms preserve their separate earlier margins. Hence this is a paid linear selector in the genuine centered rank-one geometry. Nothing bounds averaging over all nonprincipal r′ modes or the generic covariance.
+
+[Finite exact g-root selector checker](check_478_rankone_sparse_g_chars.py).
