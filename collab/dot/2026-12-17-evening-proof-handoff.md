@@ -100,3 +100,7 @@
 - [第一盒独立正第二矩的真 CRT 短差](2026-12-17-first-box-pooled-e2-contrast-selectors.md)：原单位行和两数字表下，r 主类、两组实际短余数选取可分别控制；可兼容的交要求预先固定选择、不随 ℓ。稠密两频仍开，而这不是母正 W 中的 Poisson 掩码。
 - 23:30 分支对齐：对方 [31.16 真本原输出与尖峰](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/a4ae6b3d66224fbaf27575a236f8c4f8a51a45fb/collab/dot/2026-12-17-3116-primitive-output-and-signed-spikes.md)控制其原圆周短差、选定本原输出区和一个绝对值策略的真障碍；其第一盒尖峰可在母有号式另付，不是原命题的反例。不移用到本方第二矩或中央 t-new。
 - [Type I 全异主右素数迹的奇异三次曲线支](2026-12-17-first-box-type-i-cubic-singular.md)：真正四异右迹等于一条平面三次曲线的计数校正。奇异时根在同一平方类且和零，精确根卷积连同真左重复交集给有界付款；同图正常的椭圆曲线 Frobenius 有号迹仍未估，非主右素数场不转用。
+
+### #478 central true t-new: large native E
+
+Inside the already restored all-active both-t-unit holomorphic packet (unit or small nonunit b), a mixed-cusp Petersson/Weil estimate pays the whole fixed dyad D₀E₀ ≥ A^.390000, with exact worst relative exponent −.00201525, genuine raw moduli and the original Hecke normalization. The old correction is paid on the same fixed-E restriction. This is a native Poisson divisor selector, not a q_b cutoff. The signed central both-t-unit portion with D₀E₀ < A^.390000 remains open. [Note](2026-12-17-478-native-holo-central-large-E-mixed-weil.md) · [corner checker](check_478_central_large_E_mixed_weil.py).
