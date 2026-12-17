@@ -328,3 +328,7 @@ Keep full J₁ and its two-dimensional linear Fourier rectangle. The exact four-
 ### Native smooth-p comparison: genuine low lifts after digit Poisson
 
 The joint k-Poisson retains the actual real shift and all u,r,r′ unit gates. True integer lifts are controlled for |n|≤A^.574 with distinct left primes or |n|≤A^.311 when the left primes coincide; the exact zero is separately accounted. The complete uniform 1/p subtraction cancels because the digit weight vanishes at zero, and its restricted low-lift contribution is separately small. Genuine centered large-lift discrepancy remains. [Note](2026-12-18-first-box-native-smooth-p-low-lift.md) · [checks](check-first-box-native-smooth-p-low-lift.py).
+
+### Type I high-pass: secondary Poisson zero
+
+The same independent unmasked rerun pays the exact integer j=0 from the smooth ℓ-Poisson after the whole additive γ=0 removal, as the scaled difference of the complete mean and the zero-coordinate row. The two zeros are distinct. Both frequencies may now be required nonzero before optional masks; their general signed term remains. [Note](2026-12-18-first-box-type-i-highpass-poisson-zero.md) · [checks](check-first-box-type-i-highpass-poisson-zero.py).
