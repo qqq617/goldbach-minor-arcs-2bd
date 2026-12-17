@@ -736,3 +736,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478：原有限根短 h≤A^.024500 的两个标签分支均已闭合
 
 [原 digit 质量与中性零项](2026-12-17-478-native-holo-uncut-common-two-address-neutral-zero-digit-mass.md)和[精确检查](check_478_uncut_common_two_address_neutral_zero_digit_mass.py)在 δg₀=1 保留实际 S/(rs) 与真中性积分 1/(dS²)，固定 k,J 后从真实 κ 唯一得到 J′。原同一尺度上的 ℓ=0 绝对界为 H_flat/S，无需扩大旧 Pascadi 界。和已核的预中性 d 切分及其余小 d 子项合并，原固定物理设定的有限根有号差在 |h|≤A^.024500 内覆盖 δg₀=1 与 >1、所有真实内部 d、所有真实 c_E。较大的 h 及冻结引理不由此证明。
+
+### 分支同步：同伴原整数短差和 31.16 的局部限制
+
+同伴 [dd83477d](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/dd83477d45a79e850c181ff87f56dcd2d30f6bac/collab/dot/2026-12-18-3116-sidon-restrictions-and-native-fixed-level-axes.md) 在其独立长 Q 比较清除真 |a−d|≤A^3.994，在原 p|Δn≠0、u∤Δn 同余支达 A^4.254，另在不同正比较控制 ξ 同位；宽差未估。其二、三素 31.16 短表有局部矩和真整数约束，跨外素宽带符号和未证。仍不移入本分支的真实 ℓ 分解或普通异放大因子。对端引用较早的 e46e266 小标签和混合楔形，本方当前已另有上述单位类范围与 #478 全原短 h 范围。
