@@ -472,3 +472,7 @@ In the clean balanced finite-root primitive chart, with both original Fourier fr
 ### Digit-inside physical norm: entire additive left-p Haar term
 
 With both original right hits already centered, split the one common actual left p gate by 1/u in the whole physical square. Its positive term is paid after exact a-Poisson and short true b labels, divisor recovery t=dp, and original-prime complete second moments. The entire Haar component saves at least .109580 in the squared normalization. The left-p-centered signed wide covariance remains; earlier literal masks are not imported. [Note](2026-12-18-first-box-k-inside-left-p-haar.md) · [checks](check_first_box_k_inside_left_p_haar.py).
+
+### Digit-inside physical comparison: bounded-degree Fourier couplings
+
+With the full-residue extension of the original algebraic a-packet, Schur bounds a prescribed coupling of the two actual offdiagonal frequencies by its row and column degree times the paid Haar norm. True short difference ≤A^.1095 or rational height ≤A^.0547 is small; all original AP/right sums and the inverse p phase are kept. Generic dense coupling remains. [Note](2026-12-18-first-box-k-inside-bounded-degree-lambda.md) · [checks](check_first_box_k_inside_bounded_degree_lambda.py).
