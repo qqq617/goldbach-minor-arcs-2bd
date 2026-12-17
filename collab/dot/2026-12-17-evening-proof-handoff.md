@@ -104,3 +104,7 @@
 ### #478 central true t-new: large native E
 
 Inside the already restored all-active both-t-unit holomorphic packet (unit or small nonunit b), a mixed-cusp Petersson/Weil estimate pays the whole fixed dyad D₀E₀ ≥ A^.390000, with exact worst relative exponent −.00201525, genuine raw moduli and the original Hecke normalization. The old correction is paid on the same fixed-E restriction. This is a native Poisson divisor selector, not a q_b cutoff. The signed central both-t-unit portion with D₀E₀ < A^.390000 remains open. [Note](2026-12-17-478-native-holo-central-large-E-mixed-weil.md) · [corner checker](check_478_central_large_E_mixed_weil.py).
+
+### Type I dominant prime: nonsingular elliptic trace with no universal offset
+
+After the singular cubic sector, the explicit universal O(1/Q) offset of the nonsingular Q-unit trace is paid on the actual u/Q-all-distinct tuple set. The Q-dropped table has genuine gamma-zero normalization, true shortened denominator support, and weighted equality intersections on both measures. Only the pure signed t_Q/(Q−1) against the actual inverse-u phase and smooth convolution remains in this dominant-prime portion; other levels retain the whole-right analysis. [Note](2026-12-17-first-box-type-i-cubic-offset.md) · [checks](check_first_box_type_i_cubic_offset.py).
