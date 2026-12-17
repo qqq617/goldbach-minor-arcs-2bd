@@ -158,3 +158,7 @@ On the genuine ℓ=D₅e rows, exact two-wave separation and pooled offdiagonal 
 ### #478 leading κ=2: mixed auxiliary cusps, with full auxiliary density
 
 Canonical extreme cusps give raw Kloosterman modulus R_c f and geometric Petersson modulus R_c f√w. Exact double Poisson and stationary normalization retain the product wξη and no extra √w. At every fixed f the carrier lies in one actual class modulo all of N_aux, including when true digit coordinates are omitted. Thus genuine terminal leaves 𝒩 N_aux≥A^.002 are paid in full; after Hecke separation, 𝒩ℓN_aux≥A^.002 or high X are paid on both true cusp types. Ordinary small product remains open. [Note](2026-12-17-478-native-holo-mixed-aux-poisson.md) · [checks](check_478_mixed_aux_same_poisson.py).
+
+### Type I independent positive split: genuine input gcd before expanding the fourth
+
+In the same true-unit outputs and low bDρ² comparison, actual g=(h₀ν₀,R₀)≥A^.0015 is paid by exact squarefree-unitary divisor assignments and inverse scale normalization. Smaller exact g admits a new representation by two smooth genuine unit factors at the true reduced modulus; old signed Frobenius graph cuts are not transferred there. A signed estimate of the new small-g weighted term is still needed. [Note](2026-12-17-first-box-type-i-input-gcd.md) · [checks](check_first_box_type_i_input_gcd.py).
