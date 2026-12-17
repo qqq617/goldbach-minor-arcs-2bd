@@ -616,3 +616,7 @@
 - [第一盒不增殖的全数字四奇项](2026-12-16-first-box-physical-schatten-raw-four-odd-unamplified-x.md) 无需短 t 截断。短对偶坐标在单位 R 时确定 t，且真零和人工零依次处理。只在明确的全数字子项内；单原分子零的混合特征、其他秩一和原投影仍开。
 - 原 J 的[同有效左余类](2026-12-16-first-box-native-j-u-collision.md)与[至少一份右分子非单位](2026-12-16-first-box-native-j-input-axes.md)分别已付，重叠另算。剩下真正非零单位移、不同模板、不同左比率、两个输入都单位的协方差。
 - 另一分支在 [31.16 宽偏移区](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/d2497430661011569a81c2d042ff912703a7c3fb) 有局部推进；未认为 31.16 或完整冻结命题闭合。
+
+- [低 D 原生远表一个指定配对的非零短带](2026-12-16-478-live-h5-one-pair-short-shifts.md) 也可删，和三种零配对的交集用精确容斥；另外两个带移位配对及一般顶频未估。
+- [第一盒完整加性左投影的两类四活跃项](2026-12-16-first-box-physical-schatten-full-u-projected-four-active-x.md)：正范数的嵌套投影允许只保留这一边，两个秩一减项各带实际 Fourier 权。全奇及每簇一奇一偶的两个块在此同一比较中可估，无需原 n=0 容斥。其他活跃、重复项及原二轴投影的完整界仍开。
+- [原 J 改变 Cauchy 顺序后的物理 l 对角](2026-12-16-first-box-native-j-physical-l-gram.md)：先合并频率的整周期子类，再用真实紧支和 CRT 注入支付对角及稀疏物理移位。不能平移此前对偶 Gram 的有号掩码；稠密物理差仍开。
