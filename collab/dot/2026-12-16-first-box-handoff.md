@@ -6421,3 +6421,205 @@ L 是 \(\ell=P e\) 的尺度，不是对数；R 从此仅指 \(S/H\)。以 \(\si
 \]
 这时命中只推出 \(t z-t' z'=u j\)，其 j 长多 B；上面的同 t 压缩并不能照搬。不同平方中的对角节省也不能相乘。
 
+
+
+## 09:34 交接：真二素四角的零频和低乘积
+
+在 08:04 已核原权的 XY 四角里，把四枚互异素数的两组真实命中合到单个 Kloosterman 核，保留基点实移和 \(h=g-g'\) 相位。独立复核了逐素单位、CRT 和端点：\((n,UV)=1\)，所以 #487 中 \(\kappa>1\) 的提升列确实为空。\(m=0\) 及 \(0<|mn|\le M_0N_0 A^{-.219}\) 的光滑倍段已支付，第一控制指数至多 −.000922875（留小损失）。**高乘积还没过线**；在顶格直接使用该估计的预算为 \(+.194124\)，不是原和的下界。此稿是四角路线的实质子项界，不与 09:04 辅助素数的不同正平方叠加。
+
+并行分支复查仍为 \(\texttt{5cdd0c8bd0}\)。我方第一盒不同放大素数与 31.16 真三素的主相关继续，不宣称有新闭合；已付的同长素数分支不移到另一正平方。
+
+# 31.16 真双素 XY 四角：一条合成的 Kloosterman 和与低乘积范围
+
+承接《31.16 真双素：把原位第一方差化为单一矩阵的四角》式 (5)，同一个真双素格、真素数标记、原中心和上游次序。新输入为 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 下 #295(3)、#487(3)、#301 §2 的计数方法。这里给出带原权的一条精确变换及低乘积预算，不声称整个四角和已估完。
+
+## 1. 先扩正迹，后去重
+
+保留前稿记号，写 \(\nu=x+y,\ p=j_0,\ q=\pi+\eta,\ f=\nu+p-q,\ h_0=\nu+p+q-1\)。各轴半宽 .000010，\(.166050<p<.172850\)，尺度
+\[
+ K=A^\nu,\quad P=A^p,\quad L=K/F,\quad F=A^f,\quad H=A^{h_0},\quad
+ J=P^2/H,\qquad K^2 J\asymp_{\log} A F .
+\]
+取 \(0<\xi<.00001,\ B=3\lceil J A^\xi\rceil,\ F_\ast\ll_{\log}F\)，沿用 \(\lesssim\) 允许任意预定小幂。所需正迹在 \(K L F^2 J^2\) 上省超过 \(2\xi\) 的幂即足够。位置 \(D\sim K,\ell\sim L,(D,\ell)=1\)。以 \(Y_0\in[0,D),\ D m_0+\ell Y_0=A\) 定整数基点，记
+\[
+ c=D+\ell g,\quad Z_{g,i}=g m_0-Y_0-c i,\quad
+ V(z)=\sum_{t\sim P}\gamma_t(\mathbf1_{t\mid z}-1/t),\quad
+ \mathcal M_{g,i}=V(Z_{g,i}).
+\]
+这里 t 只取不整除 A 的真素数，\(|\gamma_t|\le1\) 是前稿各共同模式的实际左/右标记列之一，不假设各素数权相等。
+
+在前稿 (5) 的正迹上，用光滑非负大权 \(W_1(D/K)W_2(\ell/L)\) 及一条光滑非负紧支帽 \(\omega((i+Y_0/D)/B)\) 扩成
+\[
+ \sum_{D,\ell} W_1 W_2\sum_{1\le g,g'\le F_\ast}
+ \left|\sum_i\omega((i+Y_0/D)/B)
+                   V(Z_{g,i})\overline{V(Z_{g',i})}\right|^2 .         \tag{1}
+\]
+原 i 窗上帽至少为 1。先添行，后增列权，各次用 \(\mathcal M^\ast\mathcal M\) 或 \(\mathcal M\mathcal M^\ast\) 的半正定序及 \(\operatorname{tr}X^2\) 的单调性。故可去 \((D,A)=1,(c,A)=1\)；仍留 \((D,\ell)=1\)。上游实模式及真实外权已在前稿 (5) 之前处理。
+
+以下以 \(h=g-g',\ c'=D+\ell g'\)。在 \(Z_{g,i}\ne0\) 时 \(\sum_t|\gamma_t D_t(Z_{g,i})|\lesssim1\)，这里 \(D_t(z)=\mathbf1_{t\mid z}-1/t\)。\(Z_{g,i}=0\) 迫使 \(c\mid A\)。同一行至多一处零，两异行不能同列为零（否则 \((m_i,Y_i)=(0,0)\)）。先去 \(g=g'\)，用逐点界及零行计数，相对费用
+\[
+ \lesssim (B/J)^2/F+P^4/(K F J^2).
+\]
+在 \(g\ne g'\) 中，\(c\mid A\) 或 \(c'\mid A\) 的全部原项或任一按素数子集删改的项，分别以逐点绝对值给相对费用 \(\lesssim (B+P)^2/(K J^2)\)；固定 \(\ell,g\) 或 \(\ell,g'\) 时 D 仅除数多种。以下先在其余行删除重合及非单位，随后可按同一成本恢复这些 D。
+
+在一对行的 i 和中把两枚记作 \(s,t\)。删 \(s\mid c,t\mid c'\) 时，相关因子恒为 \(-1/s,-1/t\)，因为 \(c m_i-\ell Z_{g,i}=A\)；删 \(t\mid c\) 的其余项时，每枚 t 在另一行只命中至多一次，因 \(B\ll P A^{-.00260}\)。这些删项的 i 和绝对值 \(\lesssim 1+B/P\)。**不再删 \(s\mid c'\)**。同一 i 上若 \(s=t\)，同时命中会给 \(s\mid A h\)，不可能；该删项的 i 和 \(\lesssim B/P\)。取模平方时原 i 和和各子和 \(\lesssim B\)，故有固定余量。
+
+在打开模平方后，第二对记作 \(s',t'\)。跨两对的同一枚若在同一行，双命中要求 \(i=i'\)，费用 \(\lesssim B\)；若在异行，先定一处及命中素数，再定另一处的 i 指标，费用也 \(\lesssim B\)。其余含 \(1/t\) 的费用 \(\lesssim B^2/P\)，正如前稿 (6)。故可以保留 **四枚互异** 的整和，i 与 \(i'\) 可独立（在 \(i=i'\) 上的绝对费用也仅 \(\lesssim B\)）。恢复 \(c\mid A\) 或 \(c'\mid A\) 的项。此时恰余
+\[
+        (c,\ell)=1,\qquad (c,UV)=1,\qquad (c',V)=1,\qquad
+                U=s s',\ V=t t'.
+\]
+以下大写 V 不再表示函数。
+
+## 2. 原帽的实相位与 CRT
+
+固定 \(h\ne0\)。在 i 和中把模 s 频率写成 \(a\bar c\)，模 t 的共轭频率为 \(b\overline{c'}\)。非零 \(a\bmod s,b\bmod t\) 对应 \(k=a t-b s\bmod st,\ (k,st)=1\)。用
+\[
+    Z_{g,0} c'-Z_{g',0}c=A h,\qquad
+    D Z_{g,0}+cY_0=A g
+\]
+及加性互反，在 i 上 Poisson，则每对 \(s,t\) 的行相关除 \(\gamma_s\overline{\gamma_t}\) 外精确为
+\[
+ \frac B{st}\!\sum_{\substack{k\in\mathbb Z\\(k,st)=1}}
+ \widehat\omega(B k/(st))\,
+ {\rm e}\left(\frac{A g k}{D c s t}\right)
+ {\rm e}_c(A k\overline{\ell s t})\,
+ {\rm e}_t(-A h k\overline{c c's}).                                \tag{2}
+\]
+约定实 Fourier 取负号。确实有限相位为
+\({\rm e}_{st}(k Z_{g,0}\bar c){\rm e}_t(-A h k\overline{cc's})\)，首项互反给 \({\rm e}_c(A k\overline{\ell st})\) 和 \({\rm e}(k Z_{g,0}/(cst))\)；Poisson 中的平移 \({\rm e}(kY_0/(D st))\) 与后一项相乘才得到 (2) 的实相位，基点没有被当常数删除。
+
+第二对取共轭，令
+\[
+ n=k s't'-k' s t,\qquad Q=UV.
+\]
+由四素数互异及两频率的单位条件，\((n,Q)=1\)，特别 \(n\ne0\)。两对的乘积相位为
+\[
+ {\rm e}\!\left(\frac{A g n}{D c Q}\right)
+ {\rm e}_c(A n\overline{\ell Q})\,
+ {\rm e}_V(-A h n\overline{c c' U}).
+\]
+令
+\[
+ \mathcal W_{g,c,n,Q}(v)=W_1((c-g L v)/K)\,W_2(v)\,
+        {\rm e}\left(\frac{A g n}{(c-g L v)c Q}\right).
+\]
+在 \(\ell\) 上 Poisson，以 \((D,\ell)=(c,\ell)=1\)，得
+\[
+ \frac{L}{c V}\sum_{m\in\mathbb Z}
+ \widehat{\mathcal W}_{g,c,n,Q}(mL/(cV))\,
+ {\rm e}_V(m\bar h)\ S(A n\bar U,m;cV),                             \tag{3}
+\]
+其中 \(S(a,b;r)=\sum_{z\bmod r}^{*}{\rm e}_r(a\bar z+bz)\)。直接证法：取
+\(z\equiv\ell\bmod c,\ z\equiv -c'\bar h\bmod V\)，则
+\(\ell\equiv z+c\bar h\bmod cV\)。这给出线性项的 \({\rm e}_V(m\bar h)\)，且
+\[
+ {\rm e}_{cV}(A n\overline{U z})
+  ={\rm e}_c(A n\overline{Q\ell})\,
+      {\rm e}_V(-A h n\overline{c c'U}).
+\]
+反向 z 为单位恰满足两条相应的单位条件，不要求 \((\ell,V)=1\)。
+
+故在 (1) 的非重复部分，真实四素数和的外因子为
+\[
+ \gamma_s\overline{\gamma_t\gamma_{s'}}\gamma_{t'}\frac{B^2}{Q}
+ \widehat\omega(B k/(st))\overline{\widehat\omega(B k'/(s't'))}
+\]
+乘 (3)，再合计固定范围的 \(g,g',c,k,k'\)。特别 \(\mathcal W\) **不依赖 h**。设 \(M_0=F P^2,\ N_0=H P^2\)，快速衰减可截 \(|k|,|k'|\lesssim H,\ |n|\lesssim N_0,\ |m|\lesssim M_0\)；实相位大小 \(\lesssim1\) 由 \(A F H/(K^2P^2)\asymp_{\log}1\)。所有固定阶尺度化导数允许任意小幂。实际截点可用足够小固定幂，其后各式均留余量。
+
+## 3. 零模式
+
+固定四素数和 n。由 \(V\) 与 \(A n\) 互素，Ramanujan 界给
+\[
+ \sum_{c\asymp K}\frac{|S(A n\bar U,0;cV)|}{cV}
+       \lesssim \frac1V \sum_{c\asymp K}\frac{(A n,c)}c
+       \lesssim V^{-1}.
+\]
+因此 \(m=0\) 相对 (1) 的目标至多
+\[
+              \lesssim (B/J)^2\,H^2/(K P^2).
+\]
+没有从非单位 n 中取平均收益：上面 (2) 才是逐素保证 \((n,Q)=1\) 的原因。
+
+## 4. 两列范数与真实层
+
+取非零 \(|m|\asymp M_1,\ |n|\asymp N_1\)，分别令
+\[
+ Z=M_0/M_1,\quad D_1=N_0/N_1,\qquad \theta=7/64 .
+\]
+尺度下界按 1 读（上端容许任意小幂）。固定 g，先合计 \(h=g-g'\ne0\)，第一列为
+\[
+ \alpha_m=\sum_{1\le g'\le F_\ast,\ g'\ne g}
+                   {\rm e}_V(m\overline{g-g'}).
+\]
+按正负 h 分开，\(\bar h/V\equiv-\bar V/h+1/(V h)\pmod1\)。每一组内主分数都是互异的既约分数，最小距离 \(\gg F_\ast^{-2}\)，因 \(F_\ast^2\ll V\)，改动后仍有同级间隔。由加性大筛（或 #487 §3 的几何行和）
+\[
+ \|\alpha\|_2^2\lesssim\min(F^2 M_1,F(M_1+F^2)).
+                                                                    \tag{4}
+\]
+这里先分符号避免 \(h=\pm1\) 的主分数重合。对已分离模式，m 上另乘任意有界权不影响 (4)。
+
+以 \(\beta_n\) 记固定 \(s,t,s',t'\) 的第二列，即在 \(n=k s't'-k' s t\) 下合并 (2) 中两频率的帽和有界权。因 \(H\ll P^2\) 且 \((st,s't')=1\)，每 n 恢复 k 模 \(st\)，给出至多常数种 \((k,k')\)。有整体估计
+\[
+       \sum_{s,t,s',t'}\|\beta\|_2^2\lesssim P^4 H^2/D_1.             \tag{5}
+\]
+令 \(b_1=st,b_2=s't'\asymp P^2\)，各有除数级标签。固定 \(k,k'\)，置 \(d=(k,k')\)，非零 n 有 \(d\mid n\) 故只有 \(O(N_1/d)\) 种；每条 \(k b_2-k'b_1=n\) 的整线至多 \(O(1+P^2 d/\max(|k|,|k'|))\) 个点，后项占优。合计 \(\sum_{k,k'}1/\max(|k|,|k'|)\lesssim H\)，得 \(\lesssim P^2 N_1 H\)，即 (5)。
+
+对 (3) 的余下 c 和，以 \(\sum_{d\mid(c,V)}\mu(d)\) 分离 \((c,V)=1\)。设 \(\mathfrak C=cV\)，在 #487(3) 的临时记号取 \(r=U,\ s=Vd,\ a=A\)，则 \((\mathfrak C,U)=1,\ Vd\mid\mathfrak C,\ (A,UVd)=1\)。容斥只在已经得到 (3) 后作，不将其 CRT 证明用于非互素行。层为 \(UVd\)，允许 d 引入平方因子。因 \((n,UV)=1\)，#487(3) 的 \(\kappa\mid Vd\) 中 \(\kappa>1\) 的第二列恒为零。且
+\[
+   \sqrt A/(UVd)\lesssim1,\qquad M_1N_1/(UVd)\lesssim F H/(Z D_1),
+   \qquad \frac{A M_1 N_1}{U(K V)^2}
+                     \asymp_{\log} \frac1{Z D_1}.
+\]
+按 #475 §3 将 \(c/K\) 由 Bessel 自变量与 \(|mn|^{1/2}\) 解出，在归一化的 \(m,n\) 和该变量上作光滑 Fourier 分离。固定 g 的光滑因子不随 h 改变，因此没有先拆掉 (4) 的共同相位。两个符号、有限宽正区间的平滑切分及 \(c\) 的截点都按 #295 §1。#487(3) 带出的主要尺度为 \(L\sqrt U\)，不是 \(L/\sqrt U\)。
+
+四素数位置先取 Cauchy，按 (5) 有 \(\sum\|\beta\|_2\lesssim P^4 H/\sqrt{D_1}\)。乘回 \(B^2/Q\)、外 g 计数 F、\(L\sqrt U\) 和 (4)，相对 (1) 的目标得到
+\[
+ \lesssim (B/J)^2\,\frac{P^2 H}{K}\,
+  (Z D_1)^\theta D_1^{-1/2}
+  \min\left\{\sqrt{F/Z},\sqrt{1/Z+F/P^2}\right\}
+            \left(1+\frac{F H}{Z D_1}\right)^{1/2}.                 \tag{6}
+\]
+因 \(Z^\theta\min(\sqrt{F/Z},\sqrt F/P)\le\sqrt F/P^{1-2\theta}\)，除去 \((B/J)^2\) 后也有较宽界
+\[
+       \lesssim \frac{P^2 H}{K}
+          \left((Z D_1)^{-25/64}
+                 +F^{1/2}P^{-25/32}D_1^{-25/64}\right)
+              \left(1+\frac{F H}{Z D_1}\right)^{1/2}.               \tag{7}
+\]
+
+## 5. 范围与未估项
+
+若光滑倍段 \(M_1 N_1\le M_0 N_0 A^{-.219}\)，即 \(Z D_1\ge A^{.219}\)，则用上端
+\[
+ \log_A(P^2 H/K)=3p+q-1\le .079848,\qquad
+ f+h_0\le.228552,
+\]
+(7) 的第一项指数至多
+\[
+      .079848 + .004776 -(25/64)\cdot.219=-.000922875;
+\]
+第二项指数至多
+\[
+      .079848+.004776+.052998/2-(25/32)\cdot.166050
+                     =-.0186035625 .
+\]
+付两次 \(2\xi\)（一次来自 (6)，一次来自原正迹的门槛）及足够小的其余幂以后仍有余量。因而 (1) 已付重复、\(m=0\) 以及这些低乘积段。**待证的仍是 (3) 的高乘积带符号和**，原 \(m,n\) 的两列与全部四枚素数权不变，不能从 (6) 对低段的付款推出全估。上端 \(M_1\asymp M_0,N_1\asymp N_0\) 的 (6) 仍可达正指数 .194124（用逐项宽上界）；这是谱估计的缺额，不是原和的正下界。
+
+### 仿射端值
+
+以 \(10^{-6}\) 为单位，对 \(x,y,\pi,\eta\) 全部 16 个角及 p 的两个端点，求最大；z 不进入各项。
+~~~js
+let R=[];
+for(let i=0;i<16;i++){
+ let [x,y,pi,e]=[166098,275288,499582,61696].map((v,k)=>v+(i>>k&1?10:-10));
+ for(let p of [166050,172850]){
+  let n=x+y,q=pi+e,f=n+p-q,h=n+p+q-1e6,r=2*p-h;
+  R.push([f,h,f+h,3*p+q-1e6,4*p-n-f-2*r,2*p-n-2*r,2*h-n-2*p,
+        2*f-2*p,2*f+h-2*p])
+ }
+}
+console.log(R[0].map((_,j)=>Math.max(...R.map(row=>row[j]))));
+~~~
+依次得到 52998,175554,228512,79848,−143256,−435998,−435998,−239704,−64190。上文把 f 与 h₀ 的上端分别取最大，故 .228552 是略宽上界。该检查只覆盖仿射算术；不代表解析输入完成形式化。
+
