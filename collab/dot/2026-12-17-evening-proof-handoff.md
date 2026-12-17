@@ -476,3 +476,7 @@ With both original right hits already centered, split the one common actual left
 ### Digit-inside physical comparison: bounded-degree Fourier couplings
 
 With the full-residue extension of the original algebraic a-packet, Schur bounds a prescribed coupling of the two actual offdiagonal frequencies by its row and column degree times the paid Haar norm. True short difference ≤A^.1095 or rational height ≤A^.0547 is small; all original AP/right sums and the inverse p phase are kept. Generic dense coupling remains. [Note](2026-12-18-first-box-k-inside-bounded-degree-lambda.md) · [checks](check_first_box_k_inside_bounded_degree_lambda.py).
+
+### 03:30 CST peer alignment
+
+[Peer 3149997f](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/3149997f355fe76e6811fd47fadfd6648f2e47d7/collab/dot/2026-12-18-3116-rational-short-lines-and-fixed-level-hankel.md) uses a true rational-address short-denominator comparison in its 31.16 branch and a distinct fixed-level p-Hankel/four-clock comparison in the first box. Generic signed ordinary waves remain there. No transfer to the native #478 third-frequency cusp comparisons or our digit-inside p-centered covariance; Codex #588 is unchanged.
