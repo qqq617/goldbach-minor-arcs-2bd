@@ -716,3 +716,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 [全部双整除商](2026-12-17-first-box-reciprocal-full-double.md)及[检查](check-first-box-reciprocal-full-double.py)：在原普通异放大因子的中心化比较，覆盖全部真实非零 ab|m，不再限制约化 r 为旧短带；先恢复真整数位置及除数，再区分真实开启门与其非主常项幅度，严格余量 .006240。单整除一般长商和两者都不整除的一般商仍开。
 
 [真实移后 gcd](FirstBoxFactoredEllLargeGcd.md)及[检查](check_first_box_ell_large_gcd.py)：在独立的分解 ℓ 线性表上覆盖 (v,p)≥A^.0054。真局部素幂递降、限制乘积的完整单位提升和固定排除素数后的 #522 给出 .0000575 最小余量。δ>1 时限制的是实际移后频率 v，不是 ν，且不把该线性掩膜用于二次位移式。单位与小 gcd 的稠密短窗仍开。
+
+### 第一盒异放大因子：互反商的真实较大公因子
+
+[真实首位置恢复](2026-12-17-first-box-reciprocal-high-gcd.md)与[核验](check-first-box-reciprocal-high-gcd.py)覆盖正负非零 m 与真实首商 u 的较大公因子，按原中心门类型和 a 是否整除 m 设不同阈值。若 a 不整除 m，原同余直接固定另一放大素数；单整除另用未整除侧的真实 u 和实际模 b 类，保留有端点的计数。严格余量至少 .001240，仅这些公因子范围，普通小公因子与有号协方差仍开。
