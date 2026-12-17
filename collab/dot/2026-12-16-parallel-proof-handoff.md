@@ -714,3 +714,5 @@
 - #478 [整个原 AP 主投影的更长带](2026-12-16-478-retained-r-long-m-full-ap-principal.md)保留非单位 k，Ramanujan 的除数系数与 β 先作本原 Hecke 合并，后作共同层交换。真 AP 主投影截止分别到 Maaß S²A^.130、全纯（含权二）S²A^.116；非主 AP 仍只在前述 .060 中间带处理，更长的有号主项仍在。
 
 - #478 [低非主 AP 本原导子](2026-12-16-478-retained-r-long-m-low-ap-conductor.md)在 d≤A^.010、对偶截止 S²A^.100 的实际长带已付，兼含 Maaß 和全纯权二。换层极点对双重 Hecke 卷积展开后仍用第二原列的无绕回，不假称任意卷积无极点。高导子和更长非主带仍开。
+
+- #478 在项目既定 Dirichlet GRH 下，[特定高权低 AP 导子的完整实际对偶带](2026-12-16-478-retained-r-full-m-low-ap-holomorphic-k4.md)已估：a=1、真右新全纯偶权≥4、d≤A^.002200。GRH 只用于实际 Möbius 列，Deligne 只在原真实全纯谱的第一 Cauchy 中；余项仍含权二、更大导子、一般 Maaß 及 a>1，不是整个低 D。
