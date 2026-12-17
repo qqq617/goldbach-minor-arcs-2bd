@@ -488,3 +488,11 @@ The same clean physical/Hecke/lift term now includes all arithmetic ramification
 ### Corrected all-c third Poisson: full-period replacement
 
 The missing term linear in the adjacent-lift parameter is now retained. Complete the full actual period Q and enforce its passing class, then lift to the exact restricted Kloosterman kernel. This restores all-c third zero and pays a **new** small-frequency band √u|ν_full|≤V*; H V*≤√J₀ A^−.006. The frequency coordinate is not that of the earlier withdrawn c>1 passage. The verified c=1 high/ramified spectral estimates were unaffected. [Corrected note](2026-12-17-478-native-holo-uncut-common-two-address-third-full-period.md) · [checks](check_478_uncut_common_two_address_third_full_period.py).
+
+### First-box independent positive contraction: small right dual of the digit-inside norm
+
+The actual right Fourier projection supported at |uν|≤2A^.0523 is small after the positive d contraction and divisor recovery. Small z uses the exact c-Poisson divisor lock; large z keeps the combined real arch and dyadic factor in a joint projective singleton fourth moment. Literal and auxiliary zero terms are separately controlled. The right-high complement in this comparison and the original left-p-centered sign remain unproved. [Note](2026-12-18-first-box-k-inside-low-right-dual-frequency.md) · [checks](check_first_box_k_inside_low_right_dual_frequency.py).
+
+### #478 genuine nonclean c=1 third-frequency sectors and crossed prime
+
+Retain all actual δ,b,d,e in c=1 with the literal effective shift eΘ/d. The normalized mixed cusp and ramified Hecke join give nine scoped estimates. When t₂ divides Θ, the t₂-unit ν branch uses exact p-adic vanishing/rotation and the t₂-nonunit ν branch a shorter integer column; the saving is counted once. Full high double mark in the latter branch and generic high t₁-only/unmarked, as well as c>1 high frequencies, remain open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c1-nonclean.md) · [checks](check_478_uncut_common_two_address_third_c1_nonclean.py).
