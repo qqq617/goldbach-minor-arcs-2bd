@@ -146,3 +146,7 @@ On genuine dominant-prime Q levels, bound the exact expanded convolution sector 
 ### #478 ordinary same-cusp geometry: exact t-centered carrier
 
 At the same unit/no-aux κ=2 leaf, canonical level q and q/t double-Poisson terms have identical arch ratios and digit weights. The genuine restricted passive pullback contributes exactly 1/(t+1). Both mean corrections and the small bias are paid, leaving weight 1_{t|κ}−1/t with the exact other three carrier tests. This identifies where a signed bound is needed; it is not a saving on that signed sum. [Note](2026-12-17-478-native-holo-ordinary-t-center.md) · [checks](check_478_passive_full_center.py).
+
+### #478 leading κ=2: actual large terminal leaves at the same cusp
+
+For actual terminal (N_R=N_{\rm aux}), including valid auxiliary prime powers and original small-nonunit b, the exact same-cusp width cancellation gives ordinary relative bound \(F_*/A+1/(\mathcal N\ell)\), \(\mathcal N=A/n\). Thus all geometry of actual signed terminal leaves \(\mathcal N\ge A^{.002}\) is paid; high-X or large \(\mathcal N\ell\) sectors extend independently. Ordinary small terminal/Hecke product and mixed auxiliary cusps are still open in this packet. [Note](2026-12-17-478-native-holo-same-cusp-terminal.md) · [checks](check_478_aux_same_cusp.py).
