@@ -392,3 +392,7 @@ In the same negative-representative unit opening, independently control the actu
 ### #478 actual signed neutral-zero sector on balanced dyads
 
 For the genuine balanced Z≈1 finite-root disjoint energy with both Hecke divisors one and the stated coprime address data, first enforce both neutral prime gates in an actual progression. On its zero Poisson mode and 0<|h|≤A^.006, exact reciprocity gives a bilinear Kloosterman-fraction sum with the true separated prime coefficients and same J-residue at k. Pascadi Corollary 4.9 gives a strict normalized saving. The original nonzero neutral modes, larger digit frequencies, and other source conditions are not paid here. [Note](2026-12-17-478-native-holo-uncut-common-two-address-neutral-zero.md) · [checks](check_478_uncut_common_two_address_neutral_zero.py).
+
+### #478 balanced lifted neutral-zero extension
+
+Keep actual Hecke tags δb<A^.002, signed address gcd and simultaneous true neutral congruences. In the canonical lifted chart, δ·gcd(J,J′)>1 makes its exact zero neutral integral nonstationary for the full nonzero digit aperture. If the lift factor is one, the signed small-digit estimate survives any gcd of k with A and actual allowed b. Nonzero neutral frequencies resonate at the explicitly shifted center; none are paid by relabeling. [Note](2026-12-17-478-native-holo-uncut-common-two-address-neutral-lift.md) · [checks](check_478_uncut_common_two_address_neutral_lift.py).
