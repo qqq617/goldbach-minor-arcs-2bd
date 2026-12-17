@@ -320,3 +320,7 @@ An original logarithmically thin endpoint slab can be removed before the first s
 ### Type I independent product-ratio cutoff widened
 
 Use the affine digit cap 1+H/λ₁+H²/R inside each actual shortest-vector shell, rather than the coarse digit count on the short-vector class. The whole primitive signed height ≤ A^.0618 is paid in the original physical product-ratio chart, with exact worst −.000285, versus the earlier A^.038. The exact zero axis is handled within this chart or already removed by the appropriate earlier cut; no transfer from the separate high-pass proof is needed. [Note](2026-12-18-first-box-type-i-wider-product-ratio.md) · [checks](check-first-box-type-i-wider-product-ratio.py).
+
+### #478 ordinary transition: true-prime units and small Hecke product
+
+Keep full J₁ and its two-dimensional linear Fourier rectangle. The exact four-arm carrier ledger independently controls every true-prime nonunit among f, κ, h₁, h₂ and the whole δb≥A^.002 branch, including omitted digit coordinates and integer-zero carriers. The ordinary transition still has the genuine all-unit signed determinant term with δb<A^.002 at larger unselected f₀. [Note](2026-12-17-478-native-holo-uncut-common-ordinary-unit.md) · [checks](check_478_uncut_common_ordinary_unit.py).
