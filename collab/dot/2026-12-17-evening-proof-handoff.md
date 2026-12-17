@@ -384,3 +384,7 @@ In either widened disjoint energy, the sector of primitive signed numerator ≤ 
 ### Native unit outer frequency: assigned shared-left chirps
 
 Open the actual two AP packets in the wide unit-ν expansion, transport the right phases with their real factor, and re-Poisson all eight unit Möbius arms. This pays z−x−x′=0 mod u and any preassigned family of at most A^.012 translates fixed before opposite and inner prime labels or representatives, with strict margin .000315. Generic shared chirps remain open; no commutation with k-lift or extra p gates. [Note](2026-12-18-first-box-native-smooth-p-unit-nu-zero-chirp.md) · [checks](check-first-box-native-smooth-p-unit-nu-zero-chirp.py).
+
+### Native unit outer frequency: true right-prime chirp strip
+
+In the same negative-representative unit opening, independently control the actual integer chirp H₀=z−x−x′ when |H₀|_r≤A^.0084, or the corresponding r′ condition. The two exact integer-zero exceptions and all eight Möbius arms have separate bounds, worst −.0001825. The shared-left chirp can be nonzero; generic right residues remain open. [Note](2026-12-18-first-box-native-smooth-p-unit-nu-right-chirp-strip.md) · [checks](check-first-box-native-smooth-p-unit-nu-right-chirp-strip.py).
