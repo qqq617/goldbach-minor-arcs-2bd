@@ -372,3 +372,7 @@ The explicit nonnegative band-limited weight dominates only inside the positive 
 ### Native smooth-p separate spectral comparison: all nonprimitive outer frequencies
 
 Complete the genuine smooth integer p directly on the wide pair, retaining its exact arch and three local coefficients. All frequencies divisible by at least one of u, r, r′ are controlled by the exact local zero value and the additive Parseval bounds for the actual left-prime AP packets. The union includes ν=0; unit ν remains open. This independent orientation is before the optional old-left-divisor and k-Poisson lift cuts. [Note](2026-12-18-first-box-native-smooth-p-nonprimitive-frequency.md) · [checks](check-first-box-native-smooth-p-nonprimitive-frequency.py).
+
+### #478 disjoint address energy: exact projective centering with both neutral rows
+
+The actual widened disjoint comparison pays both projective marginals, axis products and the finite-input unit-gate correction with unchanged neutral carriers. What remains is a standard projective mean-zero matching, with its exact Möbius contraction including both neutral rows. The generic signed primitive orbit sum under the original determinant and weights remains unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-projective.md) · [checks](check_478_uncut_common_two_address_projective.py).
