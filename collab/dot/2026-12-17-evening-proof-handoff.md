@@ -692,3 +692,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒真一个放大因子整除商的区间
 
 [单因子短商](2026-12-17-first-box-reciprocal-one-mark.md)与[检查](check-first-box-reciprocal-one-mark.py)在原普通异放大因子的同一双 Poisson 比较中支付恰一真实放大素数整除 m、且非零 |m/a|≤A^.027（及对称支）。实际共同层上的 Bézout 与原中心化因子记录给出 .000970 余量；长约化商和两者都不整除的一般商仍开。
+
+### 第一盒异放大因子：两实际重构位置的短差
+
+[真实重构位置](2026-12-17-first-box-short-real-position.md)与[检查](check-first-box-short-real-position.py)保留未拆原 h 帽，用准确 Fourier 反演重建 m_s′ 和 m_t′ 两个实际整数，分别保留原权。在原非负放宽前留下 c₀ 与 A 互素；按 c₀,真实 (a,b,w) 和一个整数位置恢复两个几何素数和原 g。控制 |w|=|b m_s′−a m_t′|≤A^.060，严格余量 .009390；这是不同于互反小商的可兼容绝对支付，长真实位置差仍开。
