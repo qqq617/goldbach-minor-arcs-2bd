@@ -635,3 +635,8 @@
 
 - 另一个低 D 的真实左槽分组中，[原线性和的真素数倍频](2026-12-16-478-live-h5-alternate-native-prime-axis.md)可用物理单中心正交删去，不需要扩大初始帽。这个真实有号删段不等于正二次矩的对角估计；s-本原线性余项仍开。
 - 同一左投影下的[单边偶纯依赖混合](2026-12-16-first-box-physical-schatten-full-u-even-pure-z-hybrid-x.md)保留真平移帽、真物理零类及实际有界模数 R-hit；另外[仅一角约分而被去掉的素数确实整除返回 R](2026-12-16-first-box-physical-schatten-full-u-one-reduced-r-hit-x.md)可单付，不能下传到普通单角或全纯块。
+
+## 15:23 CST：进一步缩小余项
+- 第一盒同一完整加性左投影中，[双侧依赖偶纯项的 good × good](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/53e06701917aa781dbc7cedaef2eac918cb7c781) 已估。这里只包含扣除整数射线后的两侧；不把它当作混合项或完整第一盒的界。
+- 低 D 的另一真分组中，[按 e 精确中心化](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/b315a8d0b4701b027784c9b8b18558b842275c1b) 保证余项的字符导子含真右素数。另一比较先保留外侧真右素数，再[剔除有共同素数的组合](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/cf4fd548c658032c7b0acff84911d8151c06eacc)；真正四异项仍开，不与标准 level-Q 二次矩的旧谱付款叠加。
+- 原 J 双中心短频 Gram 已[支付两个非单位轴与物理差 δ 的非单位部分](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/2b51f0198079ecb573ab3668538e1638d3b5233c)。带标记 p 的余项只剩 δ 是单位、p 标签及左右有效局部标签均不同的有号协方差。冻结命题仍未证。
