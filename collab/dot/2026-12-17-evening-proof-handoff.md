@@ -416,3 +416,7 @@ For any effective gcd, the actual integral product label R*=(Λrs+dhbt₁t₂)/(
 ### Direct Type I W: literal two aperture decomposition
 
 In the same independently enlarged positive Gram, pair the actual dilation a/Q with the actual digit difference h/s−h′/t modulo d. Either sparse family is paid, and the exact Kloosterman factor controls their intersection and any prescribed ≤A^.254 nonzero label pairs, including the small centered integer product class. No arbitrary mask inside the autocorrelation, and the generic dense complement is open. [Note](2026-12-17-first-box-type-i-direct-gram-two-apertures.md) · [checks](check-first-box-type-i-direct-gram-two-apertures.py).
+
+### #478 true signed exact shifted neutral resonance
+
+For the clean passing lift e=g₀, δg₀>1 and actual |h|≤A^.006 g₀^(4/3) within the digit aperture, the exact shifted Λ=0 mode is genuinely nonzero. Its two neutral prime factors cancel inside the inverse fraction only, not from their real weights. The real residual remains and the original passing gcd ensures the combined integer multiplier. Bilinear Kloosterman cancellation gives margin 58041/(64×10⁶). Generic Λ≠0 and lifts e<g₀ are still open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-exact-shift.md) · [checks](check_478_uncut_common_two_address_nonzero_exact_shift.py).
