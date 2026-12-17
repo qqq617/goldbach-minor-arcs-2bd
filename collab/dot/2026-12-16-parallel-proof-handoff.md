@@ -640,3 +640,5 @@
 - 第一盒同一完整加性左投影中，[双侧依赖偶纯项的 good × good](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/53e06701917aa781dbc7cedaef2eac918cb7c781) 已估。这里只包含扣除整数射线后的两侧；不把它当作混合项或完整第一盒的界。
 - 低 D 的另一真分组中，[按 e 精确中心化](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/b315a8d0b4701b027784c9b8b18558b842275c1b) 保证余项的字符导子含真右素数。另一比较先保留外侧真右素数，再[剔除有共同素数的组合](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/cf4fd548c658032c7b0acff84911d8151c06eacc)；真正四异项仍开，不与标准 level-Q 二次矩的旧谱付款叠加。
 - 原 J 双中心短频 Gram 已[支付两个非单位轴与物理差 δ 的非单位部分](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/2b51f0198079ecb573ab3668538e1638d3b5233c)。带标记 p 的余项只剩 δ 是单位、p 标签及左右有效局部标签均不同的有号协方差。冻结命题仍未证。
+
+- 第一盒的[指定双侧依赖偶纯块](2026-12-16-first-box-physical-schatten-full-u-paired-even-pure-z.md)现含整数射线：先保留同一个有号物理移位，再用同一测度的两条 Frobenius 平方界支付两种混合及射线×射线。仅此正左投影的八异素数、四非零角块，不能转给未约分 PPP 或一般重复素数。
