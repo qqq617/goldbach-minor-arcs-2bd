@@ -795,3 +795,7 @@
 
 - [#478 全纯小几何](2026-12-17-478-native-holo-repetersson-small-geometry.md)：同一重做 Petersson，严格小 \(\mathcal X\) 下全部偶权 \(\kappa\ge4\) 及权二的精确 \(J_1(x)-x/2\) 有幂节省。权二真实首项 \(x/2\) 和过渡几何保留；不与其它比较混用。
 - [第一盒 #470 proper sources / newspace axes](2026-12-17-first-box-470-proper-sources.md)：真实 proper-old 低 Maaß 先于各项 \(m\) 筛分支付；同原大筛还去掉 proper-old holomorphic 和连续谱，及真实新空间两条 \(s\mid m,t\mid m\) 轴。低 Maaß 非单位 \(j\) 为既有输入。密集新空间有号项及新全纯未付，不移用于 native J。
+
+### 19:10 CST — 精确 carrier 与大公因子
+
+[#478 精确 carrier / 大公因子](2026-12-17-478-native-holo-repetersson-exact-carrier-large-gcd.md)：从同一双 Poisson 恢复 \(J\equiv\epsilon\mu\pmod g\) 和精确反向，保留 \(r,s\) 真 carrier 与 \((\mu,B)=1\)。若 \((B,g)\) 或 \((A,B)\) 有固定幂下界，真实整数区间面积或双曲模数密度给严格节省，涵盖权二首项小几何的该子集。小公因子的通常过渡与权二首项仍开。
