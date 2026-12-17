@@ -464,3 +464,7 @@ Keep the entire actual k-band inside the first outer square, then use its exact 
 ### First-box digit-inside physical norm: small pairwise gcd cleanup
 
 All six pairs of the actual physical labels a,a′,y,y′ have nonzero fixed divisor locks on distinct-left and nonzero lift difference. The composite dummy p factor is handled by its exact gcd average against g′−g; large common divisors and crossed left gates are paid with the actual centered envelopes. Surviving labels have small gcd, not gcd one. Wide signed covariance remains; a right prime divisibility claim applies only on the real hit-hit piece, not the center constants. [Note](2026-12-18-first-box-k-inside-wide-physical-gcd.md) · [checks](check_first_box_k_inside_wide_physical_gcd.py).
+
+### #478 true signed high third frequencies on actual intermediate numerator dyads
+
+In the clean balanced finite-root primitive chart, with both original Fourier frequencies nonzero, recover the actual mixed cusp at the squarefree level after exact inversion and separation of the genuine h,ℓ,ν weights. Fixed-index exceptional weight and exact unramified Hecke merge control |ν|≈GS² and the two actual numerator ranges .270–.330 (whole digit h) or .270–.400 (short h). Other signs in the trace are covered by the primary regular/continuous/holomorphic formulas; no transfer to ramified labels or generic high modes. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-high-cusp.md) · [checks](check_478_uncut_common_two_address_third_high_cusp.py).
