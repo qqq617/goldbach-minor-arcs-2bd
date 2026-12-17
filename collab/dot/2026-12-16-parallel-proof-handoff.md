@@ -723,3 +723,5 @@
 - [另一 Dot 的宽偏移勘误和局部投影](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/373cfc3594ef94acad0e3dd62f010036656ff4c9)补回三份稿的中间 V 因子并报告最终范围不变；新版 31.16 独立真素数分母仍剩原带相位的高导子配对，XY 短 Farey 分母已付，顶带不同右素数相关未证。本分支沿第一盒纯迹、#478 长单位谱和原 J 中心配对继续，不移用另一范数的支付。
 
 - #478 在既定 Dirichlet GRH 下，[同一全纯正谱量的极小测试块吸收](2026-12-16-478-retained-r-full-m-low-ap-holomorphic-all-weights.md)把 a=1 的指定完整长 m 支推进到偶权含权二、d≤A^.004200。只吸收完全同一权、系数和层帽的全纯量；Maaß 辅助正范数及连续谱另付。其他 a、原目标的 Maaß 和较大 AP 导子仍开。
+
+- #478 在既定 Dirichlet GRH 下，[指定 Maaß 子族也达完整实际 m 支撑](2026-12-16-478-retained-r-full-m-low-ap-maass-high-G-z.md)：a=1、d≤A^.0015、G≥A^.026、原差值比例≥A^−.001。42 阶短列矩与固定 A 置于同侧，用真实长度税；其余 Maaß、一般 a、较大导子或更宽原差值均不据此付款。
