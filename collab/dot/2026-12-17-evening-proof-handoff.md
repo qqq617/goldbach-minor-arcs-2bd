@@ -620,3 +620,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒高 right：完整原格点支的离散共振条件
 
 [完整格点改写](FirstBoxHighRightPhysicalClock.md)与[精确检查](check_first_box_high_right_physical_clock.py)不对已积分射线加掩膜，而是在实际有唯一大本原方向的整列上还原同时满足两真素整除的物理点。偏移低频项严格付掉，主项只来自 (g,t)=(k n₀,−k j₀) 且 k 同时落在两权支持中；n₀ 超出 |g| 支持时无项，即使连续积分可能共振。真正有格点的主项以及无大方向整列的偏移项未证。
+
+### 第一盒原正比较：保留真放大因子，固定相同因子的支
+
+[保留真整除的比较](2026-12-17-first-box-true-amp-divisor.md)及[有限检查](check-first-box-true-amp-divisor.py)在原 #440 正上界内只放宽 m′，保留 a|k。同放大素因子的整个非负类平方可以按真 ag 类完成，异素位置得到 S²/a，四个谱部分均有严格余量。异放大因子有因真实 D₁/D₂ 而定的 CRT 门，剩余有号协方差仍未估；不移入原 V 已展开的支。
