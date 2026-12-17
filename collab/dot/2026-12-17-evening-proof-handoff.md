@@ -676,3 +676,11 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 峰结构的 Gauss 剩余类更正
 
 [峰结构更正](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-peak-structure.md)：缩模 K_j 时若保留原 α，仍使用 αK/c_E；若使用 αK_j/c_E，必须先作 α↦(j,K)α 的单位重编号并保留角色相位。原旧版只涉及不声称节省的结构说明；已证明的 c_E=1 楔形不受影响。
+
+### #478 短 h 未标记：推广到真实外部块 c_E
+
+[混合外部块](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-nonaligned-mixed-ce.md)和[有限检查](check_478_uncut_common_two_address_third_unmarked_induced_nonaligned_mixed_ce.py)保留校正后的 α 剩余类，逐对控制真实 gcd 交与非对齐整数积，不把外部 Gauss 相位无条件视为独立。原自然 V、完整 T*、H≤.024、2H+内部 log_A d≤.048500 的范围推广到所有 c_E，但一般 c_E 须再加内部 d≤A^.043000；该上限不能去掉。一般大 h 与更大的内部 d 未证。
+
+### 第一盒短窗：真实 g 大响应的线性范围
+
+[十阶矩](FirstBoxFactoredEllHighResponse.md)与[有理分母检查](check_first_box_ell_high_response.py)对原合成辅助模数用 G⁹<p 把十个真逆元的同余转成有理恒等，最高素幂至少两次出现。真实大响应 |H_p|≥A^.002√G 严格控制，余量 .000290。该线性分解不叠加到较早的位移二次能量掩膜；平响应仍开。
