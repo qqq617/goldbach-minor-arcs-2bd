@@ -280,3 +280,7 @@ In the genuine new common mixed-cusp final modulus f=a f₀ with a supported on 
 ### Type I independent physical right Gram: simultaneous nonidentical raw product cells
 
 In the actual 0968/ecff Gram, after the verified repeated/zero, near determinant and raw high gcd removals, pay Q₁≠Q₂ with exact Q₁≡Q₂ mod both u and R. The true right match gives b−b′=Rj and real signed ℓ completion; exact b=b′ uses averaged integer denominator gcd, while long and both short lattice-vector cases of the genuine affine last-digit set are paid separately. This does not bound a match at one modulus alone or the later Selberg signed Gram. [Note](2026-12-17-first-box-type-i-product-class.md) · [checks](check_first_box_type_i_product_class.py).
+
+### #478 whole new common high-Z branch
+
+Reopening the two actual common columns with full κ2 Bessel weights and both Hecke joins gives genuine integer carriers and a large-argument radial cap on h₁h₂−A_b. Preserve every left unit-digit inclusion-exclusion arm, including uniquely recovered omitted coordinates and two distinct nonzero-product zero-carrier tests. The whole final common mixed high-Z≥A^.002 branch is paid, including f that shares r or t and all arguments/characters. This is independent of older high-X and f₀ cuts. Ordinary new Z with large unselected final f₀ remains open. [Note](2026-12-17-478-native-holo-uncut-common-high-Z.md) · [checks](check_478_uncut_common_high_Z.py).
