@@ -268,3 +268,7 @@ In the unit/noaux/trivial-terminal/Hecke-one near-equality orientation, exact Ra
 ### #478 common mixed cusp: all true-prime and A-supported cofactor powers retained
 
 In the same uncut two-common-column main orientation, put the entire Art-supported part of the final geometric f in the complete Kloosterman block and choose complementary characters only on the coprime factor f₀. Nonunit A_b dilation is handled by exact rectangular left period, canceling its potential gcd loss; harmonic summation cancels the supported factor and selected tails are independently absolute. Thus the same ≤A^.050 fixed-outside family is paid with full local Art spectrum including t|f. Generic f₀ characters and nonunit f₀ arguments remain. [Note](2026-12-17-478-native-holo-uncut-common-complementary-Art.md) · [checks](check_478_uncut_common_complementary_Art.py).
+
+### Native first-box digit band: exact full-product matches and narrow modular differences
+
+The true prime AP fourth moment pays full original ℓ product matches and even a degree-bounded relation of width A^.012 for the full-cell difference, retaining exact four-distinct extraction by independent right-role colors. Counting-measure contraction gives the separate projected-output variant; original-label matching and projected-output matching are not conflated. Wide unmatched covariance remains. [Note](2026-12-18-first-box-right-product-full-match.md) · [checks](check-first-box-right-product-full-match.py).
