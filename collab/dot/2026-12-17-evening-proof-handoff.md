@@ -344,3 +344,7 @@ The all-unit original determinant produces two actual addresses on the same inte
 ### Native smooth-p small effective conductor under Dirichlet GRH
 
 With the actual log-prime roles and admissible continuous Mellin weights, opposite reciprocity makes reduced p-level m≤A^.0023 a single true-prime GRH character sum; keep its principal coefficient. The positive norm triangle has worst −.000250. Exact k-gate Fourier modes re-pay the low lifts but shift the high-lift centers; no claim on the generic signed high lifts or arbitrary prime weights. [Note](2026-12-18-first-box-native-smooth-p-small-conductor-grh.md) · [checks](check-first-box-native-smooth-p-small-conductor-grh.py).
+
+### #478 actual overlap costs in two signed address energies
+
+On a smooth genuine Z≲1 exterior cutoff, the original g-smoothing is an exact translated convolution of two separately weighted actual prime-divisor arrays. After unit-safe restoration and the original absolute zero-carrier removals, the positive Fourier norms pay identical addresses, rule out repeated neutral prime across distinct addresses, and pay repeated digit prime by its exact passive/one-active expansion. Mixed normalized saving for these overlap errors is at least .0125955. Neither disjoint signed address energy of the generic term is controlled. [Note](2026-12-17-478-native-holo-uncut-common-two-address-energy.md).
