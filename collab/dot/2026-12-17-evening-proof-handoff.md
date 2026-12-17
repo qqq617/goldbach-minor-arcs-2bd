@@ -174,3 +174,7 @@ After the same full mixed Poisson, f carrying any genuine true active prime is p
 ### First-box #517: full native gcd cut with the physical row integer
 
 On exact original rows, remove (k,A(u−d))≥A^.0079, including the genuine marked-prime sector. The distortion-free quotient k=bj,g′=gb works for any b from a polynomial-size row integer, without b|ℓ or changing the common modulus by division. Exact divisor-level fibres and the #516 projective fourth retain strict linear margin .000095 in the native normalization. The remaining long small-gcd digits are not estimated. [Note](2026-12-17-first-box-original-row-gcd-digit.md) · [checks](check-first-box-original-row-gcd-digit.py).
+
+### #478 original physical dyad margin retained once
+
+The original κ=2 full-weight normalization gives the exact physical smallness factor A^(−u−v), with the same original Voronoi reference on both passive/full charts. The literal 1/(dE) and genuine a|d constraint make the new absolute Poisson a/ E count harmonic, independently of earlier errors. Thus any fixed positive gap in u+v+log_A(𝒩ℓN_aux), or the same combined high-X factor, pays the corresponding real dyad; entire original physical dyads with u+v≥δ are paid. This does not estimate ordinary near-equalities. [Note](2026-12-17-478-native-holo-compact-physical-margin.md).
