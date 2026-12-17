@@ -228,3 +228,7 @@ True commuting D₅/P₀ unit fiber averages give strict same-band norm control 
 ### #478 effective f-conductor .170 via exact right completion
 
 In the same scoped unit-b/noaux/Hecke-one moderate Hankel near-equality row, the exact left inversion leaves η only in a linear right Fourier phase. Preserve all f-unit conditions by legitimate Möbius cosets and complete η against the single true translated inverse pole modulo mL. Exact compact right evaluation has no k=0, and Weil plus the true γ count pays m=f/(f,Aγ)≤A^.170 at strict −.005233. No g cancellation needed for this sector; larger m/other dyads remain. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-completion.md) · [checks](check_478_rankone_effective_f_right_completion.py).
+
+### #478 effective f-conductor .190 with the genuine g phase preserved
+
+In the same ordinary moderate-Hankel near-equalities scope, retain the exact right-Poisson g phase, then average its smooth normalized true g weight over actual k residues. The extra partial period is retained and absorbed by the actual X transition, yielding strict margins −.002464 and −.046740 for m=f/(f,Aγ)≤A^.190. Same unit/noaux/trivial-terminal/Hecke-one scope, larger m and other Hankel dyads still outside. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-g.md) · [checks](check_478_rankone_effective_f_right_completion.py).
