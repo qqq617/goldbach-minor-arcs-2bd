@@ -560,3 +560,7 @@ Both separate single marks and the double mark are now paid on the original full
 ### #478 corrected genuine u=c>1 high frequencies
 
 In this entire nonneutral-marked branch, the full lifted period and α sum produce a single exact quadratic unit gate, with coefficient mass one after the true gcd quotient (no relative root-density assumption). The c² factor is on the raw side of the canonical mixed cusp; both Hecke and actual conductor factors are retained. Four unmarked all-spectrum ranges, plus four wider ranges for c≥A^.020, are strictly controlled without ν/c or A/k unit gates. Highest unmarked and genuine 1<u<c stay open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-u-eq-c.md) · [checks](check_478_uncut_common_two_address_third_u_eq_c.py).
+
+### 分支同步：第一盒满层相干和 31.16 有理剪切
+
+同伴分支 [251f0781](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/251f07810e04fd5cf2f3bcb121f26805213b6145/collab/dot/2026-12-18-3116-rational-shear-and-spectral-coherence.md) 区分了第一盒真实长位移的同短乘积、低高度及同 k 形式交，以及固定右端常 Bessel 正比较的连续谱和 level-one；宽高比稠密异谱仍未付。其 31.16 有理剪切留下原尺度别名，未估 Farey 图宽有号和。这里不把这些分解移入本分支原小 Type I 或独立 t 比较，两边继续处理不同的真实权和剩余项。
