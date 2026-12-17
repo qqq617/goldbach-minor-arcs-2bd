@@ -194,3 +194,7 @@ All four original active/passive configurations now share one matched raw CRT fi
 ### First-box native signed k-band: whole shared-right union paid
 
 Restart at the exact pre-absolute signed phase with an unmasked smooth k band. In each one-shared-prime orientation, three simultaneous CRT coordinates are independent of the shared right prime; when attached u≠u′ the remaining nonzero integer recovers that prime at divisor level. The u=u′ and two-shared cases are separately paid. The relative squared maxima −.14745,−.02245,−.29490 leave only four-distinct covariance in this independent sufficient comparison. No earlier native row-gcd filters are moved into it. [Note](2026-12-17-first-box-shared-right-digit-band.md) · [checks](check-first-box-shared-right-digit-band.py).
+
+### #478 equivalent partial x-Poisson row, all genuine digit arms
+
+In the unit-b/no-aux/trivial-terminal/Hecke-one ordinary rank-one scope, the exact finite p-unit digit coefficient recombines all four h arms. Partial x-Poisson cancels the arch reciprocity carrier exactly, leaving one common shifted inverse mod fL, with gamma a true unit at the four L primes and literal common η₀ inverse and g shift. This is an equivalent orientation only and is not a signed bound. [Note](2026-12-17-478-native-holo-rankone-partial-x-poisson.md) · [checks](check_478_rankone_partial_x_poisson.py).
