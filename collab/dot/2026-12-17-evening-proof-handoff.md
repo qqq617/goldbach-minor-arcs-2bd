@@ -460,3 +460,7 @@ Freeze the actual neutral lift class, then complete the real adjacent J′ progr
 ### First-box independent digit-inside physical norm
 
 Keep the entire actual k-band inside the first outer square, then use its exact physical CRT with both right-hit centers. The divisor baseline has the target scale but no power saving; identical left/right labels and the true close physical lifts |m′−m|≤ℓp A^.1470 are each strictly small. The remaining wide signed covariance is a true common progression with two different centered divisibility gates. This does not commute with k=k′ or other smooth-p comparisons. [Note](2026-12-18-first-box-k-inside-physical-close-lifts.md) · [checks](check_first_box_k_inside_physical_close_lifts.py).
+
+### First-box digit-inside physical norm: small pairwise gcd cleanup
+
+All six pairs of the actual physical labels a,a′,y,y′ have nonzero fixed divisor locks on distinct-left and nonzero lift difference. The composite dummy p factor is handled by its exact gcd average against g′−g; large common divisors and crossed left gates are paid with the actual centered envelopes. Surviving labels have small gcd, not gcd one. Wide signed covariance remains; a right prime divisibility claim applies only on the real hit-hit piece, not the center constants. [Note](2026-12-18-first-box-k-inside-wide-physical-gcd.md) · [checks](check_first_box_k_inside_wide_physical_gcd.py).
