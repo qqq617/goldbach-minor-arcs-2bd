@@ -616,3 +616,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 三种真实标记：统一至全部原 u 分裂
 
 [单 cusp 边界说明](2026-12-17-478-native-holo-uncut-common-two-address-third-induced-neutral-marks-w1-patch.md)直接从完整 CRT 覆盖 w=1（含 c_R=1、u=c、互素混合、可约共享素幂）；诱导范数只有一个坐标，P-old 的实际基底与原完整高度不变。连同 w>1 的结果，在固定明确所用原门下，p 或 P 任一为真标记的非零第三模在全 h、自然 V、原完整 T* 都已控制，不要求 w 的限制。真正未标记的稠密高频未证。
+
+### 第一盒高 right：完整原格点支的离散共振条件
+
+[完整格点改写](FirstBoxHighRightPhysicalClock.md)与[精确检查](check_first_box_high_right_physical_clock.py)不对已积分射线加掩膜，而是在实际有唯一大本原方向的整列上还原同时满足两真素整除的物理点。偏移低频项严格付掉，主项只来自 (g,t)=(k n₀,−k j₀) 且 k 同时落在两权支持中；n₀ 超出 |g| 支持时无项，即使连续积分可能共振。真正有格点的主项以及无大方向整列的偏移项未证。
