@@ -408,3 +408,7 @@ In the same balanced lifted chart with actual simultaneous neutral modulus t₂|
 ### Native distinct-left shifted lift: large content with no contrast restriction
 
 For the actual smooth-p k-Poisson chart and distinct left primes, a positive count after true divisor recovery pays every contrast when b=(p,B)≥K A^ε₀ with any fixed ε₀>0 (or b≥A^.1531 uniformly). Complete the two right progressions and retain their exact shared residue to recover the content divisor from a nonzero dual integer; handle the literal zero pair separately. The exact original uniform scalar and low intersections remain separate. Generic lower content and the independent p-Poisson unit chart are not estimated. [Note](2026-12-18-first-box-smooth-p-distinct-left-all-contrast-large-content.md) · [checks](check_smooth_p_distinct_left_all_contrast_large_content.py).
+
+### #478 true small coupled numerator at shifted nonzero modes
+
+For any effective gcd, the actual integral product label R*=(Λrs+dhbt₁t₂)/(δe) pays the sector 0<|R*|≤B and H B≤S² A^−.006 in the balanced chart. Recover both digit primes from a nonzero product, since Λ=0 is impossible on that sector. R* is the full simplified fraction numerator only in the clean lift; the argument does not freeze the actual prime columns or estimate larger product labels. [Note](2026-12-17-478-native-holo-uncut-common-two-address-coupled-small.md) · [checks](check_478_uncut_common_two_address_coupled_small.py).
