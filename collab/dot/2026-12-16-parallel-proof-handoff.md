@@ -667,3 +667,5 @@
 - [仅一枚奇 Z 门的真整数 Gram](2026-12-16-first-box-physical-schatten-full-u-z-only-sparse-even-gram.md)在真单位返回下把偶帽变为可数的稀疏表，独立算回可存活的 V=0 有理对角。单簇此型对纯簇可吸收，双簇均此型可独立付清；交门与全纯八异仍开。
 
 - 原 J 的[同有序右双列与同一原整数双峰差](2026-12-16-first-box-native-j-matched-dual-peak.md)允许 b 与 b′ 不同；四种标记素数整除的单位位移均已估。两素数都整除位移时使用真实短格的复合模双曲线界。这和原三标签 (b,v,w) 相同是不同展开，不能直接叠加；不匹配的右双列或峰差仍开。
+
+- [双奇 Z-only 门、偶纯或独立偶竖门](2026-12-16-first-box-physical-schatten-full-u-two-odd-z-only-gram.md)在同一真单位 Gram 中均可估。偶竖门要支付真实物理原点，两型都另付有理零提升对角并保留整数进位。未处理 V∩Z 或全纯主体。
