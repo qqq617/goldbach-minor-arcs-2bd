@@ -7012,3 +7012,244 @@ $u,v$ 都是大于 $a$ 的素数，未把它们的零剩余类当作单位。右
 \]
 同 g 不超过 \(-.0415113\ldots\)，零轴不超过 \(-.1614813\ldots\)。连同 §2 的补项、§1 的 (3) 和染色恒等式，得 (1)。从 (4) 的正平方回到异 g 时只用已分别验证的全平方和同 g 平方；不要求单独每个交叉项非负。该证明用到了共享 p，尚不能把 (13) 套在两边内素数完全不同的余项上。
 
+
+
+## 10:34 交接：31.16 的完整 CRT 轴与无绕回矩形
+
+- **真二素短 Kl 行。** 原有号和的投影 \(r\mid n\) 已核并估完，范围不是单独的 \(n=0\)。在模 \(r\) 固定 \(h/s\) 后，本原分子在公共平移短窗；另一坐标仍是模 \(u\) 的单位代表。按 #578 变换前的加性论证，原归一平方贡献至多 \(A^{-.115862+o(1)}\)。不把这条轴估成式 (3) 的全短频能量。其余真联合非零频仍开。
+- **真三素实际行。** 新的全 \(g\) 斜率分片与无绕回矩形规约经逐条复核。相同行/列退化及四列的 \(g,p,d\) 重复可付，其中两非零移位的最弱重复余量为 −.037904；八张中心中重复素数的最弱余量为 −.153786。只余 (10) 的八枚互异素数有号矩形，对逐项绝对值还需统一省 \(>.004488\)。这不是已证节省；与共 \(b\) 平移、共享素数结果是不同平方。
+- **第一盒。** 不同放大素数分支继续攻真实耦合，\(a\mid k\) 未付。并行分支复查仍为 \(\texttt{5cdd0c8bd0}\)，不重复其原 J 的有效余类分组。
+
+# 31.16 真二素：短 Kloosterman 行中整条 \(n\equiv0\bmod r\) 轴
+
+只取《31.16 真双素数：完整反样本行、短 Kl 谱及双无穷点中心》式 (1)–(2) 的同一个正平方。依其 §1 的物理分格、#585 逐行界及 #578 §1 加性证明。本稿不处理 \(r\nmid n\)，不是全方差估计。
+
+## 1. 整周期投影
+
+沿用该稿 \(U=Y\asymp N,\ l=e p\asymp P,\ r,s\asymp S,\ C=NS,\ F=N/P,\ H\asymp_{\log}P S^2/(A/N)\)。\(u,r,s\) 为真素数且均不整除 A，\(r,s>u\)，内列 \(s\ne r\)。实帽分离后令
+\[
+ T_c(w)=\sum_{s\ne r}\sum_{0<|h|\lesssim H} z_{s,h}
+          \mathrm e_c(A h\overline{s w}),\quad c=u r,\qquad
+ L_c=|T_c|^2-B_c,\quad B_c=\sum_s |T_{c,s}|^2 .
+\]
+非单位 w 三表均置零；权 \(z_{s,h}\) 不依赖 \(u,r,l,g\)，允许保留原零权和实模式。取原非负光滑紧支大权 \(V(l/P)\)。对任何表 \(D_c\) 定义投影
+\[
+ (\Pi_r D_c)(w)=r^{-1}\sum_{i\bmod r}D_c(w+i u).
+\]
+其 Fourier 乘子正是 \(\mathbf1_{r\mid n}\)，且 \(\Pi_r D_c(u\bar g-l)=\Pi_r D_c(-l)\)，因 \(1\le g\ll F<r\)。于是原式 (2) 中只取 \(r\mid n\) 的部分精确为
+\[
+ W_0=\sum_{u,r}\sum_{1\le g\ll F}\sum_{l\in\mathbb Z}V(l/P)
+                                      (\Pi_r L_c)(-l).                \tag{1}
+\]
+这里是所有整数 \(n\) 中的整轴，不在 Poisson 后再硬截 n。等式也可由原式 (2) 的快速收敛 Fourier 反演直接看出。\(B_c\lesssim SH\) 故其在 (1) 中的总费用 \(\lesssim C N S H\)。若 \(u\mid l\) 投影为零，余下的 l 均可逆模 u。
+
+## 2. 固定 r 的频率类
+
+固定 r 和 \(0\le b<r\)。内标签按 \(h\equiv b s\bmod r\) 分组，写 \(k=(h-bs)/r\)。因 \(s,r\) 为不同素数和 \(0<|h|\ll s\)（有固定幂余量），有 \((k,s)=1\)，且 \(k/s+b/r=h/(rs)\)。把 \(w=-l+i u\) 的两个 CRT 坐标分开，对 r 坐标的非单位零值用非负性补成完整的加性平方，即
+\[
+ (\Pi_r|T_c|^2)(-l)\le
+ \sum_{b\bmod r}\left|
+   \sum_{h\equiv bs(r)} z_{s,h}
+           \mathrm e_u(-A h\overline{r l s})\right|^2
+ =
+ \sum_{b\bmod r}\left|
+   \sum_{h\equiv bs(r)} z_{s,h}
+            \mathrm e_u(k x\bar s)\right|^2,\qquad x=-A\bar l\bmod u .
+\]
+确实 \(w_r\) 遍历非零类时 \(\bar w_r\) 也遍历非零类，原 r 坐标相位为 \(\mathrm e_r(A b\bar u\,\bar w_r)\)，加回 \(\bar w_r=0\) 的一项后按 b 正交。第二个等号提出模 u 的公共相位 \(\mathrm e_u(-A b\overline{r l})\)。因 \(P\ll N\) 有固定幂余量、V 支集固定，l 到单位 x 的重数有界；只在此非负平方上扩至全部单位 x。
+
+对固定 \(r,b\) 应用 #578 §1 在乘法特征变换前的加性证明。虽 \(k/s\) 不必靠近 0，却在宽 \(\ll H/(r S)\) 的同一个短窗。具体取 \(V_*\asymp_{\log} r S/H\) 使 \(|k/s+b/r|V_*\le1\)，用 \(y=x+j u,\ 0\le j<V_*\) 的整数提升。互反
+\[
+ \mathrm e_u(k x\bar s)=\mathrm e_s(-k y\bar u)
+        \mathrm e(-b y/(r u))\,\mathrm e((k/s+b/r)y/u).
+\]
+中间因子对整张表相同，取绝对平方即消失；末项在 \(y/(u V_*)\) 上有统一 Fourier 包络。有限斜率上的 \(-k\) 为单位频率，每个 s 的 \(h\equiv bs\bmod r\) 至多一个，故无需重复频率损失。#571(2) 的单素数版给出该组的单位平方和
+\[
+ \lesssim (N^2+S^2/V_*)\sum_{h\equiv bs(r)}|z_{s,h}|^2
+ \lesssim N^2 \sum_{h\equiv bs(r)}|z_{s,h}|^2 .
+\]
+这里 \(H\ll N^2\)；所有 s 的原真素数条件与 \((s,A)=1,\ s\ne r\) 都留在固定 r 的共同表内。
+
+## 3. 归一
+
+逐 r 先合 b，系数平方和 \(\lesssim SH\)。故
+\[
+ |W_0|\lesssim F S\, N^2 S H+C N S H,\qquad
+ \frac{|W_0|}{N^2S^3}\lesssim F H/S .
+\]
+原式 (1) 的外因子为 \(C N\)，而 \(C^4/(C N)=N^2S^3\)。整条轴在 \((\mathcal R/C^2)^2\) 中的费用至多
+\(A^{2y+\pi-j_0-1+o(1)}\le A^{-.115862+o(1)}\)，其中 \(y\le.275298,\ \pi\le.499592,\ j_0>.166050\)。此项是对原式 (2) 有符号和的估计，不声称式 (3) 的短行能量也在同一指数上获省。
+
+# 31.16 真三素：全 g 斜率分片及无绕回的双中心矩形
+
+这是不同于“共用平移平方”的另一条充分路线。使用《31.16 无尾三素支：在真实一类上去掉全部低阶中心》（下称“三中心稿”）的 §1、(4)，同一 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #306 §4、#417 §§2–4。下文证明部件界，最后的有符号矩形估计仍未证。本稿不适用于任意耦合右权，也不把平移平方中的各个已付项移入这里。
+
+## 1. 原支撑换坐标，不分开不同 g
+
+固定三中心稿 §1 的原无尾三素支、同一左真素数 \(U=Y\)、同一公共模数槽 \(\ell=P e\)，沿用第一次 Cauchy 在 \(\ell,m\) 的放大。因此 \(\ell\) 在平方内可为任意整数，已不需保留其 \(\mu(e)\) 等权；这些在第一次平方外支付。本稿沿用同一原中心、比较分离、共同实帽和 \(\delta=1\) 分支。固定一种分离模式，写
+\[
+ \begin{gathered}
+ \ell\asymp L,\quad u>d=u-\ell g\asymp N\ \text{为真素数},\quad 1\le g\ll F=N/L,\\
+ p,b\sim B,\quad t,r\sim T,\quad B\ge T,\quad S=BT,\quad
+ R=S/H,\qquad V=TR.
+ \end{gathered}
+\]
+这里 p,t 和 b,r 分别对应内、外两份 QR；P 与 p 不同。以下四枚 p,t,b,r 都是真素数，互异，且与 \(u d A\) 互素。四枚互异可用独立逐素数四色随机染色，取指定角色各一色，再乘 \(4^4\) 取期望；只需对每种染色一致估计。每项 \((A,u d)=1\)。指数均至一致 \(o(1)\)；保守取
+\[
+ \begin{gathered}
+ .275278\le\log_A N\le.275298,\qquad .046080\le\log_A F\le.047562,\\
+ .166050\le\log_A T,\log_A B\le.167492,\qquad
+ .163404\le\log_A R\le.163464,\qquad .168616\le\log_A H\le.170138 .
+ \end{gathered}                                                     \tag{1}
+\]
+用 \(\lesssim\) 表示允许任意小固定正幂的损失。对真实分列权，三中心稿 (1) 可写成
+\[
+ \sum_{u,\ell,g,p,t,r,b}\alpha_{u,\ell,g}\beta_p\gamma_t\Gamma_{r,b}
+ \sum_{h\ne0}\psi(h/H)\,\mathrm e_{urb}(A g h\overline{d p t}).
+                                                                    \tag{2}
+\]
+目标是 \(\ll N^2S^2 A^{-\epsilon}\)。\(\alpha\) 可有界至 \(A^{o(1)}\)，其余各权同；\(\Gamma_{r,b}\) 不带 \(u,\ell,g,p,t\)。确实，#417 §4 中 m-Poisson 后的实相位及实帽只依赖归一化尺度，变化至对数幂；#306 的各比较先分离，\(\ell\) 与 m 上的联合权早在场外，内列 p,t 在各模式分开。单位条件 \((d p t,u r b)=1\) 已由真素数和染色保证。不把三中心稿为了估低阶项而额外放开的外权用于此断言。此处包含 \(b\mid h,\ p\mid h\) 等所有整轴。
+
+加零频，Poisson 后以 \(y=tY\) 表示 \(d p tY\equiv A g\bmod u r b\) 的物理点。由 \(u\nmid g\)，模 u 条件就是 \(\ell p y\equiv-A\bmod u\)。记
+\[
+ \lambda=\ell p\bmod u,\quad 1\le\lambda<u,\quad
+ a=(\ell p-\lambda)/u,\quad n=p-ga,\quad m_i=un-g\lambda=d p,\quad i=(g,n).
+\]
+\(1\le\ell\ll L\ll u\)，故 \(\lambda\ne0\)。取唯一 \(0<y_0<u,\ \lambda y_0\equiv-A\bmod u\)，写
+\[
+ y_l=y_0+ul,\qquad z_l=(A+\lambda y_l)/u,\qquad
+ Y_i(l)=g z_l-n y_l=(Ag-m_i y_l)/u,\qquad l\in\mathbb Z .
+\]
+注意这里的整数 l 不是公共模数槽 \(\ell\)。因 \(d\nmid A g\)，所有真实列均有 \(Y_i(l)\ne0\)。以 \(D_w(v)={\bf1}_{w\mid v}-1/w\) 记整除中心，则对固定标签，(2) 内和恰为
+\[
+ H\sum_{l:\ t\mid y_l}\widehat\psi(-Hy_l/(u t r b))\,D_{rb}(Y_i(l)).
+                                                                    \tag{3}
+\]
+事实上 \(r b\mid Y_i(l)\) 是余下真实同余。用 \(1/(r b)\) 代替该条件时，\(y_l/t\) 在模 u 的一类，Poisson 只留 \(\psi(0)\)，因为 \(\psi\) 紧支且 \(H\ll r b\) 有固定幂余量。这正好扣掉原 h 零频。
+
+分拆
+\[
+ D_{rb}(Y_i)={\bf1}_{r\mid Y_i}D_b(Y_i)+b^{-1}D_r(Y_i).
+\]
+末项在 (3) 中对应 (2) 的 \(h\ne0,\ b\mid h\)：对 \(u r\) 的单个进程按原尺度再作 Poisson 即得，\(b^{-1}/r\) 扣掉相同的 \(\psi(0)\)。此项按三中心稿 (4) 的相对平方界 \(H/B^2\) 支付。此步在其它扩表以前。
+
+由快速衰减可限 \(|l|\le V A^\tau\)，\(\tau>0\) 可任意小，尾按任意固定负幂支付。对 \(\widehat\psi\) 在 \(y_l/(uV),t/T,r/T,b/B\) 上作平滑 Fourier 分离，支付 \(A^{O(\tau)}\) 或更小；实际导数在前三个素数的归一化紧区间和整个实轴上一致快速衰减。故对固定模式须给
+\[
+ H\sum_{u,\lambda}\sum_l f_l
+       \sum_{i\in I}\alpha_i\sum_{r\sim T}{\bf1}_{r\mid Y_i(l)} E_{r,i}(l),
+ \qquad E_{r,i}(l)=\sum_{b\sim B}\Gamma_{r,b}D_b(Y_i(l))              \tag{4}
+\]
+一个固定幂节省。I 是当前 \((u,\lambda)\) 的真实列；各列权吸收原外权及 \(\beta_p\)。\(f_l\) 只依赖 \(u,\lambda,l\) 和模式，因 \(y_l\ne0\)，\(\sum_{t\mid y_l}|\gamma_t|\lesssim1\)。同理 \(E_{r,i}(l)\lesssim1\)，甚至可在 b 和内取绝对值。预算尺度为 \(H N^2 V B=N^2 S^2\)。
+
+## 2. 真实列重数及逐斜率删边
+
+固定 \(u,\lambda\)。由 \(a\ll B/F,\ g\ll F\) 得 \(|n|\ll B\)。给定 a，\(\ell p=\lambda+u a\) 仅有除数级分解，故 \(\#I\lesssim B\)，每个 g 的列数 \(\lesssim B/F\)。给定 i，按 \(m_i=d p\) 及大小区分 d,p，再读 \(\ell=(u-d)/g\)，唯一确定列。并且
+\[
+ i\ne i' \ \Longrightarrow\ \Delta_{ii'}=g_i n_{i'}-g_{i'} n_i\ne0 :
+ \qquad u\Delta_{ii'}=g_i m_{i'}-g_{i'}m_i .
+\]
+因为 \(g_i/m_i\) 既约，等斜率时 \(g_i=g_{i'},m_i=m_{i'}\)。定义
+\[
+ M_r(\xi)=\#\{i\in I:\ n_i/g_i\equiv \xi\bmod r\}.
+\]
+所有 \(g_i\) 都是模 r 单位；由对角及非零差的除数界，
+\[
+ \sum_{r,\xi} M_r(\xi)^2\lesssim TB+B^2\lesssim B^2 .
+\]
+对任意充分小固定 \(\kappa>0\)，取 \(D=\lceil A^\kappa B/T\rceil\)，从 (4) 中删除所有 \(M_r(n_i/g_i)>D\) 的 \((r,i)\) 边。每边只有 \(\lesssim R\) 个 l，因为 \(Y_i(l)=Y_i(0)-m_i l,\ (m_i,r)=1\)。故每个 \((u,\lambda)\) 删边的绝对费用除外因子 H 后
+\[
+ \lesssim R B^2/D\le V B A^{-\kappa}.
+\]
+这一步是线性和上的删边，不是说可以从带交叉项的平方里直接去掉任意项。
+
+## 3. 不为不同 g 各付一次平方
+
+余边对固定 r 按每种斜率的有序编号分成至多 D 片（片内斜率互异），形成矩阵
+\[
+ (J_r)_{l,i}={\bf1}_{(r,i)\text{保留}}{\bf1}_{r\mid Y_i(l)} E_{r,i}(l),
+ \qquad J=\sum_r J_r .
+\]
+由 \(u z_l-\lambda y_l=A\)，若命中则 \(y_l\not\equiv0\bmod r\)，且
+\(n_i/g_i\equiv z_l/y_l\bmod r\)；该分式在射影线上是置换。每行至多 D 个非零，每列至多 \(\lesssim R\) 个。故 Schur 及范数三角不等式给
+\[
+ \left\|\sum_r J_r^* J_r\right\|\lesssim T D R
+        \lesssim V B A^{\kappa}/T.                                     \tag{5}
+\]
+这里及以下均为 \(\ell^2\) 算子范数。若能证
+\(\sum_{u,\lambda}\|J\|^2\ll N^2 V B A^{-\epsilon}\)，则 (4) 由
+\(\|f\|_2\lesssim\sqrt V,\ \|\alpha\|_2\lesssim\sqrt B\) 和外 Cauchy 得目标。
+
+对 \(r\ne s\) 写 \(M=M_{r,s}^{a,b}\) 为 \(J_r^*J_s\) 按 r 的第 a 片和 s 的第 b 片取的块；片号与素数 b 无关。每一方向的片把对应列集不交分割，故
+\[
+ \|J_r^* J_s\|\le D\max_{a,b}\|M\|,\qquad
+ \|M\|^4\le \operatorname{Tr}((M M^*)^2).
+\]
+第一式对片向量的范数使用一次 D 维矩阵上界，代价不是 \(D^2\)。按 \(u,\lambda,r,s\) 一次 Hölder，再用 (5)，足够证对某固定 \(\epsilon>0\)
+\[
+ \sum_{u,\lambda}\sum_{r\ne s}\max_{a,b}\operatorname{Tr}((M M^*)^2)
+       \ll N^2 T^2 R^4 A^{-4\kappa-\epsilon}.                          \tag{6}
+\]
+确实右界给交叉块二次费用 \(D N^2T^2 R A^{-\kappa-\epsilon/4}
+\ll N^2 V B A^{-\epsilon/4}\)。
+
+## 4. 四角不是在长周期上任意绕回
+
+给定两片，分别用 \(i_0,i_1\) 表示 r 片的两列、\(j_0,j_1\) 表示 s 片的两列。由于 \(R<T\) 有固定幂余量，\(4V A^\tau<rs\)。各矩阵元只有一个可能的 l：它须满足
+\(r\mid Y_i(l),s\mid Y_j(l)\)。所以四次迹的四角 \(l_{ab}\)（以下 \(a,b\in\{0,1\}\) 仅作角号）满足
+\[
+ r\mid Y_{i_b}(l_{ab}),\quad s\mid Y_{j_a}(l_{ab}),\qquad
+ l_{ab}=l_{00}+a r k+b s h,\qquad |k|,|h|\lesssim R .                \tag{7}
+\]
+为避免端点常数，取 \(\tau\) 足够小使 \(8 V A^\tau<rs\) 亦可。事实上同行差是 r 倍数、同列差是 s 倍数，混合差因而为 rs 倍数，在本长度只能为零。给定 \(l_{00},k,h\)，片内各列由斜率唯一，或因未命中而没有该项。角权记为
+\[
+ G_{ab}=\overline{E_{r,i_b}(l_{ab})}E_{s,j_a}(l_{ab}).
+\]
+四次迹即为
+\[
+ \sum_{(7)} G_{00}\overline{G_{01}}G_{11}\overline{G_{10}} .          \tag{8}
+\]
+各 \(l_{ab}\) 均须落回实际 l 窗。每对片取绝对值逐项估至多
+\(\lesssim V R^2=T R^3\)，与 (6) 在未算 \(\kappa\) 时仍差 \(T/R\)，其指数不超过 .004088。
+
+以下退化界均已包含取最大值：逐固定 \(r,s\) 可选任意一对片。遇到跨 \(r,s\) 的计数时再去掉片号而保留真实列 I；每个给定的角标签只按一套 r,s、两片选择计一次。
+
+* 若 \(k h=0\)，每对片费用 \(\lesssim V R\)；除 \(R^4\) 为 \(T/R^2\le A^{-.159316+o(1)}\)。下文两移位非零，特别同族两列必不同。
+* 若四列中任两列的 g 相同，选这两列有 \(\lesssim B^2/F\) 种。跨族时它们在一个角相交，该角的 l 由 CRT 唯一，再选两移位至多 \(\lesssim R^2\) 种。同族时，两个 l 的余类模 r（或模 s）已定，故相应的 h（或 k）由另一素数的逆元唯一读出；另有 \(\lesssim R\) 种起点和 \(\lesssim R\) 种另一个移位。其余列均由片读出。若两列的 p 相同，因为 \(\ell p\equiv\lambda\bmod u,\ \ell\ll L\ll u\)，两列的 \(\ell\) 也相同；反过来也成立。每个 p 至多 \(\ll F\) 列。每个 d 只有除数级列，因 \(g\mid u-d\)，再由 \(\ell p\equiv\lambda\bmod u\) 读 p。所以 g、p、d 的任一重复均至多 \(\lesssim B^2 R^2/F\)，这里 \(F^2<B\)。除 \(R^4\) 的相对指数至多
+\[
+       2(.167492)-2(.163404)-.046080=-.037904.                         \tag{9}
+\]
+
+## 5. 八个中心中的任何共同素数
+
+展开 (8) 中八个 \(E\) 的 b 和，保留每一份 \(D_b\) 的带符号定义。以下用 q 表示两份共同的 b 素数，q 与 r,s 是异色。可对重复位置作有界次并集上界，余下六份用各自绝对值和 \(\lesssim1\)。因
+\[
+ |D_q(Y) D_q(Y')|
+ \le {\bf1}_{q\mid Y,Y'}+
+    q^{-1}({\bf1}_{q\mid Y}+{\bf1}_{q\mid Y'})+q^{-2},
+\]
+后两类合计 q 为 \(\lesssim 1/B\)，每对片费用 \(\lesssim T R^3/B\)。以下只数两处真命中。可先按 (9) 删掉四列的任一重复。固定 \(u,\lambda\)，下面的费用**已经合计所有 \(r\ne s\)**，比较基准是 \(T^2R^4\)。
+
+1. **同一标签在两角。** 若同一 i 的两份均命中 q，则 \(q\mid m_i r k\)。然而 q 异色，\(m_i=d_i p_i\)，\(0<|k|\ll R A^\tau<q\)，不可能。j 同理。
+2. **同角不同族。** 由 \(Y_i=g_i z-n_i y\) 和 \(u z-\lambda y=A\)，两份同角命中迫使 \(q\mid\Delta_{ij}\ne0\)。故给定 i,j 后只有除数多个 q；该角的 l 至多 \(\lesssim V/B\) 种，由真 \(Y_i(l),Y_j(l)\) 的除数恢复 r,s，各只有除数级选择。再选两个移位，费用 \(\lesssim B^2(V/B)R^2=B T R^3\)。
+3. **同族不同标签。** 例如固定 \(r,i_0,i_1,q\)。两处 l 分别被模 \(r q\) 的一类锁定，因为本族在这些角已命中 r，且 \(V\ll r q\) 有固定幂余量。两值的差 d 不被 r 整除（片内两斜率不同）。若这两角的 a 相同，则 \(s\mid d\ne0\) 只给除数级选择，h 确定，k 有 \(\lesssim R\) 种。若 a 不同，先选 k，再由 \(s\mid d\pm r k\ne0\) 读 s,h。费用 \(\lesssim T B^3 R\)，另一族对称。
+4. **跨族异角，只有一个坐标不同。** 设命中在 i 所在角 l 与 j 所在角 \(l'=l+s h\)，符号按需要反转。先定 \(i,j,q,l\)，至多 \(\lesssim B^3 V/B\) 种。因 s 列 j 在这两处都出现，r,s 分别由 \(Y_i(l),Y_j(l)\) 的除数读出。随后 \(s q\mid Y_j(l')\) 唯一给 \(l'\)。剩余一移位有 \(\lesssim R\) 种，费用 \(\lesssim B^2T R^2\)。若差为 \(r k\)，先从 j 所在角开始作同样论证。
+5. **跨族对角，两个坐标都不同。** 先定 \(i,j,q,l,l'\)，至多 \(\lesssim B^3(V/B)^2=B T^2 R^2\) 种。分别由 \(Y_i(l),Y_j(l')\) 的除数读 r,s。因 \(l'-l=\pm r k\pm s h,\ |k|,|h|\ll R A^\tau\)，两个移位逐个在一剩余类中唯一，费用同上。
+
+上述所有读回其它列的操作都只要求固定 \(r,s\) 后的两片各自至多一列占一斜率。除 \(T^2 R^4\) 后，均值项及第 2–5 项的上界分别为
+\[
+ \frac{T}{BR},\quad \frac{B}{TR},\quad
+ \frac{B^3}{TR^3},\quad \frac{B^2}{TR^2},\quad \frac{B}{R^2}.
+\]
+由 (1) 相对指数最大不超过 \(-.153786+o(1)\)。
+
+## 6. 留下的精确问题
+
+例如取 \(\kappa=.0001\)。对每对片，把 (8) 限在 \(k h\ne0\)、四列各自的 g、p、d 均互异、八张中心的八枚 b 互异，原有 \(D_b\) 符号全部保留，记结果为 \(\mathcal B\)。足够证某 \(\epsilon>0\) 下
+\[
+ \boxed{\displaystyle
+ \sum_{u,\lambda}\sum_{r\ne s}
+     \max_{\rm 两片}\Re\mathcal B
+ \ll N^2 T^2 R^4 A^{-.0004-\epsilon}.}                               \tag{10}
+\]
+此处足够用单侧上界，因为完整四次迹非负且退化部分已有绝对估计。相对逐项绝对值基准，需统一省下的指数取大于 \(.004488\) 即足够；这不是已证节省。各处 \(\tau\) 和光滑分离损失可在固定正余量以后取足够小。未经证明的 (10) 不能由共同 b 的负幂或不同 g 的分组代替。
+
