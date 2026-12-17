@@ -556,3 +556,7 @@ Retain the nonunit ν Gauss weights exactly. Their true primitive-conductor squa
 ### #478 corrected u=1 character spectrum: whole actual neutral marks
 
 Both separate single marks and the double mark are now paid on the original full h/V/effective Θ in the corrected u=1 chart, even at nontrivial exterior χ and without ν/c or A/k gates. Exact crossed-prime division retains the χ constant, and normalized complex old/new projection at the opposite neutral prime pays the remaining cases; the t₁-only mark is not transferred by reversal. Generic unmarked high and u>1 remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-neutral-marks.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_neutral_marks.py).
+
+### #478 corrected genuine u=c>1 high frequencies
+
+In this entire nonneutral-marked branch, the full lifted period and α sum produce a single exact quadratic unit gate, with coefficient mass one after the true gcd quotient (no relative root-density assumption). The c² factor is on the raw side of the canonical mixed cusp; both Hecke and actual conductor factors are retained. Four unmarked all-spectrum ranges, plus four wider ranges for c≥A^.020, are strictly controlled without ν/c or A/k unit gates. Highest unmarked and genuine 1<u<c stay open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-u-eq-c.md) · [checks](check_478_uncut_common_two_address_third_u_eq_c.py).
