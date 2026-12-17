@@ -138,3 +138,7 @@ Peer [1e6c3758](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1e6c3758f
 ### #478 κ=2 central unit/no-aux leaf: genuine high-geometry and large-Hecke sectors
 
 Before any geometric cut, compare the entire true-new raw packet with the full level by paying old and both full-level mean corrections. At canonical same cusp, exact Hecke plus double Poisson recovers the four primes through genuine integer carriers, pays the missing unit digit axes with exact counts, and gives a high-X radial saving. Thus X≥A^.002 or Hecke divisor ℓ≥A^.002 is paid in this original κ=2 unit-b no-aux/trivial-terminal leaf. Ordinary X and small ℓ (including 1) remain; no extension to other terminal tags or nonunit b. [Note](2026-12-17-478-native-holo-same-cusp-high-x.md) · [checks](check_478_same_cusp_high_x.py).
+
+### Type I pure elliptic trace: paid true small lcm of the four reduced digits
+
+On genuine dominant-prime Q levels, bound the exact expanded convolution sector lcm(|h₀,₁|,…,|h₀,₄|)≤A^.260 via divisor-restricted tables and fixed-digit fourth and pair norms on both original measures. Existing repeat, offset, singular and matched-pair masks commute with the exact expansion and are paid on the same restricted tables. In the remaining genuine sector the straightforward fully h-open common progression cannot attain sqrt(uQ) length (that would require lcm≤A^.2057925); no general signed conclusion. [Note](2026-12-17-first-box-type-i-low-lcm.md) · [checks](check_first_box_type_i_low_lcm.py).
