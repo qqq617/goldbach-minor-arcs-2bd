@@ -504,3 +504,7 @@ Adapt #528 to the genuine marked prime Y times a varying small integer factor: p
 ### #478 other whole single-neutral term before the third Poisson
 
 Reverse the two original addresses using the exact shared signed neutral progression parameter. The full real/integer digit phase and every original neutral ℓ mode are invariant after swapping actual weights, with the original measure. The t₁-only mark becomes the already controlled t₂-only term when one reruns the third Poisson. This pays a whole original single-mark term, not a selected band in the old third-frequency coordinates. Doubly marked and unmarked cases retain their separate limits. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-reverse-mark.md) · [checks](check_478_uncut_common_two_address_third_reverse_mark.py).
+
+### Digit-inside projected high-right norm: short genuine left additive lifts
+
+On the unchanged high-right projected positive square, exact t-Poisson at the genuine unit u and shifted Farey degree control the whole j=0 term, and 0<|j|≤A^.1018 with strict margin .000070. The literal pair phases, both equal/not-equal λ at zero, and reduced frequency endpoints are retained. Wide signed j remains; this is not the independent λ-strip bound. [Note](2026-12-18-first-box-k-inside-high-right-short-left-dual.md) · [checks](check_first_box_k_inside_high_right_short_left_dual.py).
