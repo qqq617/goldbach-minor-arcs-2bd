@@ -728,3 +728,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒非双整除商：实际第二放大因子由剩余类固定
 
 [原 m 相关窗口](2026-12-17-first-box-reciprocal-coupled-aperture.md)和[精确检查](check-first-box-reciprocal-coupled-aperture.py)按第一个不整除 m 的真实 a 定向，b 的原素数区间宽度小于 a，故原同余只给至多一个候选。原 G、m 与首位置 gcd 的相关条件下获得 .001730 严格余量；最大 G 且不设大 gcd 时通常 |m|≤A^.056，只有首侧真实开启而另一侧未开启（或两侧均未开启）的指定类型可到 A^.074。顶层 G 的长商小 gcd 仍开。
+
+### 第一盒 ℓ 线性表：真单位频率中的角色范围
+
+[真实单位角色分解](FirstBoxFactoredEllUnitConductor.md)与[检查](check_first_box_ell_unit_conductor.py)只投影原右侧 Kloosterman 系数，保持左 g 逆元、ν 的实帽和真实 δ 移位。在实际单位 v 上，d 端主角色单独估计；p 端只有整素幂缺失且无平方的 m 存活，m≥A^.0054 的全部遗漏因子支严格控制。实际高导子、小 m 且 d 端非主项的短窗未证；该线性分解不叠加二次位移掩膜。
