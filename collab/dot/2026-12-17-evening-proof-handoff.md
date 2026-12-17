@@ -348,3 +348,7 @@ With the actual log-prime roles and admissible continuous Mellin weights, opposi
 ### #478 actual overlap costs in two signed address energies
 
 On a smooth genuine Z≲1 exterior cutoff, the original g-smoothing is an exact translated convolution of two separately weighted actual prime-divisor arrays. After unit-safe restoration and the original absolute zero-carrier removals, the positive Fourier norms pay identical addresses, rule out repeated neutral prime across distinct addresses, and pay repeated digit prime by its exact passive/one-active expansion. Mixed normalized saving for these overlap errors is at least .0125955. Neither disjoint signed address energy of the generic term is controlled. [Note](2026-12-17-478-native-holo-uncut-common-two-address-energy.md).
+
+### Native smooth-p same-left high-lift large-content sector
+
+For d=d′, extract the actual b=(p,g(r′−r))≥A^.1255 in the shifted integer lift. The true right jump must be a multiple of |B/b|/gcd(|B/b|,|g|); quadratic roots at the actual old left prime and a divisor-harmonic sum give strict worst −.000500. This also pays the corresponding correctly centered high-lift slice. It does not combine the k-dependent small-conductor gate or cover d≠d′ or the generic same-left discrepancy. [Note](2026-12-18-first-box-native-smooth-p-same-d-content.md) · [checks](check-first-box-native-smooth-p-same-d-content.py).
