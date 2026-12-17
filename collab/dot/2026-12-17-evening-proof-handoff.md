@@ -632,3 +632,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 未标记：联合 Poincaré 范数内一段真对齐峰
 
 [对齐峰界](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-peak-diagonal.md)及[有限检查](check_478_uncut_common_two_address_third_unmarked_induced_peak_diagonal.py)仅控制真 c_E=1、谱测试有界时展开右范数的 Δ=0 非平移部分。在真实双高度约束下同时附上右平移类与 h′ 模 rs；大/小分母公因子分拆支付自然 V、完整 T* 且 h≤A^.075000 的该部分。它不是原 signed trace 一个可直接相减的项；非对齐矩阵、高谱高度、一般 c_E 仍开。
+
+### 第一盒高 right：保留真实分解的独立正比较
+
+[分解且互素的原支撑](FirstBoxFactoredPrimitiveParent.md)与[检查](check_first_box_factored_primitive_parent.py)在第一次非负放宽前保留 p 与 g 互素以及 t=dp 的真条件。真样本数、非零整除和已有低右频范数给出整个投影差的严格界；已标记格点偏移项另付，从而此独立比较内的整块无标记偏移项被控制。真正离散共振只留 k=±1 和带两个实际因子的 j₀；这部分中心化素数和还未估，不改变旧宽父。
