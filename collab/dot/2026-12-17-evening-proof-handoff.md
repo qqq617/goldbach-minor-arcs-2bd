@@ -97,3 +97,5 @@
 - [双主动保留两份原物理权的较小 d 楔区](2026-12-17-478-native-holo-pure-original-weight-wedge.md)：两个真正的起始小参数分别来自原 Kuznetsov 与原 Voronoi，不拆最后纯重 Petersson 的完整 J。对单位和小非单位，在 `.160≤log_A D₀≤.2262` 覆盖满足各真权 `.003` 门槛（减实际右秩损失）的完整物理 d 档。原双首项和中央未达门槛者仍开。
 - [原 #478 中央双主动的真 t-new 归约](2026-12-17-478-native-holo-central-tnew-reduction.md)：旧层提升用同一坐标与 `t+1` 指数先作投影，余旧谱中的四种稀疏组合、以及 t-new 左或右指数被 t 整除的两轴均已付。余是真 t-new 的两真实指数均为 t 单位、带原固定 Hecke 插入的中央小 d 有号包。没有从尖点不等或 Atkin–Lehner 符号直接得到对一般项的节省。
 - [极小 Type I：左右任一模出现重复尺度的真并集](2026-12-17-first-box-type-i-repeat-scales.md)：在真单位四次比较中，两个聚合正范数和四位置等式图允许同时支付两侧任一重复及精确交叠，范围包括主右素数/素幂旁因子 `.110` 和其他整 `R₀`。剩真正双侧各自全异的非零 ℓ 有号迹；.110 处书面余量 .00026875。不是只删去偶分对，也不是一般主项已付。
+- [第一盒独立正第二矩的真 CRT 短差](2026-12-17-first-box-pooled-e2-contrast-selectors.md)：原单位行和两数字表下，r 主类、两组实际短余数选取可分别控制；可兼容的交要求预先固定选择、不随 ℓ。稠密两频仍开，而这不是母正 W 中的 Poisson 掩码。
+- 23:30 分支对齐：对方 [31.16 真本原输出与尖峰](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/a4ae6b3d66224fbaf27575a236f8c4f8a51a45fb/collab/dot/2026-12-17-3116-primitive-output-and-signed-spikes.md)控制其原圆周短差、选定本原输出区和一个绝对值策略的真障碍；其第一盒尖峰可在母有号式另付，不是原命题的反例。不移用到本方第二矩或中央 t-new。
