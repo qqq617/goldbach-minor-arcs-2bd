@@ -186,3 +186,7 @@ Peer [1557db90](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1557db909
 ### #478 whole matched κ=2 source: exact d/E cancellation to one rank-one row
 
 On the full actual fixed physical b,ν source (all actual d up to the true endpoint, no hard q_b mask), open the exact conductor unit condition before ν-Poisson and group Δ=dE. Every factor other than μ(E) is identical at fixed Δ, leaving δ_{Δ=1}. The formal Möbius-open d=E=1 row still includes physical (ν,C_b)>1, unlike the old primitive d=1 submask. Its actual κ=2 test remains rank one, including the original t and r/s centers. This is an exact reduction, not a bound on the hard ordinary signed rank-one packet or a transfer of arbitrary fixed-d masks. [Note](2026-12-17-478-native-holo-mobius-total-row.md) · [checks](check_478_mobius_total_row.py).
+
+### #478 formal rank-one: exact double neutral centering, not yet a signed bound
+
+All four original active/passive configurations now share one matched raw CRT fibre after the whole d/E collapse. Their true Haar factors give two centered weights, at t on κ and at r′ on B₀κ−U₀ξ₀, keeping the actual g in the shared r carrier as well. The new doubly-passive ξ=0 axis is paid using the genuine η cap, and one can expand nonprincipal r′ g characters on the actual unit range. The surviving doubly-centered ordinary signed covariance is **not** bounded here. [Note](2026-12-17-478-native-holo-rankone-double-neutral.md) · [checks](check_478_double_neutral_rankone.py).
