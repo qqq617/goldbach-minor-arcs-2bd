@@ -108,3 +108,7 @@ Inside the already restored all-active both-t-unit holomorphic packet (unit or s
 ### Type I dominant prime: nonsingular elliptic trace with no universal offset
 
 After the singular cubic sector, the explicit universal O(1/Q) offset of the nonsingular Q-unit trace is paid on the actual u/Q-all-distinct tuple set. The Q-dropped table has genuine gamma-zero normalization, true shortened denominator support, and weighted equality intersections on both measures. Only the pure signed t_Q/(Q−1) against the actual inverse-u phase and smooth convolution remains in this dominant-prime portion; other levels retain the whole-right analysis. [Note](2026-12-17-first-box-type-i-cubic-offset.md) · [checks](check_first_box_type_i_cubic_offset.py).
+
+### First box E2: r-pooled stable u-contrasts
+
+Within the alternative one-table E2 only, pool genuine r before estimating the coefficient energy, separating nonzero rational cross-difference from exact rational equality. For fiber cap M₀ and union-over-r cap M₁ the relative bound is √(M₀M₁)(H²/(N√P)+H/√(NPS)); in particular stable support M=A^.1155 saves strictly. The genuine dense t variance remains open. [Note](2026-12-17-first-box-pooled-e2-stable-u-contrasts.md) · [checks](check-first-box-pooled-e2-stable-u-contrasts.py).
