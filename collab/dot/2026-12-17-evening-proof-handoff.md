@@ -224,3 +224,7 @@ In unit-b/noaux/trivial-terminal/Hecke-one near-equalities and moderate actual H
 ### Original first-box marked CRT-AP means, with the top constant pair paid only linearly
 
 True commuting D₅/P₀ unit fiber averages give strict same-band norm control when the averaged product contains D₅P₀ (or both D₅). Separately, both waves constant at P₀ are controlled in the original **linear signed term** by the exact Ramanujan split: the -1 term retains the extra b=P₀ chirp and uses level b u r, and k multiple of b uses genuine shortened digits at level u r and the B-fold lift allowance. Actual projected left diagonals are paid separately in the linear comparison. Single P₀ and genuinely active covariance remain. [Conditional means](2026-12-17-first-box-marked-ap-haar.md) · [linear P₀ pair](2026-12-17-first-box-P0-haar-pair.md) · [checks](check-first-box-marked-haar-pair.py).
+
+### #478 effective f-conductor .170 via exact right completion
+
+In the same scoped unit-b/noaux/Hecke-one moderate Hankel near-equality row, the exact left inversion leaves η only in a linear right Fourier phase. Preserve all f-unit conditions by legitimate Möbius cosets and complete η against the single true translated inverse pole modulo mL. Exact compact right evaluation has no k=0, and Weil plus the true γ count pays m=f/(f,Aγ)≤A^.170 at strict −.005233. No g cancellation needed for this sector; larger m/other dyads remain. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-completion.md) · [checks](check_478_rankone_effective_f_right_completion.py).
