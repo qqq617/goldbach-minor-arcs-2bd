@@ -701,3 +701,5 @@
 - 全纯原权迹的[两个不同角互相标记这一交集](2026-12-16-first-box-physical-schatten-full-u-pure-reciprocal-marks.md)四种腿摆法均已估，保留真部分置换、合数右格公因子和共享左轴时有号秩一修正。此为单一交集，不推给任意跨目标角的并集或其补集。
 
 - #478 的[a=1 Maaß 原 AP 本原字符联合界](2026-12-16-478-live-h5-retained-r-maass-joint-alpha-primitive-mid-m.md)覆盖非零扭转的中间对偶带至 S²A^.060。保留真正可变层上的共用两列，另付扭转产生的唯一 Eisenstein 极点（短窗无绕回时本原卷积恰为零）。只限 g>1 的真本原 χ；更长带及未列谱源不随之闭合。
+
+- #478 [a=1 Maaß 中间对偶带的全部原 AP 列](2026-12-16-478-live-h5-retained-r-maass-joint-alpha-all-mid-m.md)现已付：保留实际 gcd 约分，按本原导子统一付诱导 Gauss、单位筛及极点，故原非单位 k 与非本原字符也包含。仍只限 a=1、Maaß、同一截止 S²A^.060；全纯谱、a>1 以及超过截止的长单位带仍待证。
