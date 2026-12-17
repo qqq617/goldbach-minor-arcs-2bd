@@ -120,3 +120,7 @@ The absolute mixed-cusp comparison can retain the actual fixed-d g column and co
 ### Type I pure elliptic trace: matched pair sums or products paid
 
 On genuine dominant-prime Q with B≤A^.110, the exact normalized discriminant Gram of the pure trace has O(1) transport norm along fixed pair sum or fixed pair product. True u equality intersections, all six witness overlaps (opposite pairs) and singular subtraction are included on the original two measures. Same original exponent −.003205. The generic nonsingular all-distinct term now also excludes every matched pair sum or product. [Note](2026-12-17-first-box-type-i-matched-trace.md) · [finite checks](check_first_box_type_i_matched_trace.py).
+
+### Separate first-box ingredient: signed paired quadratic trace for fixed unit squarefree parameters
+
+Uniform A^(-.0075+ε) over the two smooth odd coordinates of the quadratic trace factor at fixed squarefree c=ur and fixed unit even coordinates, using joint shifted-multiplicity and the exact CRT-local paired moment. This is not a bound on the full representation kernel or the true pooled E2: the latter still needs a way to retain the signed mixed right labels. [Note](2026-12-17-paired-quadratic-trace-smooth-shifts.md) · [checks](check-paired-quadratic-trace-smooth-shifts.py).
