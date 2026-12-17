@@ -604,3 +604,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒原五素支：T 的双素数区间
 
 [两个原始区间](2026-12-17-first-box-two-prime-t-cuts.md)与[角点检查](check-first-box-two-prime-t-cuts.py)适用于 #531 的原真素 V、T=P₁P₂ 五素支，在原线性和中先单独估同素平方项，再按 XP₂/V≥A^.000030 或较小真素 P₁≤A^.149700 续估。保留所有原中心项，不用于右 V 已展开的形式。平衡剩余与真素 T 不由此支付。
+
+### 第一盒高 right：大本原射线的真实有号抵消
+
+[完整射线推导](FirstBoxHighRightPrimitiveRays.md)与[精确整数检查](check_first_box_high_right_primitive_rays.py)先在真宽分子/差比补集支付 u|ν，保持两个右投影，然后在匹配的本原方向对完整有号倍数作 Poisson。不共振的大射线主项精确为零，带一侧或两侧低频校正的各项另付；共振射线留下显式正尺度积分和原真整除条件。已积分射线不再施旧短 J 切割。余下大小尺度的共振、非覆盖小射线和冻结引理未证。
