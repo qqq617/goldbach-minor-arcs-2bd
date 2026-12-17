@@ -720,3 +720,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒异放大因子：互反商的真实较大公因子
 
 [真实首位置恢复](2026-12-17-first-box-reciprocal-high-gcd.md)与[核验](check-first-box-reciprocal-high-gcd.py)覆盖正负非零 m 与真实首商 u 的较大公因子，按原中心门类型和 a 是否整除 m 设不同阈值。若 a 不整除 m，原同余直接固定另一放大素数；单整除另用未整除侧的真实 u 和实际模 b 类，保留有端点的计数。严格余量至少 .001240，仅这些公因子范围，普通小公因子与有号协方差仍开。
+
+### #478 更强的真实乘积 CRT：短 h 原片延至 .024500 的指定支
+
+[加一项真实乘积模数](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-strong-crt.md)和[原 d 角点检查](check_478_uncut_common_two_address_third_unmarked_strong_crt.py)把非对齐整数积的同余提高为 D₀·(K/g_K′)·rs，逐一保留真实 gcd 和相位，不把 h′ 当独立随机变量。原内部 d 直接在角点检查，得到 H≤.038、d_log≤.044、2H+d_log≤.0768 的全部 c_E 未标记范围。与真实预中性大 d、零轴及真实标记拼接后，原 δg₀>1 的短 h 切片扩到 H≤.024500，全部原内部 d 和中性类；原 δg₀=1 仍受真 ℓ=0 约束，H≤.009500 不变。一般高 h 与冻结命题未证。
