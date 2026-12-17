@@ -142,3 +142,7 @@ Before any geometric cut, compare the entire true-new raw packet with the full l
 ### Type I pure elliptic trace: paid true small lcm of the four reduced digits
 
 On genuine dominant-prime Q levels, bound the exact expanded convolution sector lcm(|h₀,₁|,…,|h₀,₄|)≤A^.260 via divisor-restricted tables and fixed-digit fourth and pair norms on both original measures. Existing repeat, offset, singular and matched-pair masks commute with the exact expansion and are paid on the same restricted tables. In the remaining genuine sector the straightforward fully h-open common progression cannot attain sqrt(uQ) length (that would require lcm≤A^.2057925); no general signed conclusion. [Note](2026-12-17-first-box-type-i-low-lcm.md) · [checks](check_first_box_type_i_low_lcm.py).
+
+### #478 ordinary same-cusp geometry: exact t-centered carrier
+
+At the same unit/no-aux κ=2 leaf, canonical level q and q/t double-Poisson terms have identical arch ratios and digit weights. The genuine restricted passive pullback contributes exactly 1/(t+1). Both mean corrections and the small bias are paid, leaving weight 1_{t|κ}−1/t with the exact other three carrier tests. This identifies where a signed bound is needed; it is not a saving on that signed sum. [Note](2026-12-17-478-native-holo-ordinary-t-center.md) · [checks](check_478_passive_full_center.py).
