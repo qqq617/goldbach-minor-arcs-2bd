@@ -240,3 +240,7 @@ Return before m-Poisson to the actual sampled positive variance. Each marked mea
 ### Original first-box sampled variance: both marked output principal terms removed
 
 Conditional Parseval on each actual full t_b unit fiber yields paid twisted reduced direct sums, including their true product fiber. In the P₀ nonzero reduced comparison the exact complete nonprincipal character sum yields the δ b|u−d and uniform constant branches with separate real lift counts. The remaining signed squared wave is output-nonprincipal at both marks, so its literal local additive zero coefficients vanish before the smooth m Poisson. No old k-band/row-gcd masks are imported. Distinct doubly output-active terms remain open. [Note](2026-12-17-first-box-physical-output-principal.md) · [checks](check-first-box-physical-output-principal.py).
+
+### #478 completed rank-one right row: large index gcd paid at any effective m
+
+In the same specific unit/noaux/trivial-terminal/Hecke-one moderate-Hankel near-equality row, the actual post-right-completion gcd(k,mL)≥A^.241 is paid at any effective m. Prime-power bad local terms vanish exactly; genuine surviving squarefree unitary factors give an inverse square-root Weil gain and the nonzero right multiples give a further inverse factor, with no spurious +1. Larger m/smaller gcd still unbounded. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-large-gcd.md) · [checks](check_478_rankone_effective_f_right_large_gcd.py).
