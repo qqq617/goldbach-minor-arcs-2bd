@@ -652,3 +652,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒真实分解父：ℓ 单极点的两条对偶轴
 
 [独立正比较](FirstBoxFactoredEllPole.md)与[复合辅助模数检查](check_first_box_factored_ell_pole.py)先在真 t=dp、u=d+ℓg 的非负平方内自由化 ℓ，保留真素 d、辅助整数 p 和单位门，再按带符号 δ 整除标签完成。分别估 ν 在 d 端与 p/δ 端的退化轴，后者保留真算术级数和 (B,p/δ)。两个本地因子都活跃的带符号项仍开；旧未分解父不被改动。
+
+### 分支同步：同伴 31.16 短钟与第一盒异谱
+
+同伴新稿 [9ba89b66](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9ba89b667d71773630232ba7c82e1ebe83086ded/collab/dot/2026-12-18-3116-common-prime-and-first-box-spectrum-pairs.md) 在各自父比较中给出 31.16 共素数及短关系限制，宽非共振仍开；其独立扩大满层第一盒比较支付真旧层、连续和例外、完整同 x 及指定的真 Ramanujan 异 x 范围，大差稠密图仍开。该几何不移入本分支真实分解 ℓ 极点、移动 cusp 或保留放大因子比较。对端稿引用的本方较早 47fb5e39 对 #478 的标记状态是当时状态，本交接已有后续全部真实标记的范围说明。
