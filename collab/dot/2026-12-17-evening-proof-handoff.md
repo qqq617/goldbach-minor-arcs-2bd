@@ -112,3 +112,7 @@ After the singular cubic sector, the explicit universal O(1/Q) offset of the non
 ### First box E2: r-pooled stable u-contrasts
 
 Within the alternative one-table E2 only, pool genuine r before estimating the coefficient energy, separating nonzero rational cross-difference from exact rational equality. For fiber cap M₀ and union-over-r cap M₁ the relative bound is √(M₀M₁)(H²/(N√P)+H/√(NPS)); in particular stable support M=A^.1155 saves strictly. The genuine dense t variance remains open. [Note](2026-12-17-first-box-pooled-e2-stable-u-contrasts.md) · [checks](check-first-box-pooled-e2-stable-u-contrasts.py).
+
+### #478 central true t-new: stronger native E wedge, including original leading κ=2
+
+The absolute mixed-cusp comparison can retain the actual fixed-d g column and combine its true r,r′-pooled energy with the separately r,s-pooled short h energy; the k-side integer gcd is spent only once. This pays all dyads satisfying both d_*+e_*≥.331000 and 1.5d_*+e_*≥.347000, with d_*=log_A D₀ and e_*=log_A E₀, at exact worst branch exponents −.00112175 and −.00039725. This includes leading κ=2 within this wedge, not the small-E complement or a hard q_b cut. [Note](2026-12-17-478-native-holo-central-E-wedge-mixed-weil.md) · [corner checks](check_478_central_E_wedge_mixed_weil.py).
