@@ -69,3 +69,4 @@
 - [极小 Type I 小行列式与大乘积 gcd](2026-12-17-first-box-vaughan-type-i-determinant-gcd.md)：在同一平滑扩大且非负的右 Gram，先付小非零有理差，再付其补集中的大原分母乘积 gcd；四分母、局部标签真全异且有理差大、共享约数较小的有号项仍开。
 - [第一盒原 g 方差的第二个差值](2026-12-17-first-box-signed-g-variance-secondary-eta-band.md)：复合 u 的右记录邻接行、列和给 Schur，`η=a/p−b/q mod u` 的 `|η|≤A^.012` 原方差已付，不需左 clip；同 g 为独立正确交。现在原比较可要求 η、μ 两个差值都大，并且 g、右素数均异。未获这部分的联合有号估计。
 - 22:00 分支对齐：对方 [31.16 物理谱／单 y](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/4611ea52fcc1d8d901b17f8aac6e8794758ec348/collab/dot/2026-12-17-3116-sparse-physical-spectra.md)更新真二素、真三素的原平方 κ 频带和独立单 y 的短单位商。保留各自上段和同一权下的有号主件；不移用到本分支的原 g 方差或 Type I 短行带。
+- [普通高导子的真 h 均值已控制](2026-12-17-478-native-holo-common-b-raw-h-means.md)：固定原双局部真 ν₀ 单位后，三个单位均值逐项换成严格的 `1/(r−1)`、`1/(s−1)` 因子；只有新人工延拓才做据实 IE，失去的局部载体由真实 `1/e_p` 抵消。所有高 q_b 相同好窗（包括 a=1）的均值可去，留下真实单位 ν₀ 与原短 raw h 的有号协方差；未提高普通导子上限。
