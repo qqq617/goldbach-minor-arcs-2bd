@@ -9470,3 +9470,146 @@ r 的素因子也在上述单枚范围。尤其 \(H/P,H/Q\gg1,\ \max(H/P,H/Q)\le
 \]
 这里称等价仅指 (8) 所要求的单侧上界；绝非单独把 \(u\mid\Delta/r\) 枝取绝对值删除。
 
+
+
+## 13:04 交接：首平方的真实 Farey 窗，及第一盒联合角的界限
+
+- **真二素。** 已独核：从原首方差先付两类均值，保留 \(m_i\) 的实相位，再得同一 \(\ell,i\) 内的 Farey 窗有号式 (3)。同 \(u\) 与同 \(s\) 各有 \(1/F\) 余量，14 次矩可支付加权稀疏边。完整倍段上，即使先合完真 \(u,d\)，逐边取绝对值仍实在多付 \(H/F\)；这只否定该取绝对方法，不是对有号主项的下界。后续直接攻原短窗的联合项。
+- **第一盒范围校准。** 在 12:34 的同一 (139′)，记 \(\gamma=\log_A((F/P)/G),\ \kappa=\log_A K,\ E=x+2.5y+d_{\rm right}-1\le.000235\)。主式是 \(G S^{5/2}/(C L)\) 再除 \(K\)，所以该项为 \(A^{E-\gamma-\kappa}\) 量级。其它投影及 \(A^{-.014}/G\) 项已付。在 \(K\le A^{.0130}\) 内可据此支付 \(\gamma+\kappa\ge.0004\) 的联合区域，固定余量至少 .000165（小损失前），不限某一坐标单独越界。较大 K 仍用原估计；新难点是顶 \(G\) 与近均衡 \(K\) 的共同角，不是新的抵消结论。
+- 真三素仍攻异标记的真实相关；已有单边自由、薄表等支付不能互相叠加。并行分支本次复查仍 \(\texttt{5cdd0c8bd0}\)。
+
+# 31.16 真二素：首平方直接变成短 Farey 窗的共同逆元列
+
+沿用《31.16 的原始格：整数提升后的无尾二素数和三素数》的真二素数支，以下只到未取外绝对值的有符号条件。依赖其书面输入及 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #417 §2 单位类方差估计。这里不先用 #517 (4) 的逐外行绝对值，也不将“共享类”或“密集带”的估计移入本范数。第 5 节的下界仅针对一种取绝对的方法，不是否定原和。
+
+## 1. 在第一次正方差内消去两个均值
+
+原真二素 \(b=p s,\ \ell=p e\sim P,\ U=u\sim N=Y,\ s\sim S,\ m=X Z W\sim M\)。保留原四左素数、指定槽、\((m u\ell s,A)=1\)、原端带与 \((\log b)\mu(e)\)；按 #306 §4 在第一次平方前分离。符号及截权沿用 #417 §2。此处 s 与 u 是不整除 A 的真素数，\(P\ll N\ll S\) 均有固定幂余量。按 \(\ell\) 的除数级表示合并外权后，内列是独立的 \(\alpha_u,\beta_s\)，上界为固定对数幂；\(\alpha_u\) 只用 #417 允许的真素数区间标签和可分部求和的权。记
+\[
+ F=N/P,\qquad K=M/P,\qquad H=S^2/K,\qquad
+ f=y-j_0-\eta,\quad \sigma=\pi-j_0,\quad h=\sigma+y+\pi+\eta-1.
+\]
+仍在 \(y=.275288,\pi=.499582,\eta=.061696\) 各 \(\pm.000010\) 及 \(.166050<j_0<.172850\) 的原盒；固定对数幂伸缩计入 \(o(1)\)。有关端值为
+\[
+ f\ge.040722,\quad 7f-\sigma\le-.000588,\quad
+ h-f=2(\pi+\eta)-1\le.122596,\quad
+ h\le.170138<y,\quad H\ll N,\ K\gg S .
+\]
+下文 \(\lesssim\) 可损任意小固定幂。
+
+对 \(m,\ell\) 第一次 Cauchy 后要求原内列差在这些外位置的平方和 \(\ll_J MN^2 P^{-1}\log^{-J}(2A)=N^2K\log^{-J}(2A)\)。只在非负性下把 \(\ell\) 扩至 \((\ell,A)=1\) 的全倍段；此处不补 \((\ell,A)>1\)。若 \((m,\ell)>1\)，真项、中心皆零。令 \(i\equiv A\bar m\bmod\ell,\ \mathcal U_i=\{u\sim N:u\equiv i\bmod\ell\}\)，取真素数原支，也可令支撑外的 \(\alpha_u=0\)。取 \(0\le m_i<\ell,\ m_i\equiv A\bar i\bmod\ell\)；写
+\[
+ m=m_i+\ell j,\qquad Z_u=(A-u m_i)/\ell,\qquad
+ D_s(t)=\mathbf1_{s\mid t}-1/s .
+\]
+在每个 \((\ell,i)\) 上置
+\[
+ f_{\ell,i}(j)=\sum_{u\in\mathcal U_i}\alpha_u
+                      \sum_s\beta_s D_s(Z_u-u j).
+\]
+原内列差恰等于此项加
+\[
+ \left(\sum_s\frac{\beta_s}s\right)
+       \left(\sum_{u\in\mathcal U_i}\alpha_u
+               -\frac1{\varphi(\ell)}\sum_u\alpha_u\right)
+ +\frac{\sum_u\alpha_u}{\varphi(\ell)}
+       \sum_s\beta_s\left(\frac1s-\frac{\mathbf1_{s\nmid m}}{s-1}\right).
+\]
+这里 s 大于 u、\(\ell\)，没有隐含的相交标签。第一项由 #417 §2 的单位类减均值平方和 \(\sum_{\ell,i}|\cdots|^2\ll_J N^2\log^{-J}(2A)\) 支付，每类至多 \(O(K)\) 个 j，调和和仅损固定对数幂。第二项在原 \(m\sim M\) 上为 \(O(F S^{-1}\log^{O(1)}(2A))\)，因 m 非零且只有有界多个 \(\sim S\) 的素因子。其平方合计相对 \(N^2K\) 至多 \(S^{-2}\) 乘对数幂。
+
+## 2. 共同实窗与有限核
+
+取固定的非负偶 Schwartz 函数 \(\Psi\)，在原 \(|j|/K\ll1\) 的范围至少 1，\(\widehat\Psi\) 紧支非负，在原点附近有正下界。可取实非负偶光滑小邻域帽的 Fourier 变换的平方，再乘固定常数。固定倍段的常数先归入 K。扩充 j 只在 \(f_{\ell,i}\) 的正平方上做。令
+\[
+ \mathcal F=\{\xi=x/s:s\sim S\text{ 上述真素数},\ 1\le x<s\},
+ \quad \gamma_s=S\beta_s/s,\qquad
+ D_{\ell,i}(\xi)=\sum_{u\in\mathcal U_i}
+                    \alpha_u\,{\rm e}_s(x Z_u\bar u).
+\]
+与 \(D_s\) 区分，\(D_{\ell,i}\) 是一列短逆元和。按 \(s\mid Z_u-u j\) 的加性正交，
+\[
+ f_{\ell,i}(j)=S^{-1}\sum_{\xi\in\mathcal F}
+                         \gamma_s D_{\ell,i}(\xi){\rm e}(-j\xi).
+\]
+所以精确有
+\[
+ \sum_{\ell,i,j}\Psi(j/K)|f_{\ell,i}(j)|^2
+   =\frac K{S^2}\sum_{\ell,i}\sum_{\xi=x/s,\zeta=y/t\in\mathcal F}
+     \widehat\Psi(K(\xi-\zeta))\,\gamma_s\overline{\gamma_t}
+                 D_{\ell,i}(\xi)\overline{D_{\ell,i}(\zeta)}.        \tag{1}
+\]
+未写的 \(\ell,i\) 条件为 \((\ell,A)=1,\ i\in(\mathbb Z/\ell)^\times\)。这里 \(K\gg S\) 且每个分数距 0、1 至少 \(\gg1/S\)，故 Poisson 只有零绕回。对每个 \(\xi\)，邻点至多 \(O(1+H)\) 个，因约分后间距 \(\gg S^{-2}\)。同 s 只有 \(x=y\)。
+
+若 \(s\ne t,\ a=xt-ys\)，则 \(0<|a|\ll H\)，\(x\equiv a\bar t(s),\ y\equiv-a\bar s(t)\)。固定 \(s,t,a\) 时 x,y 唯一，且这两个同余给出的分数差不能另跨一个周期。对 \(u,d\in\mathcal U_i\)，互反给
+\[
+ \begin{split}
+ {\rm e}_s(x Z_u\bar u){\rm e}_t(-y Z_d\bar d)
+  ={}& {\rm e}_\ell(A a\overline{i s t})
+      {\rm e}_s(A a\overline{\ell u t})
+      {\rm e}_t(A a\overline{\ell d s})
+      {\rm e}(-a m_i/(\ell s t)).
+ \end{split}                                                        \tag{2}
+\]
+前三项在 \(u\ne d,\ g=(u-d)/\ell\) 时恰等于 #517 (3) 的
+\({\rm e}(Aa/(u\ell s t)){\rm e}_{ut}(A g a\overline{d s})\)。最后的实因子来自 j 的共同基点，式 (1) 保留它。在 \(u=d\) 时不能写 \(\bar d\bmod ut\)，只用 (1) 或 (2)。
+
+## 3. 两条完整对角与所需的有符号界
+
+下列费用均用 (1) 去掉 \(K/S^2\) 后的尺度。
+
+* \(s=t\) 已强制 \(\xi=\zeta\)。对固定 \(\ell,i,s\)，\(Z_u\bar u=(A\bar u-m_i)\bar\ell\bmod s\) 随 u 互异。把 x 补至全类 Parseval，平方和至多 \(s\sum_{u\in\mathcal U_i}|\alpha_u|^2\)。合计 \(\lesssim N P S^2\)。
+* \(u=d\) 的**全部**项先在 (1) 左侧取。因 \(A-u(m_i+\ell j)\ne0\)，任何多项式范围内 j 的 \(\sum_s\beta_sD_s(Z_u-u j)\) 均至多对数幂；任意整数 j 的界还可乘 \(1+\log(2+|j|)\)，Schwartz 尾足够。故左侧合计 \(\lesssim NP K\)，返回右侧费用 \(\lesssim NP S^2\)。与 \(s=t\) 的交集直接用 \(\sum_{\ell,i,u}|\alpha_u|^2\#\mathcal F\) 同样通过。
+
+因此按需要可扣去任一或两者，不借从外层取绝对后再补的主项。本文保留 \(u=d\) 于整列内，只去同 s。一个尚未证明的充分条件为
+\[
+ \boxed{\displaystyle
+ \Re\sum_{\ell,i}
+     \sum_{\substack{\xi=x/s,\zeta=y/t\in\mathcal F\\s\ne t}}
+      \widehat\Psi(K(\xi-\zeta))\,\gamma_s\overline{\gamma_t}\,
+               D_{\ell,i}(\xi)\overline{D_{\ell,i}(\zeta)}
+                    \lesssim N^2 S^2 A^{-\delta}.}                  \tag{3}
+\]
+其中 \(\delta>0\) 固定。只欲原格任意对数精度时，(3) 也只须相应负对数幂，且这时不能吸收额外 \(A^{o(1)}\)。
+
+## 4. 可在事后选择的稀疏边和高幅标记
+
+固定 \((\ell,i)\)，记 \(U_i=\#\mathcal U_i\ll F\)。对 \(1\le m\le7\)，
+\[
+ \sum_{\xi\in\mathcal F}|D_{\ell,i}(\xi)|^{2m}
+     \lesssim S^2 U_i^m+S U_i^{2m}\lesssim S^2 U_i^m .             \tag{4}
+\]
+确实可补 \(x=0\) 后正交。若两份多重集相同，得 \(O_m(U_i^m)\) 组；否则两侧 \(\sum 1/u\) 的有理差非零，乘上不同分母真素数的乘积后对一枚重数不同的 u 取模即可。分子多项式大小，仅含有界多个 \(\sim S\) 的真素数因子。分母都与 s 互素，\(A,\ell\) 为模 s 单位。最后用 \(7f-\sigma<0\)。
+
+定义边测度为对实际 \((\ell,i,\xi,\zeta)\)、\(s\ne t,\ |K(\xi-\zeta)|\le C_\Psi\) 的计数测度除以 \(P^2 S^2 H\)，记为 \(\mu\)，\(C_\Psi\) 固定覆盖 Fourier 帽支撑。令 \(X=D_{\ell,i}(\xi)/\sqrt F,\ Y=D_{\ell,i}(\zeta)/\sqrt F\)。由最大度数及 (4)，\(\int(|X|^{14}+|Y|^{14})d\mu\lesssim1\)。因此任意事后选出的边集 B 对 (3) 除以 \(N^2S^2\) 的绝对费用至多
+\[
+                 \lesssim (H/F)\,\mu(B)^{6/7}.                        \tag{5}
+\]
+尤其总占比 \(\le A^{-.1432}\) 的边，费用 \(\lesssim A^{-.0001468}\)；所有 \(\max(|X|,|Y|)>A^{.0103}\) 的边，费用 \(\lesssim A^{-.001004}\)。这两个删除都在未剖开 \(u,d\) 的共同和 (3) 内，不对删边后的 \(u=d\) 再用完整正交。由 (4) 及固定每个 \(a\ne0\) 时 \(t\mapsto a\bar t\bmod s\) 重数有界，单个 a 的费用另有 \(\lesssim1/F\)；这一条也可直接对两份 \(D_{\ell,i}\) 用 Cauchy 与 Parseval。因而固定 \(a\) 集共 \(\le A^{.0406}\) 个时也可合计通过。若要同一时间删三种集合，可用三项绝对界的并集。
+
+## 5. 仅靠取模的实际障碍
+
+在同尺度**全倍段**模型上取 \(\alpha_u=\gamma_s=1\)（即 \(\beta_s=s/S\)），u、s 分别遍历不整除 A 的 \([N,2N]\)、\([S,2S]\) 内真素数，\(\ell\) 遍历 \((\ell,A)=1\) 的 \([P,2P]\)。则 (3) 左边改成逐 \((\ell,i,\xi,\zeta)\) 取模后有双侧量级
+\[
+   \sum_{\ell,i}\sum_{s\ne t}
+       |\widehat\Psi(K(\xi-\zeta))
+                    D_{\ell,i}(\xi)\overline{D_{\ell,i}(\zeta)}|
+                         \asymp_{\epsilon} N^2S^2\, (H/F) A^{\pm\epsilon}.
+                                                                         \tag{6}
+\]
+\( \sum_{s\ne t} \) 仍遍历对应的全部分数。此处的写法指可任损 \(A^\epsilon\) 的上下界。上界由 (5)。下界固定 \((\ell,i)\)，Parseval 去掉 \(x=0\) 后给
+\(\sum_\xi |D_{\ell,i}(\xi)|^2=\sum_s(s U_i-U_i^2)\gg S^2 U_i/\log A\)，因 \(U_i\ll F\ll S\) 并用素数定理的倍段下界。结合 (4) 的四矩和 Hölder，
+\[
+                     \sum_\xi |D_{\ell,i}(\xi)|
+                              \gtrsim S^2\sqrt{U_i}.
+\]
+在 [0,1] 分成 \(O(K)\) 个等长小窗，宽度取到同窗内 \(\widehat\Psi(K(\xi-\zeta))\) 有固定正下界。对每窗的一范数之和再用 Cauchy，同窗两两合计至少 \(\gtrsim S^4 U_i/K=S^2 H U_i\)。扣除 \(\xi=\zeta\) 仅去 \(O(S^2 U_i)\)，而同窗没有同 s 异分数。最后 \(\sum_i U_i\gg N/\log A\)，\(\#\ell\gtrsim P\) 由容斥 \(P\varphi(A)/A+O(\tau(A))\) 得到。故有 (6)。
+
+这只说明在一次真实的独立区间/权包络上，先合完 u、d 再对相邻分数边逐项取模仍会丢掉整整 \(H/F\)。它并非对 (3) 的有符号和给下界，更不声称全部窄格有同一障碍。
+
+局部矩阵的另一等价记号如下。一个宽 \(O(1/K)\) 的窗内各 \(\xi=x/s\) 在每个 u 上的剩余 \(x\bar s\bmod u\) 两两不同，因为非零行列式的大小 \(\ll H\ll u\)。互反给
+\[
+ {\rm e}_s(x Z_u\bar u)
+       ={\rm e}_u(-A x\overline{\ell s}){\rm e}(\xi Z_u/u).
+\]
+后一实相位在窗尺度上的导数只损对数幂，中心频率仍随 \(\ell,u\) 变化。前一有限矩阵取的是模 u Fourier 矩阵中行 \(-A\bar\ell\) 的薄集，随后还要把 \(u\equiv i(\ell)\) 的行按真实相位合起来。只把这些行视作独立同分布，或假定完整 Fourier 正交仍在薄集上成立，都不证明 (3)。
+
