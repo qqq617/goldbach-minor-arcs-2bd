@@ -496,3 +496,7 @@ The actual right Fourier projection supported at |uν|≤2A^.0523 is small after
 ### #478 genuine nonclean c=1 third-frequency sectors and crossed prime
 
 Retain all actual δ,b,d,e in c=1 with the literal effective shift eΘ/d. The normalized mixed cusp and ramified Hecke join give nine scoped estimates. When t₂ divides Θ, the t₂-unit ν branch uses exact p-adic vanishing/rotation and the t₂-nonunit ν branch a shorter integer column; the saving is counted once. Full high double mark in the latter branch and generic high t₁-only/unmarked, as well as c>1 high frequencies, remain open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c1-nonclean.md) · [checks](check_478_uncut_common_two_address_third_c1_nonclean.py).
+
+### First-box independent marked varying left factor before variance
+
+Adapt #528 to the genuine marked prime Y times a varying small integer factor: preserve each actual right-unit gate during the primitive large-sieve/Siegel–Walfisz step, and keep the shared left gcd in the full integer offzero CRT before the genuine dyadic sample count. This pays the specified original signed left Vaughan row (factor exponent .0032–.0272) and its independently factored right Type I rerun, using the written analytic moment inputs. Balanced and smaller complementary left rows remain. [Note](2026-12-17-first-box-528-varying-left-factor.md) · [checks](check-first-box-528-varying-left-factor.py).
