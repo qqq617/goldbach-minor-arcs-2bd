@@ -627,3 +627,8 @@
 
 - [无模数遮罩的 level-Q 原生二次矩](2026-12-16-478-live-h5-single-modulus-rational-second.md)：另从真线性样本置入正的整模数有理权。异对余式可精确改为标准同 cusp level-Q 模数和；公共素因子处原谱核严格为零。已估零频、薄段及内素数标记，真正的长频与变层平均尚未估。
 - 同一完整左投影下，[指定的双侧 PVV 约分核](2026-12-16-first-box-physical-schatten-full-u-all-dynamic-reduced-prime-x.md)经真 H 合并变成素数分母表，两类 R 分开估；[单纯偶槽并两奇竖门](2026-12-16-first-box-physical-schatten-full-u-sole-even-pure-annihilation-x.md)且奇门不含 H 读数时严格消失。不是任意全动态原子；纯纯主块及重复型尚待估。
+
+## 15:12 CST：当前最窄目标
+- 低 D 的[标准 level-Q 二次矩](2026-12-16-478-live-h5-single-modulus-rational-second.md)已估[连续谱和基级一旧谱](2026-12-16-478-live-h5-full-modulus-old-spectra.md)及[两类单素数基级旧谱](2026-12-16-478-live-h5-full-modulus-one-prime-old.md)。同一判据只剩变层 Q 的真正新谱平均。另一左槽分组的正二次量对角仍有缺额，不与本路相加。
+- 原 J 的[双中心](2026-12-16-first-box-native-j-double-centered.md)成立于同一真实短频平方。先在线性原和付[标记 p 的整数比值](2026-12-16-first-box-native-j-p-integer-ray.md)，再用[真实同标记/同两局部余类及七个交集](2026-12-16-first-box-native-j-p-intersections.md)。只剩三类标签同时不等的有号协方差，不是整个第一盒闭合。
+- 同一完整左投影中的[三角约分](2026-12-16-first-box-physical-schatten-full-u-three-reduced-x.md)、[两角约分](2026-12-16-first-box-physical-schatten-full-u-two-reduced-x.md)、[双竖门宽窗](2026-12-16-first-box-physical-schatten-full-u-wide-z-pvv-x.md)和[一侧依赖 PVV](2026-12-16-first-box-physical-schatten-full-u-hybrid-z-pvv-x.md)各按真实掩码局部付清。普通一角约分、全未约分、其他有号图形仍开。31.16 高分母仍由另一分支独立推进。
