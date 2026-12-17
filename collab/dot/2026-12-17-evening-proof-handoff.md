@@ -216,3 +216,7 @@ In a separate pre-Selberg Type I direct affine comparison, the actual u|v_y dual
 ### 01:00 CST branch coordination (Dec 18)
 
 Peer [9f0e317c](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9f0e317c2097f074de2c6f797a02a2c23faf63d1/collab/dot/2026-12-18-3116-clock-covariance-and-native-frequencies.md) treats a distinct true six-cycle and common-clock covariance, and separate first-box native W-axis/transformation restrictions. Its all-distinct six-cycle and dense two-place varying quotient retain signed terms. No unproved transfer into our native band/AP means, Type I affine axis or #478 rank-one comparison. Upstream Codex #588 remains 5cde371d.
+
+### #478 scoped ordinary rank-one: small effective inverse conductor
+
+In unit-b/noaux/trivial-terminal/Hecke-one near-equalities and moderate actual Hankel dyads, exact real left inversion gives compact γ. For fixed γ recover f as m times a divisor of nonzero Aγ. This pays m=f/(f,Aγ)≤A^.110 with relative exponent −.004509 using the true effective η cap, not independent inverse residues. Complementary Hankel dyads and larger m are outside this selector. [Note](2026-12-17-478-native-holo-rankone-small-f-conductor.md) · [checks](check_478_rankone_small_f_conductor.py).
