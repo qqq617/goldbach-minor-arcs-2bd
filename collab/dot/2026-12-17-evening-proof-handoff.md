@@ -524,3 +524,7 @@ In the existing genuine t-Poisson comparison, the exact integer D=jrr′−u(νr
 ### First-box original varying left Type II row widened by exact gcd split
 
 The sharper unit identity at the common left factor gives the whole large-gcd shell a genuine extra sample saving. In the small-gcd branch, average the actual local phase only in the positive marked-prime norm, enforce the resulting b|k through genuine lcm Hecke divisors, and keep the sparser original geometric count. Together under the pinned written analytic estimates this extends the actual ordered Vaughan factor interval .0032–.04675. Balanced and smallest left rows and earlier dense right terms remain. [Small-gcd marked proof](2026-12-17-first-box-417-split-left-gcd.md) · [large-gcd annex](2026-12-17-first-box-528-left-gcd-tail.md) · [checks](check-first-box-528-split-left-gcd.py).
+
+### #478 corrected c>1: genuine principal exterior character at u=1
+
+Retain the exact full-period linear phase. The actual α translation cancels in the real integral, leaving a joint finite residue function; its principal character is a Gauss-product average bounded at subpower cost for (ν,c)=1. On the resulting genuine untwisted nonsquarefree level L c²d_k, the four previous unmarked normalized scopes hold without an added c cost. This is a signed projection only; the other exterior characters and u>1 high frequencies are unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-principal.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_principal.py).
