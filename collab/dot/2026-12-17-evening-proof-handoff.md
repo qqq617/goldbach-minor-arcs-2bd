@@ -448,3 +448,7 @@ At the initial positive enlargement retain the true original (p,k)=1 gate. Actua
 ### #478 actual shifted nonzero modes with large level/product gcd
 
 After recovering the actual shifted integer product and its digit prime divisors, mark the exact gcd of |J₁| with |k A_b R*|, then shorten the nonzero J₁ multiples. With the actual effective Γ the entire h aperture is paid when the mark times Γ² is at least S² A^.008 (and at least A^.160 for |h|≤A^.006). The mark is arithmetic in general, not a claimed full spectral conductor. Generic small mark and large numerator remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-conductor-gcd.md) · [checks](check_478_uncut_common_two_address_conductor_gcd.py).
+
+### Primitive smooth-p comparison: signed large Möbius divisor under RH
+
+In the actual expansion of the positive (p,k)=1 gate, rescale p=a q and k=a j. The genuine right/AP packet is then a-independent, and RH for ζ gives a Mertens bound on the remaining signed smooth a-weight before absolute values. The rescaled singleton comparison controls a≥A^.0842, with margin .0001225. This is not a physical gcd cut, and the small-a remaining coefficient is a truncated sum, not the original full Ramanujan weight. [Note](2026-12-18-first-box-primitive-p-rh-large-mobius-divisor.md) · [checks](check_first_box_primitive_p_rh_large_mobius_divisor.py).
