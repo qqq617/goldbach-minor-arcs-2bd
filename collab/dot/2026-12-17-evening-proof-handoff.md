@@ -150,3 +150,7 @@ At the same unit/no-aux κ=2 leaf, canonical level q and q/t double-Poisson term
 ### #478 leading κ=2: actual large terminal leaves at the same cusp
 
 For actual terminal (N_R=N_{\rm aux}), including valid auxiliary prime powers and original small-nonunit b, the exact same-cusp width cancellation gives ordinary relative bound \(F_*/A+1/(\mathcal N\ell)\), \(\mathcal N=A/n\). Thus all geometry of actual signed terminal leaves \(\mathcal N\ge A^{.002}\) is paid; high-X or large \(\mathcal N\ell\) sectors extend independently. Ordinary small terminal/Hecke product and mixed auxiliary cusps are still open in this packet. [Note](2026-12-17-478-native-holo-same-cusp-terminal.md) · [checks](check_478_aux_same_cusp.py).
+
+### First box #517: true short original digit slices, before row absolute value
+
+On the genuine ℓ=D₅e rows, exact two-wave separation and pooled offdiagonal residue counting pay all 0<|k|≤A^.0271 and, separately, e-divisible digits down from their true cutoff (e|k, |k|≤H A^−.0001), even with p,k-independent row signs. In the generic joint divisor window a weaker positive smooth completion bound remains valid. No transfer to E2, D8, or dense ordinary k. [Note](2026-12-17-first-box-pooled-original-digit.md) · [checks](check-first-box-pooled-original-digit.py).
