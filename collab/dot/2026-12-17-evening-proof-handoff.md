@@ -232,3 +232,7 @@ In the same scoped unit-b/noaux/Hecke-one moderate Hankel near-equality row, the
 ### #478 effective f-conductor .190 with the genuine g phase preserved
 
 In the same ordinary moderate-Hankel near-equalities scope, retain the exact right-Poisson g phase, then average its smooth normalized true g weight over actual k residues. The extra partial period is retained and absorbed by the actual X transition, yielding strict margins −.002464 and −.046740 for m=f/(f,Aγ)≤A^.190. Same unit/noaux/trivial-terminal/Hecke-one scope, larger m and other Hankel dyads still outside. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-g.md) · [checks](check_478_rankone_effective_f_right_completion.py).
+
+### First-box original sampled m norm: both marked means removed simultaneously
+
+Return before m-Poisson to the actual sampled positive variance. Each marked mean and their product independently reduce to a genuine smaller modulus; recompute all complete/mixed/diagonal terms there, use #516 only for the genuine P₀ reduced digit range, and use empty nonzero smooth tails for the D₅ or product ranges. Actual sampled triangle, not a contraction assumption, leaves both D₅ and P₀ centered in the original true hit. Complete m mean and genuine diagonals paid; distinct nonzero remaining covariance not estimated. Independent from all earlier k-band masks. [Note](2026-12-17-first-box-physical-marked-variance.md) · [checks](check-first-box-physical-marked-variance.py).
