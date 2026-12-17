@@ -272,3 +272,7 @@ In the same uncut two-common-column main orientation, put the entire Art-support
 ### Native first-box digit band: exact full-product matches and narrow modular differences
 
 The true prime AP fourth moment pays full original ℓ product matches and even a degree-bounded relation of width A^.012 for the full-cell difference, retaining exact four-distinct extraction by independent right-role colors. Counting-measure contraction gives the separate projected-output variant; original-label matching and projected-output matching are not conflated. Wide unmatched covariance remains. [Note](2026-12-18-first-box-right-product-full-match.md) · [checks](check-first-box-right-product-full-match.py).
+
+### #478 common mixed cusp: whole small complementary cofactor
+
+In the genuine new common mixed-cusp final modulus f=a f₀ with a supported on Art, the whole f₀≤A^.137 range is paid without selecting characters or requiring x/k units. Complete rectangular dilation, true harmonic and square-root harmonic measures, and exact K,λ cancellation give strict worst exponent −.0011355. This is the final common cofactor, not the initial raw f or prior effective m cutoff. Generic larger final f₀ remains. [Note](2026-12-17-478-native-holo-uncut-common-full-small-f0.md) · [checks](check_478_uncut_common_full_small_f0.py).
