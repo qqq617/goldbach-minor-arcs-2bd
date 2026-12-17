@@ -304,3 +304,7 @@ Pay the true zero-left frequency when the primitive ratio of the two raw numerat
 ### Peer branch alignment
 
 [Peer ff95f97b](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/ff95f97b6268de6ff5376b43315771a208fdcbe2/collab/dot/2026-12-18-3116-geometric-roles-and-outer-arc-feedback.md) has separate 31.16 geometry/short-line estimates and first-box shared-source affine zero-lift and prescribed source positions, with the general affine bound still positive. No scope transferred to our wide unmatched native or #478 signed transition terms; Codex #588 remains the fixed upstream.
+
+### #478 small-Z nonleading Bessel part
+
+For actual Z≤A^−.001, the literal (J_1(x)-x/2) error is uniformly paid in the full common mixed comparison by double Poisson with a rectangular aperture and exact nonzero product and zero-carrier counts, including the two omitted digits. The linear (x/2) contribution remains open in the ordinary interval; the whole deep and high bounds above are unchanged. [Note](2026-12-17-478-native-holo-uncut-common-small-Z-nonleading.md).
