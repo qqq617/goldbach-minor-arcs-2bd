@@ -86,3 +86,4 @@
 - [极小 Type I 真右单位坐标](2026-12-17-first-box-type-i-unit-selberg.md)：直接对原真实样本 Cauchy 后只扩到真右单位坐标，不需把非单位右项先写出；新正 Selberg 比较整块付 `bDρ²≥A^.0031`，含泛 u 项。余真单位、`bDρ²<A^.0031` 的非零 ℓ 非偶分对仍未估。
 - [第一盒同左分母的单极点新比较](2026-12-17-first-box-pooled-right-one-pole-reduction.md)：另一轮正 Cauchy 后，合四右素数的有限相位恰为一个全局极点；逐真模数取子群均值可付所有被任一右素数或 r 整除的 d 对偶频率及真交集。只留下 `(ν,rP₄)=1` 的同向有号矩；这是独立充分比较，不是原 W 的已删掩码。
 - [单位 b 被动支的短 d 完整档](2026-12-17-478-native-holo-pure-unit-b-passive-short-d.md)：真辅助 `a,e_B` 先用共因子密度切尾，短谱端由终端行列式和实 Hankel 尾支付，长端用真正短 h 平方平均。与已付同支接上后，仅 t 主动的全部 d 已付；仅 r′ 主动只剩 `D₀<A^.097`。双主动及非单位 b 不移用。
+- 23:00 分支对齐：对方 [31.16 圆周差／第一盒](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/b16ed50b3879b21b9d159510bc7507f61d3a949b/collab/dot/2026-12-17-3116-circular-top-and-signed-feedback.md)控制原顶频的若干圆周与短外斜率窗口，并在其同 y 原比较付共享素数、小行列式和两种短整除差。其远差及本方单极点真单位频率属不同比较，未相互搬用。
