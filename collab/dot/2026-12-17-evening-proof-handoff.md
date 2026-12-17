@@ -592,3 +592,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒高 right：联合 g 和原时间变量的小剪切
 
 [联合 Poisson 推导](FirstBoxHighRightJointGN.md)和[精确检查](check_first_box_high_right_joint_gn.py)先在原正比较中选择非负光滑 g 权，再完成两个整变量，得到真实成对整除锁 r|(zJ+Aν) 和 r′|(z′J+Aν)。两侧高频投影仍在，消掉 ν=0；短 |J|≤uA^.2722 以及给定乘积小矩形严格成立，短剪切余量 .000150。可在本比较先处理短分子、短差比，再施于真余集；旧 j/D 截断不能移进来。大 J 的带符号相关未估。
+
+### #478 真位移：四个基准范围推广至 w²≤c_R
+
+[联合多边形](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-shift-polygon.md)与[精确半顶点检查](check_478_uncut_common_two_address_third_shared_prime_shift_polygon.py)把 w 保留在右谱长度中，不统一抽取最坏额外因子。仅前四个原始范围可推广到 w²≤c_R，包含 c_R=p²、w=p 的真实超出旧小 w 的支；另外四个较宽范围保持原小 w 条件。w²>c_R 与一般高频仍开。
