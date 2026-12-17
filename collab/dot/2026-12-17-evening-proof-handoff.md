@@ -412,3 +412,7 @@ For the actual smooth-p k-Poisson chart and distinct left primes, a positive cou
 ### #478 true small coupled numerator at shifted nonzero modes
 
 For any effective gcd, the actual integral product label R*=(Λrs+dhbt₁t₂)/(δe) pays the sector 0<|R*|≤B and H B≤S² A^−.006 in the balanced chart. Recover both digit primes from a nonzero product, since Λ=0 is impossible on that sector. R* is the full simplified fraction numerator only in the clean lift; the argument does not freeze the actual prime columns or estimate larger product labels. [Note](2026-12-17-478-native-holo-uncut-common-two-address-coupled-small.md) · [checks](check_478_uncut_common_two_address_coupled_small.py).
+
+### Direct Type I W: literal two aperture decomposition
+
+In the same independently enlarged positive Gram, pair the actual dilation a/Q with the actual digit difference h/s−h′/t modulo d. Either sparse family is paid, and the exact Kloosterman factor controls their intersection and any prescribed ≤A^.254 nonzero label pairs, including the small centered integer product class. No arbitrary mask inside the autocorrelation, and the generic dense complement is open. [Note](2026-12-17-first-box-type-i-direct-gram-two-apertures.md) · [checks](check-first-box-type-i-direct-gram-two-apertures.py).
