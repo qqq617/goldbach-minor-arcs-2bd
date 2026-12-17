@@ -380,3 +380,7 @@ The actual widened disjoint comparison pays both projective marginals, axis prod
 ### #478 genuine static primitive Fourier rays
 
 In either widened disjoint energy, the sector of primitive signed numerator ≤ S A^−.005 relative to a centre fixed before the digit primes is strictly small (margin .001008). Keep the full h range, and read both digit primes from the true nonzero carriers; the shifted determinant precludes even one exact zero. Full projective constant/infinity corrections are separate before selecting any rays. Generic complementary signed rays remain unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-static-rays.md) · [checks](check_478_uncut_common_two_address_static_rays.py).
+
+### Native unit outer frequency: assigned shared-left chirps
+
+Open the actual two AP packets in the wide unit-ν expansion, transport the right phases with their real factor, and re-Poisson all eight unit Möbius arms. This pays z−x−x′=0 mod u and any preassigned family of at most A^.012 translates fixed before opposite and inner prime labels or representatives, with strict margin .000315. Generic shared chirps remain open; no commutation with k-lift or extra p gates. [Note](2026-12-18-first-box-native-smooth-p-unit-nu-zero-chirp.md) · [checks](check-first-box-native-smooth-p-unit-nu-zero-chirp.py).
