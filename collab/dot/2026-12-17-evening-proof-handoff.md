@@ -695,6 +695,10 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 ### 第一盒异放大因子：两实际重构位置的短差
 
-[真实重构位置](2026-12-17-first-box-short-real-position.md)与[检查](check-first-box-short-real-position.py)保留未拆原 h 帽，用准确 Fourier 反演重建 m_s′ 和 m_t′ 两个实际整数，分别保留原权。在原非负放宽前留下 c₀ 与 A 互素；按 c₀,真实 (a,b,w) 和一个整数位置恢复两个几何素数和原 g。控制 |w|=|b m_s′−a m_t′|≤A^.060，严格余量 .009390；这是不同于互反小商的可兼容绝对支付，长真实位置差仍开。
+[真实重构位置](2026-12-17-first-box-short-real-position.md)与[检查](check-first-box-short-real-position.py)保留未拆原 h 帽，用准确 Fourier 反演重建 m_s′ 和 m_t′ 两个实际整数，分别保留原权。在原非负放宽前留下 c₀ 与 A 互素；按 c₀,真实 (a,b,w) 和一个整数位置恢复两个几何素数和原 g。控制精确 w=b m_s′−a m_t′=0，严格余量 .069390；D₁|w，所以先前写作 |w|≤A^.060 的条件没有非零项。
 
 > **范围更正：** 真共轭位置满足 `D₁ | (b m′_s − a m′_t)`，因为两侧原关系分别给 `D₁ | (c₀m′_s−aA)` 与 `D₁ | (c₀m′_t−bA)`，而 `(c₀,D₁)=1`。此处 `D₁≈A^.200`，所以 `|w|≤A^.060` 不含任何非零 `w`。已支付的是精确 `w=0`，严格余量 `.069390`；没有新的非零真实位置差范围。
+
+### #478 真正原 h 的短片：全内部 d、全部中性类
+
+[原频率分支完备划分](2026-12-17-478-native-holo-uncut-common-two-address-short-digit-complete-slice.md)和[精确核验](check_478_uncut_common_two_address_short_digit_complete_slice.py)先付原全投影与零轴，再在中性变换前分出整个大内部 d。对小 d 分别调用真实 ℓ=0、改正的 ν=0、全部原标记与混合未标记楔形。当前固定物理设定的原有限根有号差在 |h|≤A^.015000（δg₀>1）或 |h|≤A^.009500（δg₀=1）取得严格节省，覆盖全部实际内部 d，不设外部 c_E 剪裁。δg₀=1 的 .015000 不成立于现在的 ℓ=0 估计，未宣布其较宽区间、高 h 或冻结命题。
