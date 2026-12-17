@@ -580,3 +580,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 修正坐标：共享素幂的可约因子支
 
 [共享素幂证明](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-reduced-modifier.md)与[精确检查](check_478_uncut_common_two_address_third_shared_prime_reduced_modifier.py)先完成原 α+n 的全周期再作 CRT。将 c 的真公共素幂归入 c_R，只有 c_R/u 整除 ℓA_e 时，才可在实际加权相位中把双极点化为逆平方。真实修正导子 r_R|u，外侧费用为 c_E√r_R，八行严格范围成立；无此整除时仍是未估的随模数移动的双极点。此段不包含一般高频。
+
+### 第一盒原左 X：合数母变量处理完，精确返回真素数
+
+[小左因子归约](2026-12-17-first-box-low-left-canonical-return.md)与[精确检查](check-first-box-low-left-canonical-return.py)把同一 Box 56 真右小 Type I 下的原左合数母变量全部处理：两类规范因子直接估计，较大余因子用双素放大，极短余因子恢复原平方尾后按原母变量作完整 Möbius 求和而精确抵消。最终仅返回原真素数 X 和原右 V 的小 Type I；这是定位真正难点，不是对真素 X 支得到净省或证明冻结结论。
