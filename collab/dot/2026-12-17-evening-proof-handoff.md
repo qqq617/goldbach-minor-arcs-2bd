@@ -276,3 +276,7 @@ The true prime AP fourth moment pays full original ℓ product matches and even 
 ### #478 common mixed cusp: whole small complementary cofactor
 
 In the genuine new common mixed-cusp final modulus f=a f₀ with a supported on Art, the whole f₀≤A^.137 range is paid without selecting characters or requiring x/k units. Complete rectangular dilation, true harmonic and square-root harmonic measures, and exact K,λ cancellation give strict worst exponent −.0011355. This is the final common cofactor, not the initial raw f or prior effective m cutoff. Generic larger final f₀ remains. [Note](2026-12-17-478-native-holo-uncut-common-full-small-f0.md) · [checks](check_478_uncut_common_full_small_f0.py).
+
+### Type I independent physical right Gram: simultaneous nonidentical raw product cells
+
+In the actual 0968/ecff Gram, after the verified repeated/zero, near determinant and raw high gcd removals, pay Q₁≠Q₂ with exact Q₁≡Q₂ mod both u and R. The true right match gives b−b′=Rj and real signed ℓ completion; exact b=b′ uses averaged integer denominator gcd, while long and both short lattice-vector cases of the genuine affine last-digit set are paid separately. This does not bound a match at one modulus alone or the later Selberg signed Gram. [Note](2026-12-17-first-box-type-i-product-class.md) · [checks](check_first_box_type_i_product_class.py).
