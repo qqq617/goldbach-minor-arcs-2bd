@@ -484,3 +484,7 @@ With the full-residue extension of the original algebraic a-packet, Schur bounds
 ### #478 genuine ramified third-frequency extension on clean lifted geometry
 
 The same clean physical/Hecke/lift term now includes all arithmetic ramification: separate the true level-supported part B of the Θ dyad, merge only outside-level divisors, and keep the ramified fixed index A B/a in the literal spectral bounds. A true neutral prime marking gives a divisor readback and scalar (not spectral) averaging gain. Six explicit alternative V/h/Θ ranges are strictly paid, including full Θ at intermediate V and full natural V for the small-h neutral-marked sector. Generic high unmarked and nonclean physical lifts remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-ramified.md) · [checks](check_478_uncut_common_two_address_third_ramified.py).
+
+### Corrected all-c third Poisson: full-period replacement
+
+The missing term linear in the adjacent-lift parameter is now retained. Complete the full actual period Q and enforce its passing class, then lift to the exact restricted Kloosterman kernel. This restores all-c third zero and pays a **new** small-frequency band √u|ν_full|≤V*; H V*≤√J₀ A^−.006. The frequency coordinate is not that of the earlier withdrawn c>1 passage. The verified c=1 high/ramified spectral estimates were unaffected. [Corrected note](2026-12-17-478-native-holo-uncut-common-two-address-third-full-period.md) · [checks](check_478_uncut_common_two_address_third_full_period.py).
