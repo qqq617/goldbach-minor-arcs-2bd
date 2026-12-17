@@ -671,3 +671,5 @@
 - [双奇 Z-only 门、偶纯或独立偶竖门](2026-12-16-first-box-physical-schatten-full-u-two-odd-z-only-gram.md)在同一真单位 Gram 中均可估。偶竖门要支付真实物理原点，两型都另付有理零提升对角并保留整数进位。未处理 V∩Z 或全纯主体。
 
 - #478 同一保留右列比较中，[非零扭转的真短对偶带](2026-12-16-478-live-h5-retained-r-nonzero-twist-short-m.md)已付至 |m|≤S²A^.043。精确旧缩放格和原 AP 倍数分数间距同用；最紧余量约 .002150. 长对偶带仍为原有号谱平均，未证。
+
+- [一枚奇 V∩Z 门加一枚奇 Z-only 门](2026-12-16-first-box-physical-schatten-full-u-mixed-odd-vzz-gram.md)允许偶纯或独立偶竖门。平方只在真实非零偶帽取锚，奇原点不假设消失；偶竖门原点与真正零提升另付。双奇交门和全纯八异仍开。
