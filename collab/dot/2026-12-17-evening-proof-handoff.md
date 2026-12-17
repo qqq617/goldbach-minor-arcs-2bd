@@ -600,3 +600,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 真位移：移后 cusps 的联合诱导谱范数
 
 [诱导 Poincaré 联合范数](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-induced-packet.md)与[有限几何检查](check_478_uncut_common_two_address_third_shared_prime_induced_packet.py)在同一原高层谱里把移后右 cusp 系数组织为较低基准群上的等距向量；真实带重叠计数、Mellin 测试与全纯实际权重给出联合右范数，左固定指标与例外权仍在原层。四个基准参数范围不再要求额外限制 w；十二个扩展范围需原 u 的相应下界。保留所有真正的位移和原实权，最高稠密 V/T* 组合及带标记 Θ 未证。
+
+### 第一盒原五素支：T 的双素数区间
+
+[两个原始区间](2026-12-17-first-box-two-prime-t-cuts.md)与[角点检查](check-first-box-two-prime-t-cuts.py)适用于 #531 的原真素 V、T=P₁P₂ 五素支，在原线性和中先单独估同素平方项，再按 XP₂/V≥A^.000030 或较小真素 P₁≤A^.149700 续估。保留所有原中心项，不用于右 V 已展开的形式。平衡剩余与真素 T 不由此支付。
