@@ -376,3 +376,7 @@ Complete the genuine smooth integer p directly on the wide pair, retaining its e
 ### #478 disjoint address energy: exact projective centering with both neutral rows
 
 The actual widened disjoint comparison pays both projective marginals, axis products and the finite-input unit-gate correction with unchanged neutral carriers. What remains is a standard projective mean-zero matching, with its exact Möbius contraction including both neutral rows. The generic signed primitive orbit sum under the original determinant and weights remains unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-projective.md) · [checks](check_478_uncut_common_two_address_projective.py).
+
+### #478 genuine static primitive Fourier rays
+
+In either widened disjoint energy, the sector of primitive signed numerator ≤ S A^−.005 relative to a centre fixed before the digit primes is strictly small (margin .001008). Keep the full h range, and read both digit primes from the true nonzero carriers; the shifted determinant precludes even one exact zero. Full projective constant/infinity corrections are separate before selecting any rays. Generic complementary signed rays remain unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-static-rays.md) · [checks](check_478_uncut_common_two_address_static_rays.py).
