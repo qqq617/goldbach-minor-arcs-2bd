@@ -640,3 +640,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒保留放大因子的原比较：条件主项已支付
 
 [真实条件投影](2026-12-17-first-box-retained-amp-principal.md)和[检查](check-first-box-amp-principal.py)在同一物理权上拆出放大因子的常项。a 不整除 g 时是真单位群主角色，a 整除 g 时是原真类上所有由低一级模数诱导的角色，留下真正最高导子。全主项及混合项更换误差有严格余量，同 a 平方保持已估。异 a,b 双非主的带符号协方差仍开；另一份相对 cusp 接口不自动给它估计。
+
+### 第一盒放大因子比较：实际整除 g 的支及混合项已付
+
+[真正提升条件的估计](2026-12-17-first-box-retained-amp-lifted.md)和[检查](check-first-box-amp-lifted.py)用原 (g<P^2) 得每个外层样本至多有一个放大素数整除 g；按真实 ag 类和 g 的实际倍数计数，同测度 Cauchy 支付与其它放大因子的混合项。剩余仅为 a≠b、二者均不整除 g 的两个原素模非主角色之间的协方差，不改变其他比较的剩余。
