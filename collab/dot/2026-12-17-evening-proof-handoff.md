@@ -500,3 +500,7 @@ Retain all actual δ,b,d,e in c=1 with the literal effective shift eΘ/d. The no
 ### First-box independent marked varying left factor before variance
 
 Adapt #528 to the genuine marked prime Y times a varying small integer factor: preserve each actual right-unit gate during the primitive large-sieve/Siegel–Walfisz step, and keep the shared left gcd in the full integer offzero CRT before the genuine dyadic sample count. This pays the specified original signed left Vaughan row (factor exponent .0032–.0272) and its independently factored right Type I rerun, using the written analytic moment inputs. Balanced and smaller complementary left rows remain. [Note](2026-12-17-first-box-528-varying-left-factor.md) · [checks](check-first-box-528-varying-left-factor.py).
+
+### #478 other whole single-neutral term before the third Poisson
+
+Reverse the two original addresses using the exact shared signed neutral progression parameter. The full real/integer digit phase and every original neutral ℓ mode are invariant after swapping actual weights, with the original measure. The t₁-only mark becomes the already controlled t₂-only term when one reruns the third Poisson. This pays a whole original single-mark term, not a selected band in the old third-frequency coordinates. Doubly marked and unmarked cases retain their separate limits. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-reverse-mark.md) · [checks](check_478_uncut_common_two_address_third_reverse_mark.py).
