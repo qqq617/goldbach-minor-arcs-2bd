@@ -552,3 +552,7 @@ The same actual two-cusp trace admits an exact outside-level Hecke conjugation t
 ### #478 corrected c>1, u=1 unmarked: actual gate-free all-spectrum ranges
 
 Retain the nonunit ν Gauss weights exactly. Their true primitive-conductor square norms sum with the same total c factor using nonzero divisibility counts at the joined index. The normalized outside-level Hecke identity and primary twisted fixed G/H extend the four proved ranges to all spectra with neither (ν,c)=1 nor (A,k)=1. This is still u=1 and neutral-unmarked; the broader principal-only ranges are separate, and the generic largest bands remain open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-gate-free.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_gate_free.py).
+
+### #478 corrected u=1 character spectrum: whole actual neutral marks
+
+Both separate single marks and the double mark are now paid on the original full h/V/effective Θ in the corrected u=1 chart, even at nontrivial exterior χ and without ν/c or A/k gates. Exact crossed-prime division retains the χ constant, and normalized complex old/new projection at the opposite neutral prime pays the remaining cases; the t₁-only mark is not transferred by reversal. Generic unmarked high and u>1 remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-neutral-marks.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_neutral_marks.py).
