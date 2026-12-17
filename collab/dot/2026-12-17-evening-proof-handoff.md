@@ -468,3 +468,7 @@ All six pairs of the actual physical labels a,a′,y,y′ have nonzero fixed div
 ### #478 true signed high third frequencies on actual intermediate numerator dyads
 
 In the clean balanced finite-root primitive chart, with both original Fourier frequencies nonzero, recover the actual mixed cusp at the squarefree level after exact inversion and separation of the genuine h,ℓ,ν weights. Fixed-index exceptional weight and exact unramified Hecke merge control |ν|≈GS² and the two actual numerator ranges .270–.330 (whole digit h) or .270–.400 (short h). Other signs in the trace are covered by the primary regular/continuous/holomorphic formulas; no transfer to ramified labels or generic high modes. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-high-cusp.md) · [checks](check_478_uncut_common_two_address_third_high_cusp.py).
+
+### Digit-inside physical norm: entire additive left-p Haar term
+
+With both original right hits already centered, split the one common actual left p gate by 1/u in the whole physical square. Its positive term is paid after exact a-Poisson and short true b labels, divisor recovery t=dp, and original-prime complete second moments. The entire Haar component saves at least .109580 in the squared normalization. The left-p-centered signed wide covariance remains; earlier literal masks are not imported. [Note](2026-12-18-first-box-k-inside-left-p-haar.md) · [checks](check_first_box_k_inside_left_p_haar.py).
