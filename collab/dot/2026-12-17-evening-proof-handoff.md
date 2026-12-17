@@ -166,3 +166,7 @@ In the same true-unit outputs and low bDρ² comparison, actual g=(h₀ν₀,R�
 ### First-box #517 improvement: all original digits divisible by the true marked P₀
 
 Using original 446/531 support ℓ=D₅·j₀·P₀, the exact quotient ℓ/b,k/b and lifted g′=gb (b=P₀) keeps the genuine sample, with only divisor-level preimages. The original #516 projective fourth therefore controls the full P₀|k range at strict linear exponent −.026085, including the former e|k top boundary, without an assumption on its diagonal. D₅ cannot divide a retained nonzero digit. Along with the earlier disjoint low-digit cut, the native long bulk is now unit at both marked primes; it is not estimated. [Note](2026-12-17-first-box-marked-prime-digit.md) · [checks](check-first-box-marked-prime-digit.py).
+
+### #478 ordinary residual: exact primitive cofactor and near-coprime selectors
+
+After the same full mixed Poisson, f carrying any genuine true active prime is paid, as are the displayed large integer gcds (including gcd(ξ,η)≥A^.004 after the earlier gcd(f,nℓ) cut). Uses original x units and common h/g caps, true pair multiples for t before factoring, independent centered passive weighting where authorized, and the true integer +1 interval cost. Only the near-coprime ordinary signed residual remains here; neither coprimality alone nor a new q_b cutoff supplies its bound. [Note](2026-12-17-478-native-holo-ordinary-primitive-selectors.md) · [checks](check_478_ordinary_primitive_selectors.py).
