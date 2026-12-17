@@ -206,3 +206,9 @@ In the same unmasked four-distinct (z,w) Poisson lift, all four cofactors are no
 ### #478 formal rank-one: truly sparse nonprincipal g modes
 
 In the exact two-neutral finite unit-root character expansion, at most A^.012 selected characters independent of individual g are paid using the project's Dirichlet GRH on the actual smooth normalized g column. All justifiable missing digit axes and the one possible explicit g-hole are retained; r/r′ are allowed freely only with their genuine φ normalizations. Full/high-order g-character covariance remains open. [Note](2026-12-17-478-native-holo-rankone-sparse-g-chars.md) · [checks](check_478_rankone_sparse_g_chars.py).
+
+### Original first-box exact AP means, and independent Type I affine mean
+
+In the original unmasked #517 smooth band, center both true AP unit waves and leave the literal original left diagonal subtraction unchanged. One-mean and double-mean losses are small in the very same positive band norm; no old rank or row mask transfer. [AP mean note](2026-12-17-first-box-original-ap-haar.md) · [checks](check-first-box-ap-haar-mean.py).
+
+In a separate pre-Selberg Type I direct affine comparison, the actual u|v_y dual axis is the complete additive left mean when the true right unit cosets are kept and the real affine translation cancels exactly. Its artificial origin row is also paid with the literal raw coprime-pair gate. The actual u∤v_y mixed phase remains. [Affine mean note](2026-12-17-first-box-type-i-affine-axis.md) · [checks](check_first_box_type_i_affine_axis.py).
