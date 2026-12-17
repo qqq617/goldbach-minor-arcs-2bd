@@ -32,7 +32,9 @@ for a,b,pX,D1,D2,c0,g,s,t,A in product([3],[5],[11,13],[1,3,5,7],[23],
         assert Ls*(F(a*A,c0*Ls)+F(A*g*a,c*p0*s)+F(ys,p0*s))==ms
         assert Lt*(F(b*A,c0*Lt)+F(A*g*b,c*p0*t)+F(yt,p0*t))==mt
         w=b*ms-a*mt
-        assert (b*ms-w)%a==0
+        assert (b*ms-w)%a==0 and w%D1==0
+        if abs(w)<D1:
+            assert w==0
         assert (c0*ms-a*A)%(D1*ks)==0
         assert (c0*mt-b*A)%(D1*kt)==0
         assert c0*ms!=a*A and c0*mt!=b*A
@@ -62,5 +64,5 @@ for x,y,d,q in product(*(list(map(F,z.split())) for z in [
     assert 1+2*a+2*h-geo==h+a-y
     pts.append(h+a-y)
 assert max(pts)==F('-.069390')
-assert max(pts)+F('.060')==F('-.009390')
-print(len(pts),"correlated corners",max(pts),max(pts)+F('.060'))
+assert F('.060')<F('.199815')
+print(len(pts),"correlated equality-sector corners",max(pts))
