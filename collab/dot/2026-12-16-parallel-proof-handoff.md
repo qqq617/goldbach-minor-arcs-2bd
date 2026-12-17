@@ -699,3 +699,5 @@
 - 原 J [对侧整除和同侧分子同时精确删法](2026-12-16-first-box-native-j-opposite-marker-units.md)支付 p|b′k′、p′|bk、p|k、p′|k′ 四事件及全部所需交集，最紧有效右标签余量 .002265。同侧原提升 p|b/p′|b′ 尚未删，不与其他峰掩码混加；实际有号余项还开。
 
 - 全纯原权迹的[两个不同角互相标记这一交集](2026-12-16-first-box-physical-schatten-full-u-pure-reciprocal-marks.md)四种腿摆法均已估，保留真部分置换、合数右格公因子和共享左轴时有号秩一修正。此为单一交集，不推给任意跨目标角的并集或其补集。
+
+- #478 的[a=1 Maaß 原 AP 本原字符联合界](2026-12-16-478-live-h5-retained-r-maass-joint-alpha-primitive-mid-m.md)覆盖非零扭转的中间对偶带至 S²A^.060。保留真正可变层上的共用两列，另付扭转产生的唯一 Eisenstein 极点（短窗无绕回时本原卷积恰为零）。只限 g>1 的真本原 χ；更长带及未列谱源不随之闭合。
