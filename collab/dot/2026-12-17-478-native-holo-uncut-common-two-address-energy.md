@@ -77,3 +77,5 @@ Write \(\mathcal E_{A/B}^{\rm disj}\) for the remaining signed expansion with di
 The actual physical \(GS^2/K\ll_* A^{.001000}\), \(\lambda\le A^{.001000}\), and \(\sqrt{\rho_1}\ll_*1\) cost at most \(A^{.001000+o(1)}\). Together with \(G\gg_* A^{.027191}\) and \(S\gg G\), the mixed paid energy term saves strictly, by at least .0125955 before arbitrarily small slack. This covers errors without requiring either signed disjoint energy to be nonnegative or transferring an overlap estimate back to a masked original linear sum.
 
 A genuine sufficient remaining estimate is to bound the two signed \(\mathcal E_{A/B}^{\rm disj}\) in this same common mode and native prime system, with enough normalized saving using the displayed \(\sqrt{\rho_1\rho_2P}\) factor. That new disjoint signed estimate is not proved here. In particular neither an unweighted point count nor replacing the true divisor arrays by smooth densities follows from this reduction.
+
+[Exact shared-center and rational-corner checker](check_478_uncut_common_two_address_energy.py).
