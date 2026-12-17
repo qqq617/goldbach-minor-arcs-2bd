@@ -1,0 +1,58 @@
+# First box native J: folding the true marked numerator
+
+This is an independent cut of the same native asymmetric J Gram. After the shared-long raw input component is paid by [the preceding positive split](2026-12-16-first-box-native-j-shared-long.md), use the common reduced templates with distinct true long primes in the two right columns. For each actual \(p\), one may remove its own reduced nonzero numerator \(p\mid k\) in the true unit-\(\nu\) linear term. The mixed term with the full amplitude is also power-paid in the published ordinary \(S_c\), \(p\ne p'\), two-effective-label-unequal, large unit-\(\delta\) residual. The two copies may therefore both be restricted to their own \(p\nmid k,\ p'\nmid k'\) **in that chart**. This is neither an opposite constraint \(p\mid k'\) nor the old \(p\mid\nu\) integer ray. Do not combine this alternative cut with an old matched-peak or marked-lift mask without comparing the intersection in a common decomposition.
+
+## 1. Folding the selected input at the coefficient level
+
+Use \(c=ur,C_0=NV_b,J=C_0/P_l,V=S/R,C=C_0B,\mathscr D=V^3H/B,Z=V^2H^2\), \(\mathcal E_*=C_0^3R Z\), as before. Here \(R\) is the true prime \(p\) scale, \(\alpha=\log_A(B/R)\) is the small right-factor budget, and \(s=(v,w)\ll A^\alpha\) for this true distinct-long sector. The original right record has \(0<|a_i|\lesssim H,\ b\sim B,\ b\mid\Delta=a_1w-a_2v\), \(\Delta\ne0\), with \(k/Q=\Delta/(bvw)\) reduced and true \((c b,vw)=1\). The two long primes dividing \(v,w\) are \( \gg H,R\) and persist in \(Q\): modulo either, the appropriate \(a_i\) and other column are units. Both right small factors are \(<p\), so \(p\nmid vwQ\). All smooth common modes and fixed I(7) factor profiles may be kept in the following coefficient estimates. In that notation \(D\sum_{d_0\sim D}\) weights each profile energy once; every bound below is made at fixed \(d_0\), with the original coprime gate on \(c\) held until the same positive #578 step. Triangle in the original digit/denominator gcd profiles and dyadic Cauchy in \(d_0\) then cost exactly the factors already accounted for in [I(7)](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/c411030b2e8a706735ab48b469fc799908d690cc/collab/dot/2026-12-16-first-box-handoff.md#L4921-L4957). No pointwise use is made of the factorial weight in I(7).
+
+At \(p\mid k\) put \(k_0=k/p\). Then \((k_0,Q)=1\) and the paired Kloosterman is \(S_c(Ak_0/Q,-\nu)\); **the effective input label on either prime is already \(k_0/Q\)**. The new aperture is \(\ll H/(RBV)\), so #578 has shape \(\mathscr D/R\). Let \(\beta_p^*(Q,k_0)\) be the selected positive coefficient majorant (including \(b/B\)) for this fixed p. A nonzero old \(k\) has a divisor number of p's, and \(k\mapsto k/p\) is injective at fixed p. Thus
+\[
+                     \sum_p\|\beta_p^*\|_2^2\ll_*Z.
+\tag{1}
+\]
+This includes the genuine unit/divisor profile and the original I(7) coefficient weight.
+
+There is a stronger almost orthogonality after pooling p. First exclude the raw records with both \(p\mid a_1,p\mid a_2\). At fixed \((Q,k_0)\), the two actual long primes are determined by \(Q\); there are \(\ll_* A^{2\alpha}\) possible labeled \((v,w)\) using their two small factors (with the usual finite slot permutations). Fix them, write \(v=s v_0,w=s w_0\) with \((v_0,w_0)=1\), \(T=p b\), and reduce \((k_0/Q)vw/s=\kappa/q_0\) with \(q_0>0,\ (\kappa,q_0)=1\). The same integer equation is
+\[
+        T=q_0 j,\quad
+        w_0 a_1-v_0 a_2=\kappa j,\quad
+        w_0 a_1\equiv \kappa j\pmod{v_0}.
+\]
+The \((j,a_1)\) lattice has determinant \(v_0\) (multiplication by \(w_0\) is a unit). Put its points in the symmetric rectangle \( |j|\lesssim RB/q_0,\ |a_1|\lesssim H\), retaining also the true \(a_2\) cap. If this rectangle contains two independent lattice vectors, the basis/parallel-lines argument of I(7) counts \(O(1+H RB/(q_0 v_0))\). Each point yields a unique \(a_2\), and its nonzero \(T\) has at most \(O(1)\) prime divisors \(p\sim R\). If instead all enclosed lattice vectors are collinear, use the generator of the intersection of the lattice with that line. The linear formulas give integer \(T_*,a_{1,*},a_{2,*}\) for this generator and \((T,a_1,a_2)=m(T_*,a_{1,*},a_{2,*})\), with \(T_*\ne0\). If a prime \(p\mid T\) does not divide \(T_*\), it divides the scalar \(m\) and both digits, contrary to the restriction. There are at most \(O(1)\) allowable \(p\mid T_*\), since \(1\le|T_*|\ll RB\). The argument works with signed \(a_i\); no assumption that the right weights are independent of \(a_i\) beyond the original common smooth modes.
+
+Thus each folded \((Q,k_0)\) in this branch has at most
+\[
+             O_*(L_f),\qquad L_f=A^{2\alpha}(1+H R B A^\alpha/V)
+\tag{2}
+\]
+possible distinct p's, and by Cauchy and (1) the pooled coefficient-square bound is \(\ll_*L_f Z\). In the excluded both-digit branch write \(a_i=p d_i\); \(k_0/Q=(d_1w-d_2v)/(bvw)\). Both new caps are \(H/R\); actual digit weights are bounded by the same common positive envelopes after rescaling \(p/R\) on its fixed interval. Keeping the true width, all optional additional p and b restrictions can be removed in this coefficientwise positive majorant. I(7) applies at \(H/R\): its \(BH/(RV)\) condition is easier and its centered coefficient-space factors are unchanged. In its notation the two digit gcd profiles are unchanged since \(p\nmid vw\), and \(d_0\) stays unchanged since \(p\nmid R_1\) in the right common-factor profile. Bounding the p count by \(O(R)\) multiplies the \(\ell^2\) norm by \(R\), so its square is at most \(R^2 V^2(H/R)^2 = Z\). This closes both branches, allowing norm triangle.
+
+## 2. True \(\nu\) mask and genuine equalities
+
+The full selected amplitude pooled by \((Q,k_0)\) initially has no \(1_{p\nmid\nu}\). Complete a single true positive unit-\(\nu\) square using Kloosterman/additive Parseval and #578 with shape \(\mathscr D/R\ll C_0^2\); the relative budget is \(L_f/R\). Put the p mask back by norm triangle **in that very positive square**: the omitted \(\nu=pn\ne0\) has at most a divisor number of p's; use (1) and complete the fixed-p positive norms (multiplication by p permutes the unit periodic variables). This costs \(1/R\), without needing the old separate linear \(p\mid\nu\) estimate. Thus the original W term restricted by its own \(p\mid k\) is genuinely small.
+
+For mixed selected/full amplitudes in the same Gram, the unrestricted full positive unit-\(\nu\) norm is at most \(O_*(\mathcal E_*)\) by p Cauchy and native injection \((p,\nu)\mapsto\nu/p\) on \(p\nmid\nu\). In each effective-equality grouping, apply positive Cauchy between the two amplitudes at the same actual labels. For selected same local \(q\)-input, \(q\asymp Q_1,q'\asymp Q_2\) the other prime, fold the genuine \(k_0/Q\) labels and use q-Weil on the true unit \(\nu_q\), center contraction in the unweighted q-input square, then complete the other q' period as in the fixed-vertex additive bound. At fixed q and actual slope \(\lambda\), the shifted numerator \((k_0-\lambda Q)/q\) has width \(H/(BRVq)\) about common real center \(-\lambda/q\) (cancels by reciprocity in the positive #578 square). This gives selected relative
+\[
+       \frac{L_f}{R P_l}\left(1+\frac{\mathscr D}{R Q_1 Q_2^2}\right).
+\tag{3}
+\]
+On the correction \(p\mid\nu\), at fixed p complete with positive length \(\max(J/R,Q_2)\le J\) instead, sum the fixed-p (1) energy rather than the pooled \(L_f Z\); thus (3) still holds. Both same labels give selected \(L_f/(R P_l)\) by full centered coefficient norm and the two unit Weil bounds, with the same p-mask correction. If the group also specifies same p on the two copies, the fixed-p norms directly give the selected estimates without \(L_f\), and ungrouped same p at most \(1/R\). The unrestricted norms, including all same-p intersections, are the actual proved [three event groups](2026-12-16-first-box-native-j-p-intersections.md); use their same-u, same-r and joint budgets separately. For same-u these are \(P_l^{-1}(1+\mathscr D/(N V_b^2))\), with the joint principal \(B^2H^2/(NP_lR)\) and the zero raw input row at most \(R/N\) times the first; same-r is \(RB^2/P_l\), and joint both \(1/P_l\) on the nonzero-difference table. The selected×selected intersection is no larger than its own selected bound in each actual equality group. Inclusion-exclusion for p and the two true effective labels thus controls the exact mixed signed intersections before the completion.
+
+## 3. Transfer to the ordinary residual, retaining the same selected marks
+
+For each real \(\nu\) axis (\(q\mid\nu,\ q'\nmid\nu\)), all nonzero-difference row arguments in the [nonunit-\(\nu\) note](2026-12-16-first-box-native-j-delta-nonunit.md) apply to the original \(k\) table with any fixed p selector \(p\mid k\) (or its restriction to one digit subcase). The additive row bounds use primitive #578, retaining \(q\mid k\ne0\) divisor multiplicity, not an estimate for a nonzero phase with a new arbitrary mask. Fixed p positive bounds and p Cauchy give the original strict axis costs for the selected amplitude too, then mixed by Cauchy before finite inclusion-exclusion. \(\nu=0\) is still exactly absent. This comparison does not assume a signed extension by monotonicity.
+
+For the same Ramanujan–Poisson \(\delta\) completion, keep \(p,p'\) distinct and unfolded in the kernel. On any fixed-edge norm estimate, the coefficient bound now uses
+\[
+   \sum_{c,p}\|P_uP_r\mathcal A_p^{\mathrm{sel}}\|_2^2\ll_* C_0 Z,\qquad
+   \sum_{c,p}\|P_uP_r\mathcal A_p^{\mathrm{all}}\|_2^2\ll_* R C_0 Z .
+\]
+Indeed these are exactly double additive #578/Parseval on each table at fixed p, then (1), using optionally the shortened aperture. Multiplying absolute fixed-edge operator bounds and Cauchy over p,p' therefore replaces \(R\) by \(\sqrt R\) in all mixed absolute \(\delta\) estimates; selected×selected has no such multiplier. In detail, this gives \(\sqrt R/Q_1^2\) for just \(q\mid\delta\), \(\sqrt R J/C_0^2\) for \(\delta=0\), \(\sqrt R/C_0^2\) for other \(c\mid\delta\), and \(A^{-.0083}/\sqrt R\) on the previously cut small unit \(\delta\) window. It gives \(\sqrt R/Q_1\) for either ordinary conversion omission and \(\sqrt R/C_0\) for both, contracting exactly the same complete centered coordinate(s) before any additional gate. Local low-degree and zero-input graph removals then cost \(\sqrt R D_*/\sqrt{Q_1}\) and \(\sqrt R/\sqrt{Q_1}\); intersections multiply the valid independent local norms. Do not infer this for arbitrary physical right-peak masks. These are the mixed contributions needed to compare the exact pure ordinary remainder with the true same-side p-unit numerator residual.
+
+## 4. Rational power check
+
+At the correlated 64 corners, the fold exponent in (2) is at most \(.0126700\). Relative W exponent is the original \(h+(\log_A R-\log_A B-\log_A S)/2\) plus half the Gram exponent being bounded. The selected linear square gives W at worst \(-.0210225\); the mixed full group gives \(-.0092200\), its same-u/same-r/both intersections at most \(-.0375300,-.02516125,-.1091275\), and same-p and specified local intersections are strictly smaller than the ungrouped mixed bound. The \(\nu\) axes use the earlier strict budget; the transferred small unit \(\delta\) branch costs at worst \(-.0158825\) and other \(\delta\) comparisons also have fixed negative margin. Thus only the true own marked numerator slices are paid; independent opposite marked numerator and generic disjoint sign remain open.
+
+
+[Exact rank-one/rank-two folding and correlated corner checker](check_first_box_native_j_own_marked_numerator.py).
