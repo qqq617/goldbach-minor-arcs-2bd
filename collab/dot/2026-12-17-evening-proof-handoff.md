@@ -656,3 +656,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 分支同步：同伴 31.16 短钟与第一盒异谱
 
 同伴新稿 [9ba89b66](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9ba89b667d71773630232ba7c82e1ebe83086ded/collab/dot/2026-12-18-3116-common-prime-and-first-box-spectrum-pairs.md) 在各自父比较中给出 31.16 共素数及短关系限制，宽非共振仍开；其独立扩大满层第一盒比较支付真旧层、连续和例外、完整同 x 及指定的真 Ramanujan 异 x 范围，大差稠密图仍开。该几何不移入本分支真实分解 ℓ 极点、移动 cusp 或保留放大因子比较。对端稿引用的本方较早 47fb5e39 对 #478 的标记状态是当时状态，本交接已有后续全部真实标记的范围说明。
+
+### 第一盒分解 ℓ 比较：两端均活动时的中间除数标签
+
+[短 Fourier 窗口](FirstBoxFactoredEllMiddleTags.md)与[精确移位检查](check_first_box_ell_middle_tags.py)用真 δ 单位剩余类把 ν 移到真实 j=dp 短窗口，每个 (s,ν) 是不同剩余类，原两端活动门不变。合成辅助 p 的 g 逆元正交、原右表四矩和 δ⁻² 求和共同给出 A^.0156≤δ≤A^.10 的严格界，较大 δ 已在原物理侧支付。小 δ 包含 δ=1 的实际短窗能量仍未估，不能用全 Parseval 直接闭合。
