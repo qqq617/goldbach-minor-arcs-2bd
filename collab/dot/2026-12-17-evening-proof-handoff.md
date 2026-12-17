@@ -190,3 +190,7 @@ On the full actual fixed physical b,ν source (all actual d up to the true endpo
 ### #478 formal rank-one: exact double neutral centering, not yet a signed bound
 
 All four original active/passive configurations now share one matched raw CRT fibre after the whole d/E collapse. Their true Haar factors give two centered weights, at t on κ and at r′ on B₀κ−U₀ξ₀, keeping the actual g in the shared r carrier as well. The new doubly-passive ξ=0 axis is paid using the genuine η cap, and one can expand nonprincipal r′ g characters on the actual unit range. The surviving doubly-centered ordinary signed covariance is **not** bounded here. [Note](2026-12-17-478-native-holo-rankone-double-neutral.md) · [checks](check_478_double_neutral_rankone.py).
+
+### First-box native signed k-band: whole shared-right union paid
+
+Restart at the exact pre-absolute signed phase with an unmasked smooth k band. In each one-shared-prime orientation, three simultaneous CRT coordinates are independent of the shared right prime; when attached u≠u′ the remaining nonzero integer recovers that prime at divisor level. The u=u′ and two-shared cases are separately paid. The relative squared maxima −.14745,−.02245,−.29490 leave only four-distinct covariance in this independent sufficient comparison. No earlier native row-gcd filters are moved into it. [Note](2026-12-17-first-box-shared-right-digit-band.md) · [checks](check-first-box-shared-right-digit-band.py).
