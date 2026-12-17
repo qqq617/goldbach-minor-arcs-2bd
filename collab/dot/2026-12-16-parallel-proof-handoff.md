@@ -790,3 +790,8 @@
 ## 19:00 CST：全纯顶端大几何、对角与原分子联合
 - #478 真全纯顶端经[同一原谱的不同尖点 Petersson 重开](2026-12-17-478-native-holo-repetersson-large-geometry.md)，在严格大几何参量 \(\mathcal X\ge A^\delta\) 内可付一般 AP 导子。真实两个 Poisson 载体连同共同 g 锁、原两个真右因子及 \(\lambda',j\) 互补窗给 \(A^{-\min(\delta,.008301)+o(1)}\)；原恢复的非单位轴和辅助旧源独立付。真实过渡和小几何还没得到有号节省，并非整个全纯顶端。
 - 第一盒 [字面小原分子与两项相对 CRT 重合的交集](2026-12-17-native-d8-small-n-opposite-integration.md)现可在同一高投影八异比较中合用。真 Gauss 进程给右投影的物理逐项稳定，所有含小分子的混合平方有充分余量。只合这两个**相对**物理事件，未把原分子切割跨入近整数提升、相邻角重合或指定目标的旧掩码。
+
+### 19:04 CST — 两项独立缩减（仍非闭合）
+
+- [#478 全纯小几何](2026-12-17-478-native-holo-repetersson-small-geometry.md)：同一重做 Petersson，严格小 \(\mathcal X\) 下全部偶权 \(\kappa\ge4\) 及权二的精确 \(J_1(x)-x/2\) 有幂节省。权二真实首项 \(x/2\) 和过渡几何保留；不与其它比较混用。
+- [第一盒 #470 proper sources / newspace axes](2026-12-17-first-box-470-proper-sources.md)：真实 proper-old 低 Maaß 先于各项 \(m\) 筛分支付；同原大筛还去掉 proper-old holomorphic 和连续谱，及真实新空间两条 \(s\mid m,t\mid m\) 轴。低 Maaß 非单位 \(j\) 为既有输入。密集新空间有号项及新全纯未付，不移用于 native J。
