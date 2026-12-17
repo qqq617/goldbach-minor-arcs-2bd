@@ -220,3 +220,7 @@ Peer [9f0e317c](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9f0e317c2
 ### #478 scoped ordinary rank-one: small effective inverse conductor
 
 In unit-b/noaux/trivial-terminal/Hecke-one near-equalities and moderate actual Hankel dyads, exact real left inversion gives compact γ. For fixed γ recover f as m times a divisor of nonzero Aγ. This pays m=f/(f,Aγ)≤A^.110 with relative exponent −.004509 using the true effective η cap, not independent inverse residues. Complementary Hankel dyads and larger m are outside this selector. [Note](2026-12-17-478-native-holo-rankone-small-f-conductor.md) · [checks](check_478_rankone_small_f_conductor.py).
+
+### Original first-box marked CRT-AP means, with the top constant pair paid only linearly
+
+True commuting D₅/P₀ unit fiber averages give strict same-band norm control when the averaged product contains D₅P₀ (or both D₅). Separately, both waves constant at P₀ are controlled in the original **linear signed term** by the exact Ramanujan split: the -1 term retains the extra b=P₀ chirp and uses level b u r, and k multiple of b uses genuine shortened digits at level u r and the B-fold lift allowance. Actual projected left diagonals are paid separately in the linear comparison. Single P₀ and genuinely active covariance remain. [Conditional means](2026-12-17-first-box-marked-ap-haar.md) · [linear P₀ pair](2026-12-17-first-box-P0-haar-pair.md) · [checks](check-first-box-marked-haar-pair.py).
