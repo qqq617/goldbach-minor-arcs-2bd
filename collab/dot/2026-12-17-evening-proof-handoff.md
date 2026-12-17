@@ -648,3 +648,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 真对齐峰：解除有界谱高度条件
 
 [高度推广](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-aligned-heights.md)保留 c_E=1 的同一实际 Δ=0 非平移右范数部分，在真实 Maaß/连续与全纯种子高度上做不同归一化，原光滑 Bessel 变换的微分衰减支付多项式高度损失。h≤A^.075000 的原严格余量不变；Δ≠0、一般 c_E 和完整右范数仍不由此估计。
+
+### 第一盒真实分解父：ℓ 单极点的两条对偶轴
+
+[独立正比较](FirstBoxFactoredEllPole.md)与[复合辅助模数检查](check_first_box_factored_ell_pole.py)先在真 t=dp、u=d+ℓg 的非负平方内自由化 ℓ，保留真素 d、辅助整数 p 和单位门，再按带符号 δ 整除标签完成。分别估 ν 在 d 端与 p/δ 端的退化轴，后者保留真算术级数和 (B,p/δ)。两个本地因子都活跃的带符号项仍开；旧未分解父不被改动。
