@@ -360,3 +360,7 @@ Recover the true left prime from a residue-eliminated integer and recover the ri
 ### Native smooth-p distinct-left high-lift joint contrast/content sector
 
 For distinct left primes and 0<|g′−g|≤A^.022, pay the actual content condition (p,g d′r′−g′d r)≥A^.1255|g′−g|. The reduced signed lift lies in one residue class modulo d d′. Its endpoint and harmonic width costs give strict −.000450 and −.000500, and exact scalar plus low-lift intersections are handled separately. This is not the same-left quadratic argument or a result for ordinary remaining contrasts. [Note](2026-12-18-first-box-native-smooth-p-distinct-h-content.md) · [checks](check-first-box-native-smooth-p-distinct-h-content.py).
+
+### #478 positive u widening and exact remaining simultaneous discrepancy
+
+The explicit nonnegative band-limited weight dominates only inside the positive address energies, where any V=0 restoration is paid by a separate Hilbert estimate. It computes both one-prime means exactly and leaves only nonzero frequencies that are units at both genuine digit primes. Shared-address/prime overlaps remain small with the real widening cost. The simultaneously hitting signed two-prime discrepancy is still unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-widen-u.md) · [checks](check_478_uncut_common_two_address_widen_u.py).
