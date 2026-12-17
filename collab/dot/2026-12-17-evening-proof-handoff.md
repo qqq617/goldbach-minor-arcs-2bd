@@ -288,3 +288,7 @@ Reopening the two actual common columns with full κ2 Bessel weights and both He
 ### Type I independent physical Gram: short primitive rational product ratios
 
 Extend the simultaneous raw product class to actual aQ₁≡dQ₂ modulo both u and R with primitive signed pair height ≤A^.038, in the same disjoint old order. Factor the exact left axis rather than paying T² there, and use the genuine last-digit lattice for nonzero left phase; worst strict linear margin .000360. The genuine high-height complement and other Gram norms are not transferred. [Note](2026-12-17-first-box-type-i-product-ratio.md) · [checks](check_first_box_type_i_product_ratio.py).
+
+### #478 whole new deep-Z branch with weighted exceptional sieve
+
+In the genuine final common mixed-cusp geometry, the actual smooth f-window reopens via same-sign Kuznetsov, with precise extreme-cusp width, one additional outside-level Hecke inverse, and weighted exceptional sieve at both actual column lengths. This pays every Z≤A^−.115 dyad (strict −.002202), all f₀ and unit/nonunit arguments, including full regular/continuous/holomorphic terms. Together with new high-Z≥A^.002, the remaining unselected common transition is between those scales; not a transfer of the former deep-X or high-X estimates. [Note](2026-12-17-478-native-holo-uncut-common-deep-Z.md) · [checks](check_478_uncut_common_deep_Z.py).
