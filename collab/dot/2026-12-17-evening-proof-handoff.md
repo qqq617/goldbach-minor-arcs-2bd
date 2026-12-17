@@ -660,3 +660,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒分解 ℓ 比较：两端均活动时的中间除数标签
 
 [短 Fourier 窗口](FirstBoxFactoredEllMiddleTags.md)与[精确移位检查](check_first_box_ell_middle_tags.py)用真 δ 单位剩余类把 ν 移到真实 j=dp 短窗口，每个 (s,ν) 是不同剩余类，原两端活动门不变。合成辅助 p 的 g 逆元正交、原右表四矩和 δ⁻² 求和共同给出 A^.0156≤δ≤A^.10 的严格界，较大 δ 已在原物理侧支付。小 δ 包含 δ=1 的实际短窗能量仍未估，不能用全 Parseval 直接闭合。
+
+### #478 未标记：c_E=1 的相关短 h、内除数楔形已闭合
+
+[完整右范数证明](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-nonaligned.md)与[精确算术和角点检查](check_478_uncut_common_two_address_third_unmarked_induced_nonaligned.py)补齐真非对齐 Δ≠0 和平移，在两种高度图保留双模数 CRT 并以实际先固定 c 再数 Δ 的次序估。全部谱仅在 c_E=1、H_flat≤A^.024000 且 2 log_A H_flat+log_A d≤.048500 的原自然 V / 完整 T* 支闭合；这里 d 是内部傅里叶算术除数，不是已固定为 1 的原物理 d。最小原余量 .000171250。较大 h、内部 d 或 c_E>1 的一般未标记源仍开，冻结引理未证。
