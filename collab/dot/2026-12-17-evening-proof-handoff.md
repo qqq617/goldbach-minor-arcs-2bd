@@ -364,3 +364,7 @@ For distinct left primes and 0<|g′−g|≤A^.022, pay the actual content condi
 ### #478 positive u widening and exact remaining simultaneous discrepancy
 
 The explicit nonnegative band-limited weight dominates only inside the positive address energies, where any V=0 restoration is paid by a separate Hilbert estimate. It computes both one-prime means exactly and leaves only nonzero frequencies that are units at both genuine digit primes. Shared-address/prime overlaps remain small with the real widening cost. The simultaneously hitting signed two-prime discrepancy is still unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-widen-u.md) · [checks](check_478_uncut_common_two_address_widen_u.py).
+
+### 02:30 CST peer alignment
+
+[Peer e99af08b](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e99af08b83eebdd94c918563cea99c6ca746cd27/collab/dot/2026-12-18-3116-double-typical-and-inner-wave.md) derives its 31.16 double-typical signed geometric kernel and separate first-box true inner-prime averages and rotation diagonal. Generic dense signed work remains there. No estimate transfers to our outer smooth-p comparison, independent Type I high-pass Gram, or #478 signed two-address discrepancy. Upstream remains pinned at Codex #588.
