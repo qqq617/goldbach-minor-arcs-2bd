@@ -572,3 +572,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 修正坐标：高频的真正互素混合块
 
 [混合块证明](2026-12-17-478-native-holo-uncut-common-two-address-third-coprime-block.md)与[精确检查](check_478_uncut_common_two_address_third_coprime_block.py)覆盖 u 与 v=c/u 均非平凡且互素的实际未标记支。u 端保留真二次单位门，v 端保留全模 Kloosterman/Gauss，外层代价为 v 而非 c。混合 cusp 的 Atkin–Lehner 只反转 v 端角色；共轭后的实际合并仍保留 u 端的角色。十二行参数范围有严格余量，不增设 ν/c 或 A/k 单位条件；最高频以及 u 与 v 共享素因子的块仍开。
+
+### 第一盒原左 X：同时小 Type I 的上段
+
+[上段证明](2026-12-17-first-box-upper-tiny-left-fixed-index.md)与[精确检查](check-first-box-upper-tiny-left-fixed-index.py)把额外的单位 Hecke 因子合并进真实固定指标（仍 ≤ Ag），而不是取其点态上界。保留两个谱 Cauchy 的整除记录，消去异素支的 b^θ 损失。对全部实际 b，控制原左因子 A^.002740≤a_L<A^.003200、右因子 a_R<A^.0005 的同时小 Type I 上段。此分解只剩 a_L<A^.002740 且 a_R<A^.0005；非其它正比较、非 Lean 化的分析结论，冻结界未闭合。
