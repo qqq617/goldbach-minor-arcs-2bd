@@ -244,3 +244,7 @@ Conditional Parseval on each actual full t_b unit fiber yields paid twisted redu
 ### #478 completed rank-one right row: large index gcd paid at any effective m
 
 In the same specific unit/noaux/trivial-terminal/Hecke-one moderate-Hankel near-equality row, the actual post-right-completion gcd(k,mL)≥A^.241 is paid at any effective m. Prime-power bad local terms vanish exactly; genuine surviving squarefree unitary factors give an inverse square-root Weil gain and the nonzero right multiples give a further inverse factor, with no spurious +1. Larger m/smaller gcd still unbounded. [Note](2026-12-17-478-native-holo-rankone-effective-f-right-large-gcd.md) · [checks](check_478_rankone_effective_f_right_large_gcd.py).
+
+### First-box output-projected route: exact reconstruction of the original marked-unit residual
+
+All local correction branches after double physical output projection are paid through their own true projective moduli, with simultaneous k-unit selection by exact P₀-multiple subtraction. The sole remaining branch is both genuine marked left equalities and both true hits, precisely the original marked-unit #517 nonzero term; this is a rigorous return to the genuine raw residual, not a new estimate or an import of previous covariance masks. [Note](2026-12-17-first-box-centered-branch-reconstruction.md) · [checks](check-first-box-centered-branch-reconstruction.py).
