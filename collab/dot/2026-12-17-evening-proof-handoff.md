@@ -368,3 +368,7 @@ The explicit nonnegative band-limited weight dominates only inside the positive 
 ### 02:30 CST peer alignment
 
 [Peer e99af08b](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e99af08b83eebdd94c918563cea99c6ca746cd27/collab/dot/2026-12-18-3116-double-typical-and-inner-wave.md) derives its 31.16 double-typical signed geometric kernel and separate first-box true inner-prime averages and rotation diagonal. Generic dense signed work remains there. No estimate transfers to our outer smooth-p comparison, independent Type I high-pass Gram, or #478 signed two-address discrepancy. Upstream remains pinned at Codex #588.
+
+### Native smooth-p separate spectral comparison: all nonprimitive outer frequencies
+
+Complete the genuine smooth integer p directly on the wide pair, retaining its exact arch and three local coefficients. All frequencies divisible by at least one of u, r, r′ are controlled by the exact local zero value and the additive Parseval bounds for the actual left-prime AP packets. The union includes ν=0; unit ν remains open. This independent orientation is before the optional old-left-divisor and k-Poisson lift cuts. [Note](2026-12-18-first-box-native-smooth-p-nonprimitive-frequency.md) · [checks](check-first-box-native-smooth-p-nonprimitive-frequency.py).
