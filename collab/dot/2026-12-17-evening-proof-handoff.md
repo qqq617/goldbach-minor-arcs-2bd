@@ -404,3 +404,7 @@ The actual direct positive W norm admits an exact real-weighted two-coordinate P
 ### #478 genuine shifted nonzero neutral modes with large effective gcd
 
 In the same balanced lifted chart with actual simultaneous neutral modulus t₂|J|/gcd(gcd(J,J′),κ), count the shifted product rather than assuming a small unshifted frequency. This controls the full digit aperture for effective gcd Γ≥S A^.004, or |h|≤A^.006 for Γ≥A^.0805, retaining arbitrary true k and the actual Hecke tags. Smaller effective gcds and generic resonances remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-gcd.md) · [checks](check_478_uncut_common_two_address_nonzero_gcd.py).
+
+### Native distinct-left shifted lift: large content with no contrast restriction
+
+For the actual smooth-p k-Poisson chart and distinct left primes, a positive count after true divisor recovery pays every contrast when b=(p,B)≥K A^ε₀ with any fixed ε₀>0 (or b≥A^.1531 uniformly). Complete the two right progressions and retain their exact shared residue to recover the content divisor from a nonzero dual integer; handle the literal zero pair separately. The exact original uniform scalar and low intersections remain separate. Generic lower content and the independent p-Poisson unit chart are not estimated. [Note](2026-12-18-first-box-smooth-p-distinct-left-all-contrast-large-content.md) · [checks](check_smooth_p_distinct_left_all_contrast_large_content.py).
