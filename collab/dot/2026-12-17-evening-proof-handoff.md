@@ -724,3 +724,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 更强的真实乘积 CRT：短 h 原片延至 .024500 的指定支
 
 [加一项真实乘积模数](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-strong-crt.md)和[原 d 角点检查](check_478_uncut_common_two_address_third_unmarked_strong_crt.py)把非对齐整数积的同余提高为 D₀·(K/g_K′)·rs，逐一保留真实 gcd 和相位，不把 h′ 当独立随机变量。原内部 d 直接在角点检查，得到 H≤.038、d_log≤.044、2H+d_log≤.0768 的全部 c_E 未标记范围。与真实预中性大 d、零轴及真实标记拼接后，原 δg₀>1 的短 h 切片扩到 H≤.024500，全部原内部 d 和中性类；原 δg₀=1 仍受真 ℓ=0 约束，H≤.009500 不变。一般高 h 与冻结命题未证。
+
+### 第一盒非双整除商：实际第二放大因子由剩余类固定
+
+[原 m 相关窗口](2026-12-17-first-box-reciprocal-coupled-aperture.md)和[精确检查](check-first-box-reciprocal-coupled-aperture.py)按第一个不整除 m 的真实 a 定向，b 的原素数区间宽度小于 a，故原同余只给至多一个候选。原 G、m 与首位置 gcd 的相关条件下获得 .001730 严格余量；最大 G 且不设大 gcd 时通常 |m|≤A^.056，只有首侧真实开启而另一侧未开启（或两侧均未开启）的指定类型可到 A^.074。顶层 G 的长商小 gcd 仍开。
