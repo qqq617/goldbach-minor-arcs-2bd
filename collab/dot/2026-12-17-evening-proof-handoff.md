@@ -336,3 +336,7 @@ The same independent unmasked rerun pays the exact integer j=0 from the smooth �
 ### Native smooth-p high lift: exact left-prime unit cleanup
 
 The artificial p terms divisible by a true old left prime are paid by a positive-norm triangle, since each such smooth integer has at most one prime divisor in the left interval. Re-pay the diagonal, short strip, and compatible scalar and true small-lift bounds with the resulting exact p-unit gate. The large-lift target now has (p,cD_L)=1, without assuming the smoothed p is prime. [Note](2026-12-18-first-box-native-smooth-p-left-unit.md) · [checks](check-first-box-native-smooth-p-left-unit.py).
+
+### #478 ordinary true translated addresses and near-origin right strip
+
+The all-unit original determinant produces two actual addresses on the same integer line, with the exact product of the two centered digit indicators and unit-z compatibility. The full both-omitted u sum vanishes before u-dependent masks. The actual right carrier |tf+εg h₂|≤tf A^−.005 is strictly small because it restricts the original g weight before right prime recovery. Wide signed covariance of the translated addresses is still open. [Note](2026-12-17-478-native-holo-uncut-common-two-address.md) · [checks](check_478_uncut_common_two_address.py).
