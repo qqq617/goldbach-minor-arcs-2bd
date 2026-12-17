@@ -702,3 +702,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 真正原 h 的短片：全内部 d、全部中性类
 
 [原频率分支完备划分](2026-12-17-478-native-holo-uncut-common-two-address-short-digit-complete-slice.md)和[精确核验](check_478_uncut_common_two_address_short_digit_complete_slice.py)先付原全投影与零轴，再在中性变换前分出整个大内部 d。对小 d 分别调用真实 ℓ=0、改正的 ν=0、全部原标记与混合未标记楔形。当前固定物理设定的原有限根有号差在 |h|≤A^.015000（δg₀>1）或 |h|≤A^.009500（δg₀=1）取得严格节省，覆盖全部实际内部 d，不设外部 c_E 剪裁。δg₀=1 的 .015000 不成立于现在的 ℓ=0 估计，未宣布其较宽区间、高 h 或冻结命题。
+
+### 第一盒异放大因子：真正非零的约化位置短差
+
+[约化位置](2026-12-17-first-box-reduced-real-position.md)和[检查](check-first-box-reduced-real-position.py)改用真整数 W=(b m_s′−a m_t′)/D₁。两侧实际门都开启时保留再约化 R=W·gcd(D₁,ab)/(ab)，控制 0<|R|≤A^.060；至少一侧为主权替代时保留其真实 1/(a−1) 或 1/(b−1)，控制 0<|W|≤A^.080。两种情形严格且覆盖全部门状态的真实 0<|W|≤A^.060。旧未约化 w 短窗仍只有 w=0；一般长约化差未估。
