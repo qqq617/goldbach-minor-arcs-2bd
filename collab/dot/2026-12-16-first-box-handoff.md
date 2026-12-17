@@ -9613,3 +9613,373 @@ r 的素因子也在上述单枚范围。尤其 \(H/P,H/Q\gg1,\ \max(H/P,H/Q)\le
 \]
 后一实相位在窗尺度上的导数只损对数幂，中心频率仍随 \(\ell,u\) 变化。前一有限矩阵取的是模 u Fourier 矩阵中行 \(-A\bar\ell\) 的薄集，随后还要把 \(u\equiv i(\ell)\) 的行按真实相位合起来。只把这些行视作独立同分布，或假定完整 Fourier 正交仍在薄集上成立，都不证明 (3)。
 
+
+
+## 13:34 交接：第一盒低导子界与三素 XW 的真实时间投影
+
+- **第一盒 56，另一条原权估计。** 用 #417 的真实首方差，原 \(h\) 帽光滑时，可估 Ramanujan 分解中所有 \(a\le A^{.0435}\) 的 \((a,m,n)\) 子集，尤其完整 \(b\le A^{.0435}\) 的低导子部分；对角相对平方指数最弱 −.000290。此处把 \(A'=An,\ F'=F/n\) 一起换，保 \(A'F'=AF\)，而未在真实帽里插入随 \(h\) 变的掩码。任意有界共同 \(h\) 表只援较窄的 .012 结果。虚构的常数相位已修：互反式 (145′) 保留 \(\mathrm e_b(r)\)。两坐标都大的有号余式仍开，这不是把小 \(g\) 单独估完后就宣称整个变化导子过线。
+- **31.16 真三素 XW。** 整数副本办法恢复短时间窗的六矩。每条真行即使看完后再选 \(A^{.120}\) 个 Fourier 波，也有相对平方余量 −.00573933；共同任意正交基的 \(A^{.045}\) 个坐标余量 −.00388133。二者不叠乘。新圆法的低/中弧候选尚在核查分母和完整共轭，未放入本批；密集时间频率主项仍开。
+- 真二素继续原 Farey 有号相关，不重复带密度无符号过界的方法。并行分支复查仍 \(\texttt{5cdd0c8bd0}\)。
+
+# 第一盒同一差商下把 X 和右 D 合成一列：全 G 的低导子投影
+
+接第 531 篇 (1) 的真实 56 格，四槽按该篇 §1，取第 417 篇 §§2–4 **未放大**的第一方差，右内列取一枚 D 真素数，外列为 \(V e\)。大公因子与中心的前置估计按第 417、471、531 篇；这里不使用 417 (2) 的最后一轮充分条件。下文用第 573、572、571 篇或 (113′) 的射影大筛。记 \(\lesssim\) 允许一致小幂。此为第一盒临界主项的另一条有符号估计，只付下列投影。
+
+## 1. 标记与原帽
+
+记 \(P=X,\ Y=Y,\ R=D_{\rm right},\ N=P Y,\ B=V e,\ C=N R,\ S=P R,\ M\asymp_{\log}A/N\) 为尺度，
+\[
+              F=N/B,\qquad H\asymp_{\log}BR^2/M .
+\]
+尤其此处 P **不是**放大素数，S 是混合列 X·D，外行是 Y。用 \(p\sim P,d\sim Y\) 表示第二份左槽，\(c_0\sim N\) 是第一份的 \(X'Y'\)，\(u,v\sim R\) 是两份右内素数。共同素数 \(u=v\) 已按大公因子处理。真乘积中取 \(c_0>pd\) 的一半，另一半交换。取
+\[
+      c=c_0 v,\qquad c_0-pd=l g,\quad g\sim G,\quad
+      x\equiv A\bar d\bmod c .
+\]
+有 \(1\lesssim G\lesssim F\)。在原支 \(c,d\) 互素，\((c,A)=1\)，并且 \((pu,c)=1\)。反向按 \(g\mid c_0-pd\) 及这两项互素恢复，如第 417 篇 §4。\(p,d,u,v\) 及 \(c_0\) 每枚素因子都大于 G。整体的 \(M/(B R^2)\) 提出后，目标为一次和 \(\mathcal R_G\ll C^2 A^{-\epsilon}\)，其中非零频核为
+\[
+       \sum_{1\le |h|\lesssim H}
+          \mathrm e_c(h g x\overline{p u}).
+\]
+所有实际光滑帽、标签和筛先保持如下，不在原差商中把 p、u 的条件放掉。
+
+以 \(L_0\asymp P G/F\) 分割 p 及 \(c_0/d\)，保留距离 \(O(L_0)\) 的配对区间；共 \(\lesssim F/G\) 对，每个外行 \((c_0,d,v)\) 只落在常数对。若 G 与 F 只差小幂，可用 \(\min(P,P G/F)\) 并吸收小幂。固定一对，以 p 区间左端为 \(p_0\)。则
+\[
+         l/B=\frac{(d/Y)((c_0/d-p_0)/L_0-(p-p_0)/L_0)}
+                      {g/G}
+\]
+（按实际尺度选 \(L_0=P G/F\)）。因此在这两个局部坐标以及 \(c_0/N,d/Y,v/R,u/R,h/H,g/G\) 上，原 \(w(l/B)\)、实相位和 Fourier 帽均可作共同光滑分离；因 \(l/B\) 支于正紧区间，先把帽在零附近续成零。\(A/(MN)\) 至多对数幂，费用允许小幂。原 M、l 的任意外权已在第一次 Cauchy 时提出。右内权仅依 u 或 v，删 \(u=v\) 仍由 \((pu,c)=1\)；离散比较在第一方差前分离。故每对区间每个模式可写作
+\[
+ \begin{split}
+  \mathcal R_{G,\mathrm{box}}
+   =\sum_{c_0,d,v}\omega_{c_0,d,v}
+        \sum_{g\sim G}\sum_{\substack{p,u\\(pu,c)=1}}
+          \sum_{1\le |h|\lesssim H}\!
+   \beta_{p,u,g,h}\,
+      {\bf1}_{g\mid c_0-pd}\ \mathrm e_c(h g x\overline{pu}) .
+ \end{split}                                                       \tag{141'}
+\]
+外权与内表均有小幂包络，p 在固定短区间，外权可任意依实际外行。**投影定义在已给定原 l 帽的配对区间上**，导子分解后不重新假设 \(g\mid c_0-pd\)；凡不整除时原指示由所有导子的和恢复，l 的光滑函数按上述实变量解释。
+
+## 2. 短 p 支持上的四次矩
+
+令 \(\mathcal P\) 为任意一组 \(p\sim P\) 的素数，个数 \(\le W\)，并取
+\[
+       W\gtrsim P/F,\qquad 1\le K\lesssim H F,\qquad
+            \mathcal Z(c,z)=\sum_{\substack{p\in\mathcal P,\ u\sim R\\
+                              u\ \mathrm{prime},\ (pu,c)=1}}
+                      \sum_{1\le|n|\le K}
+                      b_{p,u,n}\mathrm e_c(n z\overline{p u}).
+\]
+对任意共同表 \(|b_{p,u,n}|\le1\)，有
+\[
+  \boxed{\displaystyle
+   \sum_{c\lesssim C}\sum_{z(c)}^*|\mathcal Z(c,z)|^4
+            \lesssim (C^2+S^3K)\,(W R K)^2 .}                    \tag{142'}
+\]
+不能只用第 573 篇的全区间上界而省略 W 的核查。
+
+先取 \((n,pu)=1\)。如第 573 篇 §2，用 \(\asymp S/K\) 个代表，做有理互反及实帽分离。固定模式后，每对 \((p,u)\) 的表 \(z_{pu}\) 在两个有限图上给出模 pu 的单位频率和，非有限图补零；逐坐标零均。其平方均值 \(\lesssim K\)，上确界 \(\lesssim K\)；固定 p 坐标后仅在 u 上的平方均值 \(\lesssim K(1+K/R)\)，交换后 \(\lesssim K(1+K/P)\)，都由有限 Parseval 和同一类的 n 个数给出。令 \(Z=\sum z_{pu}\)，取所有素数坐标的独立均匀射影测度，则
+\[
+                         \mathbb E|Z|^4\lesssim (W R K)^2.           \tag{143'}
+\]
+确实，四个 p 和四个 u 都不能有单次标签。若两边都是两对，平行重合直接用两个平方均值；交叉四边形用两次 Cauchy（四个二元核的 Hilbert–Schmidt 范数之积），均至多 \(\lesssim K^2\)。若 p 只有一个、u 有两对，固定 p 后在两枚 u 上各用一次 Cauchy，并在 p 上只对其中一个条件平方均值取上界，另一个用平均；总计
+\( \lesssim W R^2 K^2(1+K/R)\)。
+另一边 \(\lesssim W^2 R K^2(1+K/P)\)。两边都只有一个时至多 \(W R K^3\)。这里
+\[
+         1+K/R\lesssim W,\quad 1+K/P\lesssim R,\quad K\lesssim WR
+\]
+均有余量，因 \(\log_A(HF)\le .22042,\ \log_A(P/F)\ge .10219\)。
+将 \(Z^2\) 正交分解为第 572 篇 §2 的本原分量，模数至多 \(\lesssim S^2\)，每个模数至多四枚素因子；总能量由 (143′) 给出。用第 571 篇 (2) 或 (113′)，除以代表数，得 (142′)。
+
+若 \(p\mid n\)，先每个 p 单列，约成模 u 的频率 \(n/p\)。约分后仍有 \(p\nmid c\)，在该单列的正四次矩中可放开。用第 573 篇 (1) 后按 p 合四次根，四次量至多
+\[
+           \lesssim W^4(C^2+R^3 K/P)(R K/P)^2 .
+\]
+在使用时 \(W\lesssim P\)，一般也可先换成 \(\min(W,O(P))\)。若 \(u\mid n\)，按 u 单列同理，模 p 表只在 W 枚素数上，用上述单坐标投影：两对或全同给 \((W K/R)^2+W(K/R)^3\lesssim(W K/R)^2\)，插入第 571 篇并合四次根，四次量至多
+\(\lesssim R^4(C^2+P^3 K/R)(W K/R)^2\)。两者都在 (142′) 内。\(pu\mid n\) 不可能。空短列按零计。
+
+## 3. 合差商后的低导子
+
+在 (141′) 作恒等分解
+\[
+   {\bf1}_{g\mid c_0-pd}=\frac1g\sum_{b\mid g} c_b(c_0-pd)
+                    =\frac1g\sum_{b\mid g}\sum_{a\mid b}
+                            \mu(b/a)\,a\,{\bf1}_{a\mid c_0-pd},
+\]
+\(c_b\) 为 Ramanujan 和。把第一重 b 限于 \(b\le B_1\) 记作 \(\mathcal R_G^{\le B_1}\)。则
+\[
+  \boxed{\displaystyle
+    \left|\frac{\mathcal R_G^{\le B_1}}{C^2}\right|^4
+       \lesssim \frac{B_1^4}{F}
+                 \left(\frac{H^2}{S}+\frac{H^3}{Y^2}\right).}       \tag{144'}
+\]
+证明对 \(B_1\ge1\) 一致。固定 \(a\mid b\)，先合 \(g=b g'\) 与 h，取 \(n=g'h,\ K\asymp H G/b\) 至小幂，提出 \(a/G\)。每个非零 n 只有除数种 \(g',h\)，新表仍与外行无关。对每类 \(i=c_0\bar d\bmod a\)，p 的支持至多
+\(W\lesssim P G/(F a)\)，因 \(a\le b\lesssim G,\ P/F\) 有正幂，可按这个尺度取 W。给定 \(c,\ z=b x\bmod c\)，\(v\mid c\)，且 \(d\equiv A b\bar z\bmod c\) 唯一，故实际外行的重数只有小幂；\(b\) 比 c 每枚素因子小。于是每对区间按 i 合计，使用 (142′)，再合 \(\lesssim F/G\) 对，固定 a,b 的第四次量总计
+\[
+      \lesssim \frac{F}{G}\frac{a^4}{G^4}\,
+                     a(C^2+S^3 K)(W R K)^2 .
+\]
+在所有配对区间的外行上一次 Hölder，计 \(\lesssim CY\) 行。各模式可逐区间用共同的上界，再按外行数作 Hölder；不要求不同区间有相同的实模式系数。归一化后第四次量为
+\[
+     \lesssim \frac{a^3}{F G b^2}\frac{H^2}{S}
+                      +\frac{a^3}{F b^3}\frac{H^3}{Y^2}.
+\]
+因 \(a\le b\lesssim G\)，这至多是 (144′) 右边除 \(B_1^4\)。最后按 a,b 合一次量，即得 (144′)。
+
+## 4. 剩余精度
+
+整框内 \(\log_A F\ge .047215,\ \log_A H\le .172660,\ \log_A S\ge .349765,\ \log_A Y\ge .25995\)。故
+\[
+  2h-\log_A S\le-.004445,\qquad 3h-2\log_A Y\le-.001920.
+\]
+取 \(B_1=A^{.012}\)，(144′) 右边 \(\lesssim A^{-.001135}\)，**包括所有 G 的低导子，及 \(g\le B_1\) 的整段**。这里没有称 \(\mathcal R_G\) 本身已过线。b 仍可达 G，在 \(G\asymp F\) 的主端，若直接合高导子，第四次上界第二项仍有 \(F^3 H^3/Y^2\)。
+
+准确保留另一个等价表示：由 \((b,c_0)=1\)，令 r 过模 b 的单位，有
+\[
+  c_b(c_0-pd)=\sum_{r(b)}^*\mathrm e_b(r)
+       \mathrm e_{c}\!\left(A v r p\,\overline{b x}\right)
+                  \mathrm e\!\left(-\frac{r p d}{b c_0}\right).
+                                                                    \tag{145'}
+\]
+这是先将原频率写成 \(r\bar c_0(b)\)，常数项保留 \(\mathrm e_b(r)\)，变量项再用有理互反及 \(x=A\bar d(c)\)。末一实相位取 \(0\le r<b\) 时可作共同光滑分离，但第一项不能移出 p 和 x 的和。真高导子要在原 \(g=b g'\) 的相位 \(\mathrm e_c(h b g' x\overline{p u})\) 与 (145′) 的倒数相位上一起省，或另用实际行的稀疏；(144′) 未给这种省。
+
+
+# 同一导子分解的向外再标记：保留到 A^.0435
+
+仍取 (141′)，令 \(x,y,d_r,q,\pi,\eta\) 为第 531 篇 (1) 中的 X、Y、右 D 等代表指数，\(C=P Y R,\ F=N/B,\ H\asymp_{\log} B R^2/M\)。**这里回到原 l 帽，在分离矩形和实模式前**作导子选择；不主张对 (141′) 中任意依赖 h 的系数有下面这一步。用第 417 篇 §§4–5 的最后一次平方及第 301 篇 (1) 等同一书面输入。
+
+在 (144′) 的导子展开中，写
+\[
+        g=a n,\qquad b=a m,\qquad m\mid n .
+\]
+对每一项，原正交筛变成
+\[
+        \frac{\mu(m)}n{\bf1}_{a\mid c_0-pd},\qquad
+        \mathrm e_c(A n a h\overline{p u d}) .                     \tag{146'}
+\]
+原 l 帽的实变量仍为 \((c_0-pd)/(a n B)\)，只在最后一轮放宽模数；不要求 \(l=(c_0-pd)/(a n)\) 为整数。下文对 (146′) 在 \(a\le A^{.0435}\) 的**任意** \((a,m,n)\) 子集证明一次和
+\[
+                          \lesssim C^2 A^{-.00014}.                 \tag{147'}
+\]
+尤其真导子 \(b\le A^{.0435}\) 均已支付，较 (144′) 的窗口更大。这里的任意子集只在 \((a,m,n)\) 上；若额外裁 h 为随这些位置变化的非光滑集合，不能援引 (147′)。
+
+固定 n，合 \(m\mid n\) 及其掩码后系数至多 \(A^{o(1)}/n\)。令
+\[
+    A'=A n,\quad F'=F/n,\quad a\asymp J,\quad
+    1\lesssim J\lesssim F',\quad c=c_0 v,\quad D'=P R=C/Y,
+                      \quad C^2\asymp_{\log} A' F'H .
+\]
+空块不计。尺度下限、上限至对数或统一小幂时按矩形实际大小取 \(J\ge1\)，必要时取 \(F'\gtrsim1\) 并容纳固定倍数。用的仅是第 301 篇及几何谱尺度，不把 \(A'\) 当成新的母整数重新作一次方差。
+
+标记 **d**，即 Y 素数，\(p u\) 归外行。按第 417 篇 §4 在真实 l 帽和实相位上作 Fourier 分离及分部求和；支配的 l 区间关于 d 单调，故即使 n、a 使其很短，变化为对数级。d 的移动区间在作 Cauchy 后按二分树加随机符号如第 440 篇 §5；**频率 h 仍保留共用的光滑帽**，不作随机化。也可按 (141′) 短框选取共同帽，但此时需按 p、\(c_0/d\) 配对框的单个移动区间处理，不能在每个固定 a 上再付 \(F/G\) 次。只要估计
+\[
+ \begin{split}
+  {\cal W}_J={}&\sum_{a\asymp J}\sum_{(c,d')=1}
+   w_1(c/C)w_2(d'/D')
+   \sum_{i(a)}
+   \left|\sum_{\substack{d\equiv i(a)\\d\nmid c}}\lambda_d
+                 \sum_{h\ne0}\psi(h/H)
+                       \mathrm e_c(A'a h\overline{d'd})\right|^2 ,
+   \quad {\cal D}_J=\frac{C D'Y^2}J .
+ \end{split}                                                       \tag{148'}
+\]
+确实 \(d'=p u\)，指定类 \(i=c_0\bar p\bmod a\) 有定义。\(p,d\) 不同尺度，且 \((c,pud)=1\) 在 (141′) 中已保留。固定 n、J 的原一次量除 \(C^2\) 后至多
+\(\lesssim n^{-1}({\cal W}_J/{\cal D}_J)^{1/2}\)：先在 \(a,c_0,p,u,v\) 上用 Cauchy，才放大为全部 i 和全部 \(c,d'\)。右权和 \(m\mid n\) 的系数均在外行。这里不需要 \(a\) 与 \(A'\) 互素；只用 \(a\lesssim F<Y\)及所有标记 d 与 \(A'\) 互素，后者由 \(n\lesssim F<Y\) 得到。
+
+第 417 篇 §5 的各个相对上界依次为
+\[
+ \frac{J^2H}Y,\qquad
+ \frac{JH^2}C,\qquad
+ \frac{J^2 H^{3/2}}{C}\left(\frac{F'}J\right)^\theta
+       (1+\sqrt{A F}/Y)^{1/2}(1+H)^{1/2},\qquad
+ \frac{J Y^{3/2} H}{C}\left(\frac{F'}J\right)^\theta
+                  (1+\sqrt{A F}/Y^2)^{1/2} ,
+                                                                    \tag{149'}
+\]
+\(\theta=7/64\)。末项用第 301 篇 (1)，其中标记素数 \(d_1,d_2\sim Y\) 不同，\(a\mid d_1-d_2,\ (d_1 d_2,A')=1\)，且 \(H\ll Y A^{-.08}\)，\(\mathcal B_*\lesssim1\) 因 \(10 y<27h\) 及 \(y/4<h\)。\(A\le A'\lesssim A^{1.048}\)，所以小幂、对数和固定间距兼容。
+
+用整框外包
+\[
+   .25995\le y\le .26005,\quad
+   .609715\le\log_A C,\quad f\le .047760,\quad h\le .172660
+\]
+与 \(J\le A^{.0435},\ F'\le F\)。四项的右式中 \(J^r(F'/J)^\theta\) 直接取 \(A^{.0435(r-\theta)+.047760\theta}\)。首项指数至多 \(2(.0435)+.172660-.25995=-.000290\)；第二、三项低于 \(-.19,-.04\)。末项指数至多
+\[
+ .0435+1.5(.26005)+.172660-.609715+
+       \theta(.047760-.0435)+.25+.047760/4-.25995
+              <-.0010 .
+\]
+故 (148′) 有所需余量，按 J 分段、按 n 调和合计即得 (147′)。
+
+在原来整支上减掉上述投影后，只保留 \(b>A^{.0435}\)；在每个这样的 Ramanujan 和里还可以删 \(a\le A^{.0435}\) 的 Möbius 项，此时 \(n=g/a\lesssim A^{.004260}\)。这是不同于 (144′) 的同权重估。**保留完整高导子或等价地保留大 a 的有符号余段**，不把低导子及高导子的低 a 分别付过就称为整支已过。
+
+# 31.16 真三素：XW 合列的自适应时间频带，含短向量字典
+
+只处理《31.16 的原始格：整数提升后的无尾二素数和三素数》末尾的真三素支，不接双素支。沿用《31.16 真三素：XY 合列的一素数图、共同表大筛及原 X 掩码》（简称 XY 稿）§§1–3 和 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #484、#571、#572。本稿更换的是原线性和的合列，不把不同合列的正平方交叉使用。式 (7) 允许在见到 **整张实际表后** 对每个 \((u,\ell,g)\) 各选时间频带；尚未估掉稠密余项。
+
+## 1. 原格及同一时间轴
+
+仍用该稿的 \(x,y,z,\pi,\eta\) 各 \(\pm.000010\) 及 \(w=1-x-y-z\)，真素数 \(p\sim X\)，右真三素 \(P<Q<t\)，\(t\sim T,\ \ell=P Q e\sim L,\ q=\pi+\eta\)。现在取
+\[
+ N=XW,\qquad M=YZ,\qquad F=N/L,\qquad J=M/L,\qquad MN\asymp_{\log} A .
+\]
+以 \(A\) 为底的指数分别记为
+\(\nu=1-y-z,\ \sigma=\log_A T,\ \lambda=q-\sigma,\ f=\nu-\lambda,\ \iota=1-\nu-\lambda\)。
+下文 \(\lesssim\) 允许任意预定小幂，表中端点容许一致 \(o(1)\)。在原五轴及 \(.166050\le\sigma\le.167492\) 外包区间端点算得
+\[
+\begin{array}{c|rrrrrr}
+ &\nu&\lambda&f&\iota&\sigma-\iota&\iota-f/2\\ \hline
+ \min&.449138&.393766&.053890&.155574&.010396&.128609\\
+ \max&.449178&.395248&.055412&.157096&.010476&.129410
+\end{array}
+\]
+且 \(6\sigma-1-f\le-.050380\)，\(3f-\iota\ge.006056\)。不要求 \(T^6<A\)。
+
+把 XY 稿 §§1–3 的 \(y_0\) 改成 W 槽、原两补槽改成 Y,Z；真 W 换成粗糙整数时，\(p_*\le \sqrt W\,O(1)\le A^{.141545+o(1)}\)，且
+\[
+ 2\pi+\eta/2-.0001-7w/2\ge.039072.
+\]
+故用 #484 (2) 第一、二行。仍在原右 b、e 分列时换权，边带与截 \(a\le A^\epsilon\) 的尾照该稿。中项大筛只需 \(X A^\epsilon\ll N,\ L^{1+\kappa}\ll N\) 有固定余量和 \(M>L\)，均满足。令 \((u,\ell)=1,\ u\asymp N,\ell\asymp L\)，写
+\[
+  0\le m_0<\ell,\quad u m_0\equiv A\pmod\ell,\quad
+  Z_0=(u m_0-A)/\ell,\quad
+  m=m_0+\ell i,\quad Z=Z_0+u i,\quad |i|\ll J .                  \tag{1}
+\]
+实帽可有固定对数幂伸缩，下同。沿用原共同块 \(g\in I,\ |g|\ll F\)，整块上
+\[
+ D=u-\ell g\asymp N>0,\quad V=Z_0-gm_0,\qquad
+ Z-gm=V+D i,\qquad Dm-\ell(V+D i)=A.                             \tag{2}
+\]
+在固定模式中原短权为 \(a_{u,\ell,g}=\xi_g\sum_{p\sim X}\gamma_p\mathbf1_{p\mid D}\)，允许再乘小 a 的指定类指示。它 **不含 i**，有 \(\sum_g|a_{u,\ell,g}|^2\lesssim F\)，非零时 \(D\nmid A\) 因为 \(p\nmid A\)。令
+\[
+ B_{u,\ell,g}(i)=\mathbf1_{D\nmid A}
+       \sum_{t\sim T}\beta_t(\mathbf1_{t\mid V+D i}-1/t),           \tag{3}
+\]
+其中 \(t\nmid A\)，\(\beta_t\) 共同有界，不依赖 \(u,\ell,g,i\)。新加指示不改变原乘积，且保留时 \(V+D i\ne0\) 对每个整数 i 成立。由除数界，任意 \(|i|\lesssim J\) 上 \(|B(i)|\lesssim1\)。
+
+取整数 \(J_0\asymp_{\log}J\) 足够大，使原 i 都在 \([-J_0/4,J_0/4]\) 内。取固定光滑帽 \(\psi\) 支于 \((-1/2,1/2)\)，在 \([-1/4,1/4]\) 等于 1。XY 稿 (6) 的原正平方上界可用
+\[
+ \mathcal W=\sum_{u,\ell}\sum_i|\psi(i/J_0)|^2
+                 \Big|\sum_{g\in I} a_{u,\ell,g} B_{u,\ell,g}(i)\Big|^2
+                      \lesssim A F^2 A^{-\delta}                  \tag{4}
+\]
+替代为充分条件；这里只按非负性放掉 m 侧限制，保留 \((u,\ell)=1\)。先取 \(\delta>0\)，再取 \(2\epsilon<\delta/2\)。本稿只证 (4) 的选频部分。
+
+## 2. 同一正平方内的任意逐列选频
+
+写 \(e(z)=\exp(2\pi i z),\ e_t(z)=e(z/t)\)，
+\[
+ C_{u,\ell,g}(\theta)=
+       \frac1{J_0}\sum_{i\in\mathbb Z}\psi(i/J_0) B_{u,\ell,g}(i)
+                                          e(-\theta i/J_0),
+               \qquad 0\le \theta<J_0,\quad \theta\in\mathbb Z.    \tag{5}
+\]
+因帽支集无绕回，
+\[
+ \mathcal W=J_0\sum_{u,\ell,\theta}
+              \left|\sum_g a_{u,\ell,g} C_{u,\ell,g}(\theta)\right|^2 .
+                                                                    \tag{6}
+\]
+给每个 \((u,\ell,g)\) **任意** 选择 \(\Theta_{u,\ell,g}\subset [0,J_0)\cap\mathbb Z\)，大小至多 K。则
+\[
+ \boxed{\displaystyle
+ J_0\sum_{u,\ell,\theta}
+ \left|\sum_g a_{u,\ell,g}\mathbf1_{\Theta_{u,\ell,g}}(\theta)
+                         C_{u,\ell,g}(\theta)\right|^2
+     \lesssim A F^2\big\{ F^{1/3}(K/J)^{2/3}+F^{-1}+T^{-2}\big\}.}    \tag{7}
+\]
+特别 \(K\le A^{.120}\) 时，相对指数至多 \(-.00573933\ldots+o(1)\)。这是正平方的费用，不是线性和直接省同一幂。逐列选择时剩余表与被取表不必正交，要在整个范数上作三角；若 \(\Theta\) 不随 g 变，则两份正交。
+
+### 公因子、重数、非单位
+
+固定 g。只看 \(D\nmid A\)，置 \(\Delta=(D,V)\mid A\)。对每行引入 **全部** \(0\le i_0<J_0\) 个副本，写 \(Z'=V+D i_0\ne0\)。则
+\[
+ D\asymp N,\quad |Z'|\lesssim A/L,\quad (D,Z')=\Delta,\qquad
+        D(m_0+\ell i_0)-\ell Z'=A .                               \tag{8}
+\]
+给定 \(D,Z'\)，\(\ell\) 被确定在模 \(D/\Delta\) 的一个类，至多 \(O(1+\Delta/F)\) 种；由它唯一读出 \(u=D+g\ell,\ m_0+\ell i_0\)，再由 \(0\le m_0<\ell\) 唯一读出 \(i_0\)。\(\Delta>F\) 的副本总数至多
+\[
+ \lesssim \sum_{\Delta\mid A,\ \Delta>F}
+          \frac{AF}{\Delta^2}(1+\Delta/F)\lesssim A/F .
+\]
+这里两个坐标都非零，未给第二坐标多加 1。除以 \(J_0\)，再用 \(\sum_\theta|C(\theta)|^2\lesssim1\) 及 g 上的 Cauchy，给 (7) 的 \(F^{-1}\) 项。对 \(t\mid D\) 由 \(t\nmid A\) 知 \(t\nmid V\)，只有常数 \(-\beta_t/t\)，所有此类常数合计 \(\lesssim T^{-1}\) 逐位置，故给 \(T^{-2}\) 项。余下 \(t\nmid D,\ \Delta\le F\)，把相应系数记为 \(C^*\)，在其它行置零。
+
+### 移动相位的共同化与六矩
+
+对固定 \(g,\theta\)，要证
+\[
+        \sum_{u,\ell}|C^*(\theta)|^6\lesssim AF/J^4 .              \tag{9}
+\]
+取 \(\widehat\psi(r)=\int \psi(v)e(-rv)\,dv\)。在有限斜率上先把 (3) 写成模 t 的非零加性角色，再用 Poisson，得
+\[
+ C^*(\theta)=
+  \sum_{\substack{t\sim T\\t\nmid D}}\frac{\beta_t}{t}
+     \sum_{x=1}^{t-1}\sum_{n\in\mathbb Z}
+        \widehat\psi(r)\,e_t(x V\bar D),
+      \quad r=\theta-J_0 x/t+J_0 n .
+\]
+在副本 (8) 上
+\[
+ e_t(x V\bar D)=e_t(x Z'\bar D)e(-\theta i_0/J_0)e(r i_0/J_0).
+\]
+故 \(\widehat\psi(r)e(r i_0/J_0)\) 可在 \(v=i_0/J_0\in[0,1]\) 上作 **共同** Fourier 分离：先乘固定紧支光滑截断，基频 b 的系数 \(c_b(r)\) 对每个固定 B 满足
+\(|c_b(r)|\ll_B(1+|b|)^{-B}(1+|r|)^{-B}\)，由对 v 分部积分和 \(\widehat\psi\) 的 Schwartz 衰减得出。外相位为全和共同的单位数。对固定 b，在模 t 的射影直线上取
+\[
+ z_t(y)=\frac{\beta_t}{t}\sum_{x=1}^{t-1}
+                \left(\sum_n c_b(\theta-J_0x/t+J_0n)\right)e_t(x y),
+       \qquad z_t(\infty)=0 .
+\]
+此表与 \(D,Z',i_0\) 无关，有限斜率 \(y=Z'\bar D\)，\(t\mid D\) 正对应无穷点，因为 \(t\nmid\Delta\)。其均值为零，平方均值由模 t 正交给
+\[
+ E_t(z_t)
+ \lesssim_B (1+|b|)^{-B} t^{-2}(1+t/J_0)
+ \lesssim_B (1+|b|)^{-B}/(TJ) .                                   \tag{10}
+\]
+确实固定 x 的 n 和有一致快衰减；全部 \((x,n)\) 的参数 r 处于步长 \(J_0/t\) 的互异格点上。最后一步用 \(T/J\) 有固定幂余量。
+
+固定 \(\Delta\le F\) 后，副本只以常数重数出现于本原方向 \((D/\Delta,Z'/\Delta)\)，两个坐标非零，第一坐标为正。用行列式 1 的实伸缩把 (8) 的矩形装入面积 \(\lesssim AF/\Delta^2\) 的圆，按 #572 (1) 的三张同表和 (10)，副本上的六矩至多
+\[
+  \lesssim_B (1+|b|)^{-B}\big(AF/\Delta^2+T^6\big)J^{-3}
+       \lesssim_B (1+|b|)^{-B} AF J^{-3}.
+\]
+这里以固定高斯正权覆盖圆，有限素数表外补零。对 b 用六范数三角，合 \(\Delta\mid A\) 后除以 \(J_0\) 个副本，得 (9)。没有把 \(T^6\) 和 \(AF/\Delta^2\) 的相对大小固定下来。
+
+对固定 g，一共至多 \(\lesssim A K/J\) 个被选位置；由 (9) 合所有 \(\theta\) 再作 Hölder，
+\[
+ \sum_{u,\ell}\sum_{\theta\in\Theta_{u,\ell,g}}|C^*(\theta)|^2
+   \lesssim (AK/J)^{2/3}(AF/J^3)^{1/3}.
+\]
+用 g 上的 Cauchy 乘 \(J_0 F\) 并合计 \(\ll F\) 个 g，证明 (7)。
+
+## 3. 不必是波的另一种版本
+
+若 \((w_j)_{1\le j\le J_0}\) 是一个任意 **共同** 的时间正交归一基，i 遍历 \([-J_0/2,J_0/2)\cap\mathbb Z\)，记
+\[
+ C^{w}(j)=J_0^{-1/2}\sum_i \overline{w_j(i)}\psi(i/J_0)B(i).
+\]
+此时逐列任选 K 个 j 后 (7) 右端的首项可换成
+\[
+                  (FJ)^{1/3}(K/J)^{2/3}.                         \tag{11}
+\]
+特别 \(K\le A^{.045}\) 时相对指数至多 \(-.00388133\ldots+o(1)\)。证明只改 (9) 一步：取 \(i_0=0\)，有限射影分量变成
+\[
+ z_t(y)=\frac{\beta_t}{\sqrt{J_0}}
+     \sum_i\overline{w_j(i)}\psi(i/J_0)
+                                  (\mathbf1_{y=-i\ (t)}-1/t).
+\]
+仍在无穷点为零，因 \(J_0<t\) 各 i 互异，故平方均值 \(\ll 1/(TJ_0)\)；没有副本摊还，只得
+\(\sum_{u,\ell}|(C^w)^*(j)|^6\lesssim AF/J^3\)。大公因子行的 **个数** 仍由 (8) 的 \(J_0\) 个副本计，逐行总能量不依赖基的选择。再作同一 Hölder 即得 (11)。以上两种估计均允许 \(a_{u,\ell,g}\) 为同一行任意平方和 \(\lesssim F\) 的向量。
+
+## 4. 尚未解决的部分
+
+例如对 (5) 的每个 \(u,\ell,g\) 取前 \(A^{.120}\) 个最大频率后，归一化 (4) 中这部分已有固定幂省。对余频仍须证明
+\[
+ J_0\sum_{u,\ell,\theta}
+ \left|\sum_{g\in I}a_{u,\ell,g}\,
+      \mathbf1_{\theta\notin\Theta_{u,\ell,g}} C_{u,\ell,g}(\theta)
+                                                    \right|^2
+                      \lesssim AF^2 A^{-\delta}.
+\]
+(9) 对每个 g 保留了全部 i 波的共同相位，却没有给出不同 g 的联合抵消。用 \(K=J_0\) 会多 \(F^{1/3}\)，还不及原逐点界。故 (7) 不能作为整条真三素的删格结论。
+
