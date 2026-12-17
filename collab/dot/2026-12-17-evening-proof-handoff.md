@@ -420,3 +420,7 @@ In the same independently enlarged positive Gram, pair the actual dilation a/Q w
 ### #478 true signed exact shifted neutral resonance
 
 For the clean passing lift e=g₀, δg₀>1 and actual |h|≤A^.006 g₀^(4/3) within the digit aperture, the exact shifted Λ=0 mode is genuinely nonzero. Its two neutral prime factors cancel inside the inverse fraction only, not from their real weights. The real residual remains and the original passing gcd ensures the combined integer multiplier. Bilinear Kloosterman cancellation gives margin 58041/(64×10⁶). Generic Λ≠0 and lifts e<g₀ are still open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-exact-shift.md) · [checks](check_478_uncut_common_two_address_nonzero_exact_shift.py).
+
+### #478 exact shifted resonance with a nontrivial neutral lift
+
+The same signed Λ=0 estimate extends to e<g₀ when cₖ=g₀/e divides the actual nonzero neutral ℓ. The character reduces to a smaller modulus but its original Poisson density does not change. Exact inclusion-exclusion preserves the remaining gcd condition on the signed matching residue. The same strict margin holds; cₖ not dividing ℓ and generic Λ≠0 remain unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-extra-shift.md) · [checks](check_478_uncut_common_two_address_nonzero_extra_shift.py).
