@@ -332,3 +332,7 @@ The joint k-Poisson retains the actual real shift and all u,r,r′ unit gates. T
 ### Type I high-pass: secondary Poisson zero
 
 The same independent unmasked rerun pays the exact integer j=0 from the smooth ℓ-Poisson after the whole additive γ=0 removal, as the scaled difference of the complete mean and the zero-coordinate row. The two zeros are distinct. Both frequencies may now be required nonzero before optional masks; their general signed term remains. [Note](2026-12-18-first-box-type-i-highpass-poisson-zero.md) · [checks](check-first-box-type-i-highpass-poisson-zero.py).
+
+### Native smooth-p high lift: exact left-prime unit cleanup
+
+The artificial p terms divisible by a true old left prime are paid by a positive-norm triangle, since each such smooth integer has at most one prime divisor in the left interval. Re-pay the diagonal, short strip, and compatible scalar and true small-lift bounds with the resulting exact p-unit gate. The large-lift target now has (p,cD_L)=1, without assuming the smoothed p is prime. [Note](2026-12-18-first-box-native-smooth-p-left-unit.md) · [checks](check-first-box-native-smooth-p-left-unit.py).
