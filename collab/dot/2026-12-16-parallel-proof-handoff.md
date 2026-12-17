@@ -799,3 +799,7 @@
 ### 19:10 CST — 精确 carrier 与大公因子
 
 [#478 精确 carrier / 大公因子](2026-12-17-478-native-holo-repetersson-exact-carrier-large-gcd.md)：从同一双 Poisson 恢复 \(J\equiv\epsilon\mu\pmod g\) 和精确反向，保留 \(r,s\) 真 carrier 与 \((\mu,B)=1\)。若 \((B,g)\) 或 \((A,B)\) 有固定幂下界，真实整数区间面积或双曲模数密度给严格节省，涵盖权二首项小几何的该子集。小公因子的通常过渡与权二首项仍开。
+
+### 19:14 CST — 真实 near-product 壳
+
+[#478 非零 near-product](2026-12-17-478-native-holo-repetersson-near-product.md) 对 \(|bJ|=|A+\epsilon r'\lambda j_0|\le A^{1-\tau}\) 用双曲线周围真实窄窗获得幂节省，包含权二小几何的首项对应子域。保留实际 \(j_0\) 上界，不能把相对小 \(|gb|/B\) 当成本切片。通常小公因子、非近积的有号区域仍开。
