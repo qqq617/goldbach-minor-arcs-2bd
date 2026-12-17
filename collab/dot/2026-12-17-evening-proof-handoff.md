@@ -212,3 +212,7 @@ In the exact two-neutral finite unit-root character expansion, at most A^.012 se
 In the original unmasked #517 smooth band, center both true AP unit waves and leave the literal original left diagonal subtraction unchanged. One-mean and double-mean losses are small in the very same positive band norm; no old rank or row mask transfer. [AP mean note](2026-12-17-first-box-original-ap-haar.md) · [checks](check-first-box-ap-haar-mean.py).
 
 In a separate pre-Selberg Type I direct affine comparison, the actual u|v_y dual axis is the complete additive left mean when the true right unit cosets are kept and the real affine translation cancels exactly. Its artificial origin row is also paid with the literal raw coprime-pair gate. The actual u∤v_y mixed phase remains. [Affine mean note](2026-12-17-first-box-type-i-affine-axis.md) · [checks](check_first_box_type_i_affine_axis.py).
+
+### 01:00 CST branch coordination (Dec 18)
+
+Peer [9f0e317c](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9f0e317c2097f074de2c6f797a02a2c23faf63d1/collab/dot/2026-12-18-3116-clock-covariance-and-native-frequencies.md) treats a distinct true six-cycle and common-clock covariance, and separate first-box native W-axis/transformation restrictions. Its all-distinct six-cycle and dense two-place varying quotient retain signed terms. No unproved transfer into our native band/AP means, Type I affine axis or #478 rank-one comparison. Upstream Codex #588 remains 5cde371d.
