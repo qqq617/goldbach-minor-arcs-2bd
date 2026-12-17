@@ -308,3 +308,11 @@ Pay the true zero-left frequency when the primitive ratio of the two raw numerat
 ### #478 small-Z nonleading Bessel part
 
 For actual Z≤A^−.001, the literal (J_1(x)-x/2) error is uniformly paid in the full common mixed comparison by double Poisson with a rectangular aperture and exact nonzero product and zero-carrier counts, including the two omitted digits. The linear (x/2) contribution remains open in the ordinary interval; the whole deep and high bounds above are unchanged. [Note](2026-12-17-478-native-holo-uncut-common-small-Z-nonleading.md).
+
+### Independent native smooth outer prime comparison
+
+After exact reciprocity, one Cauchy legitimately replaces the now-outer first prime p by smooth integers, retaining the opposite true-prime AP packets inside the square. True diagonal and one bounded-degree residue strip are controlled. The wide term is a sign-bearing p-correlation with three genuine nonzero local phases; no improvement on the old unmasked wide covariance is inferred. [Note](2026-12-18-first-box-native-opposite-smooth-p.md) · [checks](check-first-box-native-opposite-smooth-p.py).
+
+### Type I independent translated-cap rerun: entire additive left zero
+
+An original logarithmically thin endpoint slab can be removed before the first square. Separate the translated inverse cap on the resulting genuine m,U rectangles, and every common mode keeps its exact physical hole at zero. This pays the joint origin, while the other additive rows are handled by the actual gcd-profile moments with coefficients common across moving R. Consequently the whole additive left-zero projection is small in the independent U=Z comparison (worst −.000750). No transfer to the old bounded-coefficient Gram; the actual nonzero-left signed four-distinct term stays open. [Note](2026-12-18-first-box-type-i-highpass-left-axis.md) · [checks](check-first-box-type-i-highpass-left-axis.py).
