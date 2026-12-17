@@ -608,3 +608,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒高 right：大本原射线的真实有号抵消
 
 [完整射线推导](FirstBoxHighRightPrimitiveRays.md)与[精确整数检查](check_first_box_high_right_primitive_rays.py)先在真宽分子/差比补集支付 u|ν，保持两个右投影，然后在匹配的本原方向对完整有号倍数作 Poisson。不共振的大射线主项精确为零，带一侧或两侧低频校正的各项另付；共振射线留下显式正尺度积分和原真整除条件。已积分射线不再施旧短 J 切割。余下大小尺度的共振、非覆盖小射线和冻结引理未证。
+
+### #478 真位移共享素幂：三种真实标记的完整高度
+
+[标记谱分解](2026-12-17-478-native-holo-uncut-common-two-address-third-induced-neutral-marks.md)和[有限几何与角点检查](check_478_uncut_common_two_address_third_induced_neutral_marks.py)在实际 w>1 源中控制 p 或 P 单标记以及双标记，在自然 V 和原完整 T*，没有 w 的上限。p² 几何消失、真移动标签、降层全谱及 P-old 复 Gram 分开计算，不将旧 exact cusp 归一化硬套。未标记的稠密高频保持未证。
