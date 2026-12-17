@@ -624,3 +624,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒原正比较：保留真放大因子，固定相同因子的支
 
 [保留真整除的比较](2026-12-17-first-box-true-amp-divisor.md)及[有限检查](check-first-box-true-amp-divisor.py)在原 #440 正上界内只放宽 m′，保留 a|k。同放大素因子的整个非负类平方可以按真 ag 类完成，异素位置得到 S²/a，四个谱部分均有严格余量。异放大因子有因真实 D₁/D₂ 而定的 CRT 门，剩余有号协方差仍未估；不移入原 V 已展开的支。
+
+### 第一盒实际离散共振：全整数范围恢复与精确中心化
+
+[真实格点主项](FirstBoxHighRightCenteredClock.md)与[有限检查](check_first_box_high_right_centered_clock.py)利用实际 n₀≤O(G) 恢复短 z/z′/h 并另付真零整除数，原 b/K 的紧支撑使完整整数 hat 和恰为零。两真右素槽分别减去 1/r，原帽、真实素系数和离散共振权原样保留；物理同右对角独立控制。剩下正加权的中心化素数表平方，所需抵消在每个格点的素数和内；此式还没有估计，且不处理无大方向的偏移支。
