@@ -596,3 +596,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### #478 真位移：四个基准范围推广至 w²≤c_R
 
 [联合多边形](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-shift-polygon.md)与[精确半顶点检查](check_478_uncut_common_two_address_third_shared_prime_shift_polygon.py)把 w 保留在右谱长度中，不统一抽取最坏额外因子。仅前四个原始范围可推广到 w²≤c_R，包含 c_R=p²、w=p 的真实超出旧小 w 的支；另外四个较宽范围保持原小 w 条件。w²>c_R 与一般高频仍开。
+
+### #478 真位移：移后 cusps 的联合诱导谱范数
+
+[诱导 Poincaré 联合范数](2026-12-17-478-native-holo-uncut-common-two-address-third-shared-prime-induced-packet.md)与[有限几何检查](check_478_uncut_common_two_address_third_shared_prime_induced_packet.py)在同一原高层谱里把移后右 cusp 系数组织为较低基准群上的等距向量；真实带重叠计数、Mellin 测试与全纯实际权重给出联合右范数，左固定指标与例外权仍在原层。四个基准参数范围不再要求额外限制 w；十二个扩展范围需原 u 的相应下界。保留所有真正的位移和原实权，最高稠密 V/T* 组合及带标记 Θ 未证。
