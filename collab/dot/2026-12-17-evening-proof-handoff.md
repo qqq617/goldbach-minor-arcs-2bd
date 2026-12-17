@@ -668,3 +668,11 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒普通异放大因子：真零商与两段小非零商
 
 [互反后的真实双峰](2026-12-17-first-box-reciprocal-zero-quotient.md)与[精确检查](check-first-box-reciprocal-zero-quotient.py)在另一个合法原正放宽中保留真中心门。零数字轴使用 Dirichlet GRH 的原素数进程估计；全双 Poisson 后零商及两段真小商用整数同余、共同层 Bézout 和真实外层 D₁ 倍数计数支付。一般非零商未估，不能移到原有符号 V 展开或旧未放宽比较。
+
+### 第一盒真实短窗：加权能量中的短局部位移
+
+[加权二次能量](FirstBoxFactoredEllShiftEnergy.md)与[精确轨道检查](check_first_box_ell_shift_energy.py)保留真实 g₁,g₂ 逆元差及 p/δ 条件。在该充分二次比较里，局部 d 或 p 位移的绝对最短代表 ≤A^.2190（及全 h=0）严格付掉。它不是对原线性和的筛选；大位移带符号相关仍开，包括同 g 在大 h 上的贡献。
+
+### #478 峰结构的 Gauss 剩余类更正
+
+[峰结构更正](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-peak-structure.md)：缩模 K_j 时若保留原 α，仍使用 αK/c_E；若使用 αK_j/c_E，必须先作 α↦(j,K)α 的单位重编号并保留角色相位。原旧版只涉及不声称节省的结构说明；已证明的 c_E=1 楔形不受影响。
