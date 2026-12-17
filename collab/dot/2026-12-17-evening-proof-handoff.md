@@ -252,3 +252,7 @@ All local correction branches after double physical output projection are paid t
 ### #478 scoped right completion: joint marked index and effective conductor
 
 In the identical ordinary unit/noaux trivial-terminal Hecke-one moderate-Hankel row, true D=(k,mL) simultaneously shortens the nonzero k count and removes squarefree local factors; the original g wave has genuinely reduced period rr′/(D,rr′). Retaining the partial period pays m/D≤A^.190 or, independently, D≥A^.223 for all m. This extends the separate smaller-conductor and large-D cuts but does not touch genuine unit-k larger-m sign. [Note](2026-12-17-478-native-holo-rankone-effective-f-joint-marked-right.md) · [checks](check_478_rankone_effective_f_joint_marked_right.py).
+
+### 01:30 CST branch coordination (Dec 18)
+
+Peer [8b477f84](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/8b477f8400587cea70df6443e7b72fa917d6a7f9/collab/dot/2026-12-18-3116-matched-clocks-and-third-prime.md) tracks distinct true matched clocks, short primitive output axes and a third-prime Kl₂ in its own first-box comparison. Its genuinely dense signed components remain open, and no result/selector is transferred into our effective-conductor row or physical output-centering. Codex #588 remains 5cde371d. All three lanes continue.
