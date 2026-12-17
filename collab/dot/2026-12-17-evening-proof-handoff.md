@@ -324,3 +324,7 @@ Use the affine digit cap 1+H/λ₁+H²/R inside each actual shortest-vector shel
 ### #478 ordinary transition: true-prime units and small Hecke product
 
 Keep full J₁ and its two-dimensional linear Fourier rectangle. The exact four-arm carrier ledger independently controls every true-prime nonunit among f, κ, h₁, h₂ and the whole δb≥A^.002 branch, including omitted digit coordinates and integer-zero carriers. The ordinary transition still has the genuine all-unit signed determinant term with δb<A^.002 at larger unselected f₀. [Note](2026-12-17-478-native-holo-uncut-common-ordinary-unit.md) · [checks](check_478_uncut_common_ordinary_unit.py).
+
+### Native smooth-p comparison: genuine low lifts after digit Poisson
+
+The joint k-Poisson retains the actual real shift and all u,r,r′ unit gates. True integer lifts are controlled for |n|≤A^.574 with distinct left primes or |n|≤A^.311 when the left primes coincide; the exact zero is separately accounted. The complete uniform 1/p subtraction cancels because the digit weight vanishes at zero, and its restricted low-lift contribution is separately small. Genuine centered large-lift discrepancy remains. [Note](2026-12-18-first-box-native-smooth-p-low-lift.md) · [checks](check-first-box-native-smooth-p-low-lift.py).
