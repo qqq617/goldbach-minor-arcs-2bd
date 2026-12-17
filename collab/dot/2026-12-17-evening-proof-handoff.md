@@ -644,3 +644,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒放大因子比较：实际整除 g 的支及混合项已付
 
 [真正提升条件的估计](2026-12-17-first-box-retained-amp-lifted.md)和[检查](check-first-box-amp-lifted.py)用原 (g<P^2) 得每个外层样本至多有一个放大素数整除 g；按真实 ag 类和 g 的实际倍数计数，同测度 Cauchy 支付与其它放大因子的混合项。剩余仅为 a≠b、二者均不整除 g 的两个原素模非主角色之间的协方差，不改变其他比较的剩余。
+
+### #478 真对齐峰：解除有界谱高度条件
+
+[高度推广](2026-12-17-478-native-holo-uncut-common-two-address-third-unmarked-induced-aligned-heights.md)保留 c_E=1 的同一实际 Δ=0 非平移右范数部分，在真实 Maaß/连续与全纯种子高度上做不同归一化，原光滑 Bessel 变换的微分衰减支付多项式高度损失。h≤A^.075000 的原严格余量不变；Δ≠0、一般 c_E 和完整右范数仍不由此估计。
