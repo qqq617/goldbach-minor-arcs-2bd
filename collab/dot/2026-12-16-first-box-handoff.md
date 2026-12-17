@@ -8443,3 +8443,1030 @@ p,t 均为不整除 A 的真素数，允许两表有交。若 \(p\mid\ell\)，�
 \]
 k 的尺度为 \(R/s\)，v 的尺度为 \(B/s\)，二者的比例仍是 \(R/B\)。这是去掉一份小中心，不是剩余密集配对的节省。
 
+
+
+## 12:34 交接：第一盒的非均衡段；31.16 两支的剩余有号目标
+
+- **第一盒。** 单一真实余类的射影筛 (120′)–(133′) 已独核，在所列尺度获得完整 \(1/g\) 密度；这里只对共同方向表。在同相位双锁中付了秩零以及 \(K\ge A^{.001}\) 的非均衡段，已核单位差项及不同长宽比的稀疏递推。仍留均衡双投影，旧上界最坏 \(+.000235\)，不是第一盒闭合。
+- **31.16 真二素。** 物理线改为真实选点的二次账：14 次矩加全表四次矩可付任意事后选定、加权密度至多 \(A^{-.0081}\) 的频集；尚欠中等量级密集带的有号配对。另一路在同 \(\ell\) 类先合左标记，付两个完整均值、同左标记及右标记重复；余同类异左的四枚互异右素数。单位均值之后须保留 \(+1/(u-1)\)，不能在双零点误用行界。两条路不相加。
+- **31.16 真三素。** 薄真逆元四矩中，非单位和任一内标记重复已付：固定一个真素数作六矩，随机四色只用 Young 在原非负四矩中吸收，不声称逐一重复模式均有绝对值余量。补全 \(r\) 的两个因子组时仍有真 \(u\) 单位门。最后留下八枚互异、频率单位的有号项；完整 \(u\) 单位均值可另扣，但必须保留中心校正。尚需 −.006900，以跨越原 +.006734。
+- **分工核对。** 并行分支仍 \(\texttt{5cdd0c8bd0}\)。以下各稿是对实际权的可审接口，非三个核心已过线；未修改底稿或并行分支。
+
+# 单余类上的射影大筛：保留完整的层密度
+
+沿用《去掉第 571 篇在任意整数层上的阶乘损失：短剪切与坏图吸收》(113′) 的本原分量大筛。记 \(\lesssim\) 允许 \(A^{o(1)}\)，各尺寸取 A 的固定幂范围内。这里先给为第一盒所取的一个具体开窗，不声称最优。
+
+## 1. 结论与归一化
+
+设 \(T=A^\tau,\ P_0=A^{\tau-\delta_0},\ g\) 正整数，
+\[
+ .2599\le\tau\le .2601,\qquad .0621\le\delta_0\le .0629,\qquad
+                 g\le A^{.0247},\qquad (a,g)=1 .
+\]
+对任意支于 \(|p|,|q|\le P_0,\ (p,q)=1\) 的表 b，有
+\[
+ \boxed{\displaystyle
+ \sum_{\substack{t\asymp T\\t\equiv a\ (g)}}\sum_{k\bmod t}^{*}
+ \left|\sum_{(p,t)=1} b_{p,q} e_t(k q\bar p)\right|^2
+                    \lesssim \frac{T^2}{g}\sum_{p,q}|b_{p,q}|^2.}  \tag{120'}
+\]
+星号限单位。t 允许任意整数；此处不是只计素数。对 \(t\) 素数、只取非零 p，以 t 代 \(t+1\) 的射影均值只差零频校正。具体地，若 \(\theta\) 是上述有理方向，\(D_t(\eta,\theta)=1_{\eta\perp\theta}-1/(t+1)\)，则
+\[
+  \sum_{\substack{t\asymp T\ {\rm prime}\\t\equiv a\ (g)}}
+    \mathbb E_{\eta\in\mathbb P^1(\mathbb F_t)}
+                  \left|\sum_\theta b_\theta D_t(\eta,\theta)\right|^2
+             \lesssim g^{-1}\sum_\theta |b_\theta|^2 .            \tag{121'}
+\]
+确实每个 t 上正交给 \(\big(t(t+1)\big)^{-1}\sum^*_k|\cdots|^2\) 另加
+\(|\sum b_\theta|^2/(t(t+1)^2)\)，后者可直接付；\(p=0\) 只是一方向，单列。下文证 (120′)。
+
+以 \(P,Q>0\)，实数 \(\zeta\) 任意，在
+\[
+       P\le p<2P,\quad |q+\zeta p|\le Q,\quad (p,q)=1
+\]
+上取 \(\sum|b|^2=1\)。令 \(\mathcal Z(T;P,Q)\) 是 (120′) 左端乘 \(g/T^2\) 后对 b、\(\zeta\) 和单位余类 a 的上确界，\(T\le t<2T\)。g 沿递推不变。p 负的同时变号，原方框按 p 分倍段。可对 \(\zeta\) 取模 1，因为整数剪切在每个 \((t,k)\) 上只乘共同相位。用两个基本界，记
+\[
+                   \Delta=T/\sqrt{P Q},\qquad D=P Q/T.
+\]
+则
+\[
+ \mathcal Z(T;P,Q)\lesssim
+      \min\{g(1+\Delta^{-2}),\ (1+g/T)(1+D)\}.                    \tag{122'}
+\]
+首界是 (113′) 椭圆版的对偶：在模 t 有限图置
+\(\sum^*_{k\bmod t}c_{t,k}e_t(k q\bar p)\)，非有限图置零。这是本原分量，能量至多 \(\sum_k|c_{t,k}|^2\)。次界补全 k，每个有限斜率至多 \(O(1+P Q/t)\) 个方向。此为对 \((p,q+\zeta p)\) 等面积变形后的行列式间隔；在同一模斜率上两个不同比例向量的行列式为 t 的非零倍数。没有规定 \(P\le Q\)。
+
+## 2. 按倍数先居中，再分公因子
+
+只需考虑 \(g\ge4,\ T\ge g,\ D\ge1,\ P,Q\le T\) 的一步递推。\(g<4\) 的原结论用 (122′) 即可。先剥 \(p\) 的所有 g-素因子：记 \(r\mid g^\infty\) 表示其每个素因子都整除 g。按 \(p=p_*p_1,\ p_*\mid g^\infty,\ (p_1,g)=1\) 分组，\(k\mapsto k\bar p_*\) 置换单位，P 可缩至 \(P/p_*\)，Q 不变，剪切中心乘 \(p_*\)。这种 \(p_*\) 只有 \(A^{o(1)}\) 种。下文多次用：若 \(n\le A^{O(1)}\)，则固定幂以内 \(h\mid n^\infty\) 的个数为 \(A^{o(1)}\)，且任意固定 \(\epsilon>0\) 有
+\(\sum_{h\mid n^\infty}h^{-\epsilon}=\prod_{p\mid n}(1-p^{-\epsilon})^{-1}\lesssim1\)，由 \(\omega(n)\ll\log A/\log\log A\) 即得。以下先假设 \(p\) 与 g 互素，P 的缩小并入后面的 R。
+
+取 \(W\ge0\) 在正半轴光滑非增，至 2 为 1，过 3 为 0。把每个 \(k\bmod t\) 约为 \(k_0/t_0\)，定义
+\[
+    Y(k,t)=\sum_{(p,t_0)=1} b_{p,q}e_{t_0}(k_0q\bar p).
+\]
+模 1 用唯一类。用以下有符号量放大原平方：
+\[
+ \sum_{t\equiv a(g)} W(t/T)\sum_{k(t)} |Y(k,t)|^2
+  -\sum_{h\mid g^\infty}\sum_{(t,g)=1} W(gh t/T)\sum_{k(t)}|Y(k,t)|^2 .   \tag{123'}
+\]
+确实，对每个 \(k_0/t_0\)，若 \((t_0,g)=1\)，令 \(1\le r_0<g\) 代表 \(a/t_0\bmod g\)，所得系数恰为
+\[
+   \sum_{j\ge0}\{ W((gj+r_0)t_0/T)-W((gj+g)t_0/T)\}\in[0,1].
+\]
+减项用每个正整数唯一写为 h 乘与 g 互素的整数。目标行系数为 1；不与 g 互素的行系数为零。**此后不再把某个孤立的异标签块当作正量。**
+
+相同 p 的平方可立即按上述系数至多 1、补全 \(k_0\)、\((p,t_0)=1\) 时 \(q\bmod t_0\) 单类重数 \(O(1+Q/t_0)\) 来付；这里若只取 \(t_0\equiv a(g)\) 则不对，因为 (123′) 还含其它短行。精确地，长行 \(T<t_0\le3T\) 时系数非零仅在 \(r_0\le 3T/t_0\)，短行 \(t_0\asymp U\le T\) 同样要求 \(r_0\ll T/U\)。若 \(U>T/g\)，可用
+\(\#\{t_0\}\ll (T/U)(U/g+1)\)；若 \(U\le T/g\) 则取 U。这里又可按 \(r_0t_0\equiv a(g),\ r_0t_0\ll T\) 用除数界，统一有 \(\#\{t_0\}\lesssim T/g\)。故总费用 \(\lesssim T^2/g\)。
+
+其余两列分精确公因子，写 \(p=d m,\ p'=d m',\ (m,m')=1,\ m,m'\sim R=P/d\)（若已剥 \(p_*\)，则 \(R=P/(p_*d)\)）。系数恢复原表时，每个 p 只付除数级重数。因 \((t_0,d)=1\)，在每个本原分数上先以 \(k_0\bar d\) 置换，留下分母 \(m,m'\) 及 \((t_0,d m m')=1\)，剪切中心相应改变。为在 (123′) 取实际的 k,t，作唯一分解
+\[
+    k=r k_1,\qquad t=r t_1,\qquad r\mid(d m m')^\infty,\qquad
+                        (t_1,d m m')=1.
+\]
+这是在 \((t_0,d m m')=1\) 下取 t 的全部相关素因子。现在 \(k_1\bmod t_1\) 可取全部，指数已是 \(e_{t_1}(k_1 q\bar m)\)。先按 r 倍段。下文写 \(r\asymp r_*\)，估计式中的 r 尺度可读作 \(r_*\)。
+
+## 3. 大 r 的直接费用与小 r 的掩码
+
+固定 d。把 \(r=r_0 r_1r_2\) 按 d 的素因子以及其余分别来自 \(m,m'\) 的素因子唯一拆开，\(r_0\mid d^\infty\)，令 \(n_i={\rm rad}(r_i)\ (i=1,2)\)。限制 \(n_i\mid m_i\)，其中 \(m_1=m,m_2=m'\)。下文消去 \((m,m')=1\) 时只用恒等式
+\(\sum_{l\mid m,m'}\mu(l)\)；在需要做互素 Poisson 时先变换，后插入此式。每份固定 \(d,r_0,l\) 保留对应的单列掩码。
+
+在本节可直接消去两列互素。固定 \(t_1\)，第 i 列补全 \(k_1\) 的平方费用至多
+\[
+     O(t_1+R Q/n_i)\sum_{m_i,q}^{\rm mask}|b_{d m_i,q}|^2.
+\]
+因为 \(n_i\mid m_i\)，可再把 \(k_1\) 乘 \(\bar n_i\)，换成分母 \(m_i/n_i\) 及相应剪切，用 (122′) 的行列式计数。这里和下文为简洁略去已固定的 \(p_*\)。对 \(n_i\asymp N_i\)，供该列选择的 \(r_i\) 总数 \(\lesssim N_i\)，而每个 \(m_i\) 只落在 \(\lesssim1\) 个 \(r_i\) 掩码内。故逐个 \(k_1\) 内积用 Cauchy，在 \(r_1,r_2\) 上再用 Cauchy，两列合计只需
+\[
+  \lesssim
+    \sqrt{(N_1 T/r+R Q)(N_2 T/r+R Q)}
+           \sum_{m,q}^{l\mid m}|b_{dm,q}|^2
+   \lesssim (T+R Q)\sum_{m,q}^{l\mid m}|b_{dm,q}|^2 .
+\]
+即使 \(t_1\) 的余类依赖两份 \(r_i\)，也是先对每对用上界 \(t_1\ll T/r\)，再按该对的行数 \(\lesssim 1+T/(g r)\) 计（负项约去 h 的和也满足此界），之后才合 \(r_i\)。合 \(r_0,l,d\) 用上述重数，归一化以后，本 r 段可以随时直接支付
+\[
+                       \lesssim (g/T+1/r)(1+D).                  \tag{124'}
+\]
+在不用 (124′) 的小 r 段，同样的合计，若单列平方上界只有掩码能量而没有 \(1/n_i\)，则两列合计至多多出 \(\sqrt{N_1N_2}\lesssim\sqrt r\)。这是下文明确保留的损失。
+
+## 4. 互反与两维 Poisson
+
+以下仍固定精确的互素对 \(m,m'\)，令 \(L=m m'>1\)，用
+\[
+  e_{t_1}(k_1q\bar m)=e_m(-k_1q\bar t_1)\,e(k_1 q/(t_1 m)).
+\]
+对 \(k_1\bmod t_1\) 用所有整数代表：令 \(\lambda=R/Q\)，插入
+\(\lambda^{-1}\phi((k_1/t_1-\beta)/\lambda)\)，在 \(0\le\beta\le1\) 上积分，\(\phi\) 为紧支光滑、积分 1。对每个类的总权恰是 1，\(\lambda>1\) 也不例外。两份 q 的实斜率 \(q/m\) 去掉同一常数后 \(\ll1/\lambda\)。对 \(y=(k_1/t_1-\beta)/\lambda\) 处的实振荡作固定光滑 Fourier 分离，损失任意快衰减；在 q 系数中留下 \(e(\beta q/m)\) 以及不依赖 \(\beta\) 的有界因子。按 \(b\bmod m\) 合并 q，单列系数写为 \(a_{m,b}\)，\(b\) 为单位。每个模式
+\[
+     \int_0^1\sum_{b(m)}^*|a_{m,b}|^2\,d\beta
+                         \lesssim\sum_q |b_{dm,q}|^2 .            \tag{125'}
+\]
+这里 d 确定且单列掩码仍留在 m 上。理由是同一剩余类里的 q 之差为 m 的倍数。实核改为 \(\mathcal W(y,t)=W(t)\phi_1(y/t)\)（\(t>0\)，否则为零），\(\phi_1\) 吸收分离的实模式。
+
+以容斥写 \((t_1,d)=1\)，即令 \(t_1=e t_2,\ e\mid d,\ (e,L)=1\)，费用按 e 的除数重数。正项要求 \(t_2\equiv\nu=a\overline{r e}\pmod g\)，负项合 \(t_2\) 的所有单位类。对 \(k_1,t_2\) 以周期 \(L,gL\) 作 Poisson，取实 Fourier 的负号。频率记为 \(u,n\in\mathbb Z\)。模 L 的有限和为
+\[
+ \sum_{k_1,t_2(L)}^{(t_2,L)=1}
+ e_L\!\left(\bar e\,(-b m'+b'm) k_1\bar t_2 +u k_1+\bar g n t_2\right)
+ = L\,1_{(u,L)=1}
+     e_m(b n\overline{e g u})\,
+     e_{m'}(-b'n\overline{e g u}).
+\]
+模 g 另有 \(e_g(\bar L n\nu)\)，负项合类为 Ramanujan 和 \(c_g(n)\)。故正、负合并的系数为
+\[
+ \frac{T^2}{r^2 e\,g L}\,1_{(u,L)=1}
+ \left\{e_g(\bar L n\nu)\widehat{\mathcal W}(\xi)
+  -\sum_{h\mid g^\infty}\frac{c_g(n)}{(gh)^2}
+                  \widehat{\mathcal W}(\xi/(gh))\right\},\quad
+ \xi=\left(\frac{\lambda T u}{r L},
+           \frac{T(n+e g\beta u)}{r e g L}\right).                 \tag{126'}
+\]
+还乘上面两份单列相位及 \(a_{m,b}\overline{a_{m',b'}}\)（可为两个模式）。首坐标的 \(\lambda\) 在外系数已与代表的 \(1/\lambda\) 相消。
+
+此式可全用光滑紧支权。先将 h 截在 \(A^{20}\)，原和没有尾；在 \(t\ll A^{-10}\) 把 W 平滑截成零，对原整数项不变（只在 \(T\le A\) 处用）。按 \(t\asymp u_0\) 分层并同时缩放两实坐标，对任意固定次 Euler 导数都有
+\[
+                  |\widehat{\mathcal W}(\xi)|\ll(1+|\xi|)^{-2}.
+\]
+各层的证明是 \(O_M(u_0^2(1+u_0|\xi|)^{-M})\)。超过充分高的固定幂后还可任意阶截尾。下文的 \(\ll\) 允许实模式的固定次多项式，由其 Fourier 衰减支付。
+
+## 5. 沿对偶方向合并，不能先丢掉余类相位
+
+写 \((u,n)=z(U,V)\)，\(U>0,\ (U,V)=1,\ z\ne0\)；因 \(L>1\)，\(u=0\) 无贡献。保留 \((U,L)=1\)，对 \((z,L)=1\) 用 \(b_1\mid m,\ b_2\mid m'\) 的两份 Möbius，令 \(b_1 b_2=B_*,\ z=B_*j\)。这里 \(b_i\) 是新除数，不是有限频率 b。固定 \(v=(V,g)\)，令 \(\xi_0\) 为 (126′) 的 \(\xi\) 以 \((U,V)\) 代入所得，取二进量
+\[
+ |\xi_0|\asymp 1/Z,\qquad
+             X=Z\sqrt{v/g}.
+\]
+分段按 \(L\) 换成 \(R^2\) 后的值取，因二者可比，避免分段由 m 突变。由此
+\[
+  0<U\ll P_1:=\frac{R Q r}{T Z},\qquad
+  |V+e g\beta U|\ll\frac{e g R^2 r}{T Z}.                          \tag{127'}
+\]
+\(V=0\) 时 \(v=g\)。正项振荡为
+\(e_g(\nu Vj\,\overline{\rho_1\rho_2})\)，其中 \(\rho_i=m_i/b_i\bmod g\) 为单位。负项中 \(c_g(B_*j V)=c_g(jV)\)。在固定 \(b_i\asymp B_i\) 上写 \(B=B_1 B_2\)，将 (126′) 大括号对非零 j 合计，视为以 \(\rho_1,\rho_2\) 为行列的矩阵。其算子范数除 g 至多
+\[
+           \lesssim \sigma_*=\min(1,\ X/B,\ g(X/B)^2).           \tag{128'}
+\]
+此界也适用于 \(B_*/L\) 比例的任意固定次 Euler 导数。所以可在
+\(\log((m/b_1)/(R/B_1))+\log((m'/b_2)/(R/B_2))\)
+上作共同实 Fourier 分离，两列只各乘单位相位，矩阵 Fourier 系数保留 (128′) 及可积衰减。外面的 \(R^2/L\) 可逐列分离。
+
+逐项证明 (128′)：
+
+* 固定 j 的正矩阵按单位逆元置换后，是模 \(g/(g,jV)\) 的 Fourier 矩阵的删除与重复。范数至多
+\(\sqrt{g v}\,(j,g/v)^{1/2}\)。因
+\(\sum_{j\le M}(j,g/v)^{1/2}\lesssim M\)，用 (126′) 的衰减合计，除 g 得 \(\lesssim X/B\)。减项是常数矩阵；\(|c_g(jV)|\le (jV,g)\le v(j,g/v)\)，同样的平均界给每个元素至多
+\(\lesssim\sum_{h\mid g^\infty}(gh)^{-2}v gh Z/B\lesssim v Z/(g B)\le X/B\)。
+* 两项若直接用二次衰减，第一项即使取绝对值也给 \(\lesssim (Z/B)^2\)，减项给 \(\lesssim v (Z/B)^2\)，因为 \(h\le A^{20}\) 的个数只有小幂，且 \(\sum_{j\ge1}(j,g/v)j^{-2}\lesssim1\)。合并即第三界。
+* 若 \(v<g\)，正项对 j 用几何和与分部求和，逐元素费用
+\(\lesssim\|\nu V\overline{\rho_1\rho_2}/g\|^{-1}\)。每行每列的和至多 \(\lesssim g\)，因为逆元置换后每个模 \(g/v\) 的非零余类至多出现 v 次。减项的 \(c_g(j V)\) 部分和至多 \(\lesssim g\)，由同一几何和合单位类可知。Schur 界即得第一界。
+* 若 \(v=g\)，原正项的 j 和与每个减项的 j 和都用一维积分加 \(O(1)\)。误差由上述衰减及总变差给出。积分项同一，减项对其总倍率为
+\(\sum_{h\mid g^\infty}\varphi(g)/(gh)=1\)。
+截到 \(A^{20}\) 的尾按 \(h^{-1/2}\) 计至多 \(A^{-10+o(1)}\)，而 (127′) 和本稿使用范围给 \(Z\ll A^{4}\)。所以逐项的剩余至多 \(\lesssim1\)。这一步若只取正的计数和而无 (123′)，会出现长重复方向的错误主项。
+
+## 6. 两份分母除数的归一化
+
+对 (126′) 的外系数以 \(R^2\) 代 L 计尺寸。此时可用第 3 节所述 Möbius 掩码消去 \((m,m')=1\)，其余已分开的式子在增添的位置按各列定义即可。固定实模式、\(r,e,b_i\) 所在倍段及星号中的 v。应用 (128′) 及 Cauchy 后，一份所需的平方形如
+\[
+  \sum_{U,V}\sum_{\rho(g)}^*
+  \left|\sum_{\substack{b_i\asymp B_i,\ b_i\mid m\\
+                 m/b_i\equiv\rho(g),\ (U,m)=1}}
+     \sum_{k\bmod m}^{*} c_{m,k;b_i}\,
+                         e_m(k (V/v)\bar U)\right|^2 .             \tag{129'}
+\]
+这里 c 为 (125′) 的系数与掩码、单位相位之积，\(v/(e g)\) 已吸收入单位 k。c 不能随 \(U,V\) 改变；矩阵在每个 \(U,V\) 上先取 (128′) 的范数。分离所用的实模式对角向量 \(U,V\) 共用，缩放对数中的 \(B_*/L\) 是唯一需要在矩阵中分离的两列实依赖。求和区域限 (127′) 及本原与 v 条件，可在正平方中放大。
+
+在 (129′) 中用 \(O(B_i)\) 的 Cauchy 固定 \(b_i\)。写 \(m=b_i t\)，\(V/v=\eta U+b_i q_1\)，\(0\le\eta<b_i\)。分母单位使 \(\eta\) 唯一，且 \((U,q_1)=1\)。有
+\[
+      e_m(k(V/v)\bar U)= e_m(k\eta)e_t(k q_1\bar U).
+\]
+无需 \((b_i,t)=1\)。保留 \((U,b_i)=1\) 的限制或在正平方内添全。这里 (129′) 中 \(\rho\) 的平方和**恰是不同余类在表外的和**：给每个 \(\rho\) 分别用 \(\mathcal Z\) 的对偶，同一 \(m,b_i\) 只落入一个 \(\rho\)。沿 \(\eta\) 的 Parseval 为
+\[
+    \sum_{0\le\eta<b_i}\sum_{k_0\bmod t}^*
+        \left|\sum_{\substack{k(m)^*\\k\equiv k_0(t)}}
+                    c_{m,k;b_i}e_m(k\eta)\right|^2
+          =b_i\sum_{k(m)}^*|c_{m,k;b_i}|^2.
+\]
+因而对 \(U\) 分倍段 \(P'\lesssim P_1\)，每份 (129′) 至多
+\[
+     \lesssim \frac{R^2}{g}
+           \sup_{b_i,P'}\mathcal Z(T_i;P',Q_i)
+                              \sum_{m,k}^{\rm mask}|a_{m,k}|^2 ,
+ \quad T_i=\frac R{b_i},\qquad
+       Q_i\asymp \frac{e g R^2 r}{T Z v b_i}.                        \tag{130'}
+\]
+这里 \(Q_i\) 只要取覆盖 (127′) 的固定倍，中心 \(\zeta\) 可随 \(\eta\) 变。式中 \(B_i\) 的 Cauchy、\(T_i^2\) 和 Parseval 的 \(b_i\) 相乘是 \(O(R^2)\)，最后每个 m 只有除数个 \(b_i\)。这就是不为 \((z,L)=1\) 多付长度损失的地方。
+
+## 7. 有限递推和参数核对
+
+在 (126′) 取两列 (130′) 的几何均值，以较大 \(\mathcal Z\) 支付；合模式、按 (125′) 合 \(\beta\)，第 3 节的 r 掩码损失至多 \(\sqrt r\)，e 外系数中的 \(1/e\) 可以舍去。除去 (122′)、(124′) 及相同 p 的费用，每个倍段的归一贡献至多
+\[
+ \lesssim w\, \mathcal Z(T_i;P',Q_i),\qquad
+  w=r^{-3/2}\min\{1,\ X/B,\ g(X/B)^2\},
+ \quad
+  \Delta_i=\frac{T_i}{\sqrt{P' Q_i}}
+                   \gtrsim \frac{\Delta X}{r\sqrt{B_i}} .          \tag{131'}
+\]
+后式直接用 \(e R\le P\)。求和次数均为小幂：精确 d、e、\(l\) 的计费按 \(d\mid p,\ e\mid d,\ l\mid m\)，\(p_*,r_0\) 按平滑数个数，\(r_1,r_2\) 的全费用已由第 3 节的 \(\sqrt r\) 包含。\(b_i\) 的合计在 (130′) 里。极小 Z 由上述光滑截尾只需固定幂范围。每项的估计针对同一份二次型，不在变换后逐标签另选模式。
+
+给递推节点分配预算 \(\mathcal B\)，初始为 1。除小幂损失外，下一个预算是 \(\mathcal B_i=\mathcal B/w\)。直接由 (131′)
+\[
+     w\Delta/\Delta_i\lesssim1,\qquad
+               w g/\Delta_i^2\lesssim g^2\sqrt r/\Delta^2 .       \tag{132'}
+\]
+第二式对小于 1 的 Z 仍成立，正用到了 (128′) 的第三项。
+
+以下用小写记 \(\log_A\) 尺度，尤其
+\[
+   t_*= \log_A T,\quad p_*'=\log_A P,\quad q_*'=\log_A Q,\quad
+   \delta=\log_A\Delta,\quad \gamma=\log_A g,\quad
+   l_*=\log_A\mathcal B .
+\]
+忽略固定倍及有限次二进分割带来的 \(o(1)\)。只在 \(l_*<\gamma\) 继续。由 (132′)，活跃节点有
+\(\delta\ge\delta_0-l_*\)（初始 P 的缩小只会改善）。设 \(t_*\le\tau-\delta_0\) 于所有非初始节点，稍后核查。则各活跃节点都有
+\[
+                    4\gamma+t_*-6\delta\le 3l_* .                 \tag{133'}
+\]
+初始用 \(4\gamma+\tau<6\delta_0\)，其余用 \(7\gamma+\tau<7\delta_0\)，外包端点分别为
+\(.3589<.3726,\ .4330<.4347\)。
+
+若 \(T\ge g\)，则 \(D\lesssim\mathcal B\) 时用 (122′)。否则 \(r\gtrsim D/\mathcal B\) 时用 (124′)，因 \(g/\Delta^2\ll1\)。剩下 \(r\lesssim D/\mathcal B\)，(133′) 恰给
+\[
+            g^2\sqrt r/\Delta^2
+              \lesssim g^2\sqrt T/(\sqrt{\mathcal B}\,\Delta^3)
+                    \lesssim \mathcal B.
+\]
+因此若某子节点预算已达 g，(122′) 的首界连同 (132′) 即付该支，无需再递推。若 \(T_i<g\) 但其预算仍小于 g，(122′) 的次界给
+\(w(1+g/T_i)(1+T_i/\Delta_i^2)\)；因活跃时 \(2\delta_i>\gamma\)，只需再核 \(w g/T_i\lesssim\mathcal B\)。由 \(U\ge1\) 和 (127′)，
+\[
+   \frac{w g}{T_i}
+         \lesssim\frac{g X}{R r^{3/2}}
+         \lesssim\frac{g Q}{T\sqrt r}.
+\]
+故只需在父节点有 \(q_*'-t_*+\gamma\le l_*\)。
+
+最后核每步适用范围及终止。记
+\(\alpha=p_*'-t_*,\ \beta_0=q_*'-t_*\)，步数从 0 起，\(l_{*,i}-l_*=\ell\ge0\)。把 (127′)、(130′) 取对数，用 \(s=\log_A r\ge0,\ z=\log_A Z,\ \xi=\log_A X=z+(\log_A v-\gamma)/2,\ b=\log_A B\)，有
+\[
+ \ell\ge 1.5 s+\max(0,b-\xi),\quad
+ \alpha_i\le\beta_0+s-z+b\le\beta_0+\ell,\quad
+ \beta_{0,i}\le\alpha+\gamma+s-z-\log_A v
+                          \le\alpha+\gamma/2+\ell .
+\]
+因此第 n 步两比例都至多
+\(-\delta_0+\lceil n/2\rceil\gamma/2+l_*\)。
+对 \(n\le5\)，因 \(2.5\gamma<\delta_0\)，活跃节点 \(P,Q<T\)，且上段所需 \(q_*'-t_*+\gamma\le l_*\) 成立。至于模数，第一步 \(t_{*,1}\le\tau-\delta_0\)。任一通向活跃子节点的步有
+\[
+    \log_A P'\le t_*-2\delta+s-z
+                    \le t_*-2\delta_0+2\gamma .
+\]
+因此每两步模数指数至少降 \(2(\delta_0-\gamma)\ge .0748\)，第二步已低于 \(\tau-\delta_0\)。第五步至多
+\(\tau-\delta_0-4(\delta_0-\gamma)\le .0484<2(\delta_0-\gamma)\)，必有 \(D<1\) 或已在 \(T<g\) 分支付清。所有损失只递推有界次。由此得到 (120′) 及 (121′)。
+
+本稿只估带相同实际余类的射影大筛，不把任意随 t 变化的系数算作一张共同表。用于第一盒同相位合 g 时，还要核两方向的权与 \(g\mid\det(v,w)\) 的代价；单有这个密度不代表异放大素数主项过线。
+
+
+# 同相位双锁：行列式 A 的秩零付款与非零主投影的平方尺度
+
+取第 531 篇 (1) 第一盒和第 440 篇 (3) 中 \(\delta=1\) 的左端选择，标记 \(S=Y,\ C=X Y D_{\rm right},\ D=C/S\)。令
+\[
+ F=C A^{-q},\quad H=C A^{q-1},\quad P=A^{.0232},\quad
+ G\lesssim F/P,\quad L=\frac{S}{P H},\quad R=P^2L,\quad
+ T^2=\frac{D C L}{G}=\frac{A F}{P G}.
+\]
+各尺度允许一致小幂。外包 \(f=\log_A F\le .04776,\ \log_A H\le .17266,\ G\lesssim A^{.02456},\ \log_A S\in[.25995,.26005]\)。采用同相位圆法，而非在不同 g 间另取一次 Cauchy。下文使用 (109′)–(112′) 和 (113′)、(120′)–(121′)。只证明所列支项及主投影的估计；不以此宣称第 468 篇临界指数已降低。
+
+## 1. 真行的非负扩大
+
+在第 440 篇 (12) 使用的原支上，\(c=c_0 v\) 的各素因子都大于 g，故 (3) 中可保留 \((c,g)=1\)。下文只要求此版本的平方，不声称在任意原 \(c\) 上都有同一个表示次数。按 (109′)，每个真实 \((c,d)=1\) 的位置取整数提升
+\[
+                 d z-c y=A g ,
+\]
+\(y\ll D L,\ z\ll C L\)。取 \(y/(D L)\) 的光滑非负大帽，和 \(z/(CL)\) 上在所需区间为 1 的大帽，每行 \(\gg L\) 个提升。每个这样的提升有唯一 \(\nu\bmod g\) 满足
+\[
+                 (d,y)\equiv \nu(c,z)\pmod g .
+\]
+所以可用 \(\Omega=\#\{\nu\bmod g:(d,y)\equiv\nu(c,z)\pmod g\}\) 乘平方，**在拆平方前**放宽至所有整数 c,d,y,z。即使 \(g\) 有高素数幂或 c,d 非单位，此权也非负。
+
+用 \(a\) 表示放大素数，\(m\) 为 (109′) 的整数频率。若 \(a\mid m\)，把 \((a,m)\) 约成 \((1,m/a)\) 并在实权中合并所有这些 a。下文同名 \((a,m)\) 均已既约，类型 \(A_1\in\{P,1\}\)，
+\[
+       a\asymp A_1,\quad |m|\lesssim A_1 L,\quad
+       |\omega_{a,m}|\lesssim P/A_1,\quad
+       \sum_{a,m}|\omega_{a,m}|\lesssim R,\quad
+       \sum_{a,m}|\omega_{a,m}|^2\lesssim R .
+\]
+可用各位置的统一包络代替 \(|\omega_{a,m}|\)。原 \(H\) 提出在外。实帽关于 \(c/C,z/(CL),s/S\) 的固定阶导数有同样包络至小幂（s 的离散标签另留在外）。平方内的检验为
+\[
+           1_{s\nmid c}\big(1_{s\mid a z-m c}-1/s\big).
+\]
+两份记作 \((a,m),(b,n)\) 及 \(s,t\asymp S\)，保留 \(g\mid s-t\)。
+
+先计扩大的总行权。对每个 g，\(k=(c,d)\mid Ag\)，给定 c,d 的提升数 \(O(kL)\)，\(\Omega\le(c,g)\)。因
+\(\sum_{c\sim C,\ k\mid c}(c,g)\lesssim(C/k)(k,g)\)，故总权
+\(\lesssim C D L\sum_{k\mid Ag}(k,g)/k\lesssim C D L\)。
+任一 \(az-mc=0\) 迫 \(c\mid aAg\)，每 g 只有 \(\lesssim P\) 个可能 c；每个这样的 c 总行权 \(\lesssim D L G\)。每行至多一个既约标签令等式为零，其它标签的 s 命中只有除数个。以 \(C D S^2/G\) 为原预算，外乘 \(H^2/L\)，凡有等式命中的原行费用至多
+\[
+             \lesssim \frac{G^2H^2}{S^2}\frac{P G}{C}
+                             (R+P S)^2
+                \lesssim F^3 H^2/C .
+\]
+这里仅用于估计下一段两类支项，不把等式从其余完整和中挖掉。
+
+相同比例即同一既约标签，若无等式，对每一标签 s,t 的绝对和 \(\lesssim1\)。相对费用 \(\lesssim G^2H^2 R/S^2=G^2/L\)。不同既约标签时
+\(\Delta=b m-a n\ne0,\ |\Delta|\lesssim R<S\)，故在 \(s=t,\ s\nmid c\) 上不可能同时命中。无等式时同 s 的绝对和 \(\lesssim1/S\)，相对 \(\lesssim F^2/S\)。三项指数均严格为负（\(G^2/L\) 最大指数不超过 \(-.0149\)）。故下文对 \(s\ne t,\ \Delta\ne0\) 的完整带符号和作变换，不再裁掉其中的等式命中。
+
+## 2. 统一 α 及精确双锁
+
+逐个 \(\nu\bmod g\) 令 \(d=\nu c+g d',\ y=\nu z+g y'\)，则行列式恰成
+\[
+                          d' z-c y'=A .
+\]
+用 \(\alpha\in[0,1]\) 检测此等式，d′、y′ Poisson。设其原帽为 \(W_1(d/D),W_2(y/(D L))\)，实 Fourier 用负号，两个整频记为 \(l_z,-l_c\)。变量平移给的相位为
+\(e_g(\nu(c l_z-z l_c))\)，因为两份实 \(\alpha\) 平移恰相消。连同原 \(H^2/L\)，合 \(\nu\) 后的核为
+\[
+ \boxed{\displaystyle
+ D^2 H^2 \int_0^1 e(-A\alpha)
+   \sum_{g\sim G}\frac1g
+   \sum_{c,z,l_c,l_z}1_{g\mid c l_z-z l_c}
+      \widehat W_1\!\left(\frac Dg(l_z-\alpha z)\right)
+      \widehat W_2\!\left(\frac{D L}g(\alpha c-l_c)\right)
+      [\text{两份检验和原余权}]\,d\alpha .}                           \tag{134'}
+\]
+方括号内仍有 \(g\mid s-t\)。无 \((c,g)\) 的额外筛，无对 g 的 Cauchy。除掉 \(D^2 H^2\) 后预算为
+\[
+                         S R L/G = S^3/(G H^2).
+\]
+
+## 3. 秩零 \(c l_z=z l_c\) 的同权付款
+
+写 \(l_c/c=h/r\) 既约，\(c=r u,\ z=r w,\ l_z=h w\)。以 \(\alpha=h/r+\tau\) 展开；对 \(h\bmod r\) 的所有整代表，\(\tau\) 的区间刚好拼出实轴，故合 h 的因子为 \(c_r(A)\)。此步在作任何约化基分段之前。实帽在 \(\tau T^2\) 上有快衰减，全付 \(T^{-2}\)；其余关于 \(u/(C/r),w/(CL/r)\) 的固定阶导数也有同样积分包络。每个 r 有 \(O(C^2L/r^2)\) 对 \((u,w)\)，且
+\[
+        \sum_{r\asymp R_1}|c_r(A)|\lesssim R_1
+\]
+由 \(|c_r(A)|\le(A,r)\) 即得。注意
+\[
+      C^2L/T^2=S G,\qquad
+      \frac{S G R^2}{S R L/G}=G^2P^2 .
+\]
+
+先看 \(r>A^{.30}\)。无等式时每对标签的 s,t 绝对和 \(\lesssim1\)。有等式时仅一侧可取唯一既约标签，权至多 \(\lesssim P\)，该侧最多 \(O(S)\) 个素数，另一侧仍按除数计。故相对费用
+\[
+           \lesssim G^2 P^2(1+P S/R) A^{-.30}
+            =G^2P^2(1+H) A^{-.30}\lesssim A^{-.0318}.
+\]
+
+对 \(r\le A^{.30}\)，先限 \(s,t\nmid r\)。暂时放开 \(s,t\nmid u\)，两份检验变为
+\((1_{s\mid a w-m u}-1/s)(1_{t\mid b w-n u}-1/t)\)。
+固定 \(s,t,a,b,m,n\) 后在 u,w 上以模 st 作 Poisson。由于逐坐标中心，可能的频率 \(i,j\) 同时满足
+\[
+   a i+m j\equiv0\ (s),\qquad b i+n j\equiv0\ (t),
+   \qquad (i,j)\not\equiv(0,0)\ \text{于两处},
+\]
+并且除去任意小幂尾有 \(|i|\lesssim S^2r/C,\ |j|\lesssim S^2r/(C L)\)。两线性式大小 \(\lesssim P S^2 A^{.30}/C<S\)（有固定幂余量）。故二者同时为零，\(\Delta\ne0\) 迫 \(i=j=0\)，矛盾。于是放开后的和可忽略。固定离散标签之后作此 Poisson，保留的是原实帽。
+
+补回 \(s\mid u\) 的费用如下，\(t\mid u\) 对称。固定 \((u,w),s\mid u\)，s 侧按所有标签合计至多
+\(\lesssim R(1_{s\mid w}+1/s)\)。另一侧各非等式命中按除数计，而等式至多一个标签，**仍限 \(t\equiv s(g)\)**，故 t 侧合计 \(\lesssim R+P S/g\)。因 \(C/r,\ CL/r>S\)，按 u,w 平均
+\[
+        \sum_{s\mid u,\ s\sim S}(1_{s\mid w}+1/s)
+                             \quad\text{的均值}\quad\lesssim S^{-1}.
+\]
+所得相对费用
+\[
+             \lesssim G^2P^2\big(S^{-1}+P/(G R)\big)
+                   \lesssim F^2/S+F/L .
+\]
+\(F/L\) 的指数至多 \(-.0163\)。因两侧非负绝对上界已计交集，不需把筛误差当作独立主投影。这证明 (134′) 的整个秩零部分在预算内。
+
+
+# 非零双锁的能量：只在均衡短向量留下原临界指数
+
+承接《同相位双锁》(134′) 的已扩正平方，参数、实权及标签完全相同。这里继续用《去掉阶乘损失》(113′) 及《单余类上的射影大筛》(120′)–(133′)。以下为第 440 篇真实主块的**另一支估计**，不能把临界指数当已过线。
+\[
+   U=(G S/L)^{1/2}=C/T,\qquad W=(G S L)^{1/2},\qquad
+             M=P W=(G S R)^{1/2}.
+\]
+小幂容许吸收对数及统一小幂截断。外包
+\[
+ \log_A G\le .02456,\quad
+ .06409\le \log_A L\le .06484,\quad
+ \log_A R\le .11124,\quad
+ \log_A U\le .11026,\quad \log_A W\le .17473 .
+\]
+这些较宽上端只用作严格余量的比较；例如实际
+\(\log_A M\le \log_A S-(q-.5)\le .19765\)。
+记
+\[
+             B_0^2=\frac G L\left(1+\frac{S^4}{T^2}\right).
+\]
+以下证明在 (134′) 非零行列式部分，相对 \(S R L/G\)，
+\[
+ \boxed{\displaystyle
+   \text{全部}\ \lesssim B_0+A^{-.003},\qquad
+   \text{短向量参数 }K\ge A^{.001}
+                           \ \lesssim B_0 A^{-.00069}+A^{-.003}.}    \tag{135'}
+\]
+后一个常数刻意取小。\(B_0\) 在整框上至多 \(A^{.000235+o(1)}\)，所以第二项有负幂；第一项仍可能超界。
+
+## 1. 约化整基和行费用
+
+在 (134′) 中取格
+\[
+   \mathcal L_\alpha=\{(x/T,T(\alpha x-y)):x,y\in\mathbb Z\}.
+\]
+其行列式为 1。以 \(1/K\) 记最短向量长度的倍段，\(K\gtrsim1\)；可令其第一坐标分子 \(x_1>0\)，记为 \((x_1,y_1)\)（整标签）。取整补向量 \((x_2,y_2)\) 使 \(x_1 y_2-x_2 y_1=1,\ |x_2|\le x_1/2\)。再分
+\(x_1\asymp T/(K B),\ B\gtrsim1\)。
+设原两格向量为 \(e_1,e_2\)。取最接近
+\(-\langle e_2,e_1\rangle/|e_1|^2\) 的 \(\lceil K^2\rceil\) 的整数倍 k。因 \(e_2=(x_2/x_1)e_1+(0,-T/x_1)\)，有 \(O(1+B)\) 种 k，且 \(|e_2+k e_1|\ll K\)。因此在 \(e_1,e_2+k e_1\) 这组行列式绝对值为 1 的整基中，两列
+\((c/T,T(\alpha c-l_c))\)、\((z/T,T(\alpha z-l_z))\) 对应整数向量 v,w，满足
+\[
+ |v_i|\lesssim U_i,\quad |w_i|\lesssim W_i,\qquad
+        (U_1,U_2)=(K U,U/K),\quad W_i=L U_i .
+\]
+写 \(x=(x_1,x_2+k x_1)\)，则 \(c=x\cdot v,\ z=x\cdot w\) 和
+\(c l_z-z l_c=\det(v,w)\)。以下
+\[
+     D_0=\det(v,w)\ne0,\quad |D_0|\lesssim GS,\quad g\mid D_0.
+\]
+非零迫 \(K\lesssim W\)；此处截尾先固定足够小的幂。不能仅以连续剪切代替上述整换基。
+
+固定 k 时，x 在面积 \(O((T/(KB))^2)\) 的平行四边形内，变形前 \((x_1,x_2)\) 两坐标同样有界。每个 x 的 \(y_1,y_2\) 模同时加 \((x_1,x_2)\) 唯一。每个 x 所占 \(\alpha\bmod1\) 的总长为 \(O(T^{-2})\)：若 B 有界由首列即得；否则由行列式、\(|e_2+k e_1|\ll K\) 得 \(|x_2+k x_1|\gg T K\)，用第二列。这两个区间限制本身均给上界，不需选择最短向量的分段连续。
+
+(134′) 的所有连续帽可在 v,w、实标签尺度、g、s、t 与整基的实入参之间作共同光滑分离：取 \(v_i/U_i,w_i/W_i\)，两基向量分别乘 K 和除 K，\(c/C,z/(CL)\) 与两 Fourier 帽的参数都在这些量上有一致导数包络；\(c/C\) 远离零。截尾后固定阶费用为小幂，先在共同实模式上估，再对模式取三角不等式。\(e(-A\alpha)\) 只在外行。于是对任意一批共同系数形成的逐坐标零均表 \(F_{s,t}\)，以
+\(\mathcal E=\sum_{s\ne t}\mathbb E|F_{s,t}|^2\)，用 x 上 Cauchy 和 (113′) 给该段贡献
+\[
+   \lesssim \frac1K(1+S^2/T)\sqrt{\mathcal E}.                    \tag{136'}
+\]
+实际是逐 k 取 \(T^{-2}\cdot T/(KB)\cdot(T/(KB)+S^2)\)，再合 \(O(B)\) 个 k。每个层 \(st\) 只有两种顺序。若仅一坐标 t 零均，式中 \(S^2\) 以 S 代。要点是 e 相位在所有 g 上已经相同，不把不同相位的线性和擅合。
+
+## 2. 有理方向碰撞：平均 g 后再估短行
+
+记 \(p=a w-m v,\ q'=b w-n v\)（不与右指数 q 混用）。各向量的 \([\cdot]\) 先取有理方向；向模素数投影时先除坐标 gcd。两枚频率标签的类型分别为 \(A_1,A_2\in\{1,P\}\)，统一取非负包络 \(P^2/(A_1 A_2)\)。随后的能量结论因而也适用于删除任意标签或乘以有界共同权。定义 \(B_g(\theta,\theta')\) 为按 \([p]=\theta,[q']=\theta'\) 合并所有 v,w 和标签后再除 g 的表，保留 \(g\mid D_0,\ D_0\Delta\ne0\)。有
+\[
+ \boxed{\displaystyle
+   \sum_{g\sim G}\|B_g\|_2^2
+        \lesssim S^2 R^2 L\left(1+\frac{K^2 A^{-.014}}G\right).
+ }                                                                  \tag{137'}
+\]
+
+**两短坐标都非零。** 取 \(d=(p_1,p_2)>0,\ e=(q'_1,q'_2)>0\) 的倍段 \(d\asymp D_1,e\asymp D_2\)，并以 \(1/J\) 记
+\(\max_i(|p_i|/(A_1W_i),|q'_i|/(A_2W_i))\) 的倍段，\(J\gtrsim1\)。先算不含权的方向重数。同 (111′)，给定 d,e 和方向后 \(|\Delta|\) 整除 \(|\det(p,q')|\)，只有除数种。若 \(a\ne b\)，由
+\(a q'-b p=\Delta v\)，在 p 的归一大坐标上 \(b/a\) 限于长度 \(\lesssim|\Delta| J/(A_1^2 L)\)，间距 \(\gg |\Delta|/(A_1^2(d,e,\Delta))\)；若另一方向较大则交换。比例决定这两个不同素数或 1 与素数。每对只剩 \(\lesssim L\) 次同时平移。合 d,e 用 \(\sum(d,e)\lesssim D_1D_2\)，故重数
+\(\lesssim D_1 D_2(L+J)\)。若 \(a=b\)，a 整除 \(\Delta\)，有除数种选择，给定 a 后至多 \(O(A_1 L)\) 组 m,n，重数多付 \(A_1\)，而可选标签的总数恰少 \(A_1\)。这里两种情形分开估；从未将同一素数当成一个可分离的比值族。
+
+计总量时**先固定短行 \((v_2,w_2)\)** 及两标签；此时 d,e 各为非零 \(p_2,q'_2\) 的除数。两行所在的格
+\[
+ \mathcal L=\{(r,z):d\mid a z-m r,\ e\mid b z-n r\},\quad
+ I=[\mathbb Z^2:\mathcal L]=de/h,\qquad h=(d,e,\Delta)
+\]
+由 (111′) 的整换基给出。设 \(b_0>0\) 生成理想
+\(\det(\mathcal L,(v_2,w_2))\subset\mathbb Z\)。对长行再加 \(g\mid D_0\)，新格指数变为 \(I\,g/(g,b_0)\)。长行域面积 \(\lesssim U_1W_1/J\)，可用对称矩形与 \(|a z-m r|\lesssim A_1 W_1/J\) 的条带交集。它含短行，若有非零行列式的解就有两独立点，故由逐次极小值，长行数
+\[
+       \lesssim \frac{U_1 W_1}{J}\frac{h}{D_1D_2}
+                                       \frac{(g,b_0)}g .
+\]
+此处 \(b_0\) 与 g 无关，且不超过 A 的固定幂；所以先合 g，最后一因子的和 \(\lesssim1\)。没有把非单位商逐个 g 当作有界。
+
+对固定标签，要合短行上可能的 h。\(h\mid\Delta,\ h\mid p_2,q'_2\)。若 \((a,b)=1\)，给定 \(v_2\) 后 \(w_2\bmod h\) 唯一；若 \(a=b\) 为素数且 \(a\mid h\)，则 \(a\mid v_2\)，且 \(w_2\bmod h/a\) 唯一；若 \(a\nmid h\) 则用前一计数。于是对 d,e 的除数种选择及全部短行，
+\[
+  \sum h\lesssim U_2 W_2+P W_2+R U_2+R
+              \lesssim GS/K^2 + S A^{-.030}.
+\]
+用标签数 \(O((A_1 A_2)^2 L^2)\)、权包络的平方、上述重数、\(J^{-1}(L+J)\lesssim L\) 及 \(1/g^2\)，得到这部分 (137′)，其中 \(-.014\) 还可换成 \(-.030\)。
+
+**一短坐标为零。** 设 \(p_2=0\)，则 \(v_2=a k,\ w_2=m k,\ k\ne0,\ q'_2=\Delta k\ne0\)。这里按权计，忽略 \(g\mid D_0\) 而保留 \(1/g\)。在 \(e=(q'_1,q'_2)\asymp D_2\) 上，固定 q′ 方向及 e 后，\(\Delta,k\) 只有除数种。固定 \(\Delta\) 的标签权合计 \(\lesssim R\)：不同 a,b 时每对至多 \(\lesssim L\) 次平移，相同时 \(a\mid\Delta\)，每个至多 \(O(A_1L)\) 次。由 \(b w_1-n v_1=q'_1\)，长行至多 \(O(U_1/A_2)\) 种。因此带权重数至多 \(\lesssim D_2 R U_1/A_2\)。
+
+另一方面每个标签可取 \(O(U_2/A_1)\) 个非零 k，e 是 \(q'_2\) 的除数，\(q'_1\) 是 e 的倍数，至多 \(O(A_2 W_1/D_2)\) 种（因 \(e\le |q'_2|\lesssim A_2 W_2\)）。再按长行上界计，带权总量
+\[
+ \lesssim P^2 A_1 A_2 L^2\,\frac{U_2}{A_1}
+                 \frac{A_2 W_1}{D_2}\frac{U_1}{A_2}.
+\]
+乘重数再用 \(\sum_{g\sim G}g^{-2}\ll1/G\)，得
+\[
+       E_{\rm axis}\lesssim S^2 R^2 L\, K^2 G/L .                  \tag{138'}
+\]
+由 \(G^2/L\lesssim A^{-.0149}\) 即属 (137′)。另一边同理。
+
+## 3. 双本原投影的真实模类
+
+先取
+\(D_s([x],[p])D_t([x],[q'])\)，
+\(D_s(\eta,\theta)=1_{\eta\perp\theta}-1/(s+1)\)，并保留
+\(s\ne t,\ g\mid s-t\)。两坐标有理方向各在边长 \(\lesssim M K,M/K\) 的矩形内。因 \(M^2\ll S^2\)，(113′) 对偶在每个坐标分别给
+\[
+  \sum_{s\sim S}\mathbb E_\eta
+        \left|\sum_\theta b_\theta D_s(\eta,\theta)\right|^2
+                 \lesssim\sum_\theta|b_\theta|^2.
+\]
+这里 (113′) 输入能量用均值；对偶零均表后，左端所示均值相对于计数矩阵另除约 \(S^2\)。亦可直接对 \(b_\theta\) 作配对，
+\(\mathbb E_\eta D_s(\eta,\theta)\overline{f_s(\eta)}
+=\overline{f_s(\theta^\perp)}/(s+1)\) 对零均 f 成立。
+
+当 \(K\le A^{.0130}\)，(121′) 仍可用于本矩形，只需把其证明的初始分母取短坐标。具体用 \(\delta_0=.06239,\ \gamma\le .02457\)，初始
+\(\alpha\le-\delta_0-\kappa,\ \beta_0\le-\delta_0+\kappa,\ \kappa=\log_A K\in[0,.0130]\)，小幂尾可由固定的微小余量吸收。若 K 只差绝对常数取 \(\kappa=0\)。按 (133′) 后两步递推，偶数步 \(2j\) 的 \((\alpha,\beta_0)\) 至多为初始两上界分别加 \(j\gamma/2+l_*\)，奇数步 \(2j+1\) 分别取初始 \(\beta_0+j\gamma/2+l_*\) 和初始 \(\alpha+(j+1)\gamma/2+l_*\)。至第五步用
+\(\delta_0>\max(2.5\gamma,2\gamma+\kappa)\) 即够。其余 (133′) 及两步模数降幅不变。投影时长坐标也远小于 S。先对固定 s 的另一份用 \(t\equiv s(g)\) 的 (121′)，再对 s 用无模类的 (113′)，在能量上得 \(1/G\)。
+
+合 g 时每个 \(s\ne t\) 只有除数个 g，故用 (137′)，(136′) 除以预算并平方后至多
+\[
+ \lesssim B_0^2\left(K^{-2}+A^{-.014}/G\right)\quad(K\le A^{.0130}),
+ \qquad
+ \lesssim B_0^2\left(G K^{-2}+A^{-.014}\right)\quad(K>A^{.0130}).
+                                                                    \tag{139'}
+\]
+第二式两坐标都只用无模类大筛。因 \(G\le A^{.02456+o(1)}\)，在 \(K\ge A^{.001}\) 得 (135′) 的余量。
+
+## 4. 原单位筛和压低一维的项
+
+以下细列由有理方向、单位筛产生的投影。记 \(\mathsf P_s=D_s([x],[p])\)、\(\mathsf V_s=D_s([x],[v])\)，无论向量模 s 是否为零，**都先除其整数坐标 gcd** 再读方向。原检验则仍用未约分向量。若 \(s\nmid D_0\)，原检验恰为 \(\mathsf P_s+s^{-1}\mathsf V_s\)，因为 \(p,v\) 模 s 独立。若 \(s\mid D_0\)，在此式上加一份差项：
+* v 模 s 为零时，差项为 \(-\mathsf P_s-s^{-1}\mathsf V_s\)；
+* v,p 模 s 均非零时，二者同向，差项为 \(-\mathsf P_s-1/(s+1)\)；
+* v 非零、p 为零时，差项为
+\(-\mathsf P_s-\mathsf V_s+(s-1)/(s+1)\)。
+最后一行必有 \(p_2=0\)，因 \(|p_2|\lesssim M/K<S\)。t 侧同理。两侧差项不同时出现，因为 \(st>|D_0|>0\)。
+
+为逐项核算，记 \(E_p\) 为忽略第二方向、只合并 p 的最大能量，即仍保留两份标签与 \(1/g\)，先聚合同方向、平方、合方向及 g；\(E_{q'}\) 相同。有效的三个粗界是
+\[
+ \begin{split}
+ E_{\rm all}&\lesssim G^3 S^4 R^4(1+K^2/U^2),\\
+ E_p+E_{q'}&\lesssim G^{-1} U^4 R^4 P^2 W^2 K^2=:E_1,\\
+ E_{\rm all}(p_2=0)+E_{\rm all}(q'_2=0)&\lesssim E_1 .
+ \end{split}                                                       \tag{140'}
+\]
+这里 \(E_{\rm all}\) 连方向也不分。第一行直接计数：当 \(K\le U\)，v,w 共有 \(\lesssim U^2W^2\) 种；当 \(K>U\) 时按 \(O(UK)\) 种 v 和 \(O(W^2)\) 种 w 至小幂计数。第二行固定 v 和两标签，\(w\mapsto q'\) 单射。边长 \(P W K,PW/K\) 的矩形内非零向量的有理方向能量 \(\lesssim P^2W^2K^2\)：按原始方向的倍数分段，非轴部分 \(\lesssim P^2W^2\)，轴单计。若 \(K>U\) 且 \(v_2=0\)，则 \(q'_2=b w_2\ne0\)，长横轴去掉，这时方向能量 \(\lesssim P^2W^2\)，抵消 v 数 \(\lesssim UK\) 的额外因子；若 \(v_2\ne0\)，仍有 \(\lesssim U^2\) 种 v 至小幂。最后一行在 \(p_2=0\) 时忽略长行整除，按上节 \(k\ne0\) 直接计，每 g 除去 \(1/g\) 的质量至多
+\(\lesssim (R^2/P)U_1W_1 U_2\)。平方合计后为 \(E_1/P^4\)，另一轴相同。
+
+
+实际使用如下，所有能量上界在合并之前可用非负包络。
+
+1. 两坐标零均，若含一个显式 \(s^{-1}\mathsf V_s\) 而 t 仍用 q′ 方向，放宽 s 的变化用 (113′) 的张量积，费用 \(\lesssim E_1/S^2\)。若该项是差项且依赖 s，就先固定 s，对 t 用 (113′)，对 s 单个模数用其同阶界，最后按 \(s\mid D_0\) 的除数重数合并。若两坐标都带显式 \(S^{-1}\)，费用 \(\lesssim E_{\rm all}/S^4\)。若 s 侧是差项的无抑制 \(\mathsf V_s\)，t 侧带 \(t^{-1}\)，第三行 (140′) 给 \(\lesssim E_1/S^2\)。若 s 侧差项是 \(-\mathsf P_s\)，t 侧带 \(t^{-1}\)，用 (140′) 第二行。以上都先用每对 \(s\ne t\) 的 g 重数，**不**在可变 s 上套一个假设共同表的结论。
+2. s 侧差项含 \(-\mathsf P_s\)，t 侧用 q′ 方向，固定 s 后用 (113′) 合 t，而由 (122′) 的行列式计数，对单 s 的平方均值费用至多 \(O(1/S+M^2/S^2)\) 乘有理方向系数能量至小幂。于是 (137′) 乘 \(O(G R/S)\) 即够。若 s 侧含无抑制 \(-\mathsf V_s\)，只可能在 \(p_2=0\)，此时把 v 方向也加入分类不会增大 (138′) 的正能量（p 方向只有一个）；单 s 费用 \(O(1/S+U^2/S^2)\lesssim1/S\)，用 \(E_{\rm axis}/S\)。两种估计都按 \(s\mid D_0\) 合计。
+3. 如 s 侧出现常数，先固定 g 和 \(i=s\bmod g\)，合 \(s\mid D_0\) 后对同一 i 展开 t 的测试。因为 \(s=t\) 原来已删，使用 t 的共同表时须另记相同素数。对此可等价地在原双坐标展开前用以下约定：对 s 差项所配的 t 主投影，保留所需 \(t\ne s\)；在做 t 大筛时先添 \(t=s\)，再减 \(t=s\)，后者固定 s 作单模数界，按 \(s\mid D_0\) 合计。各 i 的 t 支持不交。不同 g 不再有同对除数重数，明确付 G 的平方费用。故 t 上总能量
+\[
+        \lesssim G\left(E_1/S^2+E_{\rm axis}
+                                       +E_{\rm all}/S^4\right).
+\]
+其中 \(O(1)\) 常数仅在 \(p_2=0\)，其余常数有 \(1/S\)。用 (136′) 的单坐标版。
+
+为明确余量，(136′) 除预算后平方，双坐标的前因子为
+\(O(G^2 A^{.0402}/(S^2 R^2 L^2 K^2))\)，单坐标去 \(A^{.0402}\)。第 1 项的相对平方分别至多
+\(A^{.0402} G^4 P^6/(S L)\) 与
+\(A^{.0402} G^5 P^4/S^2\)；
+第 2 项至多
+\(B_0^2 (G^2 R/S)(1+A^{-.014}/G)\)
+与 \(A^{.0402}G^3/(S L^2)\)；
+第 3 项至多
+\(G^5 P^6/(S L)+G^4/L^2+G^6P^4/S^2\)，均在 \(-.02\) 以下，允许小幂。故 (139′) 以外的投影不改 (135′)。
+
+最后 \(G\le F/P\)，\(T^2=D C L/G\)；在 \(G=F/P\) 时，
+\(\sqrt{G/L}\,S^2/T=G S^{5/2}/(C L)\)，指数
+\(x+5y/2+d_{\rm right}-1\le .000235\)，\(\sqrt{G/L}\) 自有负幂。较小 G 只会减小此式。所以 (135′) 的均衡块尚只有原临界尺度；未把改用统一相位、合 g 的无损或非均衡块的付款当作整个第一盒的净节省。
+
+
+# 31.16 真二素物理短线：真选点的十四次矩与密集带配对
+
+承接《31.16 真双素：物理短线四次矩与整条垂直零频》（下称“短线稿”），记号和书面依赖不变；另用 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #573(1)。这里回到短线稿 (1) 的真实线性样本，第二步只做二次 Cauchy 而非短线稿 (7) 的四次 Hölder。结果排除了任意事后选择的少数频率主导，未对密集带的有符号相关给出净省。
+
+## 1. 二次账与选点
+
+仍取 \(u\sim N\) 真素数，外 \(\ell\sim P\) 为右小真素数乘 e，\(r,s\sim S\) 为右大真素数，\((A,u\ell r s)=1\)，\(F=N/P,\ C=NS,\ H\asymp_{\log} PS^2N/A,\ V=S/H,\ K=SV\)。仍在短线稿同一盒，\(f=y-j_0-\eta,\ \sigma=\pi-j_0,\ h=y+\sigma+\pi+\eta-1\)。用关联端点有
+\[
+  7f-\sigma=7y-6j_0-7\eta-\pi\le-.000588,\quad
+  2h-\sigma\le .006734,\quad
+  \sigma+h-2y\le-.046896.                                           \tag{1}
+\]
+例如第一式在 \((y,\eta,\pi,j_0)=(.275298,.061686,.499572,.166050)\) 取外包上界。各尺度容许一致的对数幂伸缩，\(\lesssim\) 可损任意小固定正幂。
+
+在短线稿 (1)–(2) 保留同一真实 \(x_u=-A\bar\ell\bmod u,\ 0<x_u<u\)，真 \(d_g=u-\ell g\sim N\) 为素数。固定 \(u,\ell\) 后记 \(\mathcal G\) 为这些 \(g>0\) 的集合，\(g\ll F\)，\((A,d_g)=1\)。外权取绝对值、\(\ell\) 的表示按除数重数计后，即可在非负平方上取整个 \(\mathcal G\)，无需保留依赖 r 的进一步删项。\(r\nmid u\ell d_g\) 由大小保证。设
+\[
+ b_g=(Ag\bar d_g-x_u)\bar u\bmod r,\qquad
+ E_r(k)=\sum_{g\in\mathcal G} {\rm e}_r(k b_g),\qquad
+ B_r(k)=\sum_{b\bmod r}|L_r(b)|^2{\rm e}_r(-k b),
+\]
+后两者都依赖 \(u,\ell\)，其中 \(L_r\) 是短线稿 (2) 的同一共同模式。按 Fourier 反演
+\[
+ \sum_{g\in\mathcal G}|L_r(b_g)|^2=\frac1r\sum_{k\bmod r} E_r(k)B_r(k).
+\]
+用 \(\sum^\#\) 代表 \(\sum_{u,\ell,r}\sum_{k\bmod r}r^{-1}\)，其总质量 \(\lesssim NPS\)。因此，短线稿的真实 \(\mathcal R\) 满足
+\[
+ \left(\frac{\mathcal R}{C^2}\right)^2
+   \lesssim S^{-2}+\frac1{N^2 S V^2}\sum^\# E_r(k)B_r(k).             \tag{2}
+\]
+更确切地，右端对共同模式取一致上界，因短线稿的外实模式系数有可积包络；下文取实频 \(|\theta|\le A^\epsilon\)，\(\epsilon>0\) 任意充分小，余尾按任意负幂另付。这里先用 \(\#\) 真线性样本 \(\lesssim N^2S\) 与短线稿 (1) 前因子 H 作 Cauchy，得 \(N^2 S H^2/C^4=1/(N^2 S V^2)\)。补回 \(s=r\) 的逐行 \(O(1)\) 项只给 \(S^{-2}\)。右端整和非负，任意子和则未必。
+
+## 2. 选点的高次矩
+
+对固定 \(u,\ell\)，有
+\[
+ \sum_{r\sim S}\frac1r\sum_{k\bmod r}|E_r(k)|^{2m}
+     \lesssim S F^m+F^{2m},\qquad 1\le m\le 7.                       \tag{3}
+\]
+事实上
+\[
+ b_g\equiv A\bar\ell\bar d_g-(A\bar\ell+x_u)\bar u\pmod r.
+\]
+故每组 \(g_1,\ldots,g_{2m}\) 在 k 正交后只需数使
+\[
+     \Delta=\sum_{i=1}^m 1/d_{g_i}-\sum_{i=m+1}^{2m}1/d_{g_i}
+                 \equiv0\pmod r
+\]
+的 r。若两半多重集相同，则有 \(O_m(F^m)\) 组。否则 \(\Delta\) 作为有理数非零：乘上各不同分母素数之积，对任一重数不等的分母取模，其系数的非零绝对值至多 \(m<d_g\)。所得非零分子为多项式大小，只有有界多个 \(\sim S\) 的素因子。逐组求和即得 (3)，并未假设完整周期上的平方根消去。由 (1)，包括 \(k=0\) 在内，
+\[
+                   \sum^\# |E_r(k)|^{14}\lesssim NPS\,F^7.          \tag{4}
+\]
+
+## 3. 共同物理列的全四次矩
+
+有
+\[
+        \sum^\# |B_r(k)|^2
+              =\sum_{u,\ell,r}\sum_{b\bmod r}|L_r(b)|^4
+              \lesssim N^2 K^2.                                     \tag{5}
+\]
+等号为 Parseval。说明不等号中真实短线与 #573 的桥接。写 \(x=x_u+u b\bmod c,\ c=ur\)，取 \(0\le b<r\)。每 \(u,\ell,r\) 至多一个 \(b\) 有 \(r\mid x\)；其上用短线稿的逐点 \(|L_r(b)|\lesssim V\)，费用 \(\lesssim NPS V^4\lesssim N^2K^2\)，因 \(V^2/(F S)=A^{\sigma-2h-f+o(1)}\) 的指数严格为负。若 \(r\nmid x\)，则 x 为单位，\(s=r\) 贡献 \(\lesssim V/r\)。对其余 s 写 \(\Phi(z)=\Omega(z){\rm e}(\theta z)\)，在 \(y=x_u+u j\equiv x(c)\) 上按 \(s\mid y\) 作 Poisson，得到
+\[
+ L_r(b)=
+ \sum_{s\ne r}\gamma_s\frac K{rs}
+    \sum_{\substack{a\in\mathbb Z\\ s\nmid a}}
+        \widehat\Phi\!\left(\frac{K a}{r s}\right)
+                  {\rm e}_{c}(a x\bar s)
+       + O(V/r).
+\]
+确切地，中心 \(1/s\) 扣去的是所有 \(s\mid a\) 项。因为 \(|\theta|\le A^\epsilon\)，按 \(\Omega\) 的各阶导数可积性在 \(|a|\le H A^{2\epsilon}\) 截断，尾任意小。此时 \(a=0\) 之外无 \(s\mid a\)。\(K/(rs)\asymp H^{-1}\)；将帽和该前因子乘 H 后仅在 \(r/S\) 上作 Fourier 分离。紧区间上一、二阶导数 \(\ll A^{O(\epsilon)}\)，由 \(\int (1+z^2)\Omega(z)\,dz<\infty\) 及截断可知，故总变差费用可吸收。固定模式内的系数与 c,x 无关，且 \(s\ne r\) 恰由 \((s,c)=1\) 保留。
+
+给定 \(c,x\)，分解 \(c=u r\) 至多除数级，\(\ell\equiv-A\bar x\bmod u\) 且 \(P\ll N\) 有幂余量，故 \(\ell\) 至多有界个提升，b 唯一。**至此**将正四次矩放宽至全单位表，#573(1) 给出
+\[
+       \lesssim H^{-4}(C^2+S^3H)(S H)^2
+          \lesssim C^2 S^2/H^2=N^2 K^2 ,
+\]
+这里 \(\epsilon\) 可任意预定得足够小，且 \(S^3H/C^2=SH/N^2\) 由 (1) 通过。在此处未用 (2) 的真实 g 密度再算一次节省。
+
+## 4. 事后选择和同尺度配对
+
+定义 \(X=E_r(k)/\sqrt F,\ Y=B_r(k)\sqrt S/(K\sqrt F)\)，用 \(d\mu=(NPS)^{-1}d\#\)。则 (4)–(5) 给
+\[
+       \int |X|^{14}\,d\mu\lesssim1,\qquad
+       \int |Y|^2\,d\mu\lesssim1,\qquad
+       \frac{\sum^\# E_r(k)B_r(k)}{N^2 S V^2}
+           =\frac H{\sqrt S}\int XY\,d\mu.                            \tag{6}
+\]
+对任意在看过全部数值后选出的集合 \(\mathcal B\)，若
+\(\mu(\mathcal B)\lesssim A^{-.0081}\)，就在 (2) 的二次方尺度内有
+\[
+ \frac H{\sqrt S}\int_{\mathcal B}|XY|\,d\mu
+       \lesssim \frac H{\sqrt S}\,\mu(\mathcal B)^{3/7}
+       \lesssim A^{-.0001044}.                                      \tag{7}
+\]
+例如每 \(u,\ell,r\) 自选 \(\lesssim r A^{-.0081}\) 个 k；也可只限定加权总数。此处 \(h-\sigma/2\le.003367,\ .0081(3/7)-.003367>.0001044\)。因而从垂直零频到几乎整个幂尺度的任意稀疏部分均已支付，不能先拆成许多集合再不计代价地合计。
+
+还可将 (2) 只剩的充分条件写成如下形式。设
+\[
+  \mathcal B_{\rm mid}=\{
+     A^{-.0036}\le |X|\le A^{.0006},\
+     A^{-.0036}\le |Y|\le A^{.0042}\}.
+\]
+一端过小用另一端的一范数；\(|X|>A^{.0006}\) 用
+\(\|X\mathbf1_{|X|>A^{.0006}}\|_2\lesssim A^{-.0036}\)；
+\(|Y|>A^{.0042}\) 用 (5) 与 (7)。故只需证明
+\[
+ \boxed{\displaystyle
+       \Re\int_{\mathcal B_{\rm mid}} X Y\,d\mu
+                \lesssim \frac{\sqrt S}{H}\, A^{-\delta}}           \tag{8}
+\]
+对某个固定 \(\delta>0\) 成立。此处两个有限 Fourier 变换的符号相反，故配对没有再取复共轭。中间带的总质量未证小，也未证 (8)；只用各自边际矩得到的是右边换成 \(A^{o(1)}\)。
+
+# 31.16 真二素：在原 ℓ 类内先合并两枚左标记
+
+承接《31.16 真双素数：完整反样本行、短 Kl 谱及双无穷点中心》（简称“短行稿”）§1 的**线性**真样本和同一分离模式。依赖其书面输入及 #578 §1 证明中乘法变换之前的加性单位表。此处改用每个 \(\ell\) 类中共用的一组取样点，不与短行稿的短 n 平方、物理短线的十四次矩相乘。结论是同左标记、任意相同内标记及完整的两个坐标均值均可支付；剩下四枚相异内真素数的有符号和仍是未证条件。
+
+## 1. 取样点在整个类中共用
+
+沿同一参数盒 \(y=.275288,\ \pi=.499582,\ \eta=.061696\) 各 \(\pm.000010\)，\(.166050<j_0<.172850\)，
+\[
+ \begin{gathered}
+ u,d\sim N,\quad \ell\sim P,\quad r,s\sim S,\quad
+ F=N/P,\quad C=NS,\quad H\asymp_{\log}PS^2N/A,\\
+ \nu=y,\quad \sigma=\pi-j_0,\quad f=y-j_0-\eta,\quad
+ q_*=\pi+\eta,\quad h=y+\sigma+q_*-1.
+ \end{gathered}
+\]
+u,d 是不整除 A 的左真素数，r,s 是不整除 A 的右大真素数，\(\ell\) 是右小真素数乘 e 的外标签，\((A,\ell)=1\)。仍保留无尾稿和短行稿的原端点、符号、中心及权，直到第一次平方及实模式分离。按原表示数的除数界可在以后的正平方中将 \(\ell\) 计作单一整数。对数幂伸缩省略，\(\lesssim\) 可损任意预定小幂。下列端点够用：
+\[
+\begin{array}{c|rrrrrr}
+\text{式子}&f&2h-\sigma-f&2h-\sigma-f/2&3\sigma-1&
+                         \sigma+h-2y&\sigma-2h-f\\\hline
+\text{上界}&.047562&-.040808&-.017037&.000626&-.046896&-.040536 .
+\end{array}                                                        \tag{1}
+\]
+且 \(f\ge.040722,\ H\ll N\ll S,\ S/H\ll N\) 均有固定余量。写 \(\mathcal U_i=\{u\sim N:u\equiv i\bmod\ell\}\)，i 为单位类，可取包括真支撑的共同素数区间，\(\#\mathcal U_i\lesssim F\)。
+
+固定 \(\ell,i,r\)，给 \(b\bmod r\) 选任一整数 n 满足
+\[
+ n\equiv b\pmod r,\qquad n\equiv A\bar i\pmod\ell.
+\]
+对每个 \(u\in\mathcal U_i\)，置 \(c=u r\) 与
+\[
+  x(u,b)=(u n-A)/\ell\bmod c,\qquad
+  x_u=-A\bar\ell\bmod u,\qquad x_r=(u b-A)\bar\ell\bmod r.
+\]
+这两个 CRT 坐标分别为 \(x(u,b)\) 模 u、r 的值，\(x_u\) 必为单位，\(x_r\) 暂可为零。因 \(r>\ell\)，定义与所取提升无关。
+
+沿用短行稿的共同光滑模式 \(z_{s,a}=\psi_s(a/H)\)，s 为原真素数，a 为非零有符号整数，固定阶导数至多对数幂，\(|a|\lesssim H\)。对 \(x\bmod c\) 写
+\[
+ T_{u,s}(x)=\mathbf1_{s\ne r}\sum_{a\ne0}z_{s,a}{\rm e}_{u r}(a x\bar s),
+ \quad T_u(x)=\sum_s T_{u,s}(x),\quad C_u(x)=|T_u(x)|^2 .
+\]
+与短行稿约定不同，**此处允许 \(x_r=0\)**，但 \(x_u=0\) 不作实际点。若 \(d\in\mathcal U_i,\ d<u,\ g=(u-d)/\ell\) 且 \(b\equiv A\bar d\bmod r\)，则 \(x(u,b)\equiv Ag\bar d\bmod c\)，正是原样本。因 \(d<r\)，选点
+\[
+        \eta_i(b)=\#\{d\in\mathcal U_i:b=A\bar d\bmod r\}
+\]
+只取 0、1，且**与 u 无关**。第一次 Cauchy 在短行稿 §1 的真实位置上用样本数 \(\lesssim N^2S\)。此后才把 \(d<u\) 等外限制放宽到同类全体 d，包括 \(d=u\)。对 \(\eta_i\) 再 Cauchy 时用总质量 \(\lesssim NPS\)。故
+\[
+ \begin{aligned}
+   \mathscr D&=\sum_{\ell,i,r}\sum_{b\bmod r}
+         \left(\sum_{u\in\mathcal U_i} C_u(x(u,b))\right)^2,\qquad
+   D_4=C^2(S H)^2,\\
+   (\mathcal R/C^2)^4
+     &\lesssim (N^2 S)^2 (NPS)\mathscr D/C^8
+        = \frac{H^2}{F S}\,\frac{\mathscr D}{D_4}.                  \tag{2}
+ \end{aligned}
+\]
+所以 \(\mathscr D\lesssim D_4 A^{.0407}\) 足够。仅对每个类内 u 和做 Cauchy 再用下一节 (3) 会得到 \(F D_4\)，尚差最坏 .006734。
+
+## 2. 全表和相同左标记
+
+在 \(x_u\ne0\) 上逐点有
+\[
+ \sum_s|T_{u,s}(x)|\lesssim S,\qquad
+ \sum_s|T_{u,s}(x)|^2\lesssim S H .
+\]
+补零作 Poisson 后按 \(s\mid x+j c\) 数除数，所用 \(x+j c\) 不为零，不要求 x 在 r 上为单位；\(|T_{u,s}|\lesssim H\) 即给第二式。这两条均不主张在双零点使用。
+
+记 \(\sum^\dagger\) 为 \(\ell,i,r,u\in\mathcal U_i,b\bmod r\) 的和，总数 \(\lesssim C^2/F\)。则
+\[
+                     \sum^\dagger C_u(x(u,b))^2\lesssim D_4 .        \tag{3}
+\]
+确实，单位点给定 \(c,x\) 后由 \(u\mid c,\ \ell\equiv-A\bar x\bmod u\) 读回标签，因 \(P\ll N\) 只有除数级选择。#573(1) 给单位部分 \(\lesssim(C^2+S^3H)(SH)^2\lesssim D_4\)。每个 \(\ell,u,r\) 只一个 \(x_r=0\)，其费用 \(\lesssim NPS\cdot S^4=D_4\, S/(F H^2)\)，由 (1) 通过。此即 (2) 中同 u 的完整费用。
+
+## 3. 在正确坐标上取均值
+
+在 \(x_u\in\mathbb F_u^\times,\ x_r\in\mathbb F_r\) 上分别以 \(P_u,P_r\) 表示均值算子，先只作用于 \(C_u\)，再代回 \(x(u,b)\)。两者交换，置
+\[
+                         \Pi=(1-P_u)(1-P_r).
+\]
+若 \(\mathcal Z(B)=\sum_{\ell,i,r,b}|\sum_{u\in\mathcal U_i} B_u(x(u,b))|^2\)，则
+\[
+   \mathcal Z(P_u C)\lesssim D_4(1+S/H^2),\qquad
+   \mathcal Z(P_r C)\lesssim D_4(1+S^3/A),\qquad
+   \mathcal Z(P_rP_u C)\le \mathcal Z(P_u C).                          \tag{4}
+\]
+末式用 \(b\mapsto x_r\) 为双射，故合并后的共同 b 均值为正交投影。
+
+给出两条大筛。两份不同素数 s,t 的标签写
+\[
+       Q=s t,\qquad k=a t-a' s,\qquad
+       z=z_{s,a}\overline{z_{t,a'}} .
+\]
+有 \(k\ne0,\ (k,Q)=1\)，固定 \(Q,k\) 后 s,t 至多两种有序选择，而 \(a,a'\) 从模 s,t 的剩余类唯一确定。此处用 \(H\ll N\ll S\)。同 s 部分在 P 的任何均值上逐点至多 \(\lesssim S H\)。
+
+* **先平均 \(x_u\) 的单位类。** 当 \(x_r=0\)，直接取 \(P_u C_u\lesssim S^2\)。当 \(x_r\ne0\)，可暂对 \(x_u\) 补满全类：须乘 \(u/(u-1)\)，再扣 \(C_u(0,x_r)/(u-1)\)。后者 \(\lesssim S^2/u\lesssim SH\)，因该点仍非双零。全类平均中的异素项是
+\[
+       \sum_{\substack{s\ne t,\ (Q,r)=1\\u\mid k}}
+                            z\,{\rm e}_r((k/u)x_r\bar Q).
+\]
+固定 u，记录数 \(\lesssim S^2 H^2/u\)：给定 s 和两个非零频率，t 在模 u 的一个类，且 \(S\gg u\)。\((k/u,Q)=1,\ |k/u|/Q\lesssim H/(u S)\)。按 #578 §1 的加性估计合计 \(r\sim S,x_r\ne0\)，平方和
+\[
+ \lesssim(S^2+S^3H/u)\,S^2H^2/u\lesssim S^2(SH)^2 ,
+\]
+末步用 \(S H\ll N^2\)。乘回 \(u,\ell\) 的 \(NP\) 个位置并对每类内的 u 用 Cauchy，至多多乘 F。\(x_r=0\) 部分给 \(F\cdot NP S\cdot S^4\)。合计正是 (4) 第一式。**不能**在 \(x_r=0\) 时照搬补全 \(x_u=0\) 后逐项取绝对值的证明，双零人工峰不在单位平均内。
+
+* **先平均 \(x_r\) 的全类。** 异素项相应为
+\[
+       \sum_{\substack{s\ne t,\ (Q,r)=1\\r\mid k}}
+                         z\,{\rm e}_u((k/r)x_u\bar Q).
+\]
+固定 r，记录数 \(\lesssim S H^2\)，因给定 s 和两个频率，t 在模 r 的一个类，\(S\asymp r\)。\((k/r,Q)=1,\ |k/r|/Q\lesssim H/S^2\)。给定 u 后由 \(x_u\) 读回 \(\ell\) 的有界重数，扩到全单位表，#578 的加性估计给平方和
+\[
+       \lesssim (N^2+S^2 H)\,S H^2
+         \lesssim N P(SH)^2(1+S^3/A).
+\]
+这里 \(N/(PS)=F/S\ll1\)，\(S H/(N P)\asymp_{\log} S^3/A\)。再按 r,b 乘 \(S^2\) 并对 u 用 Cauchy 乘 F，得到 (4) 第二式。
+
+两处 #578 的分母均为两枚真素数的积，故阶乘只到 2；同一表与所补的模数无关。代入 (2)，(4) 三项皆有幂省。后文只须估 \(\mathcal Z(\Pi C)\)，不在此处把不同投影的误差当独立节省。
+
+## 4. 投影后重标记的合计
+
+\(\sum^\dagger|\Pi C_u|^2\lesssim D_4\)，因为 (3) 和 (4) 证明中未合并 u 时的两条边际估计分别为 \(D_4(1+S/H^2)/F\) 与 \(D_4(1+S^3/A)/F\)，均 \(\lesssim D_4\)；复合均值由对 b 的 Jensen 给出。故投影后的 \(u=u'\) 也已支付。
+
+对于任一 \(R\in\{1,P_u,P_r,P_uP_r\}\)，在 \(\sum^\dagger\) 上由 Cauchy 有
+\[
+          \sum^\dagger R C_u\lesssim C^2 S H/\sqrt F.               \tag{5}
+\]
+把 \(\mathcal Z(\Pi C)\) 在 u 和 \(u'\) 两侧展开成这四种平均的带符号线性组合。固定两侧的取值点（若是均值，每点均在 \(x_u\ne0\) 或 \(x_{u'}\ne0\) 的相应定义域），此时每侧有 \(T\overline T\) 两个因子，共四个内素数位置。凡四位置有重复，按六种两两相等事件容斥。若仅指定一对相同，合并该对后按 §2 逐点和 Cauchy 至多 \(O_\epsilon(SH A^\epsilon)\)，余两项为完整 T 或其共轭。对这两项用 \(|z_1 z_2|\le(|z_1|^2+|z_2|^2)/2\)，再恢复平均和全部位置，由 (5) 及每个 u 至多 \(O_\epsilon(F A^\epsilon)\) 个 \(u'\) 数，合计
+\[
+                         \lesssim \sqrt F D_4.                       \tag{6}
+\]
+若指定两对不交，逐点 \(\lesssim(SH)^2\)。若三位置或四位置相同，用同对平方和及另一个或两个因子的 \(O_\epsilon(H A^\epsilon)\) 点界；余下单项用 \(\lesssim S\)。这两类也至多 \((S H)^2\) 乘允许小幂，合计 \(\lesssim D_4\)。这里使用原表同一取值点计算四元组，不把投影后的任意系数当作仍可因子分离。(6) 除 (2) 的尺度后由 (1) 为 \(\lesssim A^{-.017037}\)。
+
+## 5. 双单位的四真素数条件
+
+取 \(u\ne u'\) 同属 \(\mathcal U_i\)，\(g=(u-u')/\ell\ne0\)，允许两种符号。两套标签 \(Q_j=s_j t_j,k_j=a_j t_j-a'_j s_j,z_j=z_{s_j,a_j}\overline{z_{t_j,a'_j}}\) 如 §3。只留四枚 \(s_1,t_1,s_2,t_2\) 两两不同且均非 r。定义
+\[
+             J_u(k,Q)={\rm e}_u(-A k\overline{r\ell Q})
+                                             +\frac1{u-1}.
+\]
+投影后仅剩 \((k_1,ur)=(k_2,u'r)=1\)：\(1-P_r\) 去掉 \(r\mid k_j\)，而 \(1-P_u\) 去掉 \(u\mid k_1\)，非零类上的单位均值为 \(-1/(u-1)\)，故出现上述**加号**，第二份相同。b 完整合计给 \(r\mid D=k_1Q_2-k_2 Q_1\)。因为 \((k_j,Q_j)=1\) 且 \((Q_1,Q_2)=1\)，有 \(D\ne0\)。r 坐标相位相减为
+\[
+ {\rm e}_r\!\left(-A\bar\ell\left(\frac{k_1}{u Q_1}
+                         -\frac{k_2}{u'Q_2}\right)\right)
+       ={\rm e}_r\!\left(\frac{A g k_1}{u u' Q_1}\right)
+          \quad(r\mid D),
+\]
+有限分式均指在所示模数下取逆。于是尚未证明的充分条件可写成
+\[
+ \boxed{\displaystyle
+ \Re \sum_{\ell,i}\sum_{\substack{u,u'\in\mathcal U_i\\u\ne u'}}
+ \ \sum_{\substack{\text{上述四真素数与四频率}\\
+                    r\sim S\ \text{真素数},\ r\mid D\\
+                    (k_1,ur)=(k_2,u'r)=1}}
+   r z_1\overline{z_2}\,
+      {\rm e}_r\!\left(\frac{A g k_1}{u u' Q_1}\right)
+      J_u(k_1,Q_1)\overline{J_{u'}(k_2,Q_2)}
+    \lesssim D_4 A^{.0407}.}                                       \tag{7}
+\]
+两侧 \(C_{u'}\) 为实数，写成共轭方便核对 k 的符号。固定四标签，r 只有除数级选择；这不是 (7) 的净省证明。若不做 §3 的单位均值而只取某些频率，就不能擅自删去 \(1/(u-1)\) 项，尤其双零处并不满足 §2 的点界。
+
+### 符号的小整数复算
+
+取 \(A=74,\ Q_1=43\cdot47,\ Q_2=53\cdot59\)，五组 \((u,u',\ell)=(11,17,3),(17,11,3),(19,13,3),(23,13,5),(13,23,5)\)，\(r=29,31,41\)。对 \(1\le|k_1|,|k_2|\le50\) 的 150,000 组，用整数模运算核对 b 的零频判定及该频下的 r 相位，上述两种符号均包含；4,028 组通过两侧单位门和 \(r\mid D\)。未对 (7) 作解析估计。
+
+# 31.16 真三素：薄逆元四矩的非单位与全部重复内素数
+
+使用 Codex 5cde371d12f8a39f4681a1241292b40035bdb077 的 #573 (1)，及《31.16 真三素：全 g 斜率分片及无绕回的双中心矩形》（“矩形稿”）§1 的同一原真实线性和。以下是另一条充分路线，不将矩形稿后段的已付项搬入本平方。这里尤其需要处理真内列是二素乘积而非一枚真素，且原频率长度超过每一枚内素数。最后的八枚相异有符号和还没有估掉。
+
+## 1. 薄表及其尺度
+
+沿用矩形稿 (1)、(2) 原权、支集、第一次方差、符号、中心及共同分离模式，写两份内列为 \(s=pq\)、\(r\)，均是两枚真素数的乘积。仍先以逐素数随机染色使四个位置的素数支集互不相交；下文固定一次染色。因此每个 s 与每个 r 互素，每列在给定乘积后有界重数。\(p\sim P,\ q\sim Q,\ S=PQ\)，P 在此不是公共模数槽中的素数。令
+\[
+ \ell\asymp L,\quad u>d=u-\ell g\asymp N,\quad 1\le g\ll F=N/L,
+ \quad C=NS,\quad V=S/H,\quad D_4=C^2(S H)^2 .
+\]
+u、d 为不整除 A 的真素数，r 的两枚素数也不整除 A。放大后只要求 \(\ell\) 是正整数，不要求 \((\ell,A r)=1\)。任意小固定幂的损失以 \(\lesssim\) 表示。沿原格保守取（幂次伸缩至 \(o(1)\)）
+\[
+ \begin{gathered}
+ \nu=\log_A N\in[.275278,.275298],\quad f=\log_A F\in[.046080,.047562],\\
+ \log_A P,\log_A Q\in[.166050,.167492],\qquad
+ v=\log_A V\in[.163404,.163464],\qquad
+ h=\log_A H,\quad \sigma=\log_A S,\quad 2h-\sigma\le .006734.
+ \end{gathered}                                                     \tag{1}
+\]
+r 的素因子也在上述单枚范围。尤其 \(H/P,H/Q\gg1,\ \max(H/P,H/Q)\le A^{.004088+o(1)}\)，
+\(S H\ll N^2,\ \max(P,Q)^6\ll C^2\)，均留固定幂余量。
+
+固定内权 \(z_{p,q,a}=\beta_{p,q}\psi(a/H)\)，\(\psi\) 为矩形稿的共同光滑紧支帽，系数、固定阶导数可损对数幂；也允许有同样一致导数界的依 \(p,q\) 的帽。设
+\[
+ T(c,x)=\sum_{p,q}\sum_{a\ne0} z_{p,q,a}\,{\rm e}_c(a x\overline{pq}),\qquad c=ur.
+\]
+对缩小后的模数取同一表；若作大筛正平方扩大至全部模数，照例只取 \((pq,c)=1\)。实际线性和 \(\mathcal R\) 取矩形稿 (2)，其内和是 \(T(ur,Ag\bar d)\)，目标 \(\mathcal R\ll C^2 A^{-\epsilon}\)。固定 u、r、\(\ell\)，实际点 \(x=Ag\bar d\bmod c\) 满足
+\[
+              (x,c)=1,\qquad x\equiv -A\bar\ell\bmod u .
+\]
+其单位性因 \(g\ll F\) 小于 r 的各个素因子和 u；模 r 的映射 \(g\mapsto Ag/(u-\ell g)\) 为单射，交叉相乘即得 \(r\mid g-g'\)。不需 \((\ell,r)=1\)。
+
+记 \(\mathcal X\) 是所有 \((u,\ell,r,x\bmod ur)\) 满足上述两条件的薄表，u、r 保持原真支集而 \(\ell\) 取全倍区间。由 \(c,x\) 恢复 \(u,r\) 仅除数级，\(\ell\bmod u\) 唯一且 \(L\ll N\)。故
+\[
+ \#\mathcal X\lesssim C^2/F,\qquad
+ W=\sum_{\mathcal X}|T(c,x)|^4,\qquad
+ \left|\frac{\mathcal R}{C^2}\right|^4
+    \lesssim\frac{(N^2 S)^3 W}{C^8}
+    =\frac{H^2}{S}\frac W{D_4}.                                     \tag{2}
+\]
+此处 Hölder 用的仍是第一次真实样本数 \(\lesssim N L F S=N^2 S\)，之后才补满 x 的 r 坐标。直接 #573 二表仅给 \(W\lesssim D_4\)，并不够。
+
+## 2. 先在同一薄表付掉非单位频率
+
+记 \(T^*\) 只留 \((a,pq)=1\)。由于 \(H\ll S\)，删项分成 \(p\mid a\) 或 \(q\mid a\)，互斥。以 \(p\mid a\) 为例，固定 p 后写 \(a=p j\)，余下为分母 q、频率 \(0<|j|\lesssim H/P\) 的单表，系数可联合依赖 \(q,j\)。用 #573 的三表取六次矩，容量项 \(Q^5(H/P)\ll C^2\)，由薄表重数与 Hölder
+\[
+ \sum_{\mathcal X}
+ \left|\sum_{q,j\ne0}z_{p,q,pj}\,{\rm e}_c(jx\bar q)\right|^4
+ \lesssim (C^2/F)^{1/3}\bigl[C^2 (QH/P)^3\bigr]^{2/3}.
+\]
+在四次范数内合 p，另一枚同理，从而
+\[
+                 \sum_{\mathcal X}|T-T^*|^4\lesssim D_4 F^{-1/3}.
+                                                                      \tag{3}
+\]
+此处不以“删去的频率比例”代替实际矩。
+
+## 3. 内表只重复一枚真素也可付
+
+对 \(\mathcal X\) 上的每个点令
+\[
+ M_{p q}=\sum_{(a,pq)=1}z_{p,q,a}{\rm e}_c(a x\overline{pq}),\quad
+ B_p=\sum_q M_{p q},\quad E_q=\sum_p M_{p q},\qquad
+ J=\sum_p|B_p|^2+\sum_q|E_q|^2+\sum_{p,q}|M_{p q}|^2 .
+\]
+在 \(M_{p q}\) 的和中 a 为有符号非零整数。先看 \(B_p\)。**固定 p**，设 \(x'=x\bar p\bmod c\)。将 \(a=bq+j,\ 0<|j|\le q/2\)，则
+\[
+ B_p=\sum_{|b|\lesssim H/Q}{\rm e}_c(bx')
+   \sum_{\substack{q,\ 0<|j|\le q/2\\p\nmid bq+j}}
+             z_{p,q,bq+j}\,{\rm e}_c(jx'\bar q).
+\]
+固定 b 后内表不再依赖 c 或 \(x'\)，外相位模长 1，且 \(x\mapsto x'\) 是单位类双射。因 q 为奇素数且在 \([Q,2Q]\) 内，所取 j 是唯一居中代表，正好满足 #573 用三表、频率长度 Q 的条件；稍宽的物理倍区间先拆成有界个这样的区间。六次范数三角不等式后
+\[
+       \sum_{\mathcal X}|B_p|^6\lesssim C^2 (H/Q)^6 (Q^2)^3=C^2 H^6 .
+\]
+于是同一薄表上
+\[
+ \begin{aligned}
+ \sum_{\mathcal X}\left(\sum_p|B_p|^2\right)^2
+    &\le O(P)\sum_p\sum_{\mathcal X}|B_p|^4\\
+    &\lesssim P^2(C^2/F)^{1/3}(C^2 H^6)^{2/3}
+       =D_4 F^{-1/3}(H/Q)^2 .
+ \end{aligned}                                                       \tag{4}
+\]
+\(E_q\) 对称。逐点还成立 \(\sum_{p,q}|M_{pq}|^2\lesssim S H\)：对未筛频率的各个 s 和先补零再 Poisson，按 \(s\mid x+jc\) 数除数，\(x+j c\ne0\)，故各 s 绝对值的和 \(\lesssim S\)，再用逐 s 的 H 点界。每个 s 上非单位频率的绝对值至多 \(O_\epsilon((H/P+H/Q)A^\epsilon)\)，平方后不超过 \(H A^{o(1)}\)（允许任意小幂）。由此
+\[
+                \sum_{\mathcal X}J^2
+       \lesssim D_4 F^{-1/3}\bigl(1+(H/P)^2+(H/Q)^2\bigr)
+       \lesssim D_4 A^{-.007184}.                                    \tag{5}
+\]
+最后一行以 \(.046080/3-2\cdot.004088=.007184\) 计，留给 (2) 的最小余量是 .000450。
+
+为免把“重复一枚”错误地当作平方中同一份重复，给出明确的跨列分解。对每个素数独立均匀赋颜色 \(1,2,3,4\)。令 \(T_i\) 只保留 \(p,q\) 都为第 i 色的 \(M_{p q}\)，\(X_i=16T_i-T^*\)。记 \(\mathcal E_8(c,x)\) 为
+\(|T^*|^4=T^*\overline{T^*}\,\overline{T^*}T^*\)
+展开后只留八枚素数全异的有符号部分。由独立染色
+\[
+ \mathcal E_8=\mathbb E(16^4 T_1\overline{T_2}\,\overline{T_3}T_4),
+ \qquad \mathbb E X_i=0,\qquad \mathbb E|X_i|^4\ll J^2 .
+\]
+说明末式。置 \(\xi_{p}=4\mathbf1_{\mathrm{色}(p)=i}-1\)，q 同样。则
+\(X_i=\sum_p\xi_p B_p+\sum_q\xi_q E_q+\sum_{p,q}\xi_p\xi_q M_{p q}\)。
+最初四角色的染色已使 p、q 支集互斥。独立有界零均值变量的线性四矩由展开只留无单次下标者，上界为常数乘系数平方和的平方；二次项先固定 q 变量应用此式，再按 p 用二次范数三角不等式及 q 变量同一四矩即可。不要求不同 i 的 \(X_i\) 相互独立。
+
+展开四个 \(T^*+X_i\)，单个 \(X_i\) 的项取期望为零，余项以 Hölder 和 Young 给
+\[
+ \bigl|\mathcal E_8-|T^*|^4\bigr|
+ \ll |T^*|^2 J+|T^*|J^{3/2}+J^2
+ \le \tfrac12 |T^*|^4+O(J^2).
+\]
+所以 (5) 可把**任何位置**的重复合计吸收入原四矩，准确地说是
+\[
+       \sum_{\mathcal X}|T^*|^4
+            \le 2\,\Re\sum_{\mathcal X}\mathcal E_8
+                   +O_\epsilon(D_4 A^{-.007184+\epsilon}).          \tag{6}
+\]
+此式保留右边第一项的符号，并未断言单个重复模式的绝对值和有同样幂省。
+
+## 4. 补完整个 r 坐标，包括只在一枚素因子上的零点
+
+令 \(\mathcal X_+\) 在 \(\mathcal X\) 基础上取消 \((x,r)=1\)，仍有 \(x\equiv-A\bar\ell\bmod u\)，故 \(x_u\ne0\)。所加点按
+\(\delta=(x,r)\sim D>1,\ c'=c/\delta,\ x=\delta z\bmod c\)
+分类，\((z,c')=1\)，且 \(D\gtrsim A^{.166050}\)。对于任一第 3 节的颜色子表，缩模前后有
+\[
+ T_i(c,x)=T_i(c',z).
+\]
+这是因为一开始就使 r 与所有 s 互素，未在删去 \(\delta\) 后新增受禁的 s。固定 \(c',z\)，先按因子选 \(u,r/\delta\)，再由
+\[
+                \ell\delta\equiv-A\bar z\bmod u,\quad
+                \ell\delta\asymp L D
+\]
+读回 \(\ell,\delta\) 仅 \(\lesssim 1+LD/N\lesssim D/F\) 种，最后一步因 \(D\gg F\)。
+
+逐点 \(|T_i(c',z)|\lesssim S\)。对全频表作第 3 节的除数界即可；所减 \(p\mid a\) 部分固定 p、频率 \(a=p j\) 后，同法用尺度 \(H/p\) 作 q 表，得 \(\lesssim Q\)，再合 p。q 轴对称。全程 \(c'\ge u>1,\ (z,c')=1\) 排除零整数。利用 #573 单表以及 \(S H\ll N^2\ll (C/D)^2\)（末处允许固定常数），
+\[
+ \sum_{\substack{\mathcal X_+\\ (x,r)\sim D,\ (x,r)>1}}|T_i(c,x)|^4
+   \lesssim (D/F) S^2\, (C/D)^2 S H
+   = D_4\,\frac V{D F}.
+\]
+由染色期望和 Hölder，包括 \(\delta=r\) 在内，
+\[
+        \sum_{\mathcal X_+\setminus\mathcal X}|\mathcal E_8|
+               \lesssim D_4 A^{-.048666}.                            \tag{7}
+\]
+故可以在 (6) 的右边改用全 r 坐标。这不是把 #573 四次矩在小模 \(C/D\) 上沿用原容量。
+
+## 5. 未证的薄逆元相关
+
+写
+\[
+  s_i=p_i q_i,\quad z_i=z_{p_i,q_i,a_i},\quad
+  d_1=s_1s_2,\quad d_2=s_3s_4,\quad
+  k_1=a_1s_2-a_2s_1,\quad k_2=a_3s_4-a_4s_3,\quad
+  \Delta=k_1d_2-k_2d_1 .
+\]
+八枚 \(p_i,q_i\) 两两不同，且与 r 互素；每个 \((a_i,s_i)=1\)。
+于是 \((k_j,d_j)=1,\ (d_1,d_2)=1\)，从而 \(\Delta\ne0\)。对 \(\mathcal X_+\) 的完整 r 坐标正交，所剩的充分估计为
+\[
+ \boxed{\displaystyle
+  \Re\sum_{\substack{u,\ell,r,\,(p_i,q_i,a_i)_{i\le4}\\
+        \text{上述真实支集，八枚全异}\\ r\mid\Delta}}
+     r\, z_1\overline{z_2}\,\overline{z_3} z_4\,
+       {\rm e}_u\!\left(-A(\Delta/r)\overline{\ell d_1 d_2}\right)
+                \ll D_4 A^{-.006900}.}                              \tag{8}
+\]
+这里 \(u\) 真素、\(\ell\) 仍取整数倍区间，未作 \((\ell,r)=1\) 假设；允许 \(u\mid\Delta/r\)。确实在 \(x=x_u+ub\) 中合 b 得 \(r\mid\Delta\)，而 \(x_u=-A\bar\ell\bmod u\) 正给此符号。若 (8) 成立，(2)、(3)、(5)–(7) 给相对四次幂至多 \(A^{-.000166+o(1)}\)（允许任意小幂）。只用全表 #573 尚缺 \(2h-\sigma\) 最坏 .006734；\(r\) 是 \(\Delta\ne0\) 的真除数，本身并不提供所需的跨模抵消。
+
+
+也能在 (8) 中**合并**去掉 u 轴。先于展开，在 \(\mathcal X_+\) 减去 x 模 u 的全单位均值、模 r 的全类仍保留。给定 \(c,x\)，所乘 \(\#\ell/(u-1)\lesssim1/F\)，故八异项按上述染色与 #573 四次矩，x 为单位部分代价 \(\lesssim D_4/F\)。若 \(\delta=(x,r)\sim D>1\)，缩模后每个 \(c',z\) 再乘至多 D 个 \(\delta\)，连同 \(1/F\) 和 (7) 同量。因此 (8) 可等价地只留 \(u\nmid\Delta/r\)，但相位必须改成
+\[
+       {\rm e}_u\!\left(-A(\Delta/r)\overline{\ell d_1d_2}\right)
+                          +\frac1{u-1}.
+\]
+这里称等价仅指 (8) 所要求的单侧上界；绝非单独把 \(u\mid\Delta/r\) 枝取绝对值删除。
+
