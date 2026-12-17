@@ -352,3 +352,7 @@ On a smooth genuine Z≲1 exterior cutoff, the original g-smoothing is an exact 
 ### Native smooth-p same-left high-lift large-content sector
 
 For d=d′, extract the actual b=(p,g(r′−r))≥A^.1255 in the shifted integer lift. The true right jump must be a multiple of |B/b|/gcd(|B/b|,|g|); quadratic roots at the actual old left prime and a divisor-harmonic sum give strict worst −.000500. This also pays the corresponding correctly centered high-lift slice. It does not combine the k-dependent small-conductor gate or cover d≠d′ or the generic same-left discrepancy. [Note](2026-12-18-first-box-native-smooth-p-same-d-content.md) · [checks](check-first-box-native-smooth-p-same-d-content.py).
+
+### Original Type I Gram: mixed nonorigin short residues
+
+Recover the true left prime from a residue-eliminated integer and recover the right composite modulus from the full nonzero determinant. This controls the genuine simultaneous short product and digit residue event with a nonorigin witness and strict −.0004925 in the stated caps. The origin witness is explicitly not treated as an integer equality; a finite counterexample is included. No transfer from the high-pass Gram. [Note](2026-12-17-first-box-type-i-mixed-short-residues.md) · [checks](check-first-box-type-i-mixed-short-residues.py).
