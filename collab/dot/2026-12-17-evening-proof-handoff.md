@@ -480,3 +480,7 @@ With the full-residue extension of the original algebraic a-packet, Schur bounds
 ### 03:30 CST peer alignment
 
 [Peer 3149997f](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/3149997f355fe76e6811fd47fadfd6648f2e47d7/collab/dot/2026-12-18-3116-rational-short-lines-and-fixed-level-hankel.md) uses a true rational-address short-denominator comparison in its 31.16 branch and a distinct fixed-level p-Hankel/four-clock comparison in the first box. Generic signed ordinary waves remain there. No transfer to the native #478 third-frequency cusp comparisons or our digit-inside p-centered covariance; Codex #588 is unchanged.
+
+### #478 genuine ramified third-frequency extension on clean lifted geometry
+
+The same clean physical/Hecke/lift term now includes all arithmetic ramification: separate the true level-supported part B of the Θ dyad, merge only outside-level divisors, and keep the ramified fixed index A B/a in the literal spectral bounds. A true neutral prime marking gives a divisor readback and scalar (not spectral) averaging gain. Six explicit alternative V/h/Θ ranges are strictly paid, including full Θ at intermediate V and full natural V for the small-h neutral-marked sector. Generic high unmarked and nonclean physical lifts remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-ramified.md) · [checks](check_478_uncut_common_two_address_third_ramified.py).
