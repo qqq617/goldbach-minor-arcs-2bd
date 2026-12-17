@@ -90,3 +90,6 @@ Checker: `python -B collab/dot/check_first_box_vaughan_right_split.py`.
 
 
 [Exact convolution and corner audit](check_first_box_vaughan_right_split.py).
+## 4. Exact simplification of the remaining Type I coefficient
+
+For the untreated range \(a<A^{.0005}\), both Vaughan cutoffs are inactive in \((\mu*\Lambda)(a)\) and in \(\mu_{\le U_0}(a)\). The log derivation of \(\mu*1={\bf1}_{\{1\}}\), together with \(\Lambda*1=\log\), gives \((\mu*\Lambda)(a)=-\mu(a)\log a\). Therefore the numerator in (3), divided by \(\log(a n_1)\), is exactly \(\mu(a)\). The unpaid original linear comparison can equivalently be written with the genuine truncated divisor weight \(\sum_{a\mid V,\ a<A^{.0005}}\mu(a)\) on the integer long factor, retaining the original \(\log(DV)\), windows, unit gates and full center. This identity removes no analytic error and does not bound the smooth-long remainder.
