@@ -424,3 +424,7 @@ For the clean passing lift e=g₀, δg₀>1 and actual |h|≤A^.006 g₀^(4/3) w
 ### #478 exact shifted resonance with a nontrivial neutral lift
 
 The same signed Λ=0 estimate extends to e<g₀ when cₖ=g₀/e divides the actual nonzero neutral ℓ. The character reduces to a smaller modulus but its original Poisson density does not change. Exact inclusion-exclusion preserves the remaining gcd condition on the signed matching residue. The same strict margin holds; cₖ not dividing ℓ and generic Λ≠0 remain unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-nonzero-extra-shift.md) · [checks](check_478_uncut_common_two_address_nonzero_extra_shift.py).
+
+### 03:00 CST peer alignment
+
+[Peer 0d0822d7](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/0d0822d7985a459c0694ef8f99470ffff974dab5/collab/dot/2026-12-18-3116-projective-and-physical-signed-kernels.md) preserves its own 31.16 Jacobi/projective determinant and first-box three-local centered physical kernels, paying common outer primes/one-principal and selected genuine response or ratio families. Dense signed complements there remain open. No budget transfers to #478 shifted neutral resonances, first-box auxiliary smooth p comparisons, or Type I direct W. Codex #588 is unchanged.
