@@ -46,3 +46,4 @@
 - [双局部 .266 带扩到小非单位 gcd](2026-12-17-478-native-holo-common-b-both-local-qb266-nonunit.md)。固定共享素数与准确 d AP 后，主非零频仍在同一模。小 a 两项最多损 .001，大 a 分支与真端点无新损失，最紧余量仍 .000373。大 gcd 由此前异常图另付；普通更高阶与其它实窗仍开。
 - Native J 独立共同数字图可以[支付实互反相位](2026-12-17-first-box-native-j-common-digit-arch-free.md)，再在 exact local address 图中[处理低有理高度的真子空间](2026-12-17-first-box-native-j-common-digit-low-rational-address.md)。K=A^.015 仅其自身正平方，不能删交叉；K=A^.010 连同对整个原纯表的交叉有 .00101375 余量。实际较高高度的同短标记入射仍未有负幂，不移用于 ordinary-y。
 - [共同 B 已付导子的实窗拼合](2026-12-17-478-native-holo-common-b-real-window-bridge.md)用完整 μ Fourier 精确反演定真实 m 档，不增加 ν 的代价；固定导数预算补真小几何与大几何过渡、极小行列式参数也独立付。没有提高任何既有导子上界，故普通双局部 q_b>.266 仍是有号主件。
+- [共同 B 真双局部带再延至 q_b≤A^.287](2026-12-17-478-native-holo-common-b-both-local-qb287.md)。大 a 的真 B 主长度先和整数端点分开，再在共同 h 表对非零乘积应用 Parseval；短于 p 的实际区间损失保留。含小非单位与实窗后最紧余量 .0006074，普通更高 q_b 仍开。
