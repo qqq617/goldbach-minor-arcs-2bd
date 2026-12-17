@@ -751,3 +751,4 @@
 - #478 [保留真实原层的稀疏固定指标 Maaß 界](2026-12-17-478-retained-r-maass-full-m-sparse-fixed-a.md)以固定层外指标与短 AP 序列的同尖点正谱范数，替代同一比较的 42 阶矩。在既定 Dirichlet GRH、a=1、\(G\ge A^{.026},z\gtrsim A^{-.001}\) 下，完整真实 m 的本原 AP 导子范围由 \(d\le A^{.0015}\) 扩至 \(d\le A^{.0037}\)；其余关联区域见十行角点表。较高导子、一般 a、条件外的两阶段偶首项及全 #478 均不随之付款。
 - [平衡 dyadic 单项的 Kloosterman 分数转折估计](2026-12-17-pascadi-singleton-dyadic-transition.md)在 Pascadi v1 除数互反中保留分离实相位，消去平衡两段的单个转折损失；\(|\vartheta|\asymp X^2\) 时得 \(X^{-1/16+\epsilon}\) 相对节省。第一盒实际四素数权和乘子仍不满足独立系数条件，这一步不计为第一盒原权估计。
 - 原 J 的[平滑倒数窄带低频和有效同类](2026-12-16-first-box-native-j-ridge-low-h-local-equalities.md)在同一有号式内付 \(0<|h|\le H A^{.005}\) 及两局部任一有效类相等，低频最紧余量 .0008975；零频按旧正性另付。两局部有效类皆异的大 h 有号协方差仍需原 .007785 的平方节省。
+- 上述独立工具的[前缀和超转折补充](2026-12-17-pascadi-singleton-prefix-transition.md)保留真实 Bessel 尺度，再分离两道互反实相位；前缀 \(|\vartheta|\lesssim X^2\) 有相对 \(X^{-1/40+\epsilon}\) 节省。有序平衡两段允许 \(|\vartheta|\lesssim X^{2+\eta}\)、\(\eta<2/9\)；交换方向范围较窄。未联到第一盒原权。
