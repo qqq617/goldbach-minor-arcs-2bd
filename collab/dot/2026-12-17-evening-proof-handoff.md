@@ -684,3 +684,11 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒短窗：真实 g 大响应的线性范围
 
 [十阶矩](FirstBoxFactoredEllHighResponse.md)与[有理分母检查](check_first_box_ell_high_response.py)对原合成辅助模数用 G⁹<p 把十个真逆元的同余转成有理恒等，最高素幂至少两次出现。真实大响应 |H_p|≥A^.002√G 严格控制，余量 .000290。该线性分解不叠加到较早的位移二次能量掩膜；平响应仍开。
+
+### #478 中性 Poisson 前：原大内部除数片整块已付
+
+[原地址计数](2026-12-17-478-native-holo-uncut-common-two-address-pre-neutral-large-internal-d.md)与[精确检查](check_478_uncut_common_two_address_pre_neutral_large_internal_d.py)在固定真 k 和内部 d、任何 Θ/ℓ/ν 筛选之前，用两个非零实际整除数恢复 J 和 t₂。真归一化成本 H_flat/d；log_A d≥log_A H_flat+.003100 的整个原片有严格余量 .000058。这不单独控制事后任意谱子项，和已有小 d 结果合并时必须逐项核对原零频与角色分支。
+
+### 第一盒真一个放大因子整除商的区间
+
+[单因子短商](2026-12-17-first-box-reciprocal-one-mark.md)与[检查](check-first-box-reciprocal-one-mark.py)在原普通异放大因子的同一双 Poisson 比较中支付恰一真实放大素数整除 m、且非零 |m/a|≤A^.027（及对称支）。实际共同层上的 Bézout 与原中心化因子记录给出 .000970 余量；长约化商和两者都不整除的一般商仍开。
