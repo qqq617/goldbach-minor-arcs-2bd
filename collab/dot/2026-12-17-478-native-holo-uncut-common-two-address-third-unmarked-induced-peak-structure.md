@@ -21,7 +21,7 @@ Both divisions in θ follow from the actual join. Its units at all four true pri
 
 In a Poincaré seed of the induced proof the smooth cutoff \(h_{\rm test}(|m|\theta y)\), scalar \(|m\theta|^{-1/2}\), and arch weights on the original m dyad are smooth after freezing Θ and y. For each fixed real test mode and sign collect these and the last smooth factor of (1) into \(H_{\Theta,y}(m/L_\nu)\). All m dependence now consists of this **smooth compact hat** and a single genuine additive phase. The statement uses the entire ν dyad of the exact unmarked comparison; it does not move a new \((\nu,L)\) restriction, prior signed ν mask, or a hard phase cutoff through Poisson. The ν dyad is nonzero, so a sign is taken in the original compact hat. The tail estimates below use their actual smooth derivative constants; for a fixed bounded arch mode they are uniform.
 
-Put \(g_j=(j,K),\ K_j=K/g_j,\ j'=j/g_j\), so \(j'\) is a unit modulo \(K_j\), even if j shares a prime of the original k₀ outside the actual artificial modulus. For the actual exterior α define \(v_\alpha=\rho+\alpha K/c_E\). At fixed Θ, y and α the seed before Poisson is a multiple independent of m times the exact identity
+Put \(g_j=(j,K),\ K_j=K/g_j,\ j'=j/g_j\), so \(j'\) is a unit modulo \(K_j\), even if j shares a prime of the original \(k_0\) outside the actual artificial modulus. The original Gauss variable \(\alpha\) has \(v_\alpha=\rho+\alpha K/c_E\) modulo K. After reducing the j multiplier, the residue in (2) is precisely \(j'v_\alpha\bmod K_j\). Equivalently reindex \(\alpha\mapsto g_j\alpha\bmod c_E\) (a permutation since \(j\) is \(c_E\)-unit), retain the fixed character phase from this reindexing, and use \(v_\alpha=\rho+\alpha K_j/c_E\) in the reduced modulus. There is no direct replacement of \(K/c_E\) by \(K_j/c_E\) with the original α left unchanged. At fixed Θ, y and the consistent α label the seed before Poisson is a multiple independent of m times the exact identity
 \[
 \begin{split}
  &\sum_{m\in\mathbb Z}H_{\Theta,y}(m/L_\nu)
@@ -37,7 +37,7 @@ The exact peak addresses in (2) are
                   x_0=A/D,\qquad
  D=K_j\theta,\quad A=\epsilon(K_j t-j'v_\alpha)\in\mathbb Z. \tag{3}
 \]
-On a fixed peak window of normalized Fourier width U, its x half-width is \(U/(L_\nu\theta)\). All A lie in a fixed unit class modulo \(K_{\rm com}=(K_j,K/c_E)\) for given ε and exterior tags; indeed the α term vanishes at that modulus and \(\rho,j'\) are units. For \(c_E=1\), the full class modulo \(K_j\) is fixed. We may keep (3) unreduced; \((A,D)\) can still be nontrivial at other primes. A pair has common denominator gcd \(K_j(\theta,\theta')\), not K alone. Coincident α residues after reduction to \(K_j\) are summed with their actual phases, not declared independent new centers.
+On a fixed peak window of normalized Fourier width U, its x half-width is \(U/(L_\nu\theta)\). All A lie in a fixed unit class modulo \(K_{\rm com}=K_j/c_E\), because the original \(K/c_E=g_jK_j/c_E\) factor vanishes at that modulus and \(\rho,j'\) are units. For \(c_E=1\), the full class modulo \(K_j\) is fixed. We may keep (3) unreduced; \((A,D)\) can still be nontrivial at other primes. A pair has common denominator gcd \(K_j(\theta,\theta')\), not K alone. The preceding exact α reindexing keeps the signed character factors; after it the α-to-residue map modulo \(K_j\) is injective for a fixed \(\epsilon\).
 
 ## 2. Relative matrix at two actual peaks
 
