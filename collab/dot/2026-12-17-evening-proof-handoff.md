@@ -455,7 +455,7 @@ In the actual expansion of the positive (p,k)=1 gate, rescale p=a q and k=a j. T
 
 ### #478 true third Poisson on simultaneous nonzero digit and shifted neutral modes
 
-Freeze the actual neutral lift class, then complete the real adjacent J′ progression with its original unit coset. Exact restricted composite Kloosterman and Ramanujan means pay all third ν=0 (even with crossed prime factors of J₁) and nonzero effective u|ν|≤V* when H V*≤√J₀ A^−.006. Both original h and shifted ℓ may already be nonzero. The ordinary high third-frequency spectrum remains unproved. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-poisson.md) · [checks](check_478_uncut_common_two_address_third_poisson.py).
+On the verified c=1 specialization, complete the real adjacent J′ progression with its original unit coset. Exact Kloosterman/Ramanujan means pay third ν=0 and small effective nonzero frequency while both original h and shifted ℓ may be nonzero. **Correction:** the earlier c>1 extension is withdrawn: fixing κₑ mod c does not fix Lγ, and the missing lift phase needs a new completion. The later clean c=1 high-frequency and ramified bounds are unaffected. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-poisson.md) · [checks](check_478_uncut_common_two_address_third_poisson.py).
 
 ### First-box independent digit-inside physical norm
 
