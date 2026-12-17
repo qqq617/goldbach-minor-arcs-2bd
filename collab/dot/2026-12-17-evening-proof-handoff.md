@@ -316,3 +316,7 @@ After exact reciprocity, one Cauchy legitimately replaces the now-outer first pr
 ### Type I independent translated-cap rerun: entire additive left zero
 
 An original logarithmically thin endpoint slab can be removed before the first square. Separate the translated inverse cap on the resulting genuine m,U rectangles, and every common mode keeps its exact physical hole at zero. This pays the joint origin, while the other additive rows are handled by the actual gcd-profile moments with coefficients common across moving R. Consequently the whole additive left-zero projection is small in the independent U=Z comparison (worst −.000750). No transfer to the old bounded-coefficient Gram; the actual nonzero-left signed four-distinct term stays open. [Note](2026-12-18-first-box-type-i-highpass-left-axis.md) · [checks](check-first-box-type-i-highpass-left-axis.py).
+
+### Type I independent product-ratio cutoff widened
+
+Use the affine digit cap 1+H/λ₁+H²/R inside each actual shortest-vector shell, rather than the coarse digit count on the short-vector class. The whole primitive signed height ≤ A^.0618 is paid in the original physical product-ratio chart, with exact worst −.000285, versus the earlier A^.038. The exact zero axis is handled within this chart or already removed by the appropriate earlier cut; no transfer from the separate high-pass proof is needed. [Note](2026-12-18-first-box-type-i-wider-product-ratio.md) · [checks](check-first-box-type-i-wider-product-ratio.py).
