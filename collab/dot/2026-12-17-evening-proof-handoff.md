@@ -508,3 +508,7 @@ Reverse the two original addresses using the exact shared signed neutral progres
 ### Digit-inside projected high-right norm: short genuine left additive lifts
 
 On the unchanged high-right projected positive square, exact t-Poisson at the genuine unit u and shifted Farey degree control the whole j=0 term, and 0<|j|≤A^.1018 with strict margin .000070. The literal pair phases, both equal/not-equal λ at zero, and reduced frequency endpoints are retained. Wide signed j remains; this is not the independent λ-strip bound. [Note](2026-12-18-first-box-k-inside-high-right-short-left-dual.md) · [checks](check_first_box_k_inside_high_right_short_left_dual.py).
+
+### #478 nonclean c=1: entire doubly marked neutral term
+
+On the previously missing t₂|ν branch, the exact crossed-prime division retains the complete modes and geodesic scale. At q/t₂ the opposite neutral prime is handled by actual P-new coefficients and the canonical P-old inverse Gram with the exact Atkin–Lehner swap (also the continuous old fiber); all five native exponents are strict. With the separate corrected zero and t₂-unit bounds, this pays the whole double-neutral mark in c=1. Both whole single marks were paid separately; generic unmarked high and c>1 high remain. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-double-mark.md) · [checks](check_478_uncut_common_two_address_third_double_mark.py).
