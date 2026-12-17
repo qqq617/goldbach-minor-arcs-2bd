@@ -624,3 +624,6 @@
 - 同一正左投影可进一步付[每簇有独立静态门](2026-12-16-first-box-physical-schatten-full-u-independent-static-x.md)及[双侧依赖静态奇门配偶竖门](2026-12-16-first-box-physical-schatten-full-u-dependent-odd-static-x.md)。含真实零升与人工零，后者用实际返回 R 的进程解决两侧回收依赖；不是全动态或任意偶纯门。
 - 原 J [平方传输后的右频稀疏段](2026-12-16-first-box-native-j-transport-aperture.md)在原 W 上可付；[短 g 原方差壳](2026-12-16-first-box-native-j-small-g-shell.md)在两种 Gram 之前可付。不是同一平方的两张遮罩；一般右频和长差仍开。
 - 低 D 改用[真实右采样的双侧正比较](2026-12-16-478-live-h5-two-sided-rational-fejer.md)，其近抵消联合参数、两侧非单位分子及内素数整除联合参数的部分均已估；剩下真单位密集联合 Kloosterman 和。与旧单侧远表不按项互换。
+
+- [无模数遮罩的 level-Q 原生二次矩](2026-12-16-478-live-h5-single-modulus-rational-second.md)：另从真线性样本置入正的整模数有理权。异对余式可精确改为标准同 cusp level-Q 模数和；公共素因子处原谱核严格为零。已估零频、薄段及内素数标记，真正的长频与变层平均尚未估。
+- 同一完整左投影下，[指定的双侧 PVV 约分核](2026-12-16-first-box-physical-schatten-full-u-all-dynamic-reduced-prime-x.md)经真 H 合并变成素数分母表，两类 R 分开估；[单纯偶槽并两奇竖门](2026-12-16-first-box-physical-schatten-full-u-sole-even-pure-annihilation-x.md)且奇门不含 H 读数时严格消失。不是任意全动态原子；纯纯主块及重复型尚待估。
