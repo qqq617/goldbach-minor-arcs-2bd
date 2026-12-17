@@ -74,3 +74,4 @@
 - [合表四异的 r 差频](2026-12-17-first-box-pooled-right-r-cross-band.md)：两个真层的差频限定到任意预先选的 `A^.187` 个 r 剩余类时有负幂。四染色、同时 gcd 分片与真实物理零点分别处理；大剩余类集合仍开。
 - [独立的真 Poisson 短提升差](2026-12-17-first-box-pooled-right-physical-contrast.md)：合表四个真命中中固定整数提升差 M 后由原线锁定 ℓ，可付 `|M|≤A^.108`。原帽下其他零数字项未估；可在原线先付低数字并重新正 Cauchy 的 high-pass 另图中合法去常数。与上一项的原数字差频掩码不拼接。
 - 22:30 分支对齐：对方 [31.16 真顶短窗](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/722d446feee8accd68e0b7b22aa1d01163a7a0a8/collab/dot/2026-12-17-3116-top-joint-windows.md)付其真二素共享内素及限定差频窗、真三素的短外移位差；同 y 单位商及短逆频亦为其独立原比较。远联合差仍开，不移到本方合表四异频带。
+- [合表混合整模差和真实公共约数](2026-12-17-first-box-pooled-right-mixed-crt-band.md)：先按外层整数 `D=gcd(u_j,u_k)` 独立付 `D>A^.005`；在补集对整个混合模的任意 `A^.090` 个指定类有负幂。不分 D 时另有 `.068` 统一短带。用条件 CRT 分两组，再合法补正的单表平方；不能叠原 `.187` 模 r 或 `.108` 物理差。小 D、宽整模差仍开。
