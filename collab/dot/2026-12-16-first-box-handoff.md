@@ -5934,3 +5934,190 @@ Hölder、总真实位置 \(\lesssim K^2\)、重数 F 后，每条单中心除�
 
 以 \(30\le A\le90\) 的偶数、\(3\le D\le13,\ 1\le l<D,\ (D,l A)=1\)，取 \(t\in\{5,7,11,13\},\ t\nmid A\)，逐 \(1\le g\le4,\ -2\le i\le2\) 核了 3,716 个矩阵的 14,864 行，部分置换全部成立。再取同组另一枚 b，保留 \(b\nmid A,\ (D t,c b)=1,\ (c,A D)=1\)，逐个 \(i\bmod bt\) 比较物理两整除和 \(Z_{g,i}/t\equiv A g\overline{D t}\bmod c b\) 的唯一性，16,727 组均过。所有范围和指数用 \(10^{-6}\) 整数单位在 \(x,y,\pi,\eta,j_0\) 的 32 个盒端计算。未以有限测试代替解析 (6)。
 
+
+
+## 08:34 交接：31.16 真二素的整步转置，避免误取短频
+
+- **真二素，独立替代路线。** 对 XY 正平方按 \(Dm+lY=A\) 的整步分别扩表，保留共同差 \(r\) 与原帽；第二点的两个中心使 k-Poisson 恰只余本原频率。实际总长 \(P^2 J/a\)，分后的两列各长 \(PJ/a\)，不把长度误记为 \(J/a\)。反向 CRT 与两列相位已独核；复跑 15,250 个周期（4,732 组 \(n\) 非单位）和 9,680 个本原相位一致。附全稿供审，最后的式 (5) 仍开。
+- **不登记候选负幂。** 若在四个异标记上再做 #351，短表的二范数按同一差频实际聚合是 \(\sqrt Q J^3\)，而不是从原长表直接沿用 \(\sqrt Q J^{5/2}\)。多出的 \(\sqrt J\) 使先前试算的负指数不能成立。继续用原位或跨层有符号聚合，不把两个变换重复计数。
+- **分工。** 已读并行分支 \(\texttt{5cdd0c8bd}\) 的原 J 完成 Gram 同左局部斜率组。在固定光滑真素数权与该分支 Dirichlet GRH 下，完整正组及两类交集分别过预算；不同左局部斜率仍开。不移用到我方 #553。真三素的条件中心正对角和完整素数谱主层也仍开，本批不登记未经复核的谱幂。
+
+# 31.16 真双素 XY：沿整步轨道展开，反向补全恰有两枚本原频率
+
+这是《31.16 真双素：把原位第一方差化为单一矩阵的四角》第 2–3 节以后的一条**替代路线**。沿用其 #417、#476、#572 书面输入，只对 31.16 原真双素数低缝，不对三素支。下面给出不漏整步轨道或小公因子的精确反向变换；未获最后一组非零相关的净省。
+
+## 1. 先保持整步，再扩正平方
+
+仍记 \(U=XY_{\rm left}\asymp K,\ l=Q e\asymp L,\ b,t\asymp P\) 两枚右小素数副本，\(F=K/L\)。在本稿用
+\[
+       J=A/(K L),\quad M=LJ=A/K,\quad H=P^2/J.
+\]
+相对前稿只差固定对数幂。在前稿的全部盒端，\(F\le A^{.052998+o(1)}\)、\(.163346\le\log_A J\le.170226\)，\(P/J\ge A^{.002624+o(1)}\)，\(K\ge A^{.441366+o(1)}\)。真素数 b,t 已染成两列不交的颜色，都不整除 A。令
+\[
+ D_p(x)=\mathbf1_{p\mid x}-1/p,\quad
+ U_1(x)=\sum_b\lambda_b D_b(x),\qquad U_2(x)=\sum_t\gamma_t D_t(x)
+\]
+且 \(|\lambda_b|,|\gamma_t|\lesssim1\)。以下 \(\lesssim\) 可损任意小幂，\(D\) 为另一份左积，与 \(D_p\) 无关。
+
+两条单中心已按前稿第 3 节支付。双中心原位满足
+\[
+  c=D+gl,\quad Dm+lY=A,\qquad Z=gm-Y,\qquad cY+DZ=Ag .
+\]
+固定真实 \(D,l,g\) 后，全部 \((Y,m)\) 沿整步 \((D,-l)\) 取一条轨道，因 \((D,l)=1\)。保留光滑权
+\[
+ W_{D,l,g}(Y,m)=W\left(D/K,l/L,g/F,Y/(KJ),m/M\right).
+\]
+特别地原帽的变量为 \(-H Z/(c b t)\) 乘至多对数幂的参数，先在 \(b/P,t/P\) 上分离，使用 \(Z=gm-Y\)，不把取余的 \(Y_0/D\) 当作平滑坐标。可取 \(D,l,c\) 支在各自尺度的固定对数幂范围，\(1\le g\ll_{\log} F\)。在后两坐标上可取光滑快速衰减帽和固定阶导数，同样允许固定对数费用；实际 \(Dm+lY=A\) 与 \(cY+DZ=Ag\) 使其他变量受 \(1+|Z|/(KJ)\) 的固定倍控制。可在这条支撑上插入光滑截断。若需要，可按后两坐标的最大归一长度 \(R\ge1\) 分光滑倍段，在每段允许固定次 \(R\) 的损失，由原帽任意阶衰减支付；\(R>A^\xi\) 的尾先用平凡计数任意负幂删除，取 \(0<\xi<.0001\)。下列支撑长度和计数在基准段写出，其他段按此约定。
+
+前稿第 4 节取矩阵迹之前，直接在真实 \(D,l,g\) 上 Cauchy。因 \(K L F=K^2,\ HJ=P^2\)，只须对某固定 \(\delta>0\) 估
+\[
+\mathcal B=\sum_{D,l,g}\ \sum_{\mathcal O}
+ \left|\sum_{(Y,m)\in\mathcal O\atop Y Z\ne0}
+      W_{D,l,g}(Y,m) U_1(Y) U_2(Z)\right|^2
+        \ll K^2 J^2 A^{-\delta}.                                    \tag{1}
+\]
+现在 \(D,l,g\) 可在上述范围取全整数，原外权已由 Cauchy 消去。**轨道 \(\mathcal O\)** 指 \(Dm+lY=A\) 的整数解按整步 \((D,-l)\) 所得的商集，不是按最小整步。若 \(\Delta=(D,l)\)，仅 \(\Delta\mid A\) 有解，有解时有 \(\Delta\) 条整步轨道。扩表逐轨加的是非负平方。真实行没有 \(Y=0\) 或 \(Z=0\)，因 \(D,c>1\) 且分别与 A 互素；扩表可继续删这两类点。并未在某个已展开的有符号项上先删原筛限。
+
+## 2. 奇点、重复及大公因子
+
+把 (1) 展为基点 \((Y,m)\) 和第二点 \((Y+D r,m-l r)\)；其两坐标的掩码在
+\[
+                    Y'=Y+D r,\qquad Z'=Z-c r.
+\]
+有 \(|r|\ll_{\log}J\)，全部倍段截尾后仍 \(|r|<\min(b,t)\)。非零整数上的每个掩码至多除数级。所有 \((D,l,g,Y,m)\) 基点数
+\[
+ \lesssim\sum_{\Delta\mid A}
+        \frac{K L F}{\Delta^2}(1+J\Delta)\lesssim K^2 J ,
+\]
+因为 \(\Delta\le O_{\log}(\min(K,L))\)。故 \(r=0\) 对 (1) 的相对费 \(\lesssim1/J\)。在 \(r\ne0\) 让第二点也可取 \(Y'=0\) 或 \(Z'=0\)：前者要求 \(D\mid A\)，后者要求 \(c\mid A\)（用 \(cm'-lZ'=A\)）；每种一旦固定 \(D,l,g\) 就唯一决定第二点。两者不能同时为零，故补入的相对费用至多 \(\lesssim P/(KJ)\)。在 \(Z'=0\) 一支是先定 \(c,l,g\) 再读 D。
+
+令 \(a=(Y,m)>0,\ X=Y/a,\ n=m/a,\ Z_*=g n-X\)，则
+\[
+                 a\mid A,\quad (X,n)=1,\qquad Z=a Z_*,
+              \qquad D n+lX=A/a .
+\]
+两枚基点掩码恰为 \(U_1(X)U_2(Z_*)\)，因其真素数不整除 A。取 \(\Lambda=A^{.00010}\)。对每个 \(a\mid A\)，上面的基点数改成
+\(\lesssim K^2(1+J/a)\)，只需在 \(D n+lX=A/a\) 中把基点窗改为 \(J/a\)。所以 \(a>\Lambda\) 全费 \(\lesssim\Lambda^{-1}+J^{-1}\)，已按 A 的除数合计。再删 \( |n|\le M/(a\Lambda)\)。固定 \(l,n\)，\(nD\equiv A/a\bmod l\)，令 \(v=(l,n)\mid A/a\)；D 的个数 \(\lesssim K v/L\)。对于每个 v，按 \(v\mid l,n\) 计，基点数
+\[
+     \lesssim F\sum_{v\mid A}(L/v)
+             \left(1+\frac{M}{a\Lambda v}\right)\frac{K v}{L}
+        \lesssim F K(1+M/(a\Lambda)).
+\]
+故相对费 \(\lesssim 1/M+1/\Lambda\)，亦包括 \(n=0\)。
+
+以下 \(b',t'\) 是第二点的两枚素数，分别与 \(b,t\) 同列。若 \(b'\mid X\)，则 \(b'\nmid D\) 且 \(0<|r|<b'\)，故 \(D_{b'}(Y')=-1/b'\)；若 \(t'\mid Z_*\)，由 \(c n-l Z_*=A/a\) 同理。累计可删，相对费 \(\lesssim1/P\)：在第二点非零处用除数界，第二点为零处用上述 \(P/(KJ)\) 的全额。余下保留 \(b'\nmid X,\ t'\nmid Z_*\)，不要求 \(b't'\) 与 n 互素。
+
+## 3. 反向补全没有零模或缺一枚的模
+
+固定 \(g,r,a,X,n\) 如上，任取整数解 \(D_0 n+l_0 X=A/a\)，写 \(c_0=D_0+g l_0\)。所有解恰为
+\[
+ D=D_0-Xk,\quad l=l_0+n k,\quad c=c_0+Z_* k,\qquad k\in\mathbb Z .
+\]
+取 \(v=k+l_0/n\)，则 \(l=n v,\ D=A/(a n)-X v,\ c=A/(a n)+Z_*v\)。令
+\[
+ \Omega(v)=W_{D,l,g}(aX,a n)\,
+                 \overline{W_{D,l,g}(aX+D r,a n-l r)} .
+\]
+其参数依赖 \(g,r,a,X,n\) 全部保留。由 \(D n+lX=A/a\) 及 D、l 的支撑，\(\max(|X|/K,|n|/L)\gg_{\log}J/a\)。所以光滑窗长 \(O_{\log}(a/J)\)，导数按 \(J/a\) 计，移动中心不影响
+\[
+ |\widehat\Omega(\xi)|\lesssim_B (a/J)(1+|\xi|a/J)^{-B}.
+\]
+采用 \(\widehat\Omega(\xi)=\int\Omega(v)e(-v\xi)\,dv\)。
+
+写 \(q'=b't'\)，取 \(k_0\bmod q'\) 为
+\[
+   X k_0\equiv D_0\pmod{b'},\qquad
+   Z_* k_0\equiv -c_0\pmod{t'},\qquad V=n k_0+l_0.
+\]
+两枚命中条件恰为 \(k\equiv k_0+a\bar r\bmod b'\) 与 \(k\equiv k_0+a\bar r\bmod t'\)。因两色不交，中心化后在每一个素数模上都只有非零 Fourier 系数。故在 k 上作 Poisson，有逐点恒等式
+\[
+\begin{split}
+ &\sum_{k\in\mathbb Z}\Omega(k+l_0/n)
+        D_{b'}(aX+D r)D_{t'}(a Z_*-c r)\\
+ &\qquad=\frac1{q'}\sum_{(\mu,q')=1}
+       \widehat\Omega(\mu/q')\
+              e_{q'}(a\mu\bar r)\,
+              e\left(\frac{\mu V}{n q'}\right).                    \tag{2}
+\end{split}
+\]
+这里 \(e(x)=\exp(2\pi i x)\)，\(e_m(x)=e(x/m)\) 也容许负模 m。符号来自把梳状格 \(k\equiv k_0+a\bar r\) 平移 \(+l_0/n\)。特别地 \(\mu=0\) 和 \(b'\mid\mu\) 或 \(t'\mid\mu\) **恰为零**，而非另由大小估计取掉。有效频长是 \(q'J/a\)，不是 \(J/a\)。
+
+注意
+\[
+ X V=A/a+n(X k_0-D_0),\qquad
+ Z_* V=-A/a+n(Z_* k_0+c_0).
+\]
+因此 V 唯一由
+\[
+ V\equiv(A/a)\bar X\bmod |n|b',\qquad
+ V\equiv-(A/a)\overline{Z_*}\bmod |n|t'                         \tag{3}
+\]
+决定至模 \(|n|q'\)。两模的最大公因子恰为 \(|n|\)，且 \(Z_*\equiv-X\bmod |n|\)；所以任意 \( (n,q')\) 都允许，V 也不依赖初解选择。
+
+## 4. 两列分离与实际仍需的和
+
+取 Schwartz 函数 \(\rho\)，\(\int\rho=1\)，\(\widehat\rho\) 支于 \((-1/2,1/2)\)。在 (2) 每项写 \(\mu=h_1 t'-h_2 b'\)。一组解到另一组解恰将 \(h_1/b',h_2/t'\) 同加一个整数，故
+\[
+ \frac aJ\sum_{h_1 t'-h_2 b'=\mu}
+           \rho\left(\frac a{2J}(h_1/b'+h_2/t')\right)=1.
+\]
+这是 \(a<J\) 下的一维 Poisson。代入 (2)、(3)，其右侧等于
+\[
+\begin{split}
+ \mathcal L_{b',t'}(g,r,a,X,n)
+  =\frac a{J b't'}\!
+   \sum_{(h_1,b')=(h_2,t')=1}
+       &\rho\left(\frac a{2J}(h_1/b'+h_2/t')\right)
+         \widehat\Omega(h_1/b'-h_2/t')\\[-2mm]
+       &\times e_{b'}(a h_1\bar r)\
+          e_{n b'}((A/a)h_1\bar X)\\
+       &\times e_{t'}(-a h_2\bar r)\
+          e_{n t'}((A/a)h_2\overline{Z_*}).
+\end{split}                                                        \tag{4}
+\]
+两项含 \(A/a\) 的相位同号，\(r\) 的两项异号；\(\ell^1\) 分离这两条实帽可对 \(\rho\) 用 Fourier 反演、对 \(\widehat\Omega\) 用原积分。两频率实际均长 \(\lesssim P J/a\)。在原积分中共同的 v 与 \(\Omega(v)\) 不能在分别对 \(X,Z_*\) 求和时擅自删除。
+
+因此 (1) 只需下列单侧净省（误差如第 2 节）：
+\[
+ \boxed{\displaystyle
+ \Re\sum_{\substack{a\mid A,\ a\le\Lambda\\1\le g\ll_{\log}F,\ 0<|r|\lesssim J}}
+ \sum_{\substack{(X,n)=1,\ |n|> M/(a\Lambda)\\
+             X Z_*\ne0,\ Z_*=g n-X}}
+ U_1(X)U_2(Z_*)\!
+ \sum_{\substack{b',t'\\b'\nmid X,\ t'\nmid Z_*}}
+       \overline{\lambda_{b'}\gamma_{t'}}
+       \mathcal L_{b',t'}(g,r,a,X,n)
+             \ll K^2 J^2 A^{-\delta}.}                            \tag{5}
+\]
+窗口受原 \(\Omega\) 支持，尤其 \(X,Z_*\lesssim KJ/a,\ |n|\lesssim M/a\)，且 \(r\) 用前述截尾。不能把 \(g\mid X+Z_*\) 误写成在任意 X、Z 上独立求和；关系是 \(X+Z_*=gn\)。
+
+**尺度核对（不是上界）**：每个 a，外位置至多 \(\lesssim (KJ/a)(M/a)F J=K^2J^3/a^2\)。每条内列的标签体积 \(P^2J/a\)，两列的内积若只按各自平方根相乘，连同 (4) 的前因子和 \(\widehat\Omega\) 振幅，得到 \(a/J\)，合计恰为 \(K^2 J^2/a\)。因此 \(a=1\) 连这种估计也只在门槛，(5) 还需真正的共同有符号节省。本稿不把 \(P J/a\) 当作 \(J/a\)，不从旧三层判据直接推出 (5)。
+
+## 5. 有限复验
+
+对 \(1\le a\le3,\ 1\le D\le10,\ 1\le l\le6,\ 1\le g\le3,\ 0<|X|\le3,\ 0<|n|\le5\) 及 \(b',t'\in\{3,5,7\}\) 的相异素数，用 \(A=a(D n+lX)>0\) 配置，按代码删去非单位等不适用输入。15,250 组完整 k 周期全部通过，含 4,732 组 \( (n,b't')>1\) 及 1,978 组负 n；9,680 组本原频率的相位分离按整数同余复核。这些只验有限恒等式。
+
+```js
+function cert(){
+ const mod=(x,y)=>((x%y)+y)%y, gcd=(x,y)=>y?gcd(y,x%y):Math.abs(x);
+ let total=0,nonunit=0,negative=0,pair=0;
+ for(let a of [1,2,3])for(let D=1;D<11;D++)for(let l=1;l<7;l++)for(let g=1;g<4;g++)for(let X=-3;X<=3;X++)for(let n=-5;n<=5;n++){
+ let A=a*(D*n+l*X),c=D+g*l,Z=g*n-X;if(A<=0||!X||!Z||!n||gcd(X,n)!=1)continue;
+ for(let b of [3,5,7])for(let t of [3,5,7]){
+ if(t==b||gcd(b*t,A*g)!=1||X%b==0||Z%t==0)continue;
+ let q=b*t;let k0=[...Array(q).keys()].find(k=>mod(X*k-D,b)==0&&mod(Z*k+c,t)==0);
+ let V=l+n*k0;if(!Number.isInteger(k0)||mod(X*V-A/a,Math.abs(n*b))||mod(Z*V+A/a,Math.abs(n*t)))throw Error("crt");
+ let r=mod(X+2*n+3*g+4*D+5*l,17)-8;if(gcd(r,q)>1)continue;let s=[...Array(q).keys()].find(k=>mod(k*r-1,q)==0),k1=mod(k0+a*s,q);total++;nonunit+=gcd(q,n)>1;negative+=n<0;
+ for(let k=0;k<q;k++)if((mod(a*X+(D-X*k)*r,b)==0&&mod(a*Z-(c+Z*k)*r,t)==0)!=(k===k1))throw Error("shift");
+ let h=total%31-15,j=total%19-9, m=h*t-j*b;
+ if((gcd(m,q)==1)!=(gcd(h,b)==1&&gcd(j,t)==1))throw Error("unit");
+ if(gcd(m,q)==1){
+ pair++;let e=m*(n*k1+l)-(h*t*(a*s*n+V)-j*b*(a*s*n+V));if(mod(e,Math.abs(n*q)))throw Error("phase");
+ }
+ }
+ }
+ return {total,nonunit,negative,pair}
+}
+console.log(cert());
+```
+
