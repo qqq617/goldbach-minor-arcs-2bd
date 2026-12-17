@@ -536,3 +536,7 @@ For the stated original 56 grid, choose the two marked geometries with an explic
 ### Digit-inside high-right norm: full λ operator widens short actual j
 
 At fixed true right endpoints the original completed left matrix is circulant with exact operator norm u on complete λ packets. Only then use shifted Farey degree on the right-endpoint weights. This improves the genuine short nonzero j sector to |j|≤A^.1095 with strict .000080; the whole j=0 was already paid, and wide j remains. No old λ selector commutes through this argument. [Note](2026-12-18-first-box-full-lambda-short-j.md) · [checks](check_first_box_full_lambda_short_j.py).
+
+### #478 c>1, u=1: all actual exterior characters on holomorphic and continuous components
+
+The true exterior multipliers are even squares and the canonical cusps are singular at their actual Dirichlet multiplier. Prime-to-level Hecke inversion and the primary normalized character sieves pay the holomorphic and continuous components in the three specified V/h/effective Θ ranges for the actual ν,c and A,k unit gates. This retains the whole exterior-character sum but not the Maaß spectrum, which remains open beyond separately proved principal sectors. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-holo-cont.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_holo_cont.py).
