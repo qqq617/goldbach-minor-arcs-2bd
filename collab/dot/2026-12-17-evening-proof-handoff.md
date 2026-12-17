@@ -696,3 +696,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒异放大因子：两实际重构位置的短差
 
 [真实重构位置](2026-12-17-first-box-short-real-position.md)与[检查](check-first-box-short-real-position.py)保留未拆原 h 帽，用准确 Fourier 反演重建 m_s′ 和 m_t′ 两个实际整数，分别保留原权。在原非负放宽前留下 c₀ 与 A 互素；按 c₀,真实 (a,b,w) 和一个整数位置恢复两个几何素数和原 g。控制 |w|=|b m_s′−a m_t′|≤A^.060，严格余量 .009390；这是不同于互反小商的可兼容绝对支付，长真实位置差仍开。
+
+> **范围更正：** 真共轭位置满足 `D₁ | (b m′_s − a m′_t)`，因为两侧原关系分别给 `D₁ | (c₀m′_s−aA)` 与 `D₁ | (c₀m′_t−bA)`，而 `(c₀,D₁)=1`。此处 `D₁≈A^.200`，所以 `|w|≤A^.060` 不含任何非零 `w`。已支付的是精确 `w=0`，严格余量 `.069390`；没有新的非零真实位置差范围。
