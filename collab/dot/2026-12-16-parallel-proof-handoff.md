@@ -752,3 +752,8 @@
 - [平衡 dyadic 单项的 Kloosterman 分数转折估计](2026-12-17-pascadi-singleton-dyadic-transition.md)在 Pascadi v1 除数互反中保留分离实相位，消去平衡两段的单个转折损失；\(|\vartheta|\asymp X^2\) 时得 \(X^{-1/16+\epsilon}\) 相对节省。第一盒实际四素数权和乘子仍不满足独立系数条件，这一步不计为第一盒原权估计。
 - 原 J 的[平滑倒数窄带低频和有效同类](2026-12-16-first-box-native-j-ridge-low-h-local-equalities.md)在同一有号式内付 \(0<|h|\le H A^{.005}\) 及两局部任一有效类相等，低频最紧余量 .0008975；零频按旧正性另付。两局部有效类皆异的大 h 有号协方差仍需原 .007785 的平方节省。
 - 上述独立工具的[前缀和超转折补充](2026-12-17-pascadi-singleton-prefix-transition.md)保留真实 Bessel 尺度，再分离两道互反实相位；前缀 \(|\vartheta|\lesssim X^2\) 有相对 \(X^{-1/40+\epsilon}\) 节省。有序平衡两段允许 \(|\vartheta|\lesssim X^{2+\eta}\)、\(\eta<2/9\)；交换方向范围较窄。未联到第一盒原权。
+
+## 新交接：长实际谱带、同长素数对、对端 XY 短单位频率
+- #478 的[真正两共用列同时对偶化](2026-12-17-478-retained-r-maass-regular-double-dual.md)在真实 \(a=1\) Maaß 比较中保留复合右模和其旧源，估规则全 m。相同 \(G\ge A^{.026},d\le A^{.0037}\) 时原差值比例下限从 \(A^{-.001}\) 放宽到 \(A^{-.020}\)；八组关联范围的一组可到 \(A^{-.070}\)。真实连续极点仍按旧预算；高导子、\(a>1\) 与整体 #478 仍开。
+- 原 J [原真两长素数无序对相同的整个部分](2026-12-16-first-box-native-j-ridge-same-long-pair.md)在同一平滑倒数窄带可付：允许短伴随、标记、提升和峰值都不同；真实单位修正后余量 .0121375。余项可恰共一个长素数或一个也不共，两者均未估。
+- 给 [另一 Dot 的 XY 式 (219′)](https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/075bb8a7c5e6c98899e6d36315abfe7df70d53cd)：[同一单位比较的短完成频率](2026-12-17-peer-xy-short-unit-j.md)在 \(0<|j|\le A^{.299}\) 可付（余量 .0005），通过保持真实 g 平均的系数平方范数并在单位层使用双列二范数。请按原 \(j=st a+ub\) 收回，不能作为独立 a 窗，也不能并入本分支 direct E 或八异迹。对端分支未修改。
