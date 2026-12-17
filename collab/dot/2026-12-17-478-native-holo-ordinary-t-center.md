@@ -1,0 +1,49 @@
+# #478 compact-digit ordinary packet: exact t-passive centering on the same measure
+
+This follows the [published unit/no-auxiliary/trivial-terminal κ=2 same-cusp expansion](2026-12-17-478-native-holo-same-cusp-high-x.md). Keep the exact original unit-b all-four-active packet and its previously paid **restricted** t-passive graph (\(t\nmid dE\)), at the same Haar measure as in [central t-new §1](2026-12-17-478-native-holo-central-tnew-reduction.md). Other original choices and labels, including \((t,A)=1\), true mutual distinctness, real hats, exact E and d dyads and signed \(\mu(E)\), do not change. This gives a genuinely centered weight for the remaining ordinary same-cusp geometry, not a new bound for that signed term. In particular it is not an unconditional \(t\)-RMS estimate. No auxiliary or nonunit-b transfer is made here.
+
+## 1. Exact full and passive kernels, with both digit means paid
+
+Let \(q=rsr't,\ q_-=q/t,\ p=rs,\ P=rr'\). The genuine active-minus-restricted-passive Hecke kernel is
+\[
+ K_q-\frac{1}{t+1}K_{q_-}
+\]
+at the same integral gauges, normalized Haar without division by index, exactly as the cited parent; it is \(K_q(1-JJ^*)\), not asserted to be the pure new projector. The \(t+1\) is the actual covering index. The restricted passive is separately paid in the original graph so insertion/subtraction here costs only that known error. If starting from pure t-new and its both-unit axes, restore both t-new sparse axes, and then the remaining exact old difference using the four independently paid t-old rows on the unchanged complete j,k packet. One can instead start from the original full active and subtract the already-paid restricted passive. In either order, the t phase for the chosen gauges is zero, and no new hard geometric cut was moved to the passive side. The same old finite-c/full-kernel replacement at the two levels is in the parent and is performed before the following computation.
+
+Both normalized reference cusps after lower gauge are canonical zero at their respective level. The two evaluation coordinates are the same genuine points before quotienting. The additive widths give, for \(Q=q,q_-\),
+\[
+  J_{\rm v}(Q)=Q\,p\,d E/Y,\qquad
+  K_{\rm v}(Q)=Q\,P/(d E K),\qquad J'=Y/(dE).
+\]
+The local affine right phase is \(e_P(\pm Edg\,\overline{Q/P}\,k)\), and the left compact digit
+\[
+ R\sum_{\substack{a\equiv m\overline{(Q/p)D}\ (p)\\(a,p)=1}}F(a/H),\qquad D=\epsilon Ed.
+\]
+This follows by the same CRT integral representatives at both levels: each lower shear is chosen at its r/s or r/r′ slots, with all other coordinate translations zero. The canonical scaling \(\sigma_0=W a(\sqrt Q)\) divides the single right additive translation by \(Q/P\) and the left by \(Q/p\), each prime to its denominator. The relative group arch, right vector, original raw F, external \(\sqrt A\sqrt{KY/A}/(dE)\), and the common smooth d/g mode remain literally the same. The dyads may be coordinated at identical ratios \(m/J_{\rm v}(Q),k/K_{\rm v}(Q)\); this means smaller integer lengths at the passive level, not a changed normalized test.
+
+The exact unit Fourier projections at r and s commute with the canonical finite Fourier transform at both Q. The original centered and raw compact digit differ by its same unit constant and two sparse coordinate strips. On \(Q=q\) both means were bounded in the cited full-level comparison. On \(Q=q_-\) with outer \((t+1)^{-1}\), the same full-spectrum local coefficient shift is bounded at r and s: true new has local norm \(1/P_*\); on the two level-\(P_*\)-old lifts \(\rho_{j_1}(P_*m)=\lambda_f(P_*)\rho_{j_1}(m)/\sqrt{P_*}-\rho_{j_2}(m)/P_*\) and \(\rho_{j_2}(P_*m)=\rho_{j_1}(m)\); canonical \(W_{q_-}\) is unitary. There is no dependence on the passive prime t in this shift. Weyl undo of the constant is again \(a(\ell_L'/\sqrt b)\) only in the left column at true compact length \(bJ'/p\le J'\), right vector unaltered. Compared to the full constant shape the only possibly larger factors are \(1+tJ'/q\) instead of \(1+J'/q\), and \(1+tP/K_{\rm v}(q)\) instead of \(1+P/K_{\rm v}(q)\); each increases the square by at most t, and their product square root at most t, fully reimbursed by \((t+1)^{-1}\). The third \(1+K_{\rm v}(Q)/Q\) factor is exactly unchanged. All true Hankel dyad tails and original small-a loss same. Thus the passive constant retains a strict bound at least as good as \(-.0300825\) on \(D_0E_0\le A^{.347000}\).
+
+For the passive sparse strips \(J_{\rm v}(q_-)\gg S\) (indeed \(J_{\rm v}(q_-)/S\asymp S^4 dE/Y\gtrsim H A^{-.0032}\)), and the same per-d sparse square envelope \(O((M/R)(1+S/M))\) applies to all its actual positive m dyads. Their left shape \(1+M/Q\) is unchanged on matched dyads, and the right \(1+P/K_{\rm v}\) increases by at most t; the passive factor reimburses it after square root. This leaves the old full sparse strict margin (at least .002164) and valid small-\(M\) κ2 compensation. Right Sobolev, signed coefficients and E tags unchanged. Thus subtraction of raw instead of centered at both levels is legal independently, before the new Petersson geometry. This is not subtracting an unrelated constant test at a different cusp.
+
+## 2. Shared raw Kloosterman fibres and the exact arithmetic centering
+
+At either level \(Q\) insert \(\lambda_f(A)\) by the exact Hecke sum \(\ell\mid(A,m)\), set \(m=\ell u,\ A_\ell=A/\ell\), and open Petersson moduli \(c=Qf\). Fourier kernel and phases identical to the cited same-cusp proof, but set \(M=\mu J_{\rm v}(Q)/\ell,\ N=\lambda K_{\rm v}(Q)\), matched via the same ratio cutoffs at both levels. The Petersson prefactor after two Poissons is \(\sqrt{MN}/(\sqrt\ell c)\). The actual arch ratios \(M/c,N/c,\sqrt{A_\ell MN}/c\) and this prefactor are **exactly identical** between full and passive for each f, not only comparable. The index phases remove the dependence on \(Q/p,Q/P\) in the following local tests; all uniform smooth digit/Fourier weights and their omitted-coordinate multipliers are the same. The actual diagonal at each level is bounded independently by the previous proof, no termwise diagonal matching is required.
+
+For both levels put \(U=\pm Edg,\ \varkappa=(\xi\eta-A_\ell)/f\). The initial conditions at fixed \(f,\xi,\eta\) are
+\[
+ f\mid\xi\eta-A_\ell,\quad (\eta-f\beta,Q f)=1,\quad
+ \varkappa\equiv\beta\xi-\alpha\eta+f\alpha\beta\pmod Q .
+\]
+Here \(\alpha\) is a multiple of \(Q/p\) with \(\alpha D\bar\ell\equiv h\) on true retained coordinates of p, and \(\beta\) is a multiple of \(Q/P\) with \(\beta\equiv U\bmod P\). At f's prime powers the unit gate is precisely \((\eta,f)=1\) and is independent of Q; the division came from the literal modulus \(Q f\), so there is no silent f inverse. At r,s,r′ the three congruences are exactly the same integer carrier tests and exact local unit gates from the cited proof at both levels. If a digit coordinate is omitted, solve its local \(\alpha\) from the same \(-(\eta-f\beta)\) unit coefficient at that level, so multiplicities also agree. For each such completion, the class \(x\bmod Q f\) is determined by \(x=\eta-f\beta\bmod Q f\), and the Poisson progression lifts are then unique (aliases at h already in its actual smooth weight). Thus there is neither a missing t multiplicity nor a hidden difference in \(x\)-weights.
+
+At the extra true prime t, \(\alpha,\beta\) both vanish, so the condition is \(\varkappa\equiv0\bmod t\). It automatically forces \(\eta\) t-unit since \(\xi\eta=A_\ell+f\varkappa\) and \(t\nmid A_\ell\), whether or not \(t\mid f\). This accounts for every t condition; the shared f-power unit test remains present on both sides. In both levels η is an s-unit since β is 0 at s, and ξ is an r′-unit since α is 0 at r′ and A_ℓ is an r′-unit. Thus \(\xi\eta\ne0\) in the passive count too. Consequently the exact t weight after common double Poisson is
+\[
+       1_{t\mid\varkappa}-\frac1{t+1}.
+\]
+It applies to each complete matched Fourier term before summing f, not merely after an asymptotic or a density guess. Because the arch is identical, it also applies after the same f/ratio/X selection in the two already exact expansions. It is not a claim of equality with a hard original \(q_b\) submask.
+
+A small correction permits the usual complete-residue mean: \(1/(t+1)=1/t-1/(t(t+1))\). The correction estimated by absolute counts costs \(O_*(1/S)\) in the ordinary count: allow all \(O(S)\) t, its weight \(\ll S^{-2}\); read the other three nonzero carriers by divisors as before. Any vanishing **retained** carrier has the same nonzero-right-side hyperbola and \(O_*(F_*)\) weighted f count. With t now free but weighted, allow all other three primes free there, or use omitted-digit reimbursement, and use \(S^3 F_*/A\ll A^{-.141435+o(1)}\). The bias has a strict margin there too. Thus one may use \(1_{t\mid\varkappa}-1/t\) at correct same norm without calling the bias an estimate of the centered part.
+
+It remains to show an actual signed power saving on this centered ordinary term with the true three other carriers and selected \(\ell\). Although the two levels have identical tests, discarding the r,s,r′ labels via divisor-level recovery can leave weights and availability depending on t (distinctness, true unit d,E etc., and the actual normalized original modes). Even when those are held or separated compatibly, a t-only quadratic norm gives the natural size, not a power against unknown shifted-determinant coefficients. In a fixed f residue lift \(\xi=x_0+f x,\eta=y_0+f y\), the t-test contains the exact bilinear \(\varkappa_0+x_0 y+y_0 x+fxy\); retaining the other three carrier constraints is essential. No nonnegative replacement or independent random-density assertion for this remainder is used here.
+
+Finite fibre checks: [check_478_passive_full_center.py](check_478_passive_full_center.py).
