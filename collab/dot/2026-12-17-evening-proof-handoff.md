@@ -356,3 +356,7 @@ For d=d′, extract the actual b=(p,g(r′−r))≥A^.1255 in the shifted intege
 ### Original Type I Gram: mixed nonorigin short residues
 
 Recover the true left prime from a residue-eliminated integer and recover the right composite modulus from the full nonzero determinant. This controls the genuine simultaneous short product and digit residue event with a nonorigin witness and strict −.0004925 in the stated caps. The origin witness is explicitly not treated as an integer equality; a finite counterexample is included. No transfer from the high-pass Gram. [Note](2026-12-17-first-box-type-i-mixed-short-residues.md) · [checks](check-first-box-type-i-mixed-short-residues.py).
+
+### Native smooth-p distinct-left high-lift joint contrast/content sector
+
+For distinct left primes and 0<|g′−g|≤A^.022, pay the actual content condition (p,g d′r′−g′d r)≥A^.1255|g′−g|. The reduced signed lift lies in one residue class modulo d d′. Its endpoint and harmonic width costs give strict −.000450 and −.000500, and exact scalar plus low-lift intersections are handled separately. This is not the same-left quadratic argument or a result for ordinary remaining contrasts. [Note](2026-12-18-first-box-native-smooth-p-distinct-h-content.md) · [checks](check-first-box-native-smooth-p-distinct-h-content.py).
