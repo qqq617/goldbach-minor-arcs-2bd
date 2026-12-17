@@ -706,3 +706,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 第一盒异放大因子：真正非零的约化位置短差
 
 [约化位置](2026-12-17-first-box-reduced-real-position.md)和[检查](check-first-box-reduced-real-position.py)改用真整数 W=(b m_s′−a m_t′)/D₁。两侧实际门都开启时保留再约化 R=W·gcd(D₁,ab)/(ab)，控制 0<|R|≤A^.060；至少一侧为主权替代时保留其真实 1/(a−1) 或 1/(b−1)，控制 0<|W|≤A^.080。两种情形严格且覆盖全部门状态的真实 0<|W|≤A^.060。旧未约化 w 短窗仍只有 w=0；一般长约化差未估。
+
+### 第一盒真实分解 ℓ 比较：可逆剩余类四矩升级
+
+[可逆类四矩](FirstBoxFactoredEllUnitMoment.md)及[精确检查](check_first_box_ell_unit_moment.py)利用实际 `(A,j)=1`，先在原 `x` 单位类上置换为 `A/x` 才能用 #522，真实全能量从 N²S⁶K² 降到 N³S⁵K²。三条独立比较分别改进到实际 δ≥A^.0054、线性 |H_p|≥A^.0007√G、二次局部短位移 ≤A^.2291；不把三者掩膜叠加。δ=1 的全 Parseval 对其真实短窗仍有 K²/S 的剩余损失，平响应和大位移未闭合。
