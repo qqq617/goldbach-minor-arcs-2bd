@@ -388,3 +388,7 @@ Open the actual two AP packets in the wide unit-ν expansion, transport the righ
 ### Native unit outer frequency: true right-prime chirp strip
 
 In the same negative-representative unit opening, independently control the actual integer chirp H₀=z−x−x′ when |H₀|_r≤A^.0084, or the corresponding r′ condition. The two exact integer-zero exceptions and all eight Möbius arms have separate bounds, worst −.0001825. The shared-left chirp can be nonzero; generic right residues remain open. [Note](2026-12-18-first-box-native-smooth-p-unit-nu-right-chirp-strip.md) · [checks](check-first-box-native-smooth-p-unit-nu-right-chirp-strip.py).
+
+### #478 actual signed neutral-zero sector on balanced dyads
+
+For the genuine balanced Z≈1 finite-root disjoint energy with both Hecke divisors one and the stated coprime address data, first enforce both neutral prime gates in an actual progression. On its zero Poisson mode and 0<|h|≤A^.006, exact reciprocity gives a bilinear Kloosterman-fraction sum with the true separated prime coefficients and same J-residue at k. Pascadi Corollary 4.9 gives a strict normalized saving. The original nonzero neutral modes, larger digit frequencies, and other source conditions are not paid here. [Note](2026-12-17-478-native-holo-uncut-common-two-address-neutral-zero.md) · [checks](check_478_uncut_common_two_address_neutral_zero.py).
