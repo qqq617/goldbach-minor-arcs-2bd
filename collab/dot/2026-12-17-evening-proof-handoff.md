@@ -548,3 +548,7 @@ The same actual two-cusp trace admits an exact outside-level Hecke conjugation t
 ### 04:00 CST peer alignment
 
 [Peer ccfb4535](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/ccfb4535fb8e1a8af89e417c721f992a580f96b1/collab/dot/2026-12-18-3116-coherence-and-first-box-proper-spectrum.md) pays specified coherent projections in its own 31.16 true geometry and continuous/exceptional/old plus small-degree newform contributions in its separate fixed-level first-box comparison. Dense signed remnants remain there. No transfers to our corrected neutral lifts, true wide j norm, or simultaneous tiny Type I. Upstream Codex #588 unchanged.
+
+### #478 corrected c>1, u=1 unmarked: actual gate-free all-spectrum ranges
+
+Retain the nonunit ν Gauss weights exactly. Their true primitive-conductor square norms sum with the same total c factor using nonzero divisibility counts at the joined index. The normalized outside-level Hecke identity and primary twisted fixed G/H extend the four proved ranges to all spectra with neither (ν,c)=1 nor (A,k)=1. This is still u=1 and neutral-unmarked; the broader principal-only ranges are separate, and the generic largest bands remain open. [Note](2026-12-17-478-native-holo-uncut-common-two-address-third-c-gt1-gate-free.md) · [checks](check_478_uncut_common_two_address_third_c_gt1_gate_free.py).
