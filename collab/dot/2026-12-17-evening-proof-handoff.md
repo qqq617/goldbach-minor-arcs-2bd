@@ -755,3 +755,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立 reciprocal primal-V：** [真实短位移/双右商公因子](2026-12-17-first-box-reciprocal-shift-gcd.md)在原第一位置记录加完整 at 同余。一般 `|s−t|/g≤A^0.056` 或 gcd(k_s,k_t)≥A^0.174；反侧非活跃且 b∤m 的真正单有理射线分别达 .074 或 .156。此 β=0 条件不同于之前 m-first；不关闭长位移、小 gcd 的有号余项。
 
 - **第一盒短椭圆频二次充分量：** [同一无序右素对](FirstBoxFactoredEllEqualRightPair.md)先将两个方向在同一正方块聚合，再用真 x→x+h 的因数锁。三类均有严格节省；仅一枚共素和全四异仍开。这个块不是线性导子投影，也不转移到带 `|H_p(v)|²` 的移位账本或 D8 原量。
+
+- **独立 retained primal-V，digit Poisson 前：** [倒数局部低导子](2026-12-17-first-box-inverse-low-conductor.md)在相同正平方的合法新放宽中保 (c₀,D₂)=1，原非零 digits 和两 centered 权不变。c₀ 侧导子 ≤A^0.042 全 D₂，另 D₂-principal 可至 A^0.176。仅是原频率局部分解，不和后续实空间 m/W 掩码混用。稠密较高导子仍开。
