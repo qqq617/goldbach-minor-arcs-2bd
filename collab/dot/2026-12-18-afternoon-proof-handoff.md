@@ -334,3 +334,7 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [第一盒 clean 高 η 全四 active 的等平移整条 n](FirstBoxFactoredEllLowH1CleanLinkedCoherentLine.md)，`deef63a0` / `d86ba07d`：只在四真 a_i 全等的联动项以真整数 n=ℓ(T+d a) 得整光滑 ℓ。主 ℓ 以下用带原光滑 d 帽的 RH Möbius/Ramanujan 加总；保确切相位付真实 arch 差，单右素 ℓ 用非零 ν 返回真载体。J₁/L≥A^−.0006 的整光滑 n 线最紧 −.0054825；不要求 rough d，但不覆盖混合 a_i、任何零 digit 返项、一般高 n。条件为原 Dirichlet GRH。
 
 - [独立 switched 单位 m 的右满导子 odd Maaß 小 n](first-box-switched-m-unit-odd-small-n.md)，`8349344f` / `53ec8c60`：原真 (h₁,h₂) 与反号在相同 k、同 u/w 帽配对，奇性联合归一 J/I 差，真两实权差为 O(Y/Y₀)；例外谱、零谱参数及辅助旧位同时保留。真 Y/Y₀≤A^−.158 的奇 Maaß 相对界 −.002048750（Y≥D²）／−.029548125（以下）。大的 n、偶 Maaß、全纯及原 no-axis 未估。
+
+- [#478 clean b=1 线性 Poisson 简单赋值层的被动与相对旧谱](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-simple-level-old.md)，`139a6b3e` / `bb5970a5`：原双相对中心线性式在真实 j 与单位 IE 之后拆局部被动和相对素等级恰一/二的真层，局部导子小于层指数的离散谱保真双角基和 Haar 体积降阶。被动及任一相对素的此类 old 最坏 −.0048125。双活真新与该处连续谱仍开，非共素正平方或 b>1 的结论。
+
+- [第一盒 clean 高 η 四 active 的两个真平移值](FirstBoxFactoredEllLowH1CleanLinkedTwoAngular.md)，`51195e25` / `cceafdef`：含 3+1、2+2，按 CRT 真 k 恢复整光滑 n，归一循环差控制 T′ 的非恒模式；Ramanujan 或 Weil 调整后 d₀ 真缩短，四非零整数载体逐一读原素。J₁/L≥A^−.0390 最坏 −.0061525。只对恰两值四 active；三/四值以及固定零槽返项不由此付。
