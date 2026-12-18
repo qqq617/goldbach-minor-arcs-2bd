@@ -787,3 +787,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 全原 e 的固定四素新坐标：** [精确整行变换](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-fixed-level.md)取 e=gcd(J,κ)，以 δe 而非 δg₀ 复原两个根，并在 j 处不取消可能非单位的 k；全第三式的几何层 L=rs t₁t₂ 不随 k，k 的逆留在固定 P=s t₂ 周期的外相。新 ℓ、ν、Θ 不是旧标签，目前只证精确重写，不声称高频谱估计或跨 k 相关已有节省。
 
 - **真非主 D₂ 与满加性导子的共线轴：** [原双核真实 μ 逆转](2026-12-17-first-box-maximal-additive-collinear.md)对任意合法扩大后的整数 c₀（不要求真两素分解），在 qν=c₀ 的完整单位 ν 带，以同一个物理整除载体付包括 rank-one 校正在内的原两核；非共线仍开。
+
+- **#478 新固定层的 k 平均与真右接合：** [整周期逆元方差](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-translation-k-average.md)保真实 `jmath` 纤维，原始 Θ 高度 T≲S³ 时右列平方 ≤S² min(V,(V+P)/G)，自然 V 的平移项真省 √G。全高 clean 角的剩余线性计账仍是正指数 +.003088；跨 k 非平移、原坐标各标记和冻结引理不由此得到。
