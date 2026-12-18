@@ -289,3 +289,5 @@ Read sibling [physical residues and Farey differences](https://github.com/qqq617
 - [独立 switched 单 p 的新真 virtual-t 两次 Poisson 正平方](first-box-single-p-frobenius-t-poisson.md)，`d54ccbe0` 与 `f7d9c9f0`：新数组先在真素对角完全一致，再扩全正平方的 t，真 Δ 零频恰消。两个频率整载体 P₀,R₀ 各真素读取，原 V_b,W_b 与三频率零另付；一般 b≤.650/|j|≤.622，真 r′|W_b≠0 的 .850/.822 窗均严格。可在原线性先做精确主／谐 split，谐项自身足付，不能在旧平方直接删混项。高 b 大 j 真实两主频矩仍开；不是原 k 或旧已开物理 E_b 迁移。
 
 - [低 h=1 同时小分母和真耦合 Fourier 差](FirstBoxFactoredEllLowH1CoupledGapSmallAperture.md)，`c55ad0fc` 与 `0b53971a`：两旁观真实相在定义 gap 前恰并成同一 uXt/(c pp′)；单位 IE 全有相同真实平移性质，c=±1 零载体在真远尾。共享实 Parseval 同一 linked 正范可乘两窗口，C/C*≤A^−.0200 且 |δ|≤A^.1260 在原 near-W 全 j 最紧 −.0057275。条件 Dirichlet GRH，不是切过实模式后旧 gap 的签号交集或与物理 train 的并集。主大差仍开。
+
+- [#478 clean b=1 compact-m 新正平方的真共素交叠](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-shared-prime-squares.md)，`e5e30448` 与 `b7263521`：在原同一 tight 正平方精确分类同 r、同 p 和双同重叠；真单位 AP/Hecke 与相位测试含 92,448 重叠、7,808 AP/Poisson 及 156 mixed-cusp。活跃平方和均值最坏分别 −.07307515625、−.117295。仅 clean b=1，不迁移至 b>1、旧线性切片，或全异素有符交叉项。
