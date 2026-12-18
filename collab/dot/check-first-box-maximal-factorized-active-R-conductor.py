@@ -110,7 +110,7 @@ for a, E, h, hp in product((2, 3, 5, 7), (2, 8, 9, 12, 49, 65, 77, 100),
         line_tests += 1
 
 shift_tests = 0
-for dhigh, h, hp, s0, t0 in product((2, 4, 5, 8, 15),
+for dhigh, h, hp, s0, t0 in product((2, 4, 5, 8, 15, 21, 35, 77),
     (-7, -5, 3, 4, 8), (-7, -5, 3, 4, 8), (13, 17), (19, 23)):
     dh = gcd(h, hp)
     delta = (h-hp)//dh
@@ -126,17 +126,17 @@ X = [F(".14995"), F(".15005")]
 Y = [F(".25995"), F(".26005")]
 D = [F(".199815"), F(".200060")]
 Q = [F(".5624"), F(".5625")]
-a, gamma = F(".018"), F(".292")
+a, gamma = F(".018"), F(".280")
 rows = []
 for x, y, d, q in product(X, Y, D, Q):
     R_sc = x+d
     n = x+y
     f = n+d-q
     h = n+d+q-1
-    rows.append((a+f+2*h+R_sc/2-x-F(3, 2)*gamma,
-                 f+h-y, f+a+2*h-y-gamma, R_sc-gamma, n-2*y))
+    rows.append((f+2*h+R_sc/2-x-F(3, 2)*gamma,
+                 f+h-y, f+a+2*h-y-gamma, R_sc-gamma, n-2*y, f-h, f+h-y))
 assert tuple(map(max, zip(*rows))) == tuple(map(F, (
-    "-.002015", "-.039730", "-.141070", ".058110", "-.109900")))
+    "-.002015", "-.039730", "-.129070", ".070110", "-.109900", "-.124800", "-.039730")))
 print("distinct, same mark, extra diagonal, leftover R, full period gap:",
       *map(str, map(max, zip(*rows))))
 print(f"Passed {moebius_tests:,} Möbius, {reciprocal_tests:,} reduced phase, "
