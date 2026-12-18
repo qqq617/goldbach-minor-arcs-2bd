@@ -95,6 +95,40 @@ for a,t in product((3,5,7),(17,19,23)):
                 assert not any(ri%t==0 for ri,_ in [(p*x%q,w) for p,x,w in coeff])
         n_aps+=1
 
+# Reordered h≠0: g determined divisor-level after choosing t,
+# then both genuine center profiles on the single left counterpart.
+n_gate=n_pair=n_hits=0
+for a,b,s,t in product((5,7),(7,11),(19,23),(29,31,37,41)):
+    if a==b:
+        continue
+    for g,v in product(divs((1,2,3,4,6,10,12,14,20,22),t-s),
+                       (47*313,53*317,43*331,53*337)):
+        if gcd(g,a*b*s*t*v)>1 or gcd(v,a*b*s*t)>1:
+            continue
+        assert (t-s)%g==0 and t!=s
+        n_pair+=1
+        for ea,eb in product((False,True),repeat=2):
+            m=g*a**ea*b**eb
+            admissible=[]
+            for x in range(1,251):
+                base=(v-x*s)%g==0
+                actual=(base and (not ea or (v-x*s)%(g*a)==0)
+                             and (not eb or (v-x*t)%(g*b)==0))
+                derived=(x%g==v*inv(s,g)%g and
+                          (not ea or x%a==v*inv(s,a)%a) and
+                          (not eb or x%b==v*inv(t,b)%b))
+                assert actual==derived
+                if actual:
+                    assert v>x*s and v>x*t
+                    admissible.append(x)
+            assert len(admissible)<=1+250//m
+            assert len({x%m for x in admissible})<=1
+            amp=F(1,a-1)**(not ea)*F(1,b-1)**(not eb)
+            assert len(admissible)*amp<=(1+F(250,m))*amp
+            n_hits+=bool(admissible)
+            n_gate+=1
+assert n_pair and n_gate and n_hits
+
 exps=[]
 alpha=F('.018')
 for x,y,d,q in product(*[map(F,I) for I in [('.14995','.15005'),
@@ -106,13 +140,16 @@ for x,y,d,q in product(*[map(F,I) for I in [('.14995','.15005'),
                  h-d,h-F('.174'),
                  f+2*h-F('.394'),
                  f-y/2,h+F('.174')-F('.394'),
-                 x+y-F('.394')))
-mx=tuple(max(z[i] for z in exps) for i in range(8))
+                 x+y-F('.394'),2*h-F('.347'),h-F('.1735'),
+                 h+F('.1735')-F('.347')))
+mx=tuple(max(z[i] for z in exps) for i in range(11))
 assert mx[:7]==tuple(map(F,('-.013700','-.001375','-.027400','-.001340',
                        '-.001020','-.082265','-.047340')))
 assert mx[7]>0
+assert mx[8:]==tuple(map(F,('-.001680','-.000840','-.000840')))
 assert n_crt and n_units and n_h and n_nonzero and n_axis and n_profiles and n_aps
 print('exact joint CRT, peak units, Fourier locks, nonzero, h=0 aliases',
       n_crt,n_units,n_h,n_nonzero,n_axis)
 print('conditional residue profiles and AP multiplicity cells',n_profiles,n_aps)
+print('true recovered prime pairs, class profiles, with hits',n_pair,n_gate,n_hits)
 print('16 exact corners', ' '.join('%.6f'%m for m in mx))
