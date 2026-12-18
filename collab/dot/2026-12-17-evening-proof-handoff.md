@@ -838,3 +838,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒抽样四异异尖点的完整连续谱：** [四个真实外素的连续退化提升](FirstBoxFactoredEllSampledContinuous.md)用原 Plancherel 波包、base be（含 ramified 基底字符）和真实 Atkin–Lehner 位交换；两索引都外素单位，四个逆 Gram 取对侧非对角，具 m^−3/2。真 pooled q 系数代进去后严格支付全部连续谱。余尖谱缺 0/1 个右素仍开。
 
 - **真两素分解第一盒的满加性导子非单位 J：** [原数位的 d/q 整除并集](2026-12-17-first-box-maximal-factorized-nonunit-j.md)在 D₂ 非主、真 c₀=dq 的合法正母中，按真实 J 原掩码拆两种 ν 逆转，一支 D₁ 真为 d 倍且前因 1，另一支前因 1/d；保实际重合并集。于是该比较在满导子留下 J 为单位的有号主体。不向光滑 c₀ 的原物理掩膜迁移。
+
+- **11:00 对端分支：** [241efabf](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/241efabf868ea6f485cbc090854951eceaf2ada1/collab/dot/2026-12-18-3116-full-level-low-k-and-physical-peak-reductions.md)把另一 PQ 真实四钟还原到同时双峰的剩表；其 PQR 原全层低 k（J/F≤A^−.0075）可分别估实际全纯及 Maaß，非一般最高层。第一盒 QP 在独立原比较付短比值及 t 输出相等，真实长比值仍开。对端核过我枝 236be742；不移用任何掩码至本枝抽样异尖点、满加性 J 单位或 #478 同尖点自然过渡。
