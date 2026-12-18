@@ -364,3 +364,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [第一盒 clean 高 η：合数 d 下，一/两零槽的恰两活动平移](FirstBoxFactoredEllLowH1CleanLinkedCompositeRestoredTwoAngle.md)，`7410a9cc` / `2d6775b2`：原 k 真平移与 τ 互反合并再对真全 ℓ 线 Poisson，保 s-active 除去的素测度配平，零载体 τ 只一单位类及真 IE (d,ν)/d；人工 ℓ=0 的分区卷积精确消失。J₁/L≥A^−.0550，整光滑 n，一零槽 −.0244725，两零槽 −.099445。一般三个活动异值与原四槽三四值不由此付，旧素 d 方法仍为独立结果。
 
 - [#478 真未升 w=1：新 j-Poisson ν 短区和真新素轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-unraised-short-nu.md)，`684dd6e5` / `c621734d`：同一带符 k 合列的两个正范取 min，保实际 ν≥1 幅和真缩短，左短 D/固定 A 在原 cusp 页分摊例外权。短帽 v≤.172+2min(b,.047)（b≤.050）及 v≤2σ+g+b−.074500（.050≤b≤.074）分别 −.001575、−.000820。独立新 ν 的 p/t₂ 单素轴用真 Steinberg 加缩短 −.0192875；不是原 n 轴。剩高 ν 双单位真新及整浅区。
+
+- [第一盒 clean 高 η 一零槽三异值：中心剩余和真高 content](FirstBoxFactoredEllLowH1CleanLinkedRestoredThreeCentered.md)，`cbdcc1ec` / `6dbd1eef`：原 h 真 dyad 的 h^-2 原始质量在开方前相加，付新角 j≠0 与 τ 真实 arch 差 −.0084725。整移 Z=z+φ_s yτ 后留下 c_d(Z+Ξ)/d 与三个真实载体；(Z,dy)≥A^.0920 在真 gcd 两级 AP、非零 y 和正端点分别算，得 −.0070。低 content 的有符包仍未估，非主几何全付。
