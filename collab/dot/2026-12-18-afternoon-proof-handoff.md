@@ -86,3 +86,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [同真 q、同真左模 w 的完整正方差](FirstBoxFactoredEllOriginalSameWQ.md)，`592daeab` 与 `dcc3b1d`：真实 t-Poisson 先收拢两活跃素数，保留原 q/Q 精确化为 1/Q；双旁观素数先平均后做 Schur。真对偶 a=(B,q) 小时用完整有限乘法范数和 Dirichlet GRH，a 大用实际素数排除和 #573 二次矩。g≤A^.00275 时相对 −.0061575；允许所有活跃素数组，未估不同 q 或不同 w 的交叉，也不是 Lean 全命题。
 
 - [同真 w、不同 q 合并后的大对偶除数输入](FirstBoxFactoredEllOriginalSameWLargeDualA.md)，`c793c817` 与 `72614c1`：a≥A^.154 才用真本原 B′/q′w 的双旁观联合 Schur（不拆 q′），配合 Dirichlet GRH 的乘法 a-平均；右素数整除 a 的四个互斥纠正各自计。g≤A^.00275 上相对至多 −.0061575。仅是固定 w 正范数的高 a 输入估计；范数三角后低 a 全输入及异 w 仍开。
+
+- [#478 普通 I=1 全纯源的原整数短 h](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-short-h-common-k.md)，`d3d2cb92` 与 `cf170ab5`：原平滑非零 h 双边 dyad 至 H≤A^.140800；固定真 a 和谱级先把实际 k 放入右列 Parseval，正正与负负反射分开。小 a 最差 −.000135；大 a 用同一 h 掩膜 Poisson 的真实宽化 z 等差带，净 −.000200。仅估该全纯源的短 h，高 h 四中心和 Maaß 未付。
