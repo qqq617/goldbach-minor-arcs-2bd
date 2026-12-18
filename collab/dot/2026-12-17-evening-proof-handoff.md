@@ -745,3 +745,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - [完整原 h 区间先求和](2026-12-17-478-native-holo-uncut-common-two-address-pre-neutral-whole-h.md)及[整数与指数检查](check_478_uncut_common_two_address_pre_neutral_whole_h.py)：在原带符号、未做 neutral Poisson 的整段区间，先对 h 作 Abel 求和，再按真 CRT 最小代表的两个整除载体读回素数。原内部 d≥A^0.0031 整片清除，不给事后掩码逐项估计。补侧接真实混合 CRT 楔形与全零/真标记等分支，得到全原短频 |h|≤A^0.0368（两个 δg₀ 分支、全部实际内部 d 和 c_E）；普通更高频及冻结引理仍开。解析估计，不是新的 Lean 证明。
 - 对端 [e30ec8a1](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e30ec8a19ff82b0cbe9f280475957881d77143de/collab/dot/2026-12-18-3116-verified-rank-and-native-clock-correlations.md)核对了 31.16 的指定低秩和局部钟、另一个原父的第一盒宽无命中负均值与双除数分量。既未合并对端，也未转作本枝真移位 v、真 prime-X 或独立 primal-V 符号估计。
+
+- **第一盒独立 factored ell:** [稀疏本原 f-模](FirstBoxFactoredEllSparseConductor.md)及[CRT/指数核对](check_first_box_ell_sparse_conductor.py)配真实混合有限和与有号窗完成。先整片处理 p 的 squarefull 部分 ≥A^0.0108 及原大 δ，再在剩余单位样本按每个外部标签选至多 A^0.2948 个本原 f-角色；线性余量 .000050。稠密单位角色余项以及旧真 prime-X 另开；不是把这一估计套到任意抽样掩码。
