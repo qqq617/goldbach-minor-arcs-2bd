@@ -310,3 +310,5 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 
 - [原低 h=1 的全本原除数 Ramanujan 恒等式](FirstBoxFactoredEllLowH1AllDivisorRamanujan.md)，`67525af9`：全 lift 行才允许补入原本空的高 h，h-独立真 Fourier 帽乘 c_|c|(𝔅)；整实 Poisson 的均匀常数在主窗口恰零，剪 j₀ 后不沿用。仅结构。
 - [原低 h=1 的整块大本原 Möbius 除数](FirstBoxFactoredEllLowH1LargePrimitiveMobius.md)，`cc3f57d6` / `4e9e0098`：全 lift 前先付本原除数 h≥A^.0230，保真实 c=h c₁、真实 x，非本原正范仅需 c₁ 不整除 x₁；在 |c|>2|a₀| 帽，缩 U,C 给每 h 原有两个范的平方标尺 h^-2，先求和再开方，最坏 −.0055775（条件 Dirichlet GRH）。其截成任何 j₀ 片不由本结论付，小 h 非零 lift 仍开。
+
+- [第一盒 clean 左标的耦合 c/d 对偶真零 n](FirstBoxFactoredEllLowH1CleanLinkedDualZero.md)，`96e268aa` / `364781ad`：η 的真除数选取及完整 R-copy 加权、真实 c=h𝔅/η 帽，联合 Poisson 正常量 E 而非 ER。原全本原反演先代数消 ν=0，再在 clean f=j_v=m₀=H_c=a=1, d=w, (η,d)=1 选真新 n=0，Ramanujan 非零 ν 除数均值使 J₁/L≥A^−.0550 最坏 −.0058725（原 near-W 比较），不是旧 j₀=0，任何 n≠0、脏标记、非单位 η 均未由此付。
