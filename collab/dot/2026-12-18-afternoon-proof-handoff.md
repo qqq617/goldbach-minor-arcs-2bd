@@ -150,3 +150,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [#478 未切紧交换全纯源的四真素旧包和真右坏轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-true-prime-old.md)，`c53b4896` 与 `913abe72`：原实际 q 级按第一枚旧素分开，真两提升 Gram、W_ϖ 交换与归一 Fourier 保留；任何真旧素最差 −.057035。四素皆新时，若真右 ν 被某右素整除，Steinberg 系数与实际短列各给平方根因子，最差 −.1308625。只剩该紧交换支的四素全新且两列全单位有号项；不转移到有限 B 或 Maaß。
 
 - [第一盒宽 j 四个中心因子的真双频直线与调和影项](FirstBoxFactoredEllMarkedFourFactorDualGhosts.md)，`bfe4f115` 与 `508a1afb`：全四素中心再作真 q/θ Poisson，短整数直线平方损至多自然值的 S^-1；另一等价分法中全对偶调和有限逆回原 q 整除影项，仅用真 q 提升比例作自然上界，余 (r\mid u) 使短直线精确为空。固定 j 的另一旗读 (u+j\Delta)；两种短线处理不叠加。真正非线性双频带符号项仍开。
+
+- [primal-V 方自由单右素轴的原低乘积窗口](first-box-primal-v-same-mark-eta-squarefree-low-product.md)，`f8f1830b` 与 `8f15f1aa`：保留原等 η 对角、真实双频和全谱，在源分拆前由同一级 Selberg 稀列估计 K≤D²、Y≤D² 及 KY≤LκLₙ A^−.081；最差 −.000490625。方自由真新单位 κ 的高乘积、无右素整除项及 η 异对角仍各自开着。
