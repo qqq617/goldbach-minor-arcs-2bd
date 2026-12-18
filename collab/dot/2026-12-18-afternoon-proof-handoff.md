@@ -326,3 +326,5 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 #### 19:30 coordination
 
 Read peer [even-parameter averages, unmarked primitive arcs, real comb operator](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f72eddc7dc904ae91828d297e1f49a1210a9ab86/collab/dot/2026-12-18-3116-even-averages-primitive-arcs-and-comb-operators.md). Their PQ even averages and sign existence are not a prescribed-A estimate; unmarked PQR exact primitive spectrum has strict central/static pieces but leaves ordinary high-frequency and the 64th origin; comb low-singular modes are not the dense high-singular fixed-A source. No transfer to own branch. Codex baseline is unchanged at `5cde371d`.
+
+- [独立 switched 真单位 m：完整同角连续与剩余谱](first-box-switched-m-unit-same-cusp-continuous.md)，`e8fdc89d` / `fbdaea85`：真实平凡特征平方自由层仅诱导 level-one，保所有提升基及其 Young 连续归一。两种符号各自真 Bessel，非零指标的常数剩余为零；同角 S 素因子 b^-2、R 因子 b^-1，实际原标尺 −.417240。故此独立比较剩全右新尖点谱（含只在辅助 d 上 old 的源）；原 physical no-axis 和冻结命题仍无结论。
