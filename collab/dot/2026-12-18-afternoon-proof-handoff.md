@@ -254,3 +254,5 @@ Read sibling [critical six-prime strip and coupled physical angles](https://gith
 - [独立 switched m-unit 的平滑 w 真同尖点归一](first-box-switched-m-unit-smooth-right-w.md)，`865bf00d` 与 `c0ae13bb`：新解析表开放 w 与 R 的共素，整 m 逆返／按真 m 单位容斥逐洞另付（最紧 −.027400），不把人工表认成原物理域。随后 (S_{Rw}(m,An\bar S)=S_{RSw}(Sm,An)) 真 CRT；w 与 S 共素时后一 Kloosterman 在真实素幂上恰零，故 w 无右素门，只剩 (w,ag)=1。仍是新归一而非 m-unit 主项估计，不迁移到原 k 无轴。
 
 - [第一盒低 h=1 的完整原始投影与无权左 Fourier 范](FirstBoxFactoredEllLowH1PrimitiveAdditiveLeftNorm.md)，`6ddd315f` 与 `8caea690`：真正 composite 导子、诱导余因子和双 IE，原单位平均使 ν=0 在固定原标签正好取消。实互反只作真移动窗，非零载体读真实四素积，零载体保模 1 有理配对；B≈W 无权左平方为 CS⁴WJ₀，非对角相对最坏 −.141835。没有插入右三 signed waves，不估高导子普通抵消，也不需对该无权范用 GRH。
+
+- [第一盒低 h=1 选一真实旁观槽的短物理列](FirstBoxFactoredEllLowH1OneShortPhysicalTrain.md)，`eafdf4f8` 与 `97f47bfa`：原全宽 J₁、主 c 与 B=.2899–.2903，真物理 Poisson |j_ph|≤A^.0530 用 b_ph=pz=x−cj_ph；真素积相等逐位锁，活跃列仍取原整数 x，另一旁观的真 q-spike 另用原 x 除数。条件 Dirichlet GRH，严界 −.0057275（其 q-spike −.00826125／−.04391125）。仅指定一槽的真短物理项，不估两槽投影并集或 dense j_ph。
