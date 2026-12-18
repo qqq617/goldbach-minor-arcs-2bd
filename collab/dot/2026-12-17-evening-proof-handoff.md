@@ -895,3 +895,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 另一条线性几何 u 联合 Poisson，小真 alias：** [保留两峰实际中性素因子与 u 单位探测](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-small-alias.md)仅在原二 Poisson 后、未作 h 平方的干净源（A 与 u 互素、J∼S U₀ 且 J,Nᵢ 在 C 各为单位，N₀,N₁ 互素）上完成。保两处 u=0 的真减项、真实加性探测造成的 Fourier 帽移位及 h=0 扣项；对固定 ξ 非零用原 r,s 的正 RMS，再付真 |ξ|≤A^.070，最差 −.0038225。真正加权高 alias、原源非单位和完整过渡仍开。
 
 - **独立第一盒真单独 p_X 的主特征补档：** [确切移 reciprocal p_X 入左真四素乘积](2026-12-18-first-box-maximal-factorized-active-px-principal.md)在高 G、小原 R-gcd 且 p_X∤D₁AgJ 下，仅对 p_X 真单位主特征，把其余真 D₁ 导子包扩到 `e q₁³≤A^.444`，新覆盖部分 `.310<log_A(e q₁³)≤.444`。原 (p_X=d) 与 (p_X|J) 精确逐项扣回；非主 st 用四真素、端点 Mellin 调制与原真 J 验证，主 st 单计。严格 −.003345/−.237230；非主 p_X 和高剩余特征仍开。
+
+- **修正后的第一盒 b=1 有号缺一右素：** [真对尖点 Fricke 回转](FirstBoxFactoredEllFixedIndexOppositeCofactor.md)保漏掉的 ℒ Atkin–Lehner 符号；原几何端是 `S_v(A′·ℒ⁻¹,±y)/(v√ℒ)` 且 v≤NS、(v,ℒ)=1。真正 Q 组无强制 ℒ 因子；原 1/√ℒ 保子区余量，严格付非二次原始乘法 χ² 非主、整光滑**真约化**补因子 Σ≥A^0.0568 的含非单位线性项（Dirichlet GRH，−.005725）。对尖点旧/连续矩阵用真反对角。前面挂撤回的真主、二次、不活跃三素同尖点结论并未恢复；短补因子、二次、b>1 与全新仍开。
