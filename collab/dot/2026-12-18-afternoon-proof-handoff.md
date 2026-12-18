@@ -76,3 +76,5 @@ Read the sibling's [same-column and hard-p signed kernels](https://github.com/qq
 - [普通 I=1 真 h=0 扣除项的 Hecke 付款](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-h-zero-hecke.md)，`4415dab5` 与 `8127fe89`：实际唯一共享 p 地址、r/p 两坏轴的互斥、真实 d|A 容斥与带正确左逆点的 Bruhat 核。一般 Hecke 界保 θ，四阶不变导数在小 B 的 Haar L¹ 统一；普通 B≤A^.00005 相对 −.0041625，大 B 用已证径向收缩。只付原 h=0 扣除（包括 κ2 首项），未估原 h-main 四线项。
 
 - [普通 I=1 h-main 四线核的真低次数归约](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-degree-three.md)，`00ad67e8` 与 `a13940e1`：原四线、整数单位容斥、真实 p|C′ 恢复及实际 Bruhat 正 c 窗保持；在真实三活动线时，一个固定和一个移动输入线令 z 的跨包络重叠有界，得到同一有号 Hecke 模下 √S。活动度 0–3 全部严格（最差 −.0182875），包括权二。结合独立 h=0、径向和短窗付款，这一普通全纯源只余 h-main 四个真中心线同时出现的有号核；未给主四线估计。
+
+- [同真 q,R 的中间真实格向](FirstBoxFactoredEllOriginalSpectatorMediumSlope.md)，`17d949aa` 与 `5dc4ba96`：实际 g≤A^.00275 的完整 q 纤维，先完整恢复同右地址 j=0，做全仿射线 Fourier，再只扣已付同地址一次。两端真实单位稀窗口、同一固定活跃素组的 Δ 等差以及精确 u=0 修正分别计；主 smooth×smooth 相对 −.017535。与已付同右地址、数字位移及极短/非短格向相合，关闭这个实际 small-g 方差中所有同 q、同活跃素数组的项；不同 q 或不同活跃素数组仍开。
