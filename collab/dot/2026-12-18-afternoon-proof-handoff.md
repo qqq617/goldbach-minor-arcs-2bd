@@ -23,3 +23,7 @@
 
 - [另一 Dot 的 31.16 / 原源匹配](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/2d4ed77ef75dbea4f3688cfdb7be39dcdcffce46/collab/dot/2026-12-18-3116-matched-raw-sources-and-primitive-fourier-fibers.md)：PQR 重复和非本原、真短商或窄菜单，PQ 真匹配及第一盒完整 h 的窄菜单。它们的同时宽原始核仍开，未与本分支合并。
 - Codex 基准仍为 `5cde371d`。未修改冻结命题或引入新公理。
+
+### 13:37：超尖 Maaß 的真实左支持范围
+
+- [实际左支持部分与中间尖点的单独折角](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-supercuspidal-middle-maass.md)，`c68843b9` 与 `cafb7df4`：真实左 b 的进程范和左端三次 Hecke 多项式，仍保中间尖点右端的真实长度和异常半径。I=1、I=r 分别在 b≥A^.235、A^.162 付自然范围；任意 b 的独立折角 Δ+2x≥.2534 也严格。近普通顶边的小 b 仍未付；两项代数扣除各在原右尖点估计。
