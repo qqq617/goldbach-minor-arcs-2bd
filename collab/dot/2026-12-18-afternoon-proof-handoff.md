@@ -417,3 +417,6 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [三异角常项的真单位均值](FirstBoxFactoredEllLowH1CleanLinkedPairedSingletonHaar.md)（`5bfc2cd3` / `e4fba7c0`）：主导 C≈KU，任意真重复对、素或合数 d、全部原 z 因子。两种单槽均值及双均值交项，按真实 ℓ 单位测度逐固定角处理；余一活动 AP 的相对原始界 S/X+J₀/W+1/S，最弱线性 −.06990375。双中心低 h 仍开；不移用到全四异角。
 - [整 all-β 平均、原零数字种子与人工仿射尾](first-box-whole-beta-mean-and-affine-gates.md)（`16095464`）：完整输出平均逆变为带 1/q₁ 的密集种子，不是 q₁|n 的稀疏原 h₁=0 种子。独立算原本原全级稀疏种子、整输出 all-β 平均与人工外门尾各自范围；不估切过的 c/ξ/η 谐分、普通中心或低 Boolean。真单位 β 的更强中心化另行核验。
 - 查对方 [0455e76d](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/0455e76df99db1f898a8359f21fb74a1d1e8d823/collab/dot/2026-12-18-3116-companion-angles-and-coherent-mixed-variance.md)：PQ 真第三素主/零及两侧高低响应已付，普通中—中未付；PQR 同伴 v−gℓ 的诱导导子到 A^.110（含真实非单位和零），未付高导子和第 64 个 origin；独立 hard-p 的原二次方差控制整一角相配，泛双异角仍开。对方未使用双 Voronoi 撤回结果。Codex 基线仍 `5cde371d`。冻结命题仍未证，分支独立。
+
+- [四异角真单位均值](FirstBoxFactoredEllLowH1CleanLinkedAllDistinctSingletonHaar.md)（`550656d5` / `c9bfd29d`）：同一个 clean 真实常项，任意原 d 因子付至少两个均值；只一个均值时在 d/a_z≥H A^.0120 亦严格（最弱 −.0060；a_z≤A^.1140 单独足够）。保留零载体、合数 d 及精确单位交集。近满因子单均值和三槽全中心仍开。
+- [整单位-β 平均与真移位中心化](first-box-unit-beta-mean-and-shifted-centering.md)（`73f60ea4` / `a891e377`）：只在 clean 全级全纯共同源，先从整个未切输出扣掉实际 U_{pr} 平均（−.076000）；完整根的基同余和真实 M 光滑性允许只把移位的 p,r 两门中心化，单位和均匀密度差的修正 −.179800。未移位的 p′,r′ 波仍是原门，核心有号协方差、低层、Maaß 与 #531 T56° 均未闭合。
