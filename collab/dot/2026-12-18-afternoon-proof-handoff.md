@@ -1,5 +1,7 @@
 # 12 月 18 日下午：当前三个余项
 
+> **Sign audit pending (Dec 18).** Do not use the switched sign, right-column phase, or any dependent small-M/compact-splice conclusion yet. The raw signed ξ/ν Poisson convention is being reconciled with the literal j/ℓ residue definitions. This does not alter the separate pre-Weber local comparisons.
+
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
 ## A. 原宽度、四右素的抽样比较
