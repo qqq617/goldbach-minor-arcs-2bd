@@ -368,3 +368,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [第一盒 clean 高 η 一零槽三异值：中心剩余和真高 content](FirstBoxFactoredEllLowH1CleanLinkedRestoredThreeCentered.md)，`cbdcc1ec` / `6dbd1eef`：原 h 真 dyad 的 h^-2 原始质量在开方前相加，付新角 j≠0 与 τ 真实 arch 差 −.0084725。整移 Z=z+φ_s yτ 后留下 c_d(Z+Ξ)/d 与三个真实载体；(Z,dy)≥A^.0920 在真 gcd 两级 AP、非零 y 和正端点分别算，得 −.0070。低 content 的有符包仍未估，非主几何全付。
 
 - [第一盒 clean 一零槽三异值的精确四中心公共式](FirstBoxFactoredEllLowH1CleanLinkedRestoredFourCenters.md)，`52eeb169` / `a8cc39f1`：全 ℓ-unit IE 先合三个主动素，Z→Z/Q 原帽完全同一再合真缺槽素，留下 (1_{Q|Z}−1/Q)×三个真移位局部中心×c_d(Z+ξh)/d。Q|y、公共零载体及高 gcd 在此新公共表示逐项另付；不能通过任意掩码把它们从旧表示搬来。低 content 的四中心协方差仍开，此为精确接口而非新的整体界。
+
+- [#478 真未升层的新 ν 与 k 高 gcd](478-relative-unraised-high-nu-k-gcd.md)，`91aae213` / `8b7822bb`：在真正源系数上先精确抽有符 gcd，再对实际 d₁-old 位移后正范完备；真同时周期的额外一段与 d₁ 重叠保留。真 ℓ=log_A gcd 档≥.012 的全纯同号（含普通 b_B=0）最坏 −.0003575；Maaß 另限 v≥.266、b_B+ℓ/2≥.075 后含例外 −.0010700。新 ν 不是原 physical n，普通 Maaß 和低 gcd 未由此估。
