@@ -246,3 +246,5 @@ Read sibling [critical six-prime strip and coupled physical angles](https://gith
 - [第一盒低内容 h=1 主 c 的低原始导子全 j 窗](FirstBoxFactoredEllLowH1LowConductor.md)，`e0162688` 与 `7d5caf87`：保真实 y 固定单位与两共享标签；短整数和用 Dirichlet GRH，长段全周期 Poisson 的零频恰消，取原长度根和原始导子根的较小者。原 cofactor 逐角色界再省，F₀≤A^.2160、B=.2899–.2903、主 c 全 J₁ 两严界 −.00565625／−.00694375。是实际诱导谱带而非物理 w 掩码；高导子长 j 仍开。
 
 - [#478 六中心真非主角色的稀疏配对包](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-six-center-sparse-paired-grh.md)，`75a5bad0` 与 `9cc36b99`：只对每组 j,k,p,t₂ 固定的 ≤A^.095 个真实配对（不依 λ、地址或 r/t₁），按 (A,j) 拆尺度。GRH 只用于模 pJ₀ 的平滑未移位整数和；真角色计数 Parseval 与被动原素的零 Gauss 单独核验，绝不对任意素权或移位 λ 用 GRH。正常支最紧 −.018395、大 gcd −.015；一般全配对仍开。
+
+- [独立 switched-w 单 p 标记的两个真 torus 主投影](first-box-primal-v-single-p-torus-principal.md)，`9d2d91cd` 与 `f77ca9e0`：全名标记真逆 Poisson 后原零数字重组为三个 exact 中心，原行列栅格成为固定 det A 矩阵；保整除辅助列交替剥离、原项目旗和真实 Hecke 平滑。输入 r 主、输出 p′ 主与交各真严格（已扣显式实帽／辅助费用为 −.026365／−.002635／−.126395）。两边非主仍开；是独立 switched 的命名投影，不是随意 Mellin 包或原 k 无轴。
