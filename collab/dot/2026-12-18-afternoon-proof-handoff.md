@@ -98,3 +98,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [#478 高 h 的双仿射联合 Fourier 读出](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-affine-joint-poisson.md)，`d56e405b` 与 `dc4f22fb`：精确保留所有真 a,d,d₀ 辅标签、z=0 扣除与原实帽，读出 d₀m+adTh≡0(Q)。仅在单位及 a=d=d₀=1 子图，两真根合成公用单极点；原负 j 一并成立。结构恒等式，未给高 h 四中心幂节省。
 
 - [第一盒完整原 q 提升的严格带限线性归约](FirstBoxFactoredEllBandlimitedWholeQ.md)，`cd69a5c2` 与 `22820a57`：原未中心化周期和先精确 Schwartz 周期化；#515/#516 的真非零第四矩严格支付四个互反实相位（最差 −.137315）。再用紧带帽使 qh=U=Σuᵢm/pᵢ 准确只取零整数平移，U≠0、|U|≪S³K；保留原 q|U、原左 Kloosterman 与所有单位门。独立线性归约，未估最终带符号协方差，不是旧正方差的掩膜。
+
+- [#478 原高 h 源联合短 m 的严格估计](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-small-joint-affine-alias.md)，`5437001a` 与 `2b972031`：全体实际 a,d,d₀ 下，0<|m|≤ad·S²/H·A^−.001；真实非零整数载体回收有序 rp，零载体用 d₀ 大及物理行长度，最差 −.001。中性局域均值、符号、各端点保留，z=0 与 j=0 单独付。仅估该精确联合 Fourier 分量，普通大 m 四中心仍开。
