@@ -96,3 +96,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [同 w 合并 q 后的大对偶除数边界推进](FirstBoxFactoredEllOriginalSameWLargeDualA148.md)，`97c428fb`：保留真 Schur 的全部 Q²/D² 项，在原归一化直接比较四项，允许 a≥A^.1480，四项平方最坏 −.0111225。高 a 范数三角及顶带素因子纠正不变；低 a、高导子与异 w 仍未估。
 
 - [#478 高 h 的双仿射联合 Fourier 读出](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-affine-joint-poisson.md)，`d56e405b` 与 `dc4f22fb`：精确保留所有真 a,d,d₀ 辅标签、z=0 扣除与原实帽，读出 d₀m+adTh≡0(Q)。仅在单位及 a=d=d₀=1 子图，两真根合成公用单极点；原负 j 一并成立。结构恒等式，未给高 h 四中心幂节省。
+
+- [第一盒完整原 q 提升的严格带限线性归约](FirstBoxFactoredEllBandlimitedWholeQ.md)，`cd69a5c2` 与 `22820a57`：原未中心化周期和先精确 Schwartz 周期化；#515/#516 的真非零第四矩严格支付四个互反实相位（最差 −.137315）。再用紧带帽使 qh=U=Σuᵢm/pᵢ 准确只取零整数平移，U≠0、|U|≪S³K；保留原 q|U、原左 Kloosterman 与所有单位门。独立线性归约，未估最终带符号协方差，不是旧正方差的掩膜。
