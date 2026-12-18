@@ -230,3 +230,5 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 - [第一盒低内容 h=1 短 j 草稿：暂停引用](FirstBoxFactoredEllLowH1JointActiveShortJ.md)，核查 `db10b05d`：活跃素数的真实互反相在短 j 上有 H₁/K≈L/J₁ 的尺度，不能直接用此前草稿的均匀实模。有限验算及角点没有扣这项费用，故撤回 .0520 界的已证状态；.0410 也未证。原独立高内容 B≥.2903 结果不受影响。
 
 - [独立 switched-w 直接比较的真零与对偶右素标记](first-box-primal-v-same-mark-switched-w-dual-marks.md)，`cc3f14a8` 与 `dadf4560`：先在整个原 AP 正父付交叉 w 右素轴，再保 (w,ag)=1、允许 u 与右素共因。真相按 w 互反，u Poisson 返模 Rw。m=0 严格 −.464900；pp′|m 非零转真同尖点级，精确处理 A 共享 d 的旧伸缩，全谱最紧 −.017905。只有一素时真对尖点全纯／连续 −.013550，一素 Maaß 与 m 全单位未估。这是独立 switched-w 掩码，不声称估计原 k 普通无轴的有号子列。
+
+- [#478 原 clean 满有界 B 的右 ν 全部真素轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-b-local-right-axes.md)，`746f1405` 与 `c26c577a`：只在原右整数列标真 ν=ϖw，Steinberg 全估值精确；P′ 侧相降模、R′ 保原期，两者只做真 k 一次池，除后第四积长度低于 N。原固定 A 在 ∞ 用 Y=1，原同 B、同尖点；最紧 P′ −.089775、R′ −.0295475，可保 native m-unit。双单位普通区仍开，不切后续 λ、μ、D 或 j 选择器。
