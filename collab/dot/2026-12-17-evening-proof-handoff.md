@@ -884,3 +884,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **分支复核：** [对端 50026537 的 PQ/PQR 原 Gram 与 native 源耦合](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/500265375b19546a6966efc50ac7cfb3f9e6c225/collab/dot/2026-12-18-3116-raw-gram-and-native-source-couplings.md)把 PQ 重叠三阶 trace、与确定均值的波动及同角两块分别付了，泛型异角均值/六环未合；PQR 原外层同素块已付，真六异仍开；native 真单源上矩阵预设小菜单、κ=0 和低射影高另付，高 κ 全单位仍开。与本枝 clean quadratic、独立 u 的小 Δ 和 R 大 gcd 均不是同一个样本，没有移用余项界或合并。
 
 - **#478 独立 u 大 Δ 的真两标记子区：** [保条件负均值与两中性真素的相对表](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-relative-double-marks.md)首标记 r|Δ 或不交的 t₁|j；在 k 选择前得一真 j 类。第二标记 s|Δ、实际 t₂^(a)|Δ 或 s|M₀；最后一支用真 det=A² 保通过时的 k₂ 系数为单位。负均值仍按实际 s 读回或整有权求和。平方级 O(1/G+1/S)，平方根余量 .0136。无双标的真大 Δ 非零有号项仍开。
+
+- **第一盒 b=1 真固定指标，正平方之前的有号回转：** [原测试回真三素同尖点](FirstBoxFactoredEllFixedIndexLongCofactor.md)从缺一右素主项保原 (x\sim Z_0) 测试和真 pooled 索引，带符号还旧谱（全纯、Maaß 各用原变换）和连续后回原线性，不丢 005c 正对角。新补模长 ≤N/√S。仅干净两输入单位、三素全活跃时，非二次且原整光滑 S₀≥A^0.0568 付 −.005725（Dirichlet GRH）；全局二次同干净部分全补档单独严格。b>1、较短非二次、非单位、全新、完整主项均未证。
