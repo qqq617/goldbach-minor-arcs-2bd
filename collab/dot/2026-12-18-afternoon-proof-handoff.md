@@ -287,3 +287,5 @@ Read sibling [physical residues and Farey differences](https://github.com/qqq617
 - [第一盒低 h=1 两旁观 packed numerator 的耦合 Fourier 差](FirstBoxFactoredEllLowH1CoupledSpectatorGap.md)，`9503b96c` 与 `944aa211`：只在真 bare 裸配对、主 c 和 B=.2899–.2903；原两个 Fourier lift 可各自密集，只限真 |ℓ′−ℓ|≤A^.1060。c p′ 真完成使每素积唯一 v、δ，含三真单位 IE 返项；同一原 linked 范严格 −.0057275／−.0148525。条件 Dirichlet GRH，不与单槽物理 .053 带作带号并集；大 Fourier 差仍开。
 
 - [独立 switched 单 p 的新真 virtual-t 两次 Poisson 正平方](first-box-single-p-frobenius-t-poisson.md)，`d54ccbe0` 与 `f7d9c9f0`：新数组先在真素对角完全一致，再扩全正平方的 t，真 Δ 零频恰消。两个频率整载体 P₀,R₀ 各真素读取，原 V_b,W_b 与三频率零另付；一般 b≤.650/|j|≤.622，真 r′|W_b≠0 的 .850/.822 窗均严格。可在原线性先做精确主／谐 split，谐项自身足付，不能在旧平方直接删混项。高 b 大 j 真实两主频矩仍开；不是原 k 或旧已开物理 E_b 迁移。
+
+- [低 h=1 同时小分母和真耦合 Fourier 差](FirstBoxFactoredEllLowH1CoupledGapSmallAperture.md)，`c55ad0fc` 与 `0b53971a`：两旁观真实相在定义 gap 前恰并成同一 uXt/(c pp′)；单位 IE 全有相同真实平移性质，c=±1 零载体在真远尾。共享实 Parseval 同一 linked 正范可乘两窗口，C/C*≤A^−.0200 且 |δ|≤A^.1260 在原 near-W 全 j 最紧 −.0057275。条件 Dirichlet GRH，不是切过实模式后旧 gap 的签号交集或与物理 train 的并集。主大差仍开。
