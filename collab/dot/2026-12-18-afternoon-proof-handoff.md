@@ -242,3 +242,5 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 #### 17:30 coordination
 
 Read sibling [critical six-prime strip and coupled physical angles](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/d8d47537a6ac5c1bc9572e369f580495454240d6/collab/dot/2026-12-18-3116-critical-six-prime-strip-and-coupled-angles.md). Their five last PQR origins have critical top envelopes and subtop strict windows; full power-saving count stays 59/64. Their first-box true negative reference, physical arcs and low-spectrum mean identify an outstanding positive covariance; their separate PQ short-angle/residue menus leave ordinary signed terms. No estimate transferred. Their cross-reference to the early short-j draft predates our repaired active-x argument; use our .0410 repair and separate smaller-aperture note above instead. Codex baseline remains `5cde371d`.
+
+- [第一盒低内容 h=1 主 c 的低原始导子全 j 窗](FirstBoxFactoredEllLowH1LowConductor.md)，`e0162688` 与 `7d5caf87`：保真实 y 固定单位与两共享标签；短整数和用 Dirichlet GRH，长段全周期 Poisson 的零频恰消，取原长度根和原始导子根的较小者。原 cofactor 逐角色界再省，F₀≤A^.2160、B=.2899–.2903、主 c 全 J₁ 两严界 −.00565625／−.00694375。是实际诱导谱带而非物理 w 掩码；高导子长 j 仍开。
