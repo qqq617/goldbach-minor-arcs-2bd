@@ -146,3 +146,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 
 - [primal-V 原 η 对角单轴的升层 Selberg](first-box-primal-v-same-mark-eta-raised-selberg.md)，`04dafdbc` 与 `a3295b79`：实际 V-unit 容斥 d₀>1 的真 κ 单位支，两个 Selberg 除数均离全真右级且原 Bessel 乘积、归一保留。真实稀两列乘积长度≤升层，全部谱一次付 −.028380；不切升层的任意谱子集。剩方自由 Q₄ 真新 Maaß 单位 κ 和原 η 异对角等。
 - [第一盒指定一活跃调和的双 Poisson 整数直线](FirstBoxFactoredEllMarkedOneHarmonicDualLines.md)，`f3609f7a` 与 `120733a7`：真正 q/θ 联合读出保留原 P_w 的周期谱和真右单位门。Δ=0 自然不在，d=1 的完整左均值恰零；实际 d 单右素用两个左短帽回读 w，得自然平方级，原线性 −.008700。只估这组三素输入的指定短整数直线；非直线双频与两活跃命中尚未付。
+
+- [#478 未切紧交换全纯源的四真素旧包和真右坏轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-true-prime-old.md)，`c53b4896` 与 `913abe72`：原实际 q 级按第一枚旧素分开，真两提升 Gram、W_ϖ 交换与归一 Fourier 保留；任何真旧素最差 −.057035。四素皆新时，若真右 ν 被某右素整除，Steinberg 系数与实际短列各给平方根因子，最差 −.1308625。只剩该紧交换支的四素全新且两列全单位有号项；不转移到有限 B 或 Maaß。
