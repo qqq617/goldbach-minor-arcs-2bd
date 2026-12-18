@@ -187,3 +187,5 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 
 - [第一盒新平坦左比较的三枚非 spike Möbius 素数](FirstBoxFactoredEllMarkedFlatSingleNonspikePrime.md)，`91032330` 与 `dc7a27a2`：.3392–.3670 的真内容带，h≠r 时先在原 v-Poisson 保 t₁=m/h、z／y，再真分离 h 实帽、对独立 h 表做无回绕平方和；线性地板 −.005555625，b 权可和。真 h=r 仍是所有剩余坡度的共同乘数，不能用该平方和。
 - [#478 clean 有界交换 B 的第二谱旧包与完整连续](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-second-old-continuous.md)，`db181a6c`（归一补充 `4760ac87`）、`aa3ccac3`：同 M 已恢复的全部符号图的真平滑 j dyad，再做实际同号 Kuznetsov；不把 D 标记放进谱测试。第二旧 Maaß／全纯用真两升 Gram/W，连续为 Young 的一级诱导与完整定 t Gram，分别严格至 −.0214875／−.1308625／−.2643925。clean a=d=d₀=1；第二谱四真素全新 Maaß 和全纯仍开。
+
+- [#478 clean 深交换 B 的第二谱全新控制](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-second-new-deep.md)，`7c908152` 与 `f979dc3c`：保原 k 右短逆列并直接 Parseval，在真 N 顶层用只含未分歧除子的 Hecke 四次矩；坏 ν 保真 Steinberg。真固定 A 指标只在四分之一 Hölder 因子放例外半径 N²/A。实 Maaß／例外／全纯各在 b≥.074／.081／.002 严格；拼前述旧与连续，clean a=d=d₀=1 的整个 b≥.081 真深窗严格，不传到普通交换尺度、其他辅助值或浅全新 Maaß。无 Lean 全局闭合。
