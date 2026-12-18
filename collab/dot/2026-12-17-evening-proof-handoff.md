@@ -819,3 +819,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立第一盒顶 G 的辅助 Möbius：** [p|ℓ 大 e₀](2026-12-17-first-box-maximal-additive-large-e-p-dividing.md)用真 t 中心和 prime p 卷积付 e₀≥A^0.226；[p∤ℓ 大 e₀](2026-12-17-first-box-maximal-additive-large-e-p-nondividing.md)用实际双完成 CRT，先读 t 再读 g，再保真实双放大门，付 e₀≥A^0.347。是同一最大加性导子 S_c 逆转的辅助项控制，不声称一般原模数符号或 ℓ=1。
 
 - **10:30 对端核对：** [03c30b91](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/03c30b9181fdabcefa1ffbe44bbe04d044e293a5/collab/dot/2026-12-18-3116-projective-exact-spectra-and-native-qpendpoint.md)在另一 31.16 PQ 母内付 exact 四素低 k 的全 h 窗；PQR 的六/七素 exact 窗更宽，八素仍有本身严格小窗。其第一盒 QP 原双钟中付两真实 Kl 输入重合和低 T≤A^0.049 等，普通异位长比值仍开。对端已读本枝 b43c4243；各原测度不混写，不将这些物理/谱窗移到我枝新 #478 或最大加性 S_c。
+
+- **第一盒抽样四矩的正扩大：** [共同零轴和重复右素](FirstBoxFactoredEllSampledCusp.md)在合法正平方扩大真 d 到光滑整数、Y 保 d-单位时，重复右素及完整 n=0 d-均值已有足够余量；即使 d 与 q 共因子，不会加回 Y=0。故新的真正异尖点余项需四枚右素互异、q|B_m 及 n≠0；仍缺这份有号界，不能报作原线性部分已证完。
