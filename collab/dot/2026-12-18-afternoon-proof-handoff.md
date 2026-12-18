@@ -38,3 +38,5 @@
 - [完整 q 纤维的真实旁观素组加权方差](FirstBoxFactoredEllOriginalSpectatorVariance.md)，`630b1eb8` 与 `4c14b90c`：在真正 x-Poisson 后固定旁观素组，用同一个 η 汇集实际 w,n,R,j 再平方，保留每一个真中心系数。全等项相对 −.001040，尚未达到样本目标 −.0054（特定大 b 壳的单项已有余量）。同 w 的完整位移核是确切恒等式，不授权完成实际短 j 或处理不同 w；真实不等项仍开。
 
 - [所有 compatible conductor-two p-new 的共同中间尖点](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-all-p2-middle.md)，`6639e421` 与 `6afd9023`：Saha 局部函数式在 t=−2 选最低 Laurent 指数，对 f=2,1,0 的系数分别为 1、−α̃/√p、1/p。真实降导子修正在两列用各自的真实范数，总剩余最坏 −.0214875。于是共同尖点的单 k、多 k 全纯范围及既有直接/真左支持 Maaß 范围扩至全部 compatible conductor-two 类型。近顶边小支持、compatible 降导子 Maaß 未付范围和独立 p-old 恢复没有因此证明。
+
+- [同一中间尖点的人为离散旧谱修正](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-middle-p-old.md)，`c79e75de` 与 `52535c31`：实际经典球形/Steinberg 升维、完整逆 Gram 和签名中间尖点列给出 e_p(−T)+1/p 因子；人为 p-old 离散修正全部自然范围严格 −.0214875（即使用 θ）。因此可在全纯阶段恢复真正的全谱 Petersson；其新的有号几何顶边仍需估，Maaß 展开所需的人为连续修正也不由此得出。
