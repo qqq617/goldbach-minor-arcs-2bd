@@ -1,3 +1,5 @@
+> **Withdrawn as an estimate for the actual signed trace.** The reduction to the same cusp below omits the surviving Atkin–Lehner eigenvalue at the retained level `ℒ`, after peeling the missing prime. These calculations concern only the hypothetical sign-free return and do not control the original `b=1` leading term. Do not use this file to close any sector of that term. The earlier, separately scoped geometric components of the positive Cauchy square are unaffected.
+
 # Fixed-index signed return: a full smooth large-cofactor corridor at b=1
 
 This uses the original sampled opposite-cusp comparison, smooth-Fricke core \(a_0=1\), and the genuine one-missing **leading** term of 295833ff. It acts **before** the fixed-index Cauchy of 8df79471. It is restricted to \(b=1\), so there are no residual \(b/B\)-old Gram entries. The ordinary two-column positive diagonal is not discarded or estimated through 005c. There is no conclusion about that positive square.
