@@ -88,3 +88,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [同真 w、不同 q 合并后的大对偶除数输入](FirstBoxFactoredEllOriginalSameWLargeDualA.md)，`c793c817` 与 `72614c1`：a≥A^.154 才用真本原 B′/q′w 的双旁观联合 Schur（不拆 q′），配合 Dirichlet GRH 的乘法 a-平均；右素数整除 a 的四个互斥纠正各自计。g≤A^.00275 上相对至多 −.0061575。仅是固定 w 正范数的高 a 输入估计；范数三角后低 a 全输入及异 w 仍开。
 
 - [#478 普通 I=1 全纯源的原整数短 h](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-short-h-common-k.md)，`d3d2cb92` 与 `cf170ab5`：原平滑非零 h 双边 dyad 至 H≤A^.140800；固定真 a 和谱级先把实际 k 放入右列 Parseval，正正与负负反射分开。小 a 最差 −.000135；大 a 用同一 h 掩膜 Poisson 的真实宽化 z 等差带，净 −.000200。仅估该全纯源的短 h，高 h 四中心和 Maaß 未付。
+
+- [#478 真全活动图的移动 z 单位孔](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-z-unit-relax.md)，`c2f9ac6c` 与 `89418306`：r|z 与 p|z 两人工非零孔分开，先读相应素数，另一真载体不能消失；双零首行单独计，真短卷宽及高 h 的 S²/H 宽均支持 S^-1 节省。仅允许在真实全活动整数图内补孔，不在非单位处求逆，不改 z=0／h=0，不估真四中心。
