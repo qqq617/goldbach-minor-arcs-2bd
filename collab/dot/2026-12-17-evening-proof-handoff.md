@@ -933,3 +933,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒 a₀=1、b=1 缺一真右素的主项现已闭合（不等于完整引理）：** 上面的物理 βₘ 整段 −.013670，合 [原合成 τ 的真实单位排除、大 A 除子和 r 整除缺项](FirstBoxFactoredEllFixedIndexSyntheticPartialV2.md)、[剩余小 A 除子的真正短双列](FirstBoxFactoredEllFixedIndexSyntheticShortDual.md)，四个合成实分项最差 −.0134475。小 A 除子用真 ℒ/M 非零对偶长（不是 √ℒ/M），原 Fricke 和功能方程符号才逐项抵消，原谱高与固定指标例外尺度保留。两原符号均付、固定充分靶 −.0054。**b>1 及全四留新谱、原第一盒其余比较和整个冻结逐点次弧命题仍未证。** 不复活旧两份同尖点撤回稿。
 
 - **#478 真第二 alias 的更长指定项：** [逐第二 r/s 分支及谱种的真实上界表](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-option-ledger.md)五个 Maaß-only 原项至 .215/.326/.329/.329/.218，最差严格 −.0004866…；全纯/连续各项至 .139、.287 或 .435，按 I 和原 ξ 角色取。相应额外 s 次幂只增层不增 1/√I；同谱高阶 b 的边界各保留。原全六支 .104 不变，并非普通长第二 alias 的全谱界；高全纯双 Voronoi 候选未计入。
+
+- **第一盒独立原直接正比较可留两个真右素：** [#440(12)/(13) 先于可选拓展的真 D₁,D₂](2026-12-18-first-box-direct-true-right-primes.md)保真正外 Cauchy，h 已非零、原 active 和同放大素/同标记分开；此路线没有人工近平方与大 d₀ 条件，不声称从任一扩过的 signed 比较限制回来。`e=1,q₀=p_X` 在实际 prime D₁ 重跑（不借光滑整数 Möbius），精确扣除 D₁=D₂ 和 D₁|J，−.031775。余两标皆非主的真四种 R′ 素角色留开，原主目标未完成。
