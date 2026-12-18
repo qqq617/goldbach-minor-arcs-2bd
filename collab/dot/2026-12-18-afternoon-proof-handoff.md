@@ -332,3 +332,5 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [第一盒 clean 四槽的自适应 η 测试](FirstBoxFactoredEllLowH1CleanLinkedAdaptiveEta.md)，`701238b7` / `0ac70b82`：保真实帽和四槽复合 d CRT，只随 Λ=max(1,hS³/(UE)) 扩各整数平移；十六个零槽仍逐项、ℓ|n 用固定索引两槽，余费线性 Λ²。N₀(L/J₁)²Λ⁴≤A^.4280 时仍 −.0059225；不以带号单调性推任意低 η 或高 n。
 
 - [第一盒 clean 高 η 全四 active 的等平移整条 n](FirstBoxFactoredEllLowH1CleanLinkedCoherentLine.md)，`deef63a0` / `d86ba07d`：只在四真 a_i 全等的联动项以真整数 n=ℓ(T+d a) 得整光滑 ℓ。主 ℓ 以下用带原光滑 d 帽的 RH Möbius/Ramanujan 加总；保确切相位付真实 arch 差，单右素 ℓ 用非零 ν 返回真载体。J₁/L≥A^−.0006 的整光滑 n 线最紧 −.0054825；不要求 rough d，但不覆盖混合 a_i、任何零 digit 返项、一般高 n。条件为原 Dirichlet GRH。
+
+- [独立 switched 单位 m 的右满导子 odd Maaß 小 n](first-box-switched-m-unit-odd-small-n.md)，`8349344f` / `53ec8c60`：原真 (h₁,h₂) 与反号在相同 k、同 u/w 帽配对，奇性联合归一 J/I 差，真两实权差为 O(Y/Y₀)；例外谱、零谱参数及辅助旧位同时保留。真 Y/Y₀≤A^−.158 的奇 Maaß 相对界 −.002048750（Y≥D²）／−.029548125（以下）。大的 n、偶 Maaß、全纯及原 no-axis 未估。
