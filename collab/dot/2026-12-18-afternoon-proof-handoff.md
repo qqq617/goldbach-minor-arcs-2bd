@@ -119,3 +119,5 @@ Read sibling [double local matches and exact centered covariance](https://github
 - [#478 原未切几何图的全辅助 Weber 还原](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber.md)，[真小交换 M 分量](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber-small-M.md)，`be074868`、`86d8d880`、`6c60e974`：保留 a,d,d₀、实际 CRT 类和重复素数幂，D₀ 整周期返回公共真谱级 aQT，同一右列内按真实 k 做 Parseval。全实图的 Abel 核与 C′=0 修正独立处理。小 a,d 原叶、M≤(ad/d₀)(S⁶/K)A^−.0037 时最差 −.0004075；只估未切图独立谱分量，不向先前有限 B 余项传递，普通 M 与全命题仍开。
 
 - [primal-V 独立比较保留两个原 eV 标签](first-box-primal-v-same-mark-two-factor.md)，`f0f66b69` 与 `2023c5c6`：实际右素数使 q₁=1；固定 e 的真 V 等差完成前因子与对偶长度相消，原剩余混合中心即使合 e 仍最差 −.022260。新同左积方差仍为 N²D⁴/P，旧交叠及同线短移在同一正／绝对计数重跑。真 e 同时整除 eg,ej,Z₀，不能放成独立长移；只给独立物理重组，未估长带符号项。
+
+- [#478 完整未切 H 源的中性与低次数拼接](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-neutral-splice.md)，`0ce907ab` 与 `3f7f49d1`：整离散系数与原真 CRT 旗；差分远尾、三角 C′=0、真实 j=0/z=0 分别支付。低次数及任一中性 m 命中保 S^-1，纯 Deligne 最差 −.057035，未用旧有限 B 掩膜。该独立完整未切源只余真实紧尺度、四素单位的交换 m 和原共用 k 列；此紧段未得幂节省。
