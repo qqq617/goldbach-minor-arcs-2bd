@@ -844,3 +844,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒抽样异尖点只缺一个右素的尖谱：** [原逆 Gram 的余差与短主项](FirstBoxFactoredEllSampledMissingOne.md)用真实固定索引的加权异常筛付全部 Gram 余差；领先 λ_f(r) 进入真右索引并保 r|y 可除数回读，给原整倍档 `J(1+JT/S²)min(1,QT/K³)≤b A^0.0239` 严格估计。通常高主项与全四留的新谱仍开。
 
 - **第一盒采样异尖点的新光滑整体 Fricke 靶：** [原 pooled k 的精确补偿中心](FirstBoxFactoredEllSampledSmoothFricke.md)先在原正平方妥当保非零物理 Y，付可能 A 非单位的 n=0；非零 n 的补偿在真正 k 单位上归一，使 d|Aa₀ 的回补逐项恰为零。遂可去掉 e|A 的 Möbius 层，留真正 bm 全 Fricke 与原大小的池化范（a₀=1 或预定小 a₀）。仍是新等预算条件靶，不是通用有号余项的界。
+
+- **#478 clean 同尖点真实 u 联合导子：** [原 Kloosterman 两输入的同一 gcd](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-u-joint-conductor.md)在自然对偶、Θ 为 L-单位、(u,L)=1、X≤A^0.004，付 `v=u/gcd(u,n′,AΘ)≤A^0.187`。真四素 L 归一不变，恢复 (d,A) 与 Θ 的原除数，完整 P 周期 L¹ 含原 k=0 删除及 AP 尾。近满 v 与通常符号仍开，不是之前真素轴重述。
