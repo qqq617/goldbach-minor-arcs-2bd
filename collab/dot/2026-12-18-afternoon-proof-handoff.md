@@ -159,3 +159,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [#478 clean 新几何的小 B 非首项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-small-B-nonleading.md)，`0830444e`：原 a=d=d₀=1 同 M 的全级恢复后，仅真 B≤A^−.0015。κ≥4 或 κ2 扣 z/2 的原完整级数剩余用 B³ 两变量导数帽，真反 Poisson 两孔各 B^-1；零频 D=−A 特列而同一右载体仍非零，净 B²。κ2 首项、普通转折和辅助叶均未付。
 
 - [primal-V 方自由高积的原左列选择器均值](first-box-primal-v-same-mark-eta-selector-mean.md)，`eb1a6216` 与 `4e790dc3`：保留真 κ 单位，用真 k_d 与 ℓ_d 的模缩放后取字面零模式。先对均值的右素单位作精确 IE，唯 w=1 光滑全列才做无扭 Fricke；最差 −.009390625。先减此原左列均值，再独立重跑右数字 t 的已付项；真非零左频 × 全单位右 t 仍开。
+
+- [第一盒全密双频非线性项的大真内容](FirstBoxFactoredEllMarkedDualHighContent.md)，`6697bd6e` 与 `904feecc`：真 u=r a 后取 d=(a,Δ) 的平滑带，D_g≥A^.4752；原左 w 单位使 h=1 的完整 d 均值为零（不需 Δ₀ 是 w 单位）。其余有限 Möbius 角色保实帽，再用真左乘法 Parseval 与三个真实独立素数除数和，不对任意素数权用 GRH。平方最差 −.000205，非线性低真内容仍未估。
