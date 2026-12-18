@@ -115,3 +115,5 @@ Read sibling [double local matches and exact centered covariance](https://github
 
 - [primal-V 原测试和长平移的真右素数整除](first-box-primal-v-same-mark-right-unit.md)，`9a695634` 与 `ddd0207f`：同线物理变换精确回到 ψ(a y/M₁)，保留原端与素数系数；真右素整除 j 单独 −.027400，整除 u 或任一实际 y 独立 ≤−.199815。仅余右素全单位、互异且长 j 的同线带符号和。
 - [标记双表的短中心数字波](FirstBoxFactoredEllMarkedCenteredWaves.md)，`413fdc2e` 与 `29b88d09`：把 u=0 精确扣除重写为同短 K 波上的 1/r 局部中心；独立短 j 支持与调和项均付，线性 −.005500，不与原长孔修正规则混同。宽 j 合成真 ν 在 R 单位、q|Mν+RV，左逆密谱必须保留，新的双中心远项没有幂界。
+
+- [#478 原未切几何图的全辅助 Weber 还原](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber.md)，[真小交换 M 分量](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber-small-M.md)，`be074868`、`86d8d880`、`6c60e974`：保留 a,d,d₀、实际 CRT 类和重复素数幂，D₀ 整周期返回公共真谱级 aQT，同一右列内按真实 k 做 Parseval。全实图的 Abel 核与 C′=0 修正独立处理。小 a,d 原叶、M≤(ad/d₀)(S⁶/K)A^−.0037 时最差 −.0004075；只估未切图独立谱分量，不向先前有限 B 余项传递，普通 M 与全命题仍开。
