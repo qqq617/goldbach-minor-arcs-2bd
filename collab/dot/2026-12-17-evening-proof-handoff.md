@@ -830,3 +830,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **真分解 c₀ 的惰性素正伴项现在两个取向均付：** [真实指定素数类和 d 分组](2026-12-17-first-box-inert-prime-positive-full.md)保持原 ga/g 类的正范，非同标时以归一的有限投影固定 θ，再付真实 st,u 的加性范（关联余量 −.002995 / −.112995）。和已付负项合起来关闭这一独立分解样本的单素加性导子 q 方向；不关闭同一比较的满加性导子 c₀ 或一般第一盒。
 - **#478 权二首项的第二新谱：** [真全 L-new Maaß 的逆 P 四矩](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-new-maass-inverse-fourth.md)在 clean 自然对偶的字面 x/2 重谱化后，对第二谱的全新 Maaß 另证真实 regular X≤A^−.075、含异常 X≤A^−.083。逆 Voronoi 保两号、原 n′ 非单位，固定指数的例外权只入一个四分范。此为第二谱子块，不能把未付第二旧/连续/全纯合称已付或移到原一般 Maaß。
+
+- **#478 clean 权二的小参数完整区间扩至 X≤A^−.083：** [第二谱的旧 Maaß、连续和全纯](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-old-cont-holo.md)在同一个真实首项谱化内分别估住（各自门甚至更宽）。和全 L-new Maaß 的逆 P 四矩及旧的非首项界一起，clean 自然对偶的字面权二几何倍档 X≤A^−.083 已完整覆盖。通常 X≈1 过渡、较浅首项、其它原非全纯分支仍开，不是原谱的投影互换。
