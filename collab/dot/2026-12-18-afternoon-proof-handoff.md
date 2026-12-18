@@ -277,3 +277,9 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [独立 switched 单 p 同一双非主正平方的三素读取](first-box-single-p-frobenius-three-prime-recovery.md)，`594e882d` 与 `8599dd32`：原 r 双命中真底载体、p′ 双命中真输出载体可顺序读素；V_b=0 真底比例与 E_b=0 真列比例零项单另计，r′ 每侧实际 CRT/谐项。全该平方分母 ≤A^.596 或真 |j|≤A^.568 严格；若 r′ 除真实顶载体且非零，拓到 .796/.768，不需整图相同，也不限制 Δ 为 r′ 单位；顶载体真零独立严界 −.113580。其余大 b、j 的真有号主项未估；没有对原线性 p 或 k 掩码作迁移。
 
 - [#478 三个真地址 Fourier 单位均值](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-address-fourier-unit-means.md)，`07db370e` 与 `6dc3c57b`：原 x 梳扣 1/Q、y 反演只计真实 Q/M，n₀ 相真抵消。p/t₂ 两局部 Fourier 的 1/(q−1) 任一被动支在共同 j₀ 跑真 λ 正范（单位洞先逐 λ 固定素数 Cauchy）；both passive 只一次。含原六坐标模式和真 a 孔径最坏 −.04770125。两 active 仍有 rL 与 t₁L 真相，绝不缩成共同 L 或声称普通抵消。
+
+- [#478 两活跃相中的真实 r/t₁ Fourier 均值](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-prime-fourier-means.md)，`adf313af` 与 `55b54da0`：真实 k-supported b 与带符 L₁ 的 CRT/互反保 r,t₁ 两相，先另付原小 L、(A,L)、大 b 与原素洞；各真相的单位均值 −1/(q−1) 出现时，才对其自身在共同 q₀ 作正范，另一侧真界。真实 Q/M、b² 类与实帽后最坏 −.01232625。双非恒定相保原 r,t₁，不由这个共同模估计。
+
+#### 18:30 coordination
+
+Read sibling [physical residues and Farey differences](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1dc47a905e27cd794a9e40efc8b2dcf495065340/collab/dot/2026-12-18-3116-physical-residues-and-farey-differences.md). Their PQ nonzero physical modes estimated across original inner primes, zero mode returns the old positive form; signed ordinary single/sparse hits remain. Their Farey exact differences and bounded-degree/projective sectors use the original physical parent and leave dense covariance. Full-new PQR still open. These are separate from our true low h=1, original/switch AP, and native mixed #478; Codex `5cde371d` unchanged.
