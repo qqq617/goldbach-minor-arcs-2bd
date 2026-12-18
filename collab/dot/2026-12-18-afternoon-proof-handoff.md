@@ -92,3 +92,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [#478 真全活动图的移动 z 单位孔](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-z-unit-relax.md)，`c2f9ac6c` 与 `89418306`：r|z 与 p|z 两人工非零孔分开，先读相应素数，另一真载体不能消失；双零首行单独计，真短卷宽及高 h 的 S²/H 宽均支持 S^-1 节省。仅允许在真实全活动整数图内补孔，不在非单位处求逆，不改 z=0／h=0，不估真四中心。
 
 - [同 w、真低对偶除数的左角色低导子投影](FirstBoxFactoredEllOriginalSameWLowConductor.md)，`d6ba5e92` 与 `7b4bf6b1`：在观察任何右地址前固定左角色投影，诱导 Gauss 的真实 t|n₀≠0 给 |λχ|≤min(√(wJ₀),√f J₀)。不拆 q′ 的原旁观 Schur 与 #573 m=2；X≤min(A^.1279D^1.5,A^.18868D^.5,A^.33624D^−.5) 四项平方最坏 −.010930。真主角色独计；用真实 b^-1 和，不估低 a 的高导子全输入或异 w。
+
+- [同 w 合并 q 后的大对偶除数边界推进](FirstBoxFactoredEllOriginalSameWLargeDualA148.md)，`97c428fb`：保留真 Schur 的全部 Q²/D² 项，在原归一化直接比较四项，允许 a≥A^.1480，四项平方最坏 −.0111225。高 a 范数三角及顶带素因子纠正不变；低 a、高导子与异 w 仍未估。
