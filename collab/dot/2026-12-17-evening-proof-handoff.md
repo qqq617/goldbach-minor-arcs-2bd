@@ -808,3 +808,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **#478 新同尖点：** [clean 全纯高 Bessel 参数](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-high-x.md)仅在真 e=d=δ=b=1、自然对偶 V、同号原全纯比较。先在原测度恢复旧谱/非零 ν 轴及 Θ 标记，再作真 Voronoi、四个整数 Poisson；真实 k=0 恰逐项抵消，四个素数整载体含零情形。新同尖点的 X≥A^0.004 得严格界；X≈1、其它重构双倍档、Maaß/连续与通常四新大范围未付。
 - **独立第一盒真满导子完整 S_c 核：** [真外 s−t 的大 gcd](2026-12-17-first-box-maximal-additive-mark-gcd.md)在同一单位 ν 逆转后保另一侧实际 centered 权后付 `gcd(c,s−t)≥A^0.174`（反侧非活跃且 b∤ξ 时 A^0.156），无假 +1 端点（真 s≠t）；p|s−t 子域还有更强余量。小 gcd 非共线通常带符号主项仍开。
+
+- **#478 clean 同尖点补充：** [实际共素 u 与小非首项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-shared-u-small-x.md)用真 p u 同余付所有 gcd(u,L)>1，含 κ=2 首项；独立在 X≤A^−.002 付 κ≥4 和完整 J₁(x)−x/2。真互素 u≠共享的过渡及 κ=2 小 X 的完整 x/2 不删，旧跨尖点谱未由此改写为已付。
