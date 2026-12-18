@@ -768,3 +768,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **同一独立 primal-V 的 D₂-principal 正整除项：** [实际商与本原格计数](2026-12-17-first-box-inverse-positive-principal.md)在原 D₂∤Ag 门内把 c₀ 导子推到 A^0.302。按真实整数 J/(kD₂) 折叠，真 D₂ 使 (D₂,h) 本原，保 D₁ 多重匹配补项；此正部分不调用 D₂ 上的 GRH，更高 c₀ 导子与非主 D₂ 仍开。
 
 - **正 D₂-principal 补充：** [真素数乘积碰撞](2026-12-17-first-box-inverse-positive-conductor-326.md)保原 p_X 的 AP 与 d 搜索次序，在同一正整除项把 c₀ 导子从 A^0.302 推到 A^0.326；没有把改进移到 D₂ 非主项或后面的物理掩码。
+
+- **对端分支核对：** [a9946929 的新交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/a9946929159ad6905c082a1eb2b042de8eb29645/collab/dot/2026-12-18-3116-radial-cancellation-and-common-inner-sampling.md)处理其原 31.16 长径与共同内素取样，并在另一第一盒原双除数比较付真 η 对角与低度交。短径普通主项、带符号混尖点离散谱、异标大度仍开；没有转移到本枝原短 ell 四异或 retained primal-V 非主 D₂。对端已读本枝 0b2e75ee，本次只更新本枝索引。
