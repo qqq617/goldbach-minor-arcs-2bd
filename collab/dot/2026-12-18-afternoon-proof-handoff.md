@@ -210,3 +210,5 @@ Read sibling [six-prime origins, original integer clock and rectangle incidence]
 - [第一盒真尖峰的合一前向/对偶 Gauss 余因子](FirstBoxFactoredEllMarkedFlatSpikeJointCofactor.md)，`a88b711d` 与 `5893d229`：真 q 与 θ 实帽只依整乘积 r′pp′，同一原始角色先带 r′ 活动列作正向大筛，再对两旁观积作同权对偶；全 J₁ 在 B≥.2997 最紧 −.038315。合独立各支，原小 δ 的此新比较 B≥.2903 已付，余在低/过渡 h=1；并非第一盒全闭合。
 
 - [原完整 AP 方自由 p 角色的共享别名图](first-box-primal-v-same-mark-original-ap-squarefree-shared-alias.md)，`36f28e0f` 与 `1a8be8cf`：先限制真 t≡τ(j)(M) 的单射图，只对第一列作真尖点 Voronoi；固定对偶 m，完整 q₂ 周期联合正交保 V+q₂ 平台。Hecke 公因子的长项以 1/r Cauchy 合，同父常项单独按 j，不能将 √G 带入长项。最紧 −.001515625。一般不相配余类、其他角色和普通无轴未估。
+
+- [原完整 AP 方自由双 Voronoi 的真输出轴](first-box-primal-v-same-mark-original-ap-squarefree-dual-axes.md)，`1069d457` 与 `adda01e4`：先另付真原 κ 非单位恢复，在相同高积、原 j≠0 与全单位 t 父做两尖点变换；真新 U/T、实际逆别名碰撞、低输出和例外小积均计。任一输出被实际右素整除最紧 −.060295625；与共享别名图的交在原父另估，可精确扣掉，不把带符号掩码塞进解耦范。双对偶输出全单位且不匹配的密集余项仍开。
