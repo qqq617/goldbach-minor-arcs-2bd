@@ -927,3 +927,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 真第二 alias 的高 Hecke 矩延伸：** [按实际增广层支撑 b 的真 v 索引](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-higher-moments.md)固定指数 (bA/a₀) 和 (2j) 矩折成实际 (V^j/b^{j−1})，原异常三权与 b 的超层素幂均保留。干净源、第一双完整、高 ξ、(A,k)=1 中去掉 (ν,k)=1：全六第二项非零 ν 至 .104；s-full 至 .205；s-root 有真 r 类或 s|ξ 至 .215，实际最差 −2435/6e6、−8645/6e6、−3025/6e6。ν=0 和第一真减项仍独立处理，超真较长第二频率开。
 
 - **第一盒 b=1 真有号缺一右素主项，物理 βₘ 整段：** [有效三表与真第四短列的 signed cubic](FirstBoxFactoredEllFixedIndexPhysicalCubic.md)在 a₀=1 真实光滑 Fricke / 正确对尖点回转，合原两符号 k 分段后三真右表与原模同一大帽逐项相同，真第四 n′ 列保留签名；反向孔含非单位 r,n′，按真 d 原孔选择六次与四次矩，另付 c′=1。原指数 −.013670（固定充分靶 −.0054），目前覆盖整个**物理**部分，不含合成中心 Mₘτₘ、b>1、全四新与总次弧引理。旧两份漏 Fricke 的同尖点稿仍撤回。本项并非将此前局部特征条件拼成全覆盖。
+
+- **独立第一盒真近平方 (p_X|D₁,p_X∤J) 的稀薄数字：** [分母仍是真 p_X²st](2026-12-18-first-box-maximal-factorized-active-px-square-sparse-digits.md)右数字 mod p_X 至多 Kp_X 个与原左样本无关的格，K≤A^.003 依实际 #578 容量后仍严格（最差 −.000130，K=1 为 −.001630）。两真单波轴 p_X|h 或 p_X|h′ 可与旧大 R-gcd 用同量极化与真 LCM 逐项归并，其余任意耦合格仅独立物理界。双单位密表仍开。
