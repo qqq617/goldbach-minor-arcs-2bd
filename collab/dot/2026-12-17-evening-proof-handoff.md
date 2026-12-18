@@ -860,3 +860,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **分支复核：** [对端 443bd4bb 的原 #517、PQR 与 QP](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/443bd4bbe1032a140566ab9b3895f04f1a10015c/collab/dot/2026-12-18-3116-exact-top-order-and-signed-block-sampling.md)估住重复 r 与共 u 后仍留原四异有号 Gram；PQR 真七素至 `YJ/F≤A^0.5820`，八素隔离另需 `J/F≤A^−0.0075`，并非八素主项估计；QP 原物理图上真输入、输出块各自严格、密图仍开。这些是对端的原样本，本枝的满本原物理 p 核、移动长列的三非主与 #478 过渡均不从那里借付款。
 
 - **第一盒全 Fricke、只缺一右素的高主项真 A-content：** [原 n,k 同时可除部分](FirstBoxFactoredEllSampledMissingOneHighContent.md)在 a₀=1 原谱索引上，一切 J,T 档若 `(A,nk)≥A^0.1684` 即严格；另独立给 `(A,k)≥A^0.1684`。真 q 池化加补中心的平方、实际 n 等差缩短、Hecke 后固定索引 (A'≤A J T) 的例外谱控制一起核对；相对严格指数 −.00553。低 content 高主项、全四新谱均开，不是对任意物理频率掩码的估计。
+
+- **#478 clean bounded-X 原恢复图 h-only 平方：** [共同基剩余类与独立零 resultant](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-lambda-matched.md)先在线性图付真 h=0，平方只 Cauchy h 并保全 ℓ；精确 Poisson 对满足两三次载体，双副本共有真 t₁,t₂，另计 −ψ(0) 与物理零载体。匹配 λ 与异 λ 但 R₀=0 两不交档均严格，最差本征指数 −36079/(8×10^6)。异 λ 且 R₀≠0 的整有号平均差仍开；不把之前的输入导子掩码搬进该平方。
