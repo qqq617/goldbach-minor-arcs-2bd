@@ -350,3 +350,9 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 #### 20:00 coordination
 
 Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-source row kernel](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7806f91e2e7c94279578718b303f7606f8141077/collab/dot/2026-12-18-3116-cyclic-arcs-semiprime-frames-and-even-law.md). Their fixed-input PQ arc is nearly full in power but not the whole cycle; separate even exceptional-count is not fixed A. PQR retains both original sampling densities and cuts low singular/high finite directions without estimating the actual high component, still 63/64. Their fixed-A first-box row splits three degenerate blocks and a p-constant projection, leaving the signed cross-prime quotient. Distinct source comparisons; no import. Codex baseline unchanged at `5cde371d`.
+
+- [第一盒 clean 高 η 素 d：两零槽、两不等活动平移](FirstBoxFactoredEllLowH1CleanLinkedTwoRestoredPrimeD.md)，`982da452` / `ba7b2dc5`。保真 Q=两缺槽素积的完整系数和 ℓ 单位，先各素 d 真中心化，再仅放大正 Q 范，dd′ 真期差；Q 主项原 k-Poisson 与 κ=0 分另付。J₁/L≥A^−.0006 的六真返项整光滑 n 最坏 −.02445875。未付合数 d、一个零槽或原四槽三四值。
+
+- [独立 switched 单位 m：几何整项的辅助 Möbius 真大尾](first-box-switched-m-unit-small-mobius.md)，`2a549cf8` / `fe566c9c`：原 16 项包含排除 m=0，真右共享素平方零先处理，再在各定标记下逆 κ，真实 d₀=(w,ag) 的整 η 同余迫 d₀|Z，仍是原 q_i/J_u 权和物理网格。故整个几何比较可只保 d≤A^.0008，误差 −.0008 或 −.009780；不是逐谱大尾的小性。
+
+- [独立截短 switched m 的全右全纯近真素积](first-box-switched-m-unit-near-product-holo.md)，`c81ab6a3` / `fddac9b5`：真小 d 下 g 在 R 页正交，保老辅助位，d 求和硬费 A^.0004。原 |pr−p′r′|≤D²/H 在真实四素组少一个 H，不限定 k,n；固定所有权后最坏 −.000380，软费 <.00019。普通不配对全纯仍有 +.172080，Maaß 亦不由此付。
