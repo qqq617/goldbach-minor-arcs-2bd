@@ -1,5 +1,7 @@
 # Low h=1: the actual joint r-row and active-prime character square
 
+> **Audit hold: the bare joint estimate below is not established.** The active-prime reciprocal real phase can have aspect \(H_1/K\asymp L/J_1\), not uniformly bounded on this claimed short-\(j\) range. The finite checks and exponent ledger do not include that separation cost. Do not use the .0520 bound or any sharpened cutoff until the actual active phase is controlled. The previously verified higher-content ranges are independent.
+
 This is a conditional Dirichlet-GRH subcase in the [flat-unit centered original small-δ comparison](FirstBoxFactoredEllMarkedFlatUnitCentered.md), with no return to an older dual covariance. Keep the fully nonprincipal-spectator, four-distinct, genuine wide-j spike after the whole harmonic ghost has been removed. On its h=1 content dyads \(A^{.2899}\le B\le A^{.2903}\), this pays **the dominant signed dual-denominator bands** \(|c|=|\Delta_0|\asymp C_*:=bS^2K/B\) if the actual smooth j-train satisfies \(J_1\le L A^{-.0520}\). Effectively positive and negative fixed comparable c-dyads are treated separately. The argument is not for \(|c|\ll C_*\) with growing inverse-reciprocity aspect, or the genuine full-height j band. It is new on true \(B\lesssim W\) not covered by the previous long d-Poisson; it may be ordered after that exact negligible h=1 sector when both apply. No arbitrary h1 selector is inserted in a complete signed q-Poisson.
 
 ## 1. Exact x mode and the signed left conductor profile
