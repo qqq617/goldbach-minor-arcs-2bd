@@ -340,3 +340,5 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [第一盒 clean 高 η 四 active 的两个真平移值](FirstBoxFactoredEllLowH1CleanLinkedTwoAngular.md)，`51195e25` / `cceafdef`：含 3+1、2+2，按 CRT 真 k 恢复整光滑 n，归一循环差控制 T′ 的非恒模式；Ramanujan 或 Weil 调整后 d₀ 真缩短，四非零整数载体逐一读原素。J₁/L≥A^−.0390 最坏 −.0061525。只对恰两值四 active；三/四值以及固定零槽返项不由此付。
 
 - [第一盒 clean 高 η：零 digit 返项的同值活动平移](FirstBoxFactoredEllLowH1CleanLinkedCoherentRestored.md)，`7100a5c4` / `b27fec96`：真活动积 P、真 M_t，固定零位置不假装原单位档；整 ℓ 主角 T=d 恰给 c_d(ν)c_d(k)/d，k=0 独立，单素 ℓ 返 ν 先真读 d 再合 k。有符短 k 端点与 ℓ=0 一份另付。J₁/L≥A^−.0006 的整光滑 n 中只付活动平移全同的真实返项；混合返项和三四值仍开。
+
+- [#478 clean b=1：谱前人工扩展的真 d₁ 尾和 e 孔](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-artificial-d-tail.md)，`59c7db2d` / `e2e1c35f`：先反 ν 得真实 j=ε(L−kλ) 和两地址帽，原共因情形不逆 k 模 L；四旗的真单位删除和错误空载体各就原位。固定 λ,k 的 L 真间隔长 O(J)，d₁|k,L 只有一次 1/d₁ 盈余，付 d₁>A^τ（0<τ≤.100）；e>1 的新孔在谱前由真实 j 除数再读。只属 e=1 小 d₁ 前处理，不估同时真新或连续项。
