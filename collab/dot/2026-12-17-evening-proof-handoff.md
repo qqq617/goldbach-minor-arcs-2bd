@@ -945,3 +945,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒原直接真双右素的 (e=D₁) 两数字 Fourier 轴：** [同一精确轴在八个主特征投影中均小](2026-12-18-first-box-direct-prime-d1-dividing-digit-axes.md)从真整数 J=D₁k 及两原短帽保原回转相位；四种 p_X 处理同时核，取消 k=0 和真被删的 p_X|k 另走实际核。两零和恰一零各严格 −.115460/−.009970，故全非主也能逐项 IE 删这两轴；两非零直接计数仍 +.095520，不作估计。与其它真右素角色及原冻结比较仍分开。
 
 - **分支复核：** [对端 50136ff3 的配对载体及 native 真位置](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/50136ff328a279ed4a4afa3c6b252fffd88733a3/collab/dot/2026-12-18-3116-paired-carriers-and-native-position-coupling.md)在其原未采样 PQ 付重复 d 与真实四异商 `0<|t|≤A^.213`，普通大商仍开；PQR 真共倒数能量 NF、近角反馈及其近 g 交，非远角远 g；native 真源 x 相等、输入 p 小比和两钟高响应各有界，宽异源低响应仍开。其交接仍看到我们更早的物理 b=1 小节；本枝现在有原有限 b 整个一缺主项，但不是对端的任一 native 位置界，未合并。
+
+- **#478 保真实首频短度与 X 的 Maaß 楔区：** [四次矩、真实 b 层素支撑和例外半径](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-maass-wedge.md)推实际指数保留 Δ,x，斜率和 affine 核分开。洁净 K≤A^.310 时八个原分支 ν 可到 .303/.311/.311/.164（I=1）、.414/.451/.451/.311（I=r）；另七个列明 K / X 矩形覆盖各档整个真自然 ν。各和上一条全纯/连续条件相容。Maaß 最差 −.000430，r-marked ξ-unit s-root 无全自然范围；普通第一频率最上和总高 signed 仍开。
