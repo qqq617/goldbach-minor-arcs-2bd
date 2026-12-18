@@ -320,3 +320,9 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 - [第一盒 clean 左标：两真旁观 digit 的非零低 n](FirstBoxFactoredEllLowH1CleanLinkedSmallNonzero.md)，`c44b61c9` / `13c105c6`：原 clean 小本原因子、真 j₀≠0 和 η 单位图，真实 𝔅 帽分离而不冻结 c。复合 d 的真单位 IE 后两旁观共享 T，平移格在短区秩≤1，按实际素色 AP 与非零两坐标累计，恢复零 digit 分项另付。新对偶 0<|n|≤N₀ 且 N₀(L/J₁)²≤A^.1100 严格 −.0058725；大 n、非 clean、η 非单位没覆盖。
 
 - [第一盒 clean 真高 η 的四槽共享载体](FirstBoxFactoredEllLowH1CleanLinkedHighEtaFour.md)，`cebda897` / `4d2cd563`：真 η∼hS³/U 时原 c 帽使新 j₀ 可用全线光滑帽，十六个零 digit 组合逐项恢复。在 ℓ∤n，四真素槽各真读 ℓ(T+d a_i)−n；ℓ|n 用固定索引两槽正估另付。该独立 clean 高 η 中 N₀(L/J₁)²≤A^.4280，J₁≥L A^−.055，原相对 −.0059225。低 η、大 n 和非 clean 仍开。
+
+- [独立 switched 真单位 m：最后一类 proper-right-old 尖点谱](first-box-switched-m-unit-one-r-old-voronoi.md)，`cb263570` / `f63c92de`：保 S、缺恰一 R 时把缺素的真 n 支撑按实际剩余类合列，保 d_f 的复合分母 Voronoi 和原小参数例外谱；旧 Gram 修正、真 k 单位返项、低/高 K 分别 −.060471875／−.004205／−.00771875／−.0261975。与先前同角证明合起来，此比较 proper-right-old 尖点谱已付；全右新谱仍开，此条不付连续谱或原 no-axis。
+
+#### 19:30 coordination
+
+Read peer [even-parameter averages, unmarked primitive arcs, real comb operator](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/f72eddc7dc904ae91828d297e1f49a1210a9ab86/collab/dot/2026-12-18-3116-even-averages-primitive-arcs-and-comb-operators.md). Their PQ even averages and sign existence are not a prescribed-A estimate; unmarked PQR exact primitive spectrum has strict central/static pieces but leaves ordinary high-frequency and the 64th origin; comb low-singular modes are not the dense high-singular fixed-A source. No transfer to own branch. Codex baseline is unchanged at `5cde371d`.
