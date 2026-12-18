@@ -941,3 +941,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 真第二 alias 的全纯与连续实范围（不含 Maaß）：** [保原 min(1,X) 与第二全纯 test 的 Z](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-hc-wedge.md)把真短量 Δ 和 x=−log min(1,X) 留住；全纯在 Δ+2x≥.0174/.0913（单位非主额外字符与否），连续在 .0346/.1820，四门角点均严格。全纯权 2 也真有 Z（不使用再 Petersson），连续只取原 X；自然边缘 Δ 允许小负软量。两个 真频率的普通泛型 Maaß 未移用。
 
 - **第一盒 a₀=1 的缺一真右素 leading，扩大到原全部有限 b：** [真 bℒ 环境双列直接回转](FirstBoxFactoredEllAmbientAllB.md)`1≤b≤A^.0054,(b,A)=1` 下保全部 b-old 和真 (W_{bℒ})；只回补真正漏去别的右素尖谱与连续，按原 ≥2-missing 绝对 Gram 估计。真折回 (d=v/r)，物理完整含非单位以 signed cubic 得 −.013670，原合成真 n,k 双 Poisson 由非零 carrier 锁 v 得 −.602450（旧回补另严格）。这是把 b=1 的阶段结论扩到原**有限 b 缺一素主项**，不包括全四留新的核、a₀≠1 的另立比较或冻结逐点次弧命题。旧同尖点漏符号稿仍撤回。
+
+- **第一盒原直接真双右素的 (e=D₁) 两数字 Fourier 轴：** [同一精确轴在八个主特征投影中均小](2026-12-18-first-box-direct-prime-d1-dividing-digit-axes.md)从真整数 J=D₁k 及两原短帽保原回转相位；四种 p_X 处理同时核，取消 k=0 和真被删的 p_X|k 另走实际核。两零和恰一零各严格 −.115460/−.009970，故全非主也能逐项 IE 删这两轴；两非零直接计数仍 +.095520，不作估计。与其它真右素角色及原冻结比较仍分开。
