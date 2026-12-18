@@ -917,3 +917,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 真第二 s 根减项的补全：** [保 r 三选择和 s² 层的偶字符](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-root.md)真负相 `e_s(ξAk·overline{rN₀²})` 变成原 ψ² 字符加真 Gauss；一般全部第二项在 `0<|ν|≤A^.025,(Aν,k)=1` 付，额外 r 选类或 `s|ξ` 时减项也及 .145。真变换、二次 cusp 共轭、异常固定指标三次幂预算均核；初始 u 减项与 ν=0 仍不在本稿，长频率泛型未估。
 
 - **独立第一盒真共享 (p_X) 的物理新切：** [(p_X|D₁) 且 (v_{p_X}(J)=1)](2026-12-18-first-box-maximal-factorized-active-px-d1-j.md)真取消一个 p_X，按原 v mod abg 拆架并共数左右，用真三素分母及统一 #578 加性容量，不再把 p_X 在左取一遍；相对 −.026875。合并大 R-gcd 时 LCM(E,p_X^i) 逐块作同一真正平方，二次以上 J 估住仍来自老大 R-gcd；原 (p_X|D₁, p_X∤J) 未付，不搬 reciprocal Mellin 掩码。
+
+- **#478 真第二零 alias：** [高原第一非零 ξ 下全部六支](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-zero.md)在相同正 N 源与第一双完整支，真 ν=0 走 Ramanujan，保 ξ≠0 的除数计数及实际两归一，最差 −.2921175。不是旧 ν=0，亦不把 (ν,k)=1 硬套在零点。
+
+- **#478 真第一 u 局部三整减项：** [保原干净 (1) 的逐支整逆 Poisson](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-first-axes.md)将全部 ξ 逐支还原于真 shared-u，p|u 时从原 (p u) 强同余先除 u 再读 p，相位不写成 p-非单位求逆。带字面 h=0 回补的两账各 S^-1。仅对三整支成立，不将任何已切 ξ 或 ν 子区随反演搬入。双完整第一支中的普遍高 alias 尚需估。
