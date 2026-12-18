@@ -840,3 +840,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **真两素分解第一盒的满加性导子非单位 J：** [原数位的 d/q 整除并集](2026-12-17-first-box-maximal-factorized-nonunit-j.md)在 D₂ 非主、真 c₀=dq 的合法正母中，按真实 J 原掩码拆两种 ν 逆转，一支 D₁ 真为 d 倍且前因 1，另一支前因 1/d；保实际重合并集。于是该比较在满导子留下 J 为单位的有号主体。不向光滑 c₀ 的原物理掩膜迁移。
 
 - **11:00 对端分支：** [241efabf](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/241efabf868ea6f485cbc090854951eceaf2ada1/collab/dot/2026-12-18-3116-full-level-low-k-and-physical-peak-reductions.md)把另一 PQ 真实四钟还原到同时双峰的剩表；其 PQR 原全层低 k（J/F≤A^−.0075）可分别估实际全纯及 Maaß，非一般最高层。第一盒 QP 在独立原比较付短比值及 t 输出相等，真实长比值仍开。对端核过我枝 236be742；不移用任何掩码至本枝抽样异尖点、满加性 J 单位或 #478 同尖点自然过渡。
+
+- **第一盒抽样异尖点只缺一个右素的尖谱：** [原逆 Gram 的余差与短主项](FirstBoxFactoredEllSampledMissingOne.md)用真实固定索引的加权异常筛付全部 Gram 余差；领先 λ_f(r) 进入真右索引并保 r|y 可除数回读，给原整倍档 `J(1+JT/S²)min(1,QT/K³)≤b A^0.0239` 严格估计。通常高主项与全四留的新谱仍开。
