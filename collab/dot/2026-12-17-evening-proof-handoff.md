@@ -911,3 +911,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 干净正 N₀,N₁ 源高第一 alias 的另一真小次 alias：** [原 n₁ 的第二 Poisson 与实际增广层](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-small-alias.md)在第一两局部完整 arm、第二 s-full、三种实际 r-分量，保真 k 中心相、β_s 减项独立与增广 q 的原单位。真 `0<|ν|≤A^.145,(Aν,k)=1` 用原短列四范、定指标和长列三种 Hölder 权，另核全纯/连续，给相对 −.017275。β_s、原第一 u 减项、第二 ν=0 和长次 alias 各仍开；无全高第一 alias 结论。
 
 - **独立第一盒原 reciprocal 的 s/t 主特征全档：** [保持同一个真 e 的联合短 J Parseval](2026-12-18-first-box-maximal-factorized-active-st-principal.md)任一实际 χ_s、χ_t 主特征都严格，不限 R′ 特征导子。只一主时联合 (ψ,χ_s) 真短位坐标和 eR′ 同余，双主时用短 J 的格点幅；归一 −.021730、−.056425。都不是单侧旧 Π 能量搬移。先分这三不交类之后，原剩余才真是 s、t 均非主及其它未付包。
+
+- **分支复核：** [对端 7712feda 的共同探针与原 inverse response](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7712fedae6c783aa203f30778df0473348e28266/collab/dot/2026-12-18-3116-common-probes-proper-means-and-inverse-response.md)在 PQ 对共同真短窗、均值非单位/稀薄和极端供给分别处理，不估一般有号二 Kloosterman；PQR 七种真 coincident-difference 及 near-g 付，真全活跃均值与 far-g 留；native 真高 inverse response 与指定菜单已付，普通低响应仍开。不移入本枝真对尖点、原 reciprocal s/t 主特征或 #478 小第二 alias。
