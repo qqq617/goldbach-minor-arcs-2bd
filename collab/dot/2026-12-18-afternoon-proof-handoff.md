@@ -63,3 +63,5 @@
 Read the sibling's [same-column and hard-p signed kernels](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e9f35503227ae479a34b2b1d547b140faaebed4a/collab/dot/2026-12-18-3116-same-column-and-hard-p-signed-kernels.md). Its PQR shared-prime rows and selected near shifts, PQ same-profile matching, and original hard-p frequency/projective axes are distinct actual parents; broad separated PQR shifts, PQ signed angle and hard-p bulk remain open. This branch's q-pooled same-address and both-R/both-mark-hit terms are not substitutions for those source kernels. Codex baseline remains `5cde371d`.
 
 - [s-full 普通模数的两个真实 I=r 全纯项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-Ir-holo.md)，`54983bff` 与 `f050d1b2`：固定或读回 r 后由真 r 同余固定 z，再从 F_* 读回 p。实际 r 门使 C′F_*=U_*V_*−zkA 模 r 非零，排除 h-main 的假零；jℓ=A 和真正 h=0 各自处理，不用假相消。两种 I=r 原符号项严格 −.119395，普通 r-unrestricted I=1 仍独立，不推 Maaß。
+
+- [同 q、同活跃素数组、两个真实数字位移均不相交](FirstBoxFactoredEllOriginalSpectatorDisjointShift.md)，`bbf5ba0b` 与 `9896ad6c`：不同真实右地址但 t′=t+qj 时，两个原活跃数字帽不重叠，精确中心因子中的双 spike 消失，而调和项保留。固定真实位移的有限傅里叶压缩在异 w 给 −.027340；同 w 的真实一个活跃素数周期和两旁观素数给 −.0609475。其他位移、不同 q 或不同活跃素组不由此得到。
