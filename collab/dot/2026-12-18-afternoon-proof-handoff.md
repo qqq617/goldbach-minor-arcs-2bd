@@ -148,3 +148,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [第一盒指定一活跃调和的双 Poisson 整数直线](FirstBoxFactoredEllMarkedOneHarmonicDualLines.md)，`f3609f7a` 与 `120733a7`：真正 q/θ 联合读出保留原 P_w 的周期谱和真右单位门。Δ=0 自然不在，d=1 的完整左均值恰零；实际 d 单右素用两个左短帽回读 w，得自然平方级，原线性 −.008700。只估这组三素输入的指定短整数直线；非直线双频与两活跃命中尚未付。
 
 - [#478 未切紧交换全纯源的四真素旧包和真右坏轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-true-prime-old.md)，`c53b4896` 与 `913abe72`：原实际 q 级按第一枚旧素分开，真两提升 Gram、W_ϖ 交换与归一 Fourier 保留；任何真旧素最差 −.057035。四素皆新时，若真右 ν 被某右素整除，Steinberg 系数与实际短列各给平方根因子，最差 −.1308625。只剩该紧交换支的四素全新且两列全单位有号项；不转移到有限 B 或 Maaß。
+
+- [第一盒宽 j 四个中心因子的真双频直线与调和影项](FirstBoxFactoredEllMarkedFourFactorDualGhosts.md)，`bfe4f115` 与 `508a1afb`：全四素中心再作真 q/θ Poisson，短整数直线平方损至多自然值的 S^-1；另一等价分法中全对偶调和有限逆回原 q 整除影项，仅用真 q 提升比例作自然上界，余 (r\mid u) 使短直线精确为空。固定 j 的另一旗读 (u+j\Delta)；两种短线处理不叠加。真正非线性双频带符号项仍开。
