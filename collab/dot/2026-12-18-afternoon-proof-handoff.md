@@ -102,3 +102,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 - [#478 原高 h 源联合短 m 的严格估计](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-small-joint-affine-alias.md)，`5437001a` 与 `2b972031`：全体实际 a,d,d₀ 下，0<|m|≤ad·S²/H·A^−.001；真实非零整数载体回收有序 rp，零载体用 d₀ 大及物理行长度，最差 −.001。中性局域均值、符号、各端点保留，z=0 与 j=0 单独付。仅估该精确联合 Fourier 分量，普通大 m 四中心仍开。
 
 - [#478 高 h 的两枚真中性素数 Fourier 退化](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-all-neutral-affine-marks.md)，`ec9b0b88` 与 `c93603cc`：任一 tᵢ|m 先对完整实际 m 列表做真局部平均，得到常量及翻转输入旗；另一中性固定旗维持 z 包络重叠，单命中最差 −.0182875，双命中 −.092115。短 m 交集用自身精确载体估计再减，不穿越谱范数；只留下原大 m 四素全单位的四中心余项。
+
+- [primal-V 独立同左积方差的全部右素交叠](first-box-primal-V-same-mark-overlap.md)，`78d6a93c` 与 `f5eb3935`：真实单 a 提升需保留 O(P) 代价，先固定同一对左积及真实 ag 等差带，得到新 N²D⁴/P 方差目标。共享同／反角色右素数用两个完整正分组四次矩及精确对齐／反序交集；同角色最差 −.035960。新四不交核两份证据落在同一整数线，保留字面 −Φ(0)；绝对界恰临界，不等于已得符号节省，也不转移到原双命中比较。
