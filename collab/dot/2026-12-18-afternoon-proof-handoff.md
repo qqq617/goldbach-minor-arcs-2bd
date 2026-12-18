@@ -293,3 +293,5 @@ Read sibling [physical residues and Farey differences](https://github.com/qqq617
 - [#478 clean b=1 compact-m 新正平方的真共素交叠](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-shared-prime-squares.md)，`e5e30448` 与 `b7263521`：在原同一 tight 正平方精确分类同 r、同 p 和双同重叠；真单位 AP/Hecke 与相位测试含 92,448 重叠、7,808 AP/Poisson 及 156 mixed-cusp。活跃平方和均值最坏分别 −.07307515625、−.117295。仅 clean b=1，不迁移至 b>1、旧线性切片，或全异素有符交叉项。
 
 - [#478 真共素平方：实际支持的小 b 扩展](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-shared-prime-squares-small-b.md)，`1895c3b1` 与 `a89d15e89`：按真 m_b 与单位剩余类保留共同 AP，补角 R=Pec_b² 附真乘法特征，两角奇偶变换和宽度 b/d 的外因子抵销，原生大 m_b 尾另付。1<b≤A^.0005 的 clean 共有素数子项最坏 −.07007515625、−.114295；复核 77,637 个 AP、1,978,911 个有符 Fourier 等式。全异素与旧线性有符截片未解。
+
+- [第一盒低 h=1 的原始活动槽单位均值](FirstBoxFactoredEllLowH1ActiveUnitMean.md)，`53ce8a48` 与 `0681047f`：真 j 支撑排除零和非零素倍数，精确扣整条 ℓ 倍数后 Z_s(0)=O_*(1)；活动真素整除一支与 1/(s−1) 谐项各在原联动尺度计数，多重素峰不可能。全 near-W 未掩 h=1 宽 j 最坏 −.10653625（条件 Dirichlet GRH）。在原线性留下三个真局部非主斜率，零斜率和各单位均值皆精确零；非主带号总和仍开，不与旧 gap/train mask 交换。
