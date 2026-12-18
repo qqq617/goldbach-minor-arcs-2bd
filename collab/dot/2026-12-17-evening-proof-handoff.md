@@ -797,3 +797,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 新固定层四条实际 ν 非单位轴：** [全四素 ν 轴](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-nu-axes.md)在自然 V/T*、真实 raw T≲S³、无标 Θ、全 h，实际倒数频率间距付 p∣ν；准确输送 p-old 与 p-new 谱，按首个真素分割避免重计。其余全单位 ν 的 p-new 主项、ν=0、Θ 标记和新图之外的原高频余项未由此自动解决。
 
 - **第一盒真四异的短对偶 h：** [四色与完整轨道平均](FirstBoxFactoredEllAllFourShortH.md)在原无权或原字面单位/双活动门下付 `|h|≤P A^−.0054`（也有固定门 A^0.2568），均保完整 s 和真 h=0 端点。与物理行列式截面独立；不应用于二者的任意相交掩码，不关闭通常宽 h。
+
+- **#478 新固定层无标记全单位高倍档，只余四素全新谱：** [P 同侧的真实旧谱](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-Pside-old.md)在第一次真 Hecke 逆合后保持两列实际 Fourier 系数，不再合并成长乘积。用实际同侧逆 Gram 对角与低层两个短长度取得严格估计；配先前对侧旧谱与按第一个旧素的正交分割，排除全部旧谱。结论只对新图自然 V/T*、raw T≲S³ 的无标记全单位高倍档；新谱、零 ν/新 Θ 标记及冻结引理未闭。
