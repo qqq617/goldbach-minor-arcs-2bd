@@ -915,3 +915,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **分支复核：** [对端 7712feda 的共同探针与原 inverse response](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7712fedae6c783aa203f30778df0473348e28266/collab/dot/2026-12-18-3116-common-probes-proper-means-and-inverse-response.md)在 PQ 对共同真短窗、均值非单位/稀薄和极端供给分别处理，不估一般有号二 Kloosterman；PQR 七种真 coincident-difference 及 near-g 付，真全活跃均值与 far-g 留；native 真高 inverse response 与指定菜单已付，普通低响应仍开。不移入本枝真对尖点、原 reciprocal s/t 主特征或 #478 小第二 alias。
 
 - **#478 真第二 s 根减项的补全：** [保 r 三选择和 s² 层的偶字符](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-root.md)真负相 `e_s(ξAk·overline{rN₀²})` 变成原 ψ² 字符加真 Gauss；一般全部第二项在 `0<|ν|≤A^.025,(Aν,k)=1` 付，额外 r 选类或 `s|ξ` 时减项也及 .145。真变换、二次 cusp 共轭、异常固定指标三次幂预算均核；初始 u 减项与 ν=0 仍不在本稿，长频率泛型未估。
+
+- **独立第一盒真共享 (p_X) 的物理新切：** [(p_X|D₁) 且 (v_{p_X}(J)=1)](2026-12-18-first-box-maximal-factorized-active-px-d1-j.md)真取消一个 p_X，按原 v mod abg 拆架并共数左右，用真三素分母及统一 #578 加性容量，不再把 p_X 在左取一遍；相对 −.026875。合并大 R-gcd 时 LCM(E,p_X^i) 逐块作同一真正平方，二次以上 J 估住仍来自老大 R-gcd；原 (p_X|D₁, p_X∤J) 未付，不搬 reciprocal Mellin 掩码。
