@@ -886,3 +886,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 独立 u 大 Δ 的真两标记子区：** [保条件负均值与两中性真素的相对表](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-relative-double-marks.md)首标记 r|Δ 或不交的 t₁|j；在 k 选择前得一真 j 类。第二标记 s|Δ、实际 t₂^(a)|Δ 或 s|M₀；最后一支用真 det=A² 保通过时的 k₂ 系数为单位。负均值仍按实际 s 读回或整有权求和。平方级 O(1/G+1/S)，平方根余量 .0136。无双标的真大 Δ 非零有号项仍开。
 
 - **第一盒 b=1 真固定指标，正平方之前的有号回转：** [原测试回真三素同尖点](FirstBoxFactoredEllFixedIndexLongCofactor.md)从缺一右素主项保原 (x\sim Z_0) 测试和真 pooled 索引，带符号还旧谱（全纯、Maaß 各用原变换）和连续后回原线性，不丢 005c 正对角。新补模长 ≤N/√S。仅干净两输入单位、三素全活跃时，非二次且原整光滑 S₀≥A^0.0568 付 −.005725（Dirichlet GRH）；全局二次同干净部分全补档单独严格。b>1、较短非二次、非单位、全新、完整主项均未证。
+
+- **第一盒 b=1 固定指标线性回转的非单位扩展：** [原两输入的全 Gauss 及实际 inactive 右素](FirstBoxFactoredEllFixedIndexNonunitCofactor.md)保持两真 g₀,g₁ 和全部合数重叠，按扩开的 reduced h 计档（不是旧 s）。全活跃非二次整 h≥A^0.0568 仍 −.005725（Dirichlet GRH）；全活跃全局二次所有 h（含非单位）及任一 retained 右素不活跃的原整个分量均严格，后两最差可 ≤−.363725。仍开全活跃短 h 非二次、b>1 和完整新谱，不转入正平方。
+
+- **独立第一盒真活跃物理小 R-gcd 余项：** [原 reciprocal R′ 的自适应 Mellin conductor](2026-12-18-first-box-maximal-factorized-active-low-R-mellin.md)先按原 J 取 `d₀=(R,Ag)`、`e=(R/d₀,J)`、`R′=R/(d₀e)`，在 `d₀e<A^.280` 中实际原始特征导子 `e q₀³≤A^.310` 严格。左 p,d,q 真实分别 GRH，仅非主 st；右只对真实共同 J 做一次 Parseval；主 st 用原真正量和小 Gauss 单独付。余量 −.001820/−.304230，不把低特征投影移至其他样本。大于自适应阈值的主符号仍开。
