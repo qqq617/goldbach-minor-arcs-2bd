@@ -856,3 +856,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立 retained primal-V 真分解：** [全本原乘积回原物理相位](2026-12-18-first-box-maximal-factorized-physical-primitive-return.md)因局部加性零轴已逐项为零，整频反 Poisson 不再开额外频率 Möbius；严格付每一项物理中心修正（含真 p 处标记及 D₁=pD̃ 精确扣回）。剩真 p 与 D₁ 单位的纯物理有号项；未光滑放宽真 p，不移至第一盒原真素 X。
 
 - **第一盒抽样只缺一右素，维持原移动长列：** [同尖点 Maaß 几何端三素局部特征分解](FirstBoxFactoredEllSampledMovingGramCharacters.md)在指定同号正谱平方的几何端保持按实际层变化的池化长列，精确划非单位与字符档。Dirichlet GRH 估住至少一个真层素处主特征的整个分量，归并长列相对余量 −.114315；真三处皆非主仍开。不是 #438 共用长列，也不是整个谱平方或高主项。
+
+- **分支复核：** [对端 443bd4bb 的原 #517、PQR 与 QP](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/443bd4bbe1032a140566ab9b3895f04f1a10015c/collab/dot/2026-12-18-3116-exact-top-order-and-signed-block-sampling.md)估住重复 r 与共 u 后仍留原四异有号 Gram；PQR 真七素至 `YJ/F≤A^0.5820`，八素隔离另需 `J/F≤A^−0.0075`，并非八素主项估计；QP 原物理图上真输入、输出块各自严格、密图仍开。这些是对端的原样本，本枝的满本原物理 p 核、移动长列的三非主与 #478 过渡均不从那里借付款。
