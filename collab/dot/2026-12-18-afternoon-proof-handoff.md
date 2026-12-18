@@ -305,3 +305,5 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 - [独立 switched 真 p 标记线性式：固定 Hecke 指标二次矩插值](first-box-single-p-c-nu-fixed-index-interpolation.md)，`975eed93` 与 `b42a96cf`：同一正谐谱测度，原好指标的二次矩与 θ 点态插值成 θ/2 四次矩；保辅助真升水平、实际 ξ 除数缩短/λ 乘积、真 p 的 L 不交、Bessel 小拱/例外谱。原 +.010705 余项现得 −.0345625。原全表先恢复的 p|ν、p|w 与 a∤w 另付；与准确前置主/谐拆分及两个具名主投影合回，**独立整个具名 p|m（交换真两端得 p′|m）**严格。不是一般单位 m、物理原轴或冻结命题的结论。
 
 - [第一盒低 h=1：本原 a₀-Poisson 真零 lift](FirstBoxFactoredEllLowH1ZeroA0PoissonLift.md)，`c071468f` 与 `dc212094`：先全付三个原均值的修正才选 j₀=0；保 r∤c 和真实 x 模，η=rη₁ 后拆活动左列，本原字符大筛与逐真实 c 正范合算 D 相同/不同纤维。在全 J 和 .216≤log_A F₀≤.270，最坏 −.005495、−.079310（条件 Dirichlet GRH）。j₀≠0 及更高诱导谱仍开，不与旧谱差掩码互推。
+
+- [独立 switched w：真非单位 m 完整并式](first-box-switched-all-right-nonunit-join.md)，`f41b598b`：同一原 w-unit 线性式先独立付真实零，再严格合四单标和六真二素交（含四交叉），三素及以上仅原真 Schwartz 尾。故此比较的整个非单位 m 已付；剩真正单位 m，另一归一式不是估计，原 no-axis 与冻结命题也仍开。
