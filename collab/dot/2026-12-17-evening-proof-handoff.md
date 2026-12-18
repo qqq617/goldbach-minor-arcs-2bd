@@ -801,3 +801,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 新固定层无标记全单位高倍档，只余四素全新谱：** [P 同侧的真实旧谱](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-Pside-old.md)在第一次真 Hecke 逆合后保持两列实际 Fourier 系数，不再合并成长乘积。用实际同侧逆 Gram 对角与低层两个短长度取得严格估计；配先前对侧旧谱与按第一个旧素的正交分割，排除全部旧谱。结论只对新图自然 V/T*、raw T≲S³ 的无标记全单位高倍档；新谱、零 ν/新 Θ 标记及冻结引理未闭。
 
 - **固定层的正右范限制（诊断）：** [非退化系数类的平移尺度](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-translation-floor.md)在 Dirichlet GRH 下，真 ν 素数与无 dyad 除数的 Θ 给唯一乘积输出；在所述非退化帽类右范确可达 S² 幂级。不是整个有号 trace 的下界、不是每个实模式，也不是新支付区；继续找两尖点间的有号抵消。
+
+- **第一盒真四异、全 h 的指定 d 比值：** [原角色的分组右范](FirstBoxFactoredEllAllFourRatioD.md)对一个固定跨侧角色，保真 d，若模 d 的比值在外层已预定，原全 h 相对界为 K^(3/2)/N。可合预定至多 A^0.0608 个真不交比值，含小高度分数；若 d∤q 则 d|k 时真实 1/k 权补足。无普通任意比值的全有号估计，也不与其它物理掩码混用。
