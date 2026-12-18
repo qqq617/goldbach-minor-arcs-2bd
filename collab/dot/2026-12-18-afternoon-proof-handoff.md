@@ -318,3 +318,5 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 - [独立 switched 真单位 m 的同角本原旧谱分量](first-box-switched-m-unit-same-cusp-old.md)，`feb7e16c` / `3dbc2ad6`：真 S 缺素的同角二行逆 Gram 给 λ(p)/[(p+1)²(1−α²)]，不同于反角包的绝对计数。缺至少一枚 S 的真 cuspidal 源严格（仅缺一 S 做真 p 右标签合列，−.017905）；保 S、两 R 都缺的真 g 合列与小拱亦严格 −.008905。保 S 只缺一 R、全右新、一般连续谱及原 no-axis 无结论。
 
 - [第一盒 clean 左标：两真旁观 digit 的非零低 n](FirstBoxFactoredEllLowH1CleanLinkedSmallNonzero.md)，`c44b61c9` / `13c105c6`：原 clean 小本原因子、真 j₀≠0 和 η 单位图，真实 𝔅 帽分离而不冻结 c。复合 d 的真单位 IE 后两旁观共享 T，平移格在短区秩≤1，按实际素色 AP 与非零两坐标累计，恢复零 digit 分项另付。新对偶 0<|n|≤N₀ 且 N₀(L/J₁)²≤A^.1100 严格 −.0058725；大 n、非 clean、η 非单位没覆盖。
+
+- [第一盒 clean 真高 η 的四槽共享载体](FirstBoxFactoredEllLowH1CleanLinkedHighEtaFour.md)，`cebda897` / `4d2cd563`：真 η∼hS³/U 时原 c 帽使新 j₀ 可用全线光滑帽，十六个零 digit 组合逐项恢复。在 ℓ∤n，四真素槽各真读 ℓ(T+d a_i)−n；ℓ|n 用固定索引两槽正估另付。该独立 clean 高 η 中 N₀(L/J₁)²≤A^.4280，J₁≥L A^−.055，原相对 −.0059225。低 η、大 n 和非 clean 仍开。
