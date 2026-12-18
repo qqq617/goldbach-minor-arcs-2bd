@@ -32,3 +32,5 @@
 
 - [直接真素比较的双标记命中](2026-12-18-first-box-direct-prime-both-mark-hits.md)，`b72a2b30` 与 `fd0c36ac`：在原非零波和同一外测度上精确中心化放大素条件，四个正平方的误差 −.012320。对真实平滑自由标记，用 Dirichlet GRH 付掉三个至少有一个调和的分支，最坏 −.034505；不是在随机符号扩张上用 GRH。现只余真实双 R 命中、双标记命中、双非零异斜率且保持两个中心化放大素条件的带号项。
 - [完整 q 纤维与固定右素组的 GRH 算子](FirstBoxFactoredEllOriginalWholeFiberGRH.md)，`02cf3ebe` 与 `8f160a3f`：将全部真实 δ 壳恢复为原完整纤维（并非删掉某个本原壳的 x 单位门），先周期化完整原乘积，再以实际实相重新付各局部主成分。固定真四素组上得到 Dirichlet GRH 的 √Q 收缩，仅在同一完整有限斜率 ℓ² 范数。真实物理斜率限制与跨素组聚合均未得到，不是整个余项的估计。
+
+- [超尖全纯固定层的多尖点共同 k 范数](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-supercuspidal-multicusp-holo.md)，`3de56ea9` 与 `0136e85b`：实际不同 k 的尖点确切零模只在同 k，非对角使用同一模数上的真二次根门与 Petersson。固定真实 a 的右范数为 O(√(N_a V))，不合并跨层谱。a=1 全 k 时 Δ+2x≥.0038，或普通 X 时真 |k|≤G A^−.0076 可付全自然频率。仅全纯谱及所列选择，不推 Maaß 或任意 a 合并。
