@@ -386,3 +386,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [#478 真未升层的左 D 非本原加法分量](478-relative-unraised-left-additive-nonprimitive.md)，`9f261f0e` / `4a79d573`：原 D=εTh+Qa 的真 h comb 取 r|z 或 p|z 的 Fourier 分量并精确交集，降模真周期能量；下传时未假设分量 D 在 Q 单位。全四真素新层，左 sqrt M 抵消原 J_B，相应真实 ν 高低档 Maaß 最坏 −.0000725／−.0173475（同号全纯更强）。剩 r,p 都本原的高 ν 符号，未扩其他层。
 
 - [独立几何小 d switched 单位 m：全右导子两奇偶 Maaß 回代](first-box-switched-m-unit-maass-double-voronoi.md)，`cc1f26fa` / `f6faad84`：实际逆谱测试乘两真 Hankel，保解析偶函数与原 v 导数，先全重建前向两角 Kuznetsov，含完整 old Boolean 与 level-one 连续在每个真实 t 的代数消除；复轮廓窄线只估最后大 c，零 ξ 列实际 floor。真实高低所有 k,n 含例外、两奇偶，主 −.382240、floor −.274580、对角 −.192160。只对真几何截短后的全右 Maaß，不是逐谱丢 d 尾或原 no-axis。并在原全纯札记 `eba683bc` 显式修订大 X 的孤立零 Poisson 已归入原 floor（指数不变）。在完整父的终端合并仍须逐项核对。
+
+- [固定 a 的独立 switched 比较接回 #531 的 T56° 真原格](first-box-primal-v-switched-assembly.md)，`6201a3ca`：原 U=XY,l=Ve,t=D、真实 e,V 窗和一次 fixed-a 提升不变；先付各 pre-offzero、再上整个正范、真 switched 单位和谱/尾按顺序合并，最后还两次开方。按 #531 (1)–(2) 的写法，这给它尚余的 T56° 原格所需对数节省（书面解析推导）。不宣称原 k_d-no-axis 的孤立 signed 项、其它盒、native J/#478 或整个冻结命题；没有新增 Lean 整体核验。
+
+- [第一盒 clean 高 η：合数 d 的整个一零槽](FirstBoxFactoredEllLowH1CleanLinkedRestoredPhysicalQCompositeD.md)，`6755797c` / `e525adf2`：实际原始导子 f 的投影和相交素幂 Gauss，先付真大 c 或大 s_f（−.00849），两本原大筛用真共享 s_f 的加性间距、真实 y 倍数下的 digit 能量，计入所有有限 sieve floors。J₁/L≥A^−.0100 的整光滑 n 最坏 −.0086175，任意真实 d。精确谐分及角/零先前误差在该父另付。
+
+- [第一盒同一 clean 高 η 的全部非空零槽返项](FirstBoxFactoredEllLowH1CleanLinkedAllFixedZerosAnnex.md)，`326898b1` / `89f84b3b`：两零同角用真 k/ℓ 卷积和唯一 τ，三零在原真 k 完成无有效非零单位 y，四零违反真 𝔅 单位。与合数 d 一零以及两零异角同父合并：真 J₁/L≥A^−.0100，下原整个非空零槽返项严格（原 Dirichlet GRH）。四活动的大频/一般三四异角、其余 η/左标/盒未由此估。
