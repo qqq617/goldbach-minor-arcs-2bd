@@ -423,3 +423,6 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [#478 混合 CRT 与真小坐标、大公因子区](478-relative-nu-only-small-coordinates.md)（`d1dc5c97` / `40f8776e`，另见[错误单模提升的诊断](478-relative-nu-only-crt-diagnostic.md)）：真实单侧 ν 回代中，两列分别用 x 和 y，t₁|E 与 t₂|F。限定 H、e=d₁=w=1、紧 N₁,W,C 的几何，小坐标或大 A-gcd 分别 −.000525／−.000375，原幅度保留实际 W 和两份完整模数。一般中尺度混合抵消仍开，单模卷积假设撤回。
 - [四异角的字面素 d、真物理 z 峰](FirstBoxFactoredEllLowH1CleanLinkedPhysicalZCommonBSigned.md)（`c64f18e7` / `33e458a5`）：仅 a_z=d,s=κ=1、H₁ 槽作均值，H≤A^.0085、J₀≥A^.0220；窄共频桶用非零除数回读 d，宽分支的非单位双频单独按真实周期界。最弱 −.0058575。合数 d、近满因子或不同均值槽未由此估；泛全中心仍开。
+
+- [#478 混合回代的低阶射影项](478-relative-nu-only-projective-degrees.md)（`3bf77102` / `55e70ae9`）：同一未掩膜中尺度 H 几何，四真门推出局部单位，再按精确 1/(p+1) 作射影中心化。d 约去后公共核仍为 Haar 零均值；三阶按真实静/移动线的 u 包重叠得到 S^−1/2。度 0–3 最弱 −.0060875，独立人工大 gcd 误差 −.000375；度四及一般中尺度带符号余项仍开。
+- [全 z-Ramanujan 的整因子融合](FirstBoxFactoredEllLowH1CleanLinkedWholeZCofactorFusion.md)（`67f6ebfd` / `557be08c`）是精确恒等式：同一真实输出 B_* 的分量 Möbius 合成 (B_*,d)=1，无多余 φ(d)。用这条恒等式，[整 z 合数 d 的指定符号范围](FirstBoxFactoredEllLowH1CleanLinkedWholeZCompositeSigned.md)（`f49c1946` / `c0199dc4`）保持原 H₁ 均值槽、H≤A^.0085、J₀≥A^.0220 和字面 s=κ=1，推广至所有原 d（−.0058575）。这不是任意 a_z 子集、其他 s/κ 或闭合全四异角的界。
