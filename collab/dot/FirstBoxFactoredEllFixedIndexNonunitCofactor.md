@@ -1,3 +1,5 @@
+> **Withdrawn as an estimate for the actual signed trace.** The reduction to the same cusp below omits the surviving Atkin–Lehner eigenvalue at the retained level `ℒ`, after peeling the missing prime. These calculations concern only the hypothetical sign-free return and do not control the original `b=1` leading term. Do not use this file to close any sector of that term. The earlier, separately scoped geometric components of the positive Cauchy square are unaffected.
+
 # Signed fixed-index return: nonunit reduced cofactors and all inactive right primes
 
 This is an addendum to 501fdad2, in the same original **linear** \(b=1\) fixed-index return after genuine new-projector restoration. It uses exactly that signed Bessel cap, the actual \(\mathcal L=t s_1s_2\) triple of surviving right primes, and the original physical and synthetic columns. In this return the following disjoint contributions are strict:
