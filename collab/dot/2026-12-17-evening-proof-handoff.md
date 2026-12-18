@@ -882,3 +882,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **移动长列同一全局二次分量的补因子扩展：** [原 qD_X 支持的真 a|R 计数](FirstBoxFactoredEllSampledQuadraticCofactorSupport.md)因 a|s|Bl 小于右素而 a|R⇒a|k′⇒a|B_m，容量降到 SK⁴/a，真末素等差端点与原 qD_X 除数恢复保留。含单位/非单位的二次范围由 W≥A^.084 扩到原整光滑 `W S₀²≥A^.084`，仍 −.00558；合成和交叉照同一全 Gauss 处理。此联合走廊之外二次非单位、非二次泛型和全新仍开。
 
 - **分支复核：** [对端 50026537 的 PQ/PQR 原 Gram 与 native 源耦合](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/500265375b19546a6966efc50ac7cfb3f9e6c225/collab/dot/2026-12-18-3116-raw-gram-and-native-source-couplings.md)把 PQ 重叠三阶 trace、与确定均值的波动及同角两块分别付了，泛型异角均值/六环未合；PQR 原外层同素块已付，真六异仍开；native 真单源上矩阵预设小菜单、κ=0 和低射影高另付，高 κ 全单位仍开。与本枝 clean quadratic、独立 u 的小 Δ 和 R 大 gcd 均不是同一个样本，没有移用余项界或合并。
+
+- **#478 独立 u 大 Δ 的真两标记子区：** [保条件负均值与两中性真素的相对表](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-relative-double-marks.md)首标记 r|Δ 或不交的 t₁|j；在 k 选择前得一真 j 类。第二标记 s|Δ、实际 t₂^(a)|Δ 或 s|M₀；最后一支用真 det=A² 保通过时的 k₂ 系数为单位。负均值仍按实际 s 读回或整有权求和。平方级 O(1/G+1/S)，平方根余量 .0136。无双标的真大 Δ 非零有号项仍开。
