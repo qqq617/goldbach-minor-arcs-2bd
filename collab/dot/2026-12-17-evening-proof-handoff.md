@@ -909,3 +909,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒真 Fricke 非二次的稀薄导子或大 Gauss lcm：** [原两项分开保真 D₀ 与实际特征数](FirstBoxFactoredEllFixedIndexOppositeElastic.md)对在每段真 w 档至多 W²/M 个真实原始 (w,χ) 的固定选择，只要 `D₀Σ^(5/2)√M≥A^.142` 且 `D₀Σ³M≥A^.1566` 即严格。包括实际大 D₀、真 w 有大可变平方因子、以及真有固定阶大局部因子的选择；不需也不声称稀薄分数有更好间距。无这些标记的真高非二次短补因子仍开。
 
 - **#478 干净正 N₀,N₁ 源高第一 alias 的另一真小次 alias：** [原 n₁ 的第二 Poisson 与实际增广层](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-small-alias.md)在第一两局部完整 arm、第二 s-full、三种实际 r-分量，保真 k 中心相、β_s 减项独立与增广 q 的原单位。真 `0<|ν|≤A^.145,(Aν,k)=1` 用原短列四范、定指标和长列三种 Hölder 权，另核全纯/连续，给相对 −.017275。β_s、原第一 u 减项、第二 ν=0 和长次 alias 各仍开；无全高第一 alias 结论。
+
+- **独立第一盒原 reciprocal 的 s/t 主特征全档：** [保持同一个真 e 的联合短 J Parseval](2026-12-18-first-box-maximal-factorized-active-st-principal.md)任一实际 χ_s、χ_t 主特征都严格，不限 R′ 特征导子。只一主时联合 (ψ,χ_s) 真短位坐标和 eR′ 同余，双主时用短 J 的格点幅；归一 −.021730、−.056425。都不是单侧旧 Π 能量搬移。先分这三不交类之后，原剩余才真是 s、t 均非主及其它未付包。
