@@ -832,3 +832,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 权二首项的第二新谱：** [真全 L-new Maaß 的逆 P 四矩](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-new-maass-inverse-fourth.md)在 clean 自然对偶的字面 x/2 重谱化后，对第二谱的全新 Maaß 另证真实 regular X≤A^−.075、含异常 X≤A^−.083。逆 Voronoi 保两号、原 n′ 非单位，固定指数的例外权只入一个四分范。此为第二谱子块，不能把未付第二旧/连续/全纯合称已付或移到原一般 Maaß。
 
 - **#478 clean 权二的小参数完整区间扩至 X≤A^−.083：** [第二谱的旧 Maaß、连续和全纯](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-old-cont-holo.md)在同一个真实首项谱化内分别估住（各自门甚至更宽）。和全 L-new Maaß 的逆 P 四矩及旧的非首项界一起，clean 自然对偶的字面权二几何倍档 X≤A^−.083 已完整覆盖。通常 X≈1 过渡、较浅首项、其它原非全纯分支仍开，不是原谱的投影互换。
+
+- **第一盒抽样四矩异尖点的旧尖谱：** [至少缺两个实际右素的 cuspidal 层](FirstBoxFactoredEllSampledOldLayers.md)保原 `(d,A)=1` 的全部 Möbius 层及复合 b/e；两个实际原索引在每个漏右素是单位、相对 Atkin–Lehner 取非对角 Gram。配原 pooled-q 范与真系数压缩，缺 2/3/4 的原尖谱（含异常）均严格小。缺 0/1 与连续谱仍未付，原抽样四矩不因此闭合。
