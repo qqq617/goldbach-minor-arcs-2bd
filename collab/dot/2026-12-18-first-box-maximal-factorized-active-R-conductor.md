@@ -2,7 +2,7 @@
 
 **Scope.** In the exact both-active nonzero-digit physical remainder of [active], write \(R=p_XD_1,\ c=vp,\ J=aht-bh's\), on the actual \((c,Rst)=1\) sample, \(v=dq\) truly factorized, \(p=D_2\) a true prime. The whole signed branch
 \[
-                     \gcd(R,AgJ)\ \ge A^{.292}
+                     \gcd(R,AgJ)\ \ge A^{.280}
 \]
 strictly pays, uniformly over the true \(G\)-shells. This is the actual \(R\) in the reciprocal physical phase, not a gcd with \(c\) or with \(s-t\). The proof uses a **literal positive residue equality** for each divisor mask before broadening \(v\); it gives no bound on arbitrary signed \(R\)-conductor deletions. The smaller loss of \(R\)-conductor in the active head remains open.
 
@@ -18,12 +18,12 @@ At fixed actual \(R,g\), put \(d_0=(R,Ag)\), so \(d_0\mid D_1\) since \(p_X\nmid
 \[
  (R,AgJ)=d_0\,(R/d_0,J),\qquad (Ag/d_0,R/d_0)=1.
 \]
-For each \(e\mid R/d_0\) with \(d_0e\ge A^{.292}\), insert the exact identity
+For each \(e\mid R/d_0\) with \(d_0e\ge A^{.280}\), insert the exact identity
 \[
  1_{(R/d_0,J)=e}
        =\sum_{k\mid R/(d_0e)}\mu(k)1_{E\mid J},\qquad E=ek.
 \]
-There are divisor-level \((e,k)\) terms at fixed \(R,g\), and every \(E\) has \(d_0E\ge A^{.292}\). Since \(s,t\) are units at \(R\), \(E\mid J\) is precisely equality of the actual residues \(a h/s,\ b h'/t\bmod E\). Thus for a fixed \(E\) the signed restriction on \(a\ne b,s\ne t\) is the ordinary four-term IE of positive norms grouped first in this same residue, then in no further index, the amp, the mark, or both. This follows pointwise on the unaltered outer \((R,p_X,D_1,p,g,v)\) measure. Both digits are kept nonzero in every group. In particular no artificial \(J=0\) is left in the differing-mark sector; the same-mark terms of the positive comparisons are treated below, not assumed small by subtraction.
+There are divisor-level \((e,k)\) terms at fixed \(R,g\), and every \(E\) has \(d_0E\ge A^{.280}\). Since \(s,t\) are units at \(R\), \(E\mid J\) is precisely equality of the actual residues \(a h/s,\ b h'/t\bmod E\). Thus for a fixed \(E\) the signed restriction on \(a\ne b,s\ne t\) is the ordinary four-term IE of positive norms grouped first in this same residue, then in no further index, the amp, the mark, or both. This follows pointwise on the unaltered outer \((R,p_X,D_1,p,g,v)\) measure. Both digits are kept nonzero in every group. In particular no artificial \(J=0\) is left in the differing-mark sector; the same-mark terms of the positive comparisons are treated below, not assumed small by subtraction.
 
 Take an absolute upper bound by those positive norms and use one \(O(P)\) amp Cauchy inside each residue group (only if necessary). The fixed-amp class remains the actual \(s\equiv v\overline{p_X}\pmod{ga}\). We can now broaden \(v\asymp N\) to the original smooth nonnegative majorant in these positive comparisons, with divisor-level factorization multiplicity, retaining all unit gates and the **actual** active class. This is the same legal \(v\)-enlargement as [zero-quotient] §1, now in the extra fixed residue grouping, not a comparison of two signed frequency expressions. Keep true \(D_1,p_X,p,g\) and the real \(v-p_Xs>0\) cap. As in [active], any variable mark subinterval is handled via the actual disjoint positive tree blocks before expansion, so at one block level a pair has at most one common block. After this the relevant \(v\)-weights at fixed arithmetic labels are the original normalized smooth test, extended at most by its nonnegative smooth cutoff; their \(v\)-variation at the true affine \(\kappa\) scale is bounded in total variation. In particular none of these enlargements drops the assigned class even when \(D_1\) shares \(a\) or \(g\).
 
@@ -55,24 +55,24 @@ This is a completion of the smooth positive-majorized **fixed-amp expansion**; i
 
 ## 3. Differing marks: two exact divisor savings in the line count
 
-Write \(d_A=(d_0,A),\ d_g=d_0/d_A\), so \(d_A\mid A,\ d_g\mid g\). They need not be coprime. Fix \(d_A,d_g\) before the remaining counting, and \(E\) on the genuine divisor list at each \(R\). After expanding the fixed-amp class and completing \(v\), one still has \(ag\mid s-t\); in particular \(d_g\mid s-t\). At fixed \(a\) put \(E_a=E/(E,a)\), so the actual group rule is \(E_a\mid ht-h's\). For fixed two nonzero digits write \(d_h=(|h|,|h'|)\), \(H_h=\max(|h|,|h'|)\), \(\Delta=(h-h')/d_h\). The distinct-mark determinant is nonzero, divisible by \(\mathrm{lcm}(d_h,E_a)\), and has size \(O(SH_h)\). Thus there are \(O(SH_h/\mathrm{lcm}(d_h,E_a))\) possibilities, **without** a \(1\) endpoint.
+Write \(d_A=(d_0,A),\ d_g=d_0/d_A\), so \(d_A\mid A,\ d_g\mid g\). They need not be coprime. Fix \(d_A,d_g\) before the remaining counting, and \(E\) on the genuine divisor list at each \(R\). After expanding the fixed-amp class and completing \(v\), one still has \(ag\mid s-t\); in particular \(a d_g\mid s-t\), since \(a\nmid g\). At fixed \(a\) put \(E_a=E/(E,a)\), so the actual group rule is \(E_a\mid ht-h's\). For fixed two nonzero digits write \(d_h=(|h|,|h'|)\), \(H_h=\max(|h|,|h'|)\), \(\Delta=(h-h')/d_h\). The distinct-mark determinant is nonzero, divisible by \(\mathrm{lcm}(d_h,E_a)\), and has size \(O(SH_h)\). Thus there are \(O(SH_h/\mathrm{lcm}(d_h,E_a))\) possibilities, **without** a \(1\) endpoint.
 
-For each possible nonzero determinant, the integer line in \((s,t)\) has parameter length \(O(Sd_h/H_h)\); its step in \(s-t\) is \(\Delta\). Requiring \(d_g\mid s-t\) gives either no points or a single parameter class modulo \(d_g/(d_g,\Delta)\). The valid endpoint \(1\) in this progression count is dominated by the other term since \(S d_h/H_h\gg G\ge d_g\) with a fixed power margin. This gives the count
+For each possible nonzero determinant, the integer line in \((s,t)\) has parameter length \(O(Sd_h/H_h)\); its step in \(s-t\) is \(\Delta\). Requiring \(a d_g\mid s-t\) gives either no points or a single parameter class modulo \(a d_g/(a d_g,\Delta)\). The valid endpoint \(1\) in this progression count is dominated by the other term because \(a d_g=O(F)\) and \(S/H\gg F\) with a fixed power margin. This gives the count
 \[
- \ll \frac{S^2(d_h,E_a)(d_g,\Delta)}{E_a d_g}
+ \ll \frac{S^2(d_h,E_a)(a d_g,\Delta)}{E_a a d_g}
 \]
-for the two fixed digits. For unequal \(h,h'\), sum by \(d_h\) and apply the nonzero difference bounds to the primitive short pair \((h/d_h,h'/d_h)\): for any \(m\mid d_g\), the number with difference a nonzero multiple of \(m\) is \(O((H/d_h)^2/m)\). Thus their summed weight \((d_h,E_a)(d_g,\Delta)\) is \(O_*(H^2)\) by \(\sum_{d_h\ge1}(d_h,E_a)/d_h^2\ll_*1\). For equal \(h,h'\) one has \((d_g,\Delta)=d_g\), but then the contribution is only \(d_g\sum_{|h|\ll H}(|h|,E_a)\ll_*d_g H\ll H^2\). Consequently the line envelope after summing digits is
+for the two fixed digits. For unequal \(h,h'\), sum by \(d_h\) and apply the nonzero difference bounds to the primitive short pair \((h/d_h,h'/d_h)\): for any \(m\mid a d_g\), the number with difference a nonzero multiple of \(m\) is \(O((H/d_h)^2/m)\). Thus their summed weight \((d_h,E_a)(a d_g,\Delta)\) is \(O_*(H^2)\) by \(\sum_{d_h\ge1}(d_h,E_a)/d_h^2\ll_*1\). For equal \(h,h'\) one has \((a d_g,\Delta)=a d_g\), but then the contribution is only \(a d_g\sum_{|h|\ll H}(|h|,E_a)\ll_*a d_g H\ll H^2\). Consequently the line envelope after summing digits is
 \[
-                        O_*\!\left(S^2H^2/(E_a d_g)\right).
+                        O_*\!\left(S^2H^2/(E_a a d_g)\right).
 \]
-For each actual differing pair the allowed \(g\)'s are divisor-level from the fixed nonzero \(s-t\). This recovery is genuinely after the geometry and is not a requirement of the \(v\)-completion; \(g\) was fixed there. At fixed \(E\) the sum of \(1/E_a\) over actual amps is \(O_*(P/E)\): the nondividing amps each cost \(1/E\) and number \(O(P)\); when \(a\mid E\) there are at most divisor-many \(a\)'s, each of cost at most \(O(P/E)\). Do not spend the two losses independently.
+For each actual differing pair the allowed \(g\)'s are divisor-level from the fixed nonzero \(s-t\). This recovery is genuinely after the geometry and is not a requirement of the \(v\)-completion; \(g\) was fixed there. At fixed \(E\) the sum of \(1/(a E_a)\) over actual amps is \(O_*(1/E)\): the nondividing amps each cost \(1/(aE)\) and have harmonic weight \(O(1)\); when \(a\mid E\) there are divisor-many amps, each costing exactly \(1/E\). This uses the genuine extra \(a\) in the line congruence, not a further amplifier density in the sample.
 
 At each \(d_A,d_g\) count genuine \(D_1\) multiples of \(d_0=d_A d_g\) by \(O(D/d_0)\) (empty beyond its actual window), genuine outer prime counts \(X,D\), the divisor-level \(E\) expansion, and the sole amp Cauchy \(P\). Sum \(d_A\mid A\) at divisor level and \(d_g\le G\) against the genuine \(1/d_g\) in the line envelope. Combining with §2 and normalizing by \(C^2 S/G=N^2D^2S/G\) yields
 \[
  \begin{split}
- &\ll_* \frac{P^2G H^2\sqrt R}
+ &\ll_* \frac{PG H^2\sqrt R}
                    {X(d_0 E)^{3/2}}\\
- &\le \frac{P F H^2\sqrt{XD}}{X A^{.438}}
+ &\le \frac{F H^2\sqrt{XD}}{X A^{.420}}
                      \ll_* A^{-.002015}.
  \end{split}
 \]
@@ -83,11 +83,11 @@ This is the worst envelope after the stated harmonic/divisor sums. The power \((
 For \(s=t\) keep the original assigned class at each \(v\), which has \(O_*(S/(GP))\) actual choices per amp. The equality mod \(E\) has \(E_a\mid h-h'\), with \(O_*(H(1+PH/E))\) possible digit pairs. Here the equality \(h=h'\) is included (in a positive comparison) and no reciprocal completion is needed. Count the actual smooth \(v\) window of length \(N\), actual \(p_X,D_1,p\), the same \(D/d_0\) multiples, and the same two amp factors, rather than enlarging the assigned class to all classes. This gives the relative upper bound
 \[
  \ll_*\frac{PGH}{S d_0}\left(1+\frac{PH}{E}\right)
- \ll_*\frac{FH}{S}+\frac{FPH^2}{S A^{.292}},
+ \ll_*\frac{FH}{S}+\frac{FPH^2}{S A^{.280}},
 \]
-whose maxima are \(-.039730,-.141070\). The estimates apply to all four groupings; a fixed-mark group just retains this case. All real \(J=0\) pairs in the original gated signal were already removed by exact \(s\ne t\) and both digits nonzero, so no fictitious assertion is made about their conductor.
+whose maxima are \(-.039730,-.129070\). The estimates apply to all four groupings; a fixed-mark group just retains this case. All real \(J=0\) pairs in the original gated signal were already removed by exact \(s\ne t\) and both digits nonzero, so no fictitious assertion is made about their conductor.
 
-This proves the declared high true \(R\)-gcd slice. The proof does not estimate the complementary small gcd or supply signed monotonicity across that cut. At the endpoint .292 the remaining reciprocal \(R\)-factor in this paid slice has scale at most \(A^{.058110+o(1)}\); the relevant prime \(p\), smooth branch, unit exclusions, and active gate all stay in the actual parent until the positive comparisons just described.
+This proves the declared high true \(R\)-gcd slice. The proof does not estimate the complementary small gcd or supply signed monotonicity across that cut. At the endpoint .280 the remaining reciprocal \(R\)-factor in this paid slice has scale at most \(A^{.070110+o(1)}\); the relevant prime \(p\), smooth branch, unit exclusions, and active gate all stay in the actual parent until the positive comparisons just described.
 
 [active]: 2026-12-18-first-box-maximal-factorized-physical-active-head.md
 [zero-quotient]: 2026-12-17-first-box-reciprocal-zero-quotient.md
