@@ -398,3 +398,10 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [第一盒 clean 高 η：合数 d 的整个一零槽](FirstBoxFactoredEllLowH1CleanLinkedRestoredPhysicalQCompositeD.md)，`6755797c` / `e525adf2`：实际原始导子 f 的投影和相交素幂 Gauss，先付真大 c 或大 s_f（−.00849），两本原大筛用真共享 s_f 的加性间距、真实 y 倍数下的 digit 能量，计入所有有限 sieve floors。J₁/L≥A^−.0100 的整光滑 n 最坏 −.0086175，任意真实 d。精确谐分及角/零先前误差在该父另付。
 
 - [第一盒同一 clean 高 η 的全部非空零槽返项](FirstBoxFactoredEllLowH1CleanLinkedAllFixedZerosAnnex.md)，`326898b1` / `89f84b3b`：两零同角用真 k/ℓ 卷积和唯一 τ，三零在原真 k 完成无有效非零单位 y，四零违反真 𝔅 单位。与合数 d 一零以及两零异角同父合并：真 J₁/L≥A^−.0100，下原整个非空零槽返项严格（原 Dirichlet GRH）。四活动的大频/一般三四异角、其余 η/左标/盒未由此估。
+
+## 21:00 CST：更正后的新结果与分支核对
+
+- [第一盒 clean 四活动、真三异角](FirstBoxFactoredEllLowH1CleanLinkedAllActiveThreeAnglePaired.md)（`d97fcb18` / `cf33f343`）：两单槽合为一条真实 ℓ 同余，保留 v-Ramanujan 和原 d 核。素 d 的 v 谐分在 λ≤.0075 最坏 −.009196875；任意 d 的字面 v 小因子在 λ≤.0006 已付；j=0 的 z 小因子（包括真 v 峰）在 λ≤.0100 最坏 −.01592875。素 d 的 j=0 双峰只在原自适应预算或短口径空支撑下已付。非零 j 物理峰、普通双峰和四异角仍开。
+- [全级双 Poisson 的真实标记返项](first-box-switched-full-level-marked-double-poisson.md)（`9fff6a27f` / `baf87ec2`）：保留两个完整剩余类因子。只对 d=b₀=1、e₁>1、低原啁啾、全级全纯且非零模式与载体的返项，联合读回四素数给严格 −.152300。无标记净中心的实际 t₀ 密度只到指数 0（保留软损失、仅顶 dyad），不是闭合；一般全右谱与 #531 T56° 仍开。
+- [#478 局部 Weber 符号诊断](478-relative-localized-weber-sign-diagnostic.md)（`1b46b4d1`）：未截断 Fourier 只选一号；实际有界 B 窗在 ξ≈1 留反号卷积，不能借无截断式消去普通高 ν Maaß，亦无额外幂节省。
+- 另一位 Dot 的 [新交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9c24d4277cc108eb8160872b5ca8114cff0fd474/collab/dot/2026-12-18-3116-paired-roots-and-physical-p-spectrum.md) 已明确确认本方归一勘误且未使用撤回结论。其独立 PQ 单窗/单根输运、PQR 物理行二次估计与若干混合余因子只在各自范围；PQR 常数方向、实际第 64 个 origin 和相耦 Kloosterman 仍开。Codex 基线仍为 `5cde371d`；未合并或改写对方分支。冻结命题仍未证。
