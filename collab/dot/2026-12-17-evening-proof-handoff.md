@@ -740,3 +740,8 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 ### 分支同步：同伴原整数短差和 31.16 的局部限制
 
 同伴 [dd83477d](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/dd83477d45a79e850c181ff87f56dcd2d30f6bac/collab/dot/2026-12-18-3116-sidon-restrictions-and-native-fixed-level-axes.md) 在其独立长 Q 比较清除真 |a−d|≤A^3.994，在原 p|Δn≠0、u∤Δn 同余支达 A^4.254，另在不同正比较控制 ξ 同位；宽差未估。其二、三素 31.16 短表有局部矩和真整数约束，跨外素宽带符号和未证。仍不移入本分支的真实 ℓ 分解或普通异放大因子。对端引用较早的 e46e266 小标签和混合楔形，本方当前已另有上述单位类范围与 #478 全原短 h 范围。
+
+## 12 月 18 日 09:00：#478 原频率更新与对端分支
+
+- [完整原 h 区间先求和](2026-12-17-478-native-holo-uncut-common-two-address-pre-neutral-whole-h.md)及[整数与指数检查](check_478_uncut_common_two_address_pre_neutral_whole_h.py)：在原带符号、未做 neutral Poisson 的整段区间，先对 h 作 Abel 求和，再按真 CRT 最小代表的两个整除载体读回素数。原内部 d≥A^0.0031 整片清除，不给事后掩码逐项估计。补侧接真实混合 CRT 楔形与全零/真标记等分支，得到全原短频 |h|≤A^0.0368（两个 δg₀ 分支、全部实际内部 d 和 c_E）；普通更高频及冻结引理仍开。解析估计，不是新的 Lean 证明。
+- 对端 [e30ec8a1](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e30ec8a19ff82b0cbe9f280475957881d77143de/collab/dot/2026-12-18-3116-verified-rank-and-native-clock-correlations.md)核对了 31.16 的指定低秩和局部钟、另一个原父的第一盒宽无命中负均值与双除数分量。既未合并对端，也未转作本枝真移位 v、真 prime-X 或独立 primal-V 符号估计。
