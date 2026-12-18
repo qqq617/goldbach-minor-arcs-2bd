@@ -834,3 +834,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 clean 权二的小参数完整区间扩至 X≤A^−.083：** [第二谱的旧 Maaß、连续和全纯](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-old-cont-holo.md)在同一个真实首项谱化内分别估住（各自门甚至更宽）。和全 L-new Maaß 的逆 P 四矩及旧的非首项界一起，clean 自然对偶的字面权二几何倍档 X≤A^−.083 已完整覆盖。通常 X≈1 过渡、较浅首项、其它原非全纯分支仍开，不是原谱的投影互换。
 
 - **第一盒抽样四矩异尖点的旧尖谱：** [至少缺两个实际右素的 cuspidal 层](FirstBoxFactoredEllSampledOldLayers.md)保原 `(d,A)=1` 的全部 Möbius 层及复合 b/e；两个实际原索引在每个漏右素是单位、相对 Atkin–Lehner 取非对角 Gram。配原 pooled-q 范与真系数压缩，缺 2/3/4 的原尖谱（含异常）均严格小。缺 0/1 与连续谱仍未付，原抽样四矩不因此闭合。
+
+- **第一盒抽样四异异尖点的完整连续谱：** [四个真实外素的连续退化提升](FirstBoxFactoredEllSampledContinuous.md)用原 Plancherel 波包、base be（含 ramified 基底字符）和真实 Atkin–Lehner 位交换；两索引都外素单位，四个逆 Gram 取对侧非对角，具 m^−3/2。真 pooled q 系数代进去后严格支付全部连续谱。余尖谱缺 0/1 个右素仍开。
