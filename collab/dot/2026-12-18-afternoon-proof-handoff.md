@@ -438,3 +438,7 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [#478 原生四个跨非单位轴](478-relative-nu-only-cross-units.md)（`f19a6c9f` / `9612bbb7`）：同一紧 W/ν 的真混合回代，X₃≤A^.003 的 p|x、t₂|x、r|y、t₁|y 先读真标记素数，再用实际 u 或 n₀ 额外 AP，严格 −.137920；高 X₃ 已独立整付。余下原生 x,y 的真实素数单位均成立，但不做 ANOVA 后加掩膜；一般四阶仍开。
 - [全中心 B_* 的实际 H₁ 槽非单位项](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredMarkedB.md)（`30d1b24e` / `5027cb1a`）：字面 s=κ=1、H≤A^.0085、J₀≥A^.0220、全 z、实际 p_a|B_*。真实商频率 B*/pₐ 与 q 除数池保留，用真 d/ν 同桶抵消得 −.0058575。这是全中心项里的局部标记，不是均值，但其他标记槽、s/κ 或三槽均单位主项仍开。
 - 对方 [2eeb4fc6](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/2eeb4fc65e1e5cc2f74ecb8ad98f11ab121003a0/collab/dot/2026-12-18-3116-ordinary-far-cusp-and-farey-compression.md) 已核：PQR 全纯远区 V≥A^.750、原中心 ℓ 位移导子至 A^.0400、hard-p 真 Farey 及同末端 p 已付；原中心 V≈NS、非 Farey 双不等角、异末端 p、高导子及第 64 个 origin 未由此估。PQ 稀疏 ℓ² 不改善坏集指数，也不认证固定 A。对方未使用撤回估计；Codex 仍 `5cde371d`，分支各自提交。冻结命题仍未证。
+
+- [四异角的实际 J₀ 归一](FirstBoxFactoredEllLowH1CleanLinkedActualJNormalization.md)（`41f0b43c` / `3211d08f`）：恢复原 J₀/(F/G)，窄项实际随 √J₀ 增长；先前已核各共同有号范围的 .0220 额外下限不必要（相关最坏 −.0086750），仍须原高 J₀ 入口及各自其余条件。一般全单位仍开。
+- [#478 真固定 gcd 的反 Poisson](478-relative-nu-only-reverse-g.md)（`48628e48` / `f9221543`）：全四门人工图中保留实际 g，将 L=gL₁ 的原有号梳还原成 D=gD₁，恰有 g 抵消原分母，给正 L 顺序的标量 Weil 尾。不是权二算子收敛、L=0 项或任何被动投影的证明。[大 X₃ 记号](478-relative-nu-only-large-x3.md) 已明确使用真实正 CRT 标签的负 Fourier 自变量（`6483befe`），两号驻点和界不变。
+- [短钟正范判据](first-box-uncut-h1-short-clock-norm-criterion.md)（`5eb25878` / `7347ea4c`）：只针对未切全纯 h=1、d_u=1 顶片的真四中心输入。保 g 直至形成正平方，实际矩形代价 a。对角和同素项严格低于所需四次范数，但异素反演行协方差仍未估。不是整个顶片估计。
