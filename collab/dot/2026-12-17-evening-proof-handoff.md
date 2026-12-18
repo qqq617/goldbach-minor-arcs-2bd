@@ -936,4 +936,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **第一盒独立原直接正比较可留两个真右素：** [#440(12)/(13) 先于可选拓展的真 D₁,D₂](2026-12-18-first-box-direct-true-right-primes.md)保真正外 Cauchy，h 已非零、原 active 和同放大素/同标记分开；此路线没有人工近平方与大 d₀ 条件，不声称从任一扩过的 signed 比较限制回来。`e=1,q₀=p_X` 在实际 prime D₁ 重跑（不借光滑整数 Möbius），精确扣除 D₁=D₂ 和 D₁|J，−.031775。余两标皆非主的真四种 R′ 素角色留开，原主目标未完成。
 
-- **#478 真第二 alias 的自然上界：** [两 s 项、各 I 的真实 w 导数](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-natural-support.md)精确 Poisson 周期仍 kIQ，探测器移位与 w 无关；在既定真第一 ξ≲S³ 下，|ν|≫IGS² 只有任意幂光滑尾。真 I=1 和 r 端点指数到 .323560/.471215；仅 r=1 时无需跟人造 S³ 边缘为难，r 类不强行统一截到 S³。由此 bounded-X 真剩余的第二 Bessel 参数不可能多项式高，普通 Z≈1 仍开。这是缩小真支撑，不是新谱估计或切掉较长第一移位。
+- **#478 真第二 alias 的自然上界：** [两 s 项、各 I 的真实 w 导数](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-natural-support.md)精确 Poisson 周期仍 kIQ，探测器移位与 w 无关；在既定真第一 ξ≲S³ 下，|ν|≫IGS² 只有任意幂光滑尾。真 I=1 和 r 端点指数到 .323560/.471215；仅 I=1 时无需跟人造 S³ 边缘为难，r 类不强行统一截到 S³。由此 bounded-X 真剩余的第二 Bessel 参数不可能多项式高，普通 Z≈1 仍开。这是缩小真支撑，不是新谱估计或切掉较长第一移位。
+
+- **#478 真第二 alias 的全纯与连续实范围（不含 Maaß）：** [保原 min(1,X) 与第二全纯 test 的 Z](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-hc-wedge.md)把真短量 Δ 和 x=−log min(1,X) 留住；全纯在 Δ+2x≥.0174/.0913（单位非主额外字符与否），连续在 .0346/.1820，四门角点均严格。全纯权 2 也真有 Z（不使用再 Petersson），连续只取原 X；自然边缘 Δ 允许小负软量。两个 真频率的普通泛型 Maaß 未移用。
