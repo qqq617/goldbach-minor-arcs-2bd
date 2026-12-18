@@ -238,3 +238,7 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 - [#478 ordinary 六中心的 exact 非主角色余项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-six-center-unit-characters.md)，`4d9ce6fb` 与 `923938c5`：λ 顶一位均值恰是真 p/t₂|ν（共享 j 幂也成立），实权与辅助位无关。与真四地址中心配对，q|j 是仿射中心；q∤j 精确分原始单位非主核与秩一洞，按原 y 与 x−y 孔径另付真整数零、共享 j 及秩一。两仿射中心 × 两非主核的普通有号主量仍开。
 
 - [第一盒低内容 h=1 的全 j 小孔径窗](FirstBoxFactoredEllLowH1JointActiveSmallApertures.md)，`4e01469e` 与 `63d20984`：两旁观 bare 槽只共一个 t 真 Parseval；活跃列仍真 x，低 c 计真提升重数 1+U/C，c=±1 的零载体用真实 Schwartz 尾。条件 Dirichlet GRH，在 B=.2899–.2903，C/C*≤A^−.0460 或 U/A*≤A^−.0410 均付全 J₁，最紧 −.0055775／−.005615。三个都取主尺度的真长 j 及更低 B 仍开。
+
+#### 17:30 coordination
+
+Read sibling [critical six-prime strip and coupled physical angles](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/d8d47537a6ac5c1bc9572e369f580495454240d6/collab/dot/2026-12-18-3116-critical-six-prime-strip-and-coupled-angles.md). Their five last PQR origins have critical top envelopes and subtop strict windows; full power-saving count stays 59/64. Their first-box true negative reference, physical arcs and low-spectrum mean identify an outstanding positive covariance; their separate PQ short-angle/residue menus leave ordinary signed terms. No estimate transferred. Their cross-reference to the early short-j draft predates our repaired active-x argument; use our .0410 repair and separate smaller-aperture note above instead. Codex baseline remains `5cde371d`.
