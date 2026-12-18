@@ -152,3 +152,6 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [第一盒宽 j 四个中心因子的真双频直线与调和影项](FirstBoxFactoredEllMarkedFourFactorDualGhosts.md)，`bfe4f115` 与 `508a1afb`：全四素中心再作真 q/θ Poisson，短整数直线平方损至多自然值的 S^-1；另一等价分法中全对偶调和有限逆回原 q 整除影项，仅用真 q 提升比例作自然上界，余 (r\mid u) 使短直线精确为空。固定 j 的另一旗读 (u+j\Delta)；两种短线处理不叠加。真正非线性双频带符号项仍开。
 
 - [primal-V 方自由单右素轴的原低乘积窗口](first-box-primal-v-same-mark-eta-squarefree-low-product.md)，`f8f1830b` 与 `8f15f1aa`：保留原等 η 对角、真实双频和全谱，在源分拆前由同一级 Selberg 稀列估计 K≤D²、Y≤D² 及 KY≤LκLₙ A^−.081；最差 −.000490625。方自由真新单位 κ 的高乘积、无右素整除项及 η 异对角仍各自开着。
+
+- [#478 clean 改谱后真正的大 B](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-large-B.md)，`63e5acc5` 与 `ce8c8b29`：仅 a=d=d₀=1，先在同一 M 严格恢复旧包、右坏轴及真左中性整除，再作全层 Petersson。真实二变量相位保两 Bessel 阶及所有符号、重复 p/t₂ 幂；u/k 与原整数载体回读给 S^-1+B^-1，B≥A^.003 时严格。普通及小 B 和非平凡辅助叶仍开；不是旧几何 B 的截断。
+- [primal-V 原 η 对角平方自由高积的真素分母](first-box-primal-v-same-mark-eta-squarefree-prime-denominator.md)，`bf28ae7a` 与 `8e430c0b`：原 n 恢复的两零数字轴先同谱付款，A 逆 Hecke 缩短真实 n₀，另一对素先作数字 Poisson，t=0 或一素分母用真 cusp 定标。素分母两项最差 −.029450625，非零全单位合数 t 的幅未估；不及 η 异对角或无轴。
