@@ -42,3 +42,5 @@
 - [同一中间尖点的人为离散旧谱修正](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-middle-p-old.md)，`c79e75de` 与 `52535c31`：实际经典球形/Steinberg 升维、完整逆 Gram 和签名中间尖点列给出 e_p(−T)+1/p 因子；人为 p-old 离散修正全部自然范围严格 −.0214875（即使用 θ）。因此可在全纯阶段恢复真正的全谱 Petersson；其新的有号几何顶边仍需估，Maaß 展开所需的人为连续修正也不由此得出。
 
 - [旁观素组方差吸收全部真实 q 见证](FirstBoxFactoredEllOriginalSpectatorQPool.md)，`59bfefb1` 与 `4dc94e8c`：用 s=qη 重排保留 q 原标量和整数除法，首范不再损 Q。新全等项 −.1511325；同 R、同 w 且异 (q,t) 的真模斜率相同项 −.129605；同 q,w 且真共享一枚活跃素数的模相等交 −.055880（包含原无权 b 加总仍严格）。实际不同 q、w、活跃素组的通用方差不等项仍开。
+
+- [双 R 命中样本的一个真实短对偶窗](2026-12-18-first-box-direct-prime-both-R-short-dual-aperture.md)，`2a02b364` 与 `41b2cea1`：在每个实际 c,g 上取一个与 R 无关、长度≤C A^−.027 的 n 区间。利用精确 Rn≡−Ag(c) 和合数模数上的单位 Kloosterman 完成估计，体积与误差的指数分别 −.000970、−.019000。其余真实长窗、依赖 R 的窗、重复模窗或泛型带号项均不包含。
