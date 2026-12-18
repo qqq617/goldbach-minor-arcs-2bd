@@ -108,3 +108,5 @@ Read the sibling [full-quotient restricted comparisons, prime frames, and signed
 #### 15:00 coordination
 
 Read sibling [double local matches and exact centered covariance](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/0c6c0a14ddffc0dcc0c15bf1a6a380aafa7e1b3c/collab/dot/2026-12-18-3116-double-local-and-centered-covariance.md). Their PQ local projection pieces, PQR selected-spectrum bounds, two-integer certificate and exact centered broad-background graph are on their own physical sample. Their double off-diagonal, general middle response and signed comparison of wide positive matching to the wide independent background remain. These are not the same as our short numerator q|U, native primal-V four-distinct same-line shift, or #478 large m four-center graph; no import or duplicate assignment. Codex still `5cde371d`.
+
+- [primal-V 新同左积的双中心与真实短平移](first-box-primal-V-same-mark-two-centers.md)，`aa834250` 与 `4494eb58`：同一整数直线上的 d=1,p,r 三个实际等差 Poisson 各给 Φ(0)，组合 −2+1 恰保原字面扣除。四素互异后完整 16 个命中／中心项在真 |j|≤A^.0545 上相对 −.000300，包括 j=0；原 v,w 固定及所有真非零载体保持。长平移带符号协方差仍开。
