@@ -776,3 +776,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 无标记第三充分量，全 h 的小有效高度：** [五个原光滑整倍档](2026-12-17-478-native-holo-uncut-common-two-address-full-h-effective-height-shelves.md)在小内部 d，保真实 T*=eT/d。自然 V 至 T*≤A^0.337；另四个较低 V 档有更高 T* 上限，含 e=c=d=1 可达支集。只是整倍档的充分右平方估计，不是对原有号和删任意频率；高 V/高 T* 仍开。
 
 - **独立非主 D₂，先完成 D₁：** [小加性导子](2026-12-17-first-box-nonprincipal-right-additive-conductor.md)用 CRT 后真正中心化的 D₂ 核，整数 ν=0 精确为零；在原全 ν 带宽付 c₀ 加性导子≤A^0.109。较短非零整数带另有真实 T/N 比例，不加虚假端点；大加性导子仍开，不是之前乘法导子的叠加。
+
+- **独立真分解样本的非主 D₂：** [惰性素的负伴项](2026-12-17-first-box-inert-prime-negative.md)只扩大 D₁、保持 c₀=dq 的两个真素，先恢复整个原数位及付 s=t；q 原 X 全负项，q 原 Y 的短 μ 和完整共线轴有严格界。此为原真分解正母的新路线；不转到已光滑 c₀ 或正整除伴项。
+- **第一盒联合导子改进：** [真短窗的重数](FirstBoxFactoredEllJointAlias.md)用 s 子群和原 ν 窗，把完整 m 坐标重数替换为 `(m,δ)+δm/P`。在原确定线性投影中清除 a m²≥A^0.0054，特别是单位 v 的 m≥A^0.0027；其余近满导子稠密项仍开。
