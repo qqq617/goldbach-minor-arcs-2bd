@@ -136,3 +136,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 
 - [#478 未切交换紧尺度的真大公因子](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-large-mh-gcd.md)，`7a7d0b6a` 与 `5695d6c8`：实际 m 与唯一有号 h 的 gcd≥A^.007，左列占位 H+HM/(QG₀) 含端点。先逆 Hecke，再用实际 a,d,d₀ 吸收越过谱级的因子，最差 −.0002075。原 k 列与修正后符号不变，普通小 gcd 紧段仍开。
 - [primal-V 独立正 η 扩张的真完成轴](first-box-primal-v-same-mark-eta-complete.md)，`dd295625` 与 `c3df3dc1`：保留真 eV，先正 η 范再正放大，真实 E 代价、两种零载体、右素交叠及单位纠正逐项记录。全 (v,g) Poisson 得真实选择器 k_d a e+ℓ_d r r′≡0(pp′) 与单一 S_Q；k_d=0、非零 k_d 含至少两枚右素因子分别严格，最差 −.034370。只用于这一新正比较，0 或 1 右素因子的大族仍未估。
+
+- [primal-V 原 η 对角的单右素轴分谱](first-box-primal-v-same-mark-eta-diagonal-one-axis.md)，`48181d5b` 与 `33d4d757`：原等 η 两个 m₀ 相位精确消掉，正对角比大 η 范多 1/e。只对此原对角正扩张，实际单右素数整除 k_d 的新对尖点保固定 A；全纯及完整连续各自用真归一两列大筛，相对 −.028380。未估 Maaß、0 右素轴、η 异对角，也不声明较大未加权 η 范的单轴已付。
