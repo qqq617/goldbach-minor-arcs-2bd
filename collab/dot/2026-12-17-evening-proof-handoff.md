@@ -875,7 +875,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **第一盒移动长列全活跃、全局二次、长真补导子：** [包括非单位输入的全 Gauss](FirstBoxFactoredEllSampledWideQuadraticNonunit.md)在每个原光滑 W≥A^.084 档估整个二次分量（不能预删随 w 变的非单位）；原同号输入的负整数给 nonprincipal Kronecker，奇部不固定 mod 4，真实 2-part、φ 重叠、合成中心及交核均保留。相对 −.00558。合先前干净二次时只用较小 W 以免重叠；较窄非单位二次、通常非二次和全新仍开。
 
-- **第一盒独立活跃纯物理头两个缩小：** [同一原低 G 壳](2026-12-18-first-box-maximal-factorized-physical-active-low-g.md)保持 #441 最后才支出的 G 因子，可付整壳 G≤(F/P)A^−.013；[实际 R 导子的真大损失](2026-12-18-first-box-maximal-factorized-active-R-conductor.md)现降到原 `(R,AgJ)≥A^.292`：Möbius 后等余数正平方与合数进程不变，真 d_g|s−t 进同一整线计数，随后从非零 s−t 读回 g，最差 −.002015。同 h 物理比较，不移到旧的 gcd(c,s−t) 或任意有号掩码。高 G 且无真大 R-gcd 的原双 active 有号项仍开。
+- **第一盒独立活跃纯物理头两个缩小：** [同一原低 G 壳](2026-12-18-first-box-maximal-factorized-physical-active-low-g.md)保持 #441 最后才支出的 G 因子，可付整壳 G≤(F/P)A^−.013；[实际 R 导子的真大损失](2026-12-18-first-box-maximal-factorized-active-R-conductor.md)现降到原 `(R,AgJ)≥A^.280`：Möbius 后等余数正平方与合数进程不变，真 a d_g|s−t 进同一整线计数，两素调制权同一除数和，随后从非零 s−t 读回 g，最差 −.002015。同 h 物理比较，不移到旧的 gcd(c,s−t) 或任意有号掩码。高 G 且无真大 R-gcd 的原双 active 有号项仍开。
 
 - **#478 独立 u 中小非零相对 Δ：** [真非单位 A 的商类](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-small-relative-delta.md)在同一个已经条件中心的整平方中再付 `0<|Δ|≤A^−.002(U/X)^2`、两 M 非零。保独立两 t₂，Δ/g₀ 锁定 J 的真约化类，H 只按实际 A 公因子加厚，g₀ 计数作真调和和；平方根余量 .001。大 Δ 的原有号交叉仍开。
 
