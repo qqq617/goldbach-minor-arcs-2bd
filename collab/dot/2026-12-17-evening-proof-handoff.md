@@ -791,3 +791,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 新固定层的 k 平均与真右接合：** [整周期逆元方差](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-translation-k-average.md)保真实 `jmath` 纤维，原始 Θ 高度 T≲S³ 时右列平方 ≤S² min(V,(V+P)/G)，自然 V 的平移项真省 √G。全高 clean 角的剩余线性计账仍是正指数 +.003088；跨 k 非平移、原坐标各标记和冻结引理不由此得到。
 
 - **真非主 D₂ 满加性导子的完整 rank-one 校正：** [原真逆转的首位置记录](2026-12-17-first-box-maximal-additive-rank-one.md)用两种 p|ℓ / p∤ℓ 的真实权分别付额外 p，再由另一真素的非零载体控制全部实际商，含非共线。此 rank-one 校正整体已付；完整 S_c 核的通常非共线余项仍开。
+
+- **#478 新固定层的真实 p-old 高带宽部分：** [对侧原素的两提升](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-opposite-p-old.md)在指定 `p∈{r,t₁}`、右 ν 为 p-单位且新 Θ 无标记时，两个端点正好取旧提升逆 Gram 的非对角。配原共同 k 平均，在自然 V/T* 和真实原始 T≲S³、全 h 得严格余量；保真低层旧/连续/例外与有号测试。未估 p-new、ν 的 p-非单位、同侧素，也不可将两个 p-old 重叠相加。
