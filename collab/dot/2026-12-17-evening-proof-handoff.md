@@ -779,3 +779,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **独立真分解样本的非主 D₂：** [惰性素的负伴项](2026-12-17-first-box-inert-prime-negative.md)只扩大 D₁、保持 c₀=dq 的两个真素，先恢复整个原数位及付 s=t；q 原 X 全负项，q 原 Y 的短 μ 和完整共线轴有严格界。此为原真分解正母的新路线；不转到已光滑 c₀ 或正整除伴项。
 - **第一盒联合导子改进：** [真短窗的重数](FirstBoxFactoredEllJointAlias.md)用 s 子群和原 ν 窗，把完整 m 坐标重数替换为 `(m,δ)+δm/P`。在原确定线性投影中清除 a m²≥A^0.0054，特别是单位 v 的 m≥A^0.0027；其余近满导子稠密项仍开。
+
+- **原 v 非单位的稀疏补充：** [真约简 a 的稀疏角色](FirstBoxFactoredEllSparseNonunit.md)先在原线性父付整大 δ 与整 squarefull p，再按真 v/a、原 ν 中心及小 a m² 扩展至每个标签不超过 A^0.2948 个预定本原 f 角色。右端直接取角色系数范数，不重复计纤维；非单位频的新覆盖是稀疏范围，稠密近满导子仍开。
