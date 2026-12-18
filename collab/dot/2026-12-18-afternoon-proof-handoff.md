@@ -269,3 +269,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [独立 switched 单 p 双非主正平方的低相对分母](first-box-single-p-frobenius-small-relative-denominator.md)，`287847df` 与 `46cd60c8`：真素对角先 Cauchy，才把全正平方扩到两个整数参数；开方后按 C=M′M⁻¹ 的实际分母分。primitive 顶行强制核格是模 b 的真实图，det A 网格至多一类；真角色洞不假为零载体。b≤A^.111 的贡献在原归一最紧 −.002580。是两个指定主投影之后的充分平方，不是原素对角的任意带号删项，且不含另外稀疏包已切的异表；高 b 仍开。
 
 - [低 h=1 左边无权范的统一零频](FirstBoxFactoredEllLowH1JointZUniformZeroEnergy.md)，`630dfe9a` 与 `386f9aa6`：真实 d₁,d₁′ gcd 后，ν、ν′ 真非零，改数普通有号积 n u′≡n′u(γ)，包含子单位窗、模 1 及所有回绕。统一 RVU+V²U²，原归一左边 CS⁴ J₀(B+J₀)，B≥A^.028 已自然。无 GRH 左平方，仍不放右 signed 波列；高导子主项不由此界推出。
+
+- [双非主充分平方的真顶行差延伸相对分母到 .196](first-box-single-p-frobenius-top-determinant.md)，`a338317e` 与 `acb78492`：primitive 顶行给所有复合 d|A 的模行模块，实际 b=A/gcd(A,wν′−νw′)。b>1 的真带符差定单位 j，下一顶行落单整格，得每 b O*(A b)；b=1 单独同一顶行。与同一正平方真局部洞合，b≤A^.196 最紧 −.001880，独立高 b 再限 0<|j|≤A^.170 得 −.001030。原先 .111 界仍作为独立核积分叉。高 b 大真差仍开；不可移到稀疏包剪后异表、原 k 或 m-unit。
