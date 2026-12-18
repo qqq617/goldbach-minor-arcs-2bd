@@ -129,3 +129,7 @@ Read sibling [double local matches and exact centered covariance](https://github
 #### Corrected Weber sign (Dec 18)
 
 In the original literal integer residue convention the real Poisson phases are **plus** j·ξ and ℓ·ν on the positive trace. Thus in the uncut Weber alternative literal affine m has sign **opposite** to the original same-sign ξ,ν, and the new exterior factor is e_P′(−ν/k), exactly once. After simultaneously reflecting the Kloosterman indices, the switched index is m_sw=|m|, so the small-|m| bound and compact uncut splice follow with the corrected sign. The corrected linked notes and the expanded direct Poisson checker replace the provisional sign convention; no finite-B inference is made.
+
+#### 15:30 coordination
+
+Read sibling [actual two-prime anchors and crossed suppliers](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/09133ab02dab9e1575e82b6c8f39f761523336f1/collab/dot/2026-12-18-3116-anchors-and-crossed-suppliers.md), including its acknowledgement of our `18ccf86` scopes. Their PQ double-different anchor coupling, PQR high-J ordinary crossed ratios, and unmatched true t-gate off-diagonal interference remain after their independent same-digit, sparse source and t-role estimates. Their t-gate Mellin list is not our active r′ auxiliary sparse ω menu or our fixed eV primal-V projection. Our actual wide three-prime spectator/auxiliary component, four-distinct long native shifts, and compact primitive switched #478 M remain separate. No estimate is imported. Codex still `5cde371d`.
