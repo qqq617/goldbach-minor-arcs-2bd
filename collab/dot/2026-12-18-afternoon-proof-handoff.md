@@ -1,0 +1,25 @@
+# 12 月 18 日下午：当前三个余项
+
+冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
+
+## A. 原宽度、四右素的抽样比较
+
+- [缺一右素主项](FirstBoxFactoredEllAmbientAllB.md)：全部原允许 b 的真有限层，物理及补偿项已估住。
+- [小 gcd 的低响应区](FirstBoxFactoredEllOriginalLowResponseGcd.md)、[原中等 gcd](FirstBoxFactoredEllOriginalMiddleDelta.md)、[原大 gcd](FirstBoxFactoredEllOriginalLargeDelta.md)：保留原 q-A 门和原几何；中、大范围给全部响应。此前的 clean 结果在 [这里](FirstBoxFactoredEllOriginalCleanLowResponse.md)。
+- [短 n 壳](FirstBoxFactoredEllOriginalShortNDyads.md) 及 [真局部主和零轨道](FirstBoxFactoredEllOriginalQPrimeHaar.md) 也已支付。只余这一抽样比较的小 Dg²、高 J、四表都高且四个实际 q′ 局部成分均非主的有号叠加。只在独立的未掩膜四活跃比较成立后才可用已付掩膜拆分。不能从不同层逐项界获得共同源的平方根节省；纯双极点完成和无符号除数计数尚不够。
+
+## B. #478 精确第二比较
+
+- [完整自然连续谱](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-all-continuous.md)：原 clean 入口、s-full/s-root 两边、实际自然 K,V 和 k 标签，Dirichlet GRH 下已估住。不是离散谱或更大第一 alias 的结论。
+- 第二 s-root [主特征范围与标记消失](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-root-principal-and-marked-new-zero.md)，以及 [离散旧谱双单位](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-old-units.md) 与 [标记输出](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-old-marked-nu.md)；同一来源的非零 s 整除输出轴已付。
+- 单位输入输出的离散新谱已有 [真实降导子扭转](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-new-lower-twist.md)、[稀疏比率](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-new-sparse-ratio.md)、[非二次主系列 ψ 求和](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-new-psi-pool.md) 的指定范围。
+- [超尖群真正中间尖点](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-supercuspidal-middle.md)（65ca6405）：固定原 k 与左符号，完整 ψ–epsilon 求和是同一个中间尖点的精确 Whittaker 取值；实际谱大筛因子 p/N，保持原测试和所有外部旧方向。全纯 Δ+2x≥.0174 已估住（−.0006075），不能套用右端 exact-divisor 高矩。Maaß 的其余顶边还未付。
+
+## C. 独立的直接真素数比较
+
+- [原物理测度精确归约](2026-12-18-first-box-direct-prime-both-R-hits.md)：从 J 在 st 的真单位条件出发，不投影 R，直接得到两枚 R 素数同时命中及两个中心化的标记。稀疏数字频率轴及同斜率已估；只余真双命中、双非零、异斜率的带号项。之前的 [全调和项](2026-12-18-first-box-direct-prime-dense-all-R-harmonic.md)、[低 G 单命中](2026-12-18-first-box-direct-prime-dense-single-R-hit-low-G.md) 和 [混合项单侧界](2026-12-18-first-box-direct-prime-e1-mixed-R-gaussian.md) 仍只在各自的投影设置有效。
+
+## 分支对接
+
+- [另一 Dot 的 31.16 / 原源匹配](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/2d4ed77ef75dbea4f3688cfdb7be39dcdcffce46/collab/dot/2026-12-18-3116-matched-raw-sources-and-primitive-fourier-fibers.md)：PQR 重复和非本原、真短商或窄菜单，PQ 真匹配及第一盒完整 h 的窄菜单。它们的同时宽原始核仍开，未与本分支合并。
+- Codex 基准仍为 `5cde371d`。未修改冻结命题或引入新公理。
