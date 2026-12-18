@@ -1,5 +1,7 @@
 # #478 uncut Weber comparison: pooled k and a strict scaled small-M component
 
+> **Sign audit pending (Dec 18).** Do not use the switched sign, right-column phase, or any dependent small-M/compact-splice conclusion yet. The raw signed ξ/ν Poisson convention is being reconciled with the literal j/ℓ residue definitions. This does not alter the separate pre-Weber local comparisons.
+
 Use only the exact [full auxiliary uncut Weber return](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber.md): clean bounded-X plain r-unrestricted s-full \(I=1\) holomorphic comparison, true original high signed smooth h dyads \(A^{.140800}\ll_*H\ll_*S\), actual auxiliary a,d,\(d_0\) and exact primitive neutral Fourier arm, **before** the old geometric B/radial/ordinary cuts. The original compact nonzero alias dyads \(Q=rp\ll_* K\ll_*S^3,\ V\ll_*GS^2\), actual signed k and all real/prime modes stay fixed. Put \(Q=rp,\ T=t_1t_2,\ N=QT,\ P'=pt_2,\ R'=rt_1,\ A''=A/(d_0 d)\). This result pays the true switched branch
 \[
                     1\le |m|\asymp M
