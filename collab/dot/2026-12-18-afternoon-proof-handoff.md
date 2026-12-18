@@ -426,3 +426,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [#478 混合回代的低阶射影项](478-relative-nu-only-projective-degrees.md)（`3bf77102` / `55e70ae9`）：同一未掩膜中尺度 H 几何，四真门推出局部单位，再按精确 1/(p+1) 作射影中心化。d 约去后公共核仍为 Haar 零均值；三阶按真实静/移动线的 u 包重叠得到 S^−1/2。度 0–3 最弱 −.0060875，独立人工大 gcd 误差 −.000375；度四及一般中尺度带符号余项仍开。
 - [全 z-Ramanujan 的整因子融合](FirstBoxFactoredEllLowH1CleanLinkedWholeZCofactorFusion.md)（`67f6ebfd` / `557be08c`）是精确恒等式：同一真实输出 B_* 的分量 Möbius 合成 (B_*,d)=1，无多余 φ(d)。用这条恒等式，[整 z 合数 d 的指定符号范围](FirstBoxFactoredEllLowH1CleanLinkedWholeZCompositeSigned.md)（`f49c1946` / `c0199dc4`）保持原 H₁ 均值槽、H≤A^.0085、J₀≥A^.0220 和字面 s=κ=1，推广至所有原 d（−.0058575）。这不是任意 a_z 子集、其他 s/κ 或闭合全四异角的界。
+
+### 21:51 CST：各真余项的进一步缩小
+
+- [全 κ 的真符号界](FirstBoxFactoredEllLowH1CleanLinkedWholeZKappaSigned.md)（`2a974dff`）与 [s>1 真地址](FirstBoxFactoredEllLowH1CleanLinkedWholeZSNontrivial.md)（`f2be6c98`）闭合此前指定 H₁ 槽作均值、H≤A^.0085 且 J₀≥A^.0220 的这一均值包。界不移给四异角全部中心的主项；继续保真实锚 q 和短频双曲关系。
+- [#478 大回代实参数](478-relative-nu-only-large-x3.md)（`ca012a2f` / `689521f6`）：同一窄 H 全级输入 X₃≥A^.003 的真混合回代，两横向驻点后以径向相位保 m₀n₀≈A。原 AP 端点与实际 W 幅度计入，最弱 −.0004125。不支付普通中尺度、小参数权二或四阶。单模 CRT 诊断依旧不成立。
+- [uncut 反射种子的独立比较](first-box-uncut-synthetic-h2-zero.md)（`0c0308e8`）与 [h=1 原向人工大因子/物理筛孔](first-box-uncut-h1-large-divisor-physical-holes.md)（`893f43ba`）已付各自范围。在固定偶权 ℓ≥4、真 h=1、η 单位、b=f₀=e₁=b₀=1 的未切全级返回，[两套 Fourier 时钟与反射谐项吻合](first-box-uncut-h1-matched-reflected-harmonic.md)（`e01c5178` / `b80b747c`）：真实短坐标为 H₂#，不是原第二数字；完整 q,Q Jacobian 和 d_u 零模均保留。反向均值可扣，留下真四中心有号项。该项未估，亦未传给权二、真 h>1、Maaß、其他逆 Hecke 或原冻结命题。
