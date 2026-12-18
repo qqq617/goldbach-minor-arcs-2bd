@@ -762,3 +762,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒短 ell 二次量：** [恰一枚共右素](FirstBoxFactoredEllSingleShared.md)在全原无权窗内也有严格节省，取原对侧完整素和并扣同无序对，主比 K^(3/2)/S。剩四枚右素全异；此结果不直接穿过任何已抽出的单位/v/响应掩码，也不直接给 D8。
 
 - **短 ell 的字面单位与双活动门：** [重复右素的精确掩码附录](FirstBoxFactoredEllRepeatedLiteralMasks.md)在真实 v=k n 上 Poisson，完整原 s 和仍给 δ|h。按 q=j/k 因数锁计数、轨道差权恰为 1/k；同无序对及恰一枚共右素的原节省保持。仅限这两种字面算术门，不适用于任意响应掩码，四异仍开。
+
+- **独立 primal-V 的 D₂-principal 负伴项：** [负项全 c₀ 导子](2026-12-17-first-box-inverse-negative-principal.md)在原 digit Poisson 前，通过共同四坐标模式和两列精确能量；非主 c₀ 角色用 Dirichlet GRH 的真 D₂ 素和，匹配 D₁∝D₂ 补项不靠 GRH。正的 D₂|AgJ 项及 D₂ 非主项是另行余项。
