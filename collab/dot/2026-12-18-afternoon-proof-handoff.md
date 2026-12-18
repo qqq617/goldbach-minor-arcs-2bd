@@ -214,3 +214,5 @@ Read sibling [six-prime origins, original integer clock and rectangle incidence]
 - [原完整 AP 方自由双 Voronoi 的真输出轴](first-box-primal-v-same-mark-original-ap-squarefree-dual-axes.md)，`1069d457` 与 `adda01e4`：先另付真原 κ 非单位恢复，在相同高积、原 j≠0 与全单位 t 父做两尖点变换；真新 U/T、实际逆别名碰撞、低输出和例外小积均计。任一输出被实际右素整除最紧 −.060295625；与共享别名图的交在原父另估，可精确扣掉，不把带符号掩码塞进解耦范。双对偶输出全单位且不匹配的密集余项仍开。
 
 - [#478 普通图的另一充分 u 平方](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-u-square-mobius.md)，`a372db76` 与 `479d345f`：先在原线性按 Lₖ|Aj 去真 k 标记排所有 F=0，恢复另付交叉掩码后做全 u 精确 p 中心，再分实模和原独立颜色。正平方单独使用带限 u 权，独立两素来源保留；同 k、共 p 不同 k 和近 k 的费用严格。没有转用旧共 r 平方的掩码；真远 k、不同 p 的 Möbius 协方差仍开。
+
+- [原限制 u 的完整 AP 恰一右素轴整体几何估计](first-box-primal-v-same-mark-original-ap-whole-one-axis.md)，`91f25b16` 与 `7c0a29b4`：原真 (u,Q₄)=1 剩表，先付原多轴/零轴加回后令 κ 全整数。ℓ／κ 真 Poisson 后沿带符 ν 的整体模数互反，真实相各移两个数字 Poisson 中心，分别恢复 p 或 r 角色的右素标签；j=0 与人工种子另付。j≠0 严格 D⁻¹，j=0/种子 H/D。整个原限制 u 的恰一右素轴在分谱前已控制；更宽共享 u 的替代图不由此估计，原普通无轴仍开。
