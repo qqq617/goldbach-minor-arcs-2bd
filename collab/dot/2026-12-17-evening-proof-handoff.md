@@ -929,3 +929,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒 b=1 真有号缺一右素主项，物理 βₘ 整段：** [有效三表与真第四短列的 signed cubic](FirstBoxFactoredEllFixedIndexPhysicalCubic.md)在 a₀=1 真实光滑 Fricke / 正确对尖点回转，合原两符号 k 分段后三真右表与原模同一大帽逐项相同，真第四 n′ 列保留签名；反向孔含非单位 r,n′，按真 d 原孔选择六次与四次矩，另付 c′=1。原指数 −.013670（固定充分靶 −.0054），目前覆盖整个**物理**部分，不含合成中心 Mₘτₘ、b>1、全四新与总次弧引理。旧两份漏 Fricke 的同尖点稿仍撤回。本项并非将此前局部特征条件拼成全覆盖。
 
 - **独立第一盒真近平方 (p_X|D₁,p_X∤J) 的稀薄数字：** [分母仍是真 p_X²st](2026-12-18-first-box-maximal-factorized-active-px-square-sparse-digits.md)右数字 mod p_X 至多 Kp_X 个与原左样本无关的格，K≤A^.003 依实际 #578 容量后仍严格（最差 −.000130，K=1 为 −.001630）。两真单波轴 p_X|h 或 p_X|h′ 可与旧大 R-gcd 用同量极化与真 LCM 逐项归并，其余任意耦合格仅独立物理界。双单位密表仍开。
+
+- **第一盒 a₀=1、b=1 缺一真右素的主项现已闭合（不等于完整引理）：** 上面的物理 βₘ 整段 −.013670，合 [原合成 τ 的真实单位排除、大 A 除子和 r 整除缺项](FirstBoxFactoredEllFixedIndexSyntheticPartialV2.md)、[剩余小 A 除子的真正短双列](FirstBoxFactoredEllFixedIndexSyntheticShortDual.md)，四个合成实分项最差 −.0134475。小 A 除子用真 ℒ/M 非零对偶长（不是 √ℒ/M），原 Fricke 和功能方程符号才逐项抵消，原谱高与固定指标例外尺度保留。两原符号均付、固定充分靶 −.0054。**b>1 及全四留新谱、原第一盒其余比较和整个冻结逐点次弧命题仍未证。** 不复活旧两份同尖点撤回稿。
