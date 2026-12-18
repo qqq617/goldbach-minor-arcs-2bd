@@ -810,3 +810,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立第一盒真满导子完整 S_c 核：** [真外 s−t 的大 gcd](2026-12-17-first-box-maximal-additive-mark-gcd.md)在同一单位 ν 逆转后保另一侧实际 centered 权后付 `gcd(c,s−t)≥A^0.174`（反侧非活跃且 b∤ξ 时 A^0.156），无假 +1 端点（真 s≠t）；p|s−t 子域还有更强余量。小 gcd 非共线通常带符号主项仍开。
 
 - **#478 clean 同尖点补充：** [实际共素 u 与小非首项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-shared-u-small-x.md)用真 p u 同余付所有 gcd(u,L)>1，含 κ=2 首项；独立在 X≤A^−.002 付 κ≥4 和完整 J₁(x)−x/2。真互素 u≠共享的过渡及 κ=2 小 X 的完整 x/2 不删，旧跨尖点谱未由此改写为已付。
+
+- **第一盒原稠密线性余项的条件靶：** [实际逆 h 的抽样四矩](FirstBoxFactoredEllSampledFourthBridge.md)在预处理后对全部真 a,m,δ 保 d Gauss 精确抵消与右单位 f；净采样 d 坐标 Y_d=−A/(b h)，d 均值严格小。若这份真实采样四矩相对 C²(SK)²再省 A^−.0054，则该线性比较闭合；亦给一条足够的共享 d、独立两 p 坐标的混合矩。这个矩没有证明，不是新增的分析界或 D8 迁移。
