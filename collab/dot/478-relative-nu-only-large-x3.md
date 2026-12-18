@@ -10,10 +10,11 @@ is considered. This sector is strict in the original physical normalization, wit
 
 As in the one-sided proof use \(D=M v,\ n'=W u\) with \(u,v>0\) on fixed compact real annuli; in this section \(u,v\) are real integration variables, not the later integer h lift. The smooth joint amplitude \(\psi(u,v)\) at each fixed tuple, k and transformed even \(\kappa\) is the original \(\dot\phi(\kappa)\) input after the literal right Voronoi, with all allowed smooth modes still attached. Its normalized \(j\)-th derivatives have the \(O_*(A^{.000500j})\) envelope of the small-coordinate proof (the right Voronoi Bessel argument at this \(W\) is \(O_*(A^{.000125})\)). This bound is for the amplitude **before** multiplying by the returned \(J_{\kappa-1}\); no derivative of that large argument is included in it. The original first spectral argument \(X_1\) and not \(X_3\) allows the same \(\kappa\le A^{.000225}\) cutoff and common \(A^{.001000}\) harmonic/arch allowance of that proof. Its same-cusp diagonal \(n'=AD\) is absent on exactly the stated \(W\) dyad.
 
-Write the actual double Fourier phases after the full n',D Poissons as
+Use the forward Fourier convention \(\widehat f(\xi)=\int f(x)e(-\xi x)\,dx\). With the positive congruence labels \(m_0,n_0\) of the full \(n',D\) Poissons, the Fourier arguments are
 \[
- \alpha=m_0 W/c,\qquad \beta=n_0 M/c.
+ \alpha=-m_0 W/c,\qquad \beta=-n_0 M/c.
 \]
+Both signs are kept below; this simultaneous sign convention leaves the product \(\alpha\beta\) unchanged.
 The dimensionless integral is
 \[
  I=\iint \psi(u,v)J_{\kappa-1}(4\pi X_3\sqrt{uv})\,e(-\alpha u-\beta v)\,du\,dv .
