@@ -850,3 +850,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒独立 retained primal-V 真分解满加导子：** [真局部主特征的全 J 补项和重叠](2026-12-18-first-box-maximal-factorized-primitive.md)在原全频权中估住 d、q 两处 Mellin 主特征。剩余恰为三个素处本原乘法特征耦合，亦自动无局部加性零轴；无通用有号估计，不移至原真素 X。
 
 - **#478 clean 自然对偶 bounded-X 同尖点：** [实际公共 gcd 整倍档](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-medium-u-gcd-signed.md)在 `(u,LA)=1`、Θ L 单位时，用共同二次谱级与真短 h 数位，付所有 `d=(u,n′,Θ)∼D₀`、`D₀≥A^0.201600` 的整倍档，最差本征指数 `−1827/4000000`。不借用 0.187 的绝对小联合导子估计，也不声称其余近满导子已付。
+
+- **#478 clean 同尖点可达近满 v 的独立单侧素因子区：** [原 u 模完整核的两输入非单位支撑](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-u-unilateral.md)在 (u,L)=1、Θ L 单位及 X≤A^0.004，用真 d=(u,n′,AΘ)、v=u/d 后，若只整除一侧输入的互素根积 b_l b_r≥A^0.223，则整段严格；指数至少二者局部精确为零，幂一次为 −1，实际 d b_l 与 P 互素，完整及残尾 P 周期均保留。可含 v=u；通常全单位的近满区仍开。
