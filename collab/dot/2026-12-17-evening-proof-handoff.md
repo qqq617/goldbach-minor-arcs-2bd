@@ -823,3 +823,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒抽样四矩的正扩大：** [共同零轴和重复右素](FirstBoxFactoredEllSampledCusp.md)在合法正平方扩大真 d 到光滑整数、Y 保 d-单位时，重复右素及完整 n=0 d-均值已有足够余量；即使 d 与 q 共因子，不会加回 Y=0。故新的真正异尖点余项需四枚右素互异、q|B_m 及 n≠0；仍缺这份有号界，不能报作原线性部分已证完。
 
 - **#478 clean 同尖点互素过渡的局部轴：** [真实面上的 Fourier 轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-local-frequency-axes.md)对自然对偶、`(u,L)=1, X≤A^0.004`，经 K=−Θ 原频率锁将非单位轴准确还原为 h=0、ℓ=0 或 tᵢ|ℓ。正项是真降层同尖点谱，负项保 1/c 和少一真 prime 的相位并实际读回该素。含交与零载体；通常四个局部单位的过渡及小参首项仍开。
+
+- **第一盒抽样四异异尖点的原 q 池：** [完整四数位碰撞](FirstBoxFactoredEllSampledPooledQ.md)在合法正父已解除 (d,q)=1 的相关限制后，读真实 q|B_m 并用四个 j_i 的整和为零，在原 top K 段得到 β 加权平方 ≤S⁴K⁴（亚幂），不必花独立 q 的因子。只是原右系数范数；一般动态层的异尖点带符号 trace 未估，原抽样四矩仍未闭。
