@@ -370,3 +370,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [第一盒 clean 一零槽三异值的精确四中心公共式](FirstBoxFactoredEllLowH1CleanLinkedRestoredFourCenters.md)，`52eeb169` / `a8cc39f1`：全 ℓ-unit IE 先合三个主动素，Z→Z/Q 原帽完全同一再合真缺槽素，留下 (1_{Q|Z}−1/Q)×三个真移位局部中心×c_d(Z+ξh)/d。Q|y、公共零载体及高 gcd 在此新公共表示逐项另付；不能通过任意掩码把它们从旧表示搬来。低 content 的四中心协方差仍开，此为精确接口而非新的整体界。
 
 - [#478 真未升层的新 ν 与 k 高 gcd](478-relative-unraised-high-nu-k-gcd.md)，`91aae213` / `8b7822bb`：在真正源系数上先精确抽有符 gcd，再对实际 d₁-old 位移后正范完备；真同时周期的额外一段与 d₁ 重叠保留。真 ℓ=log_A gcd 档≥.012 的全纯同号（含普通 b_B=0）最坏 −.0003575；Maaß 另限 v≥.266、b_B+ℓ/2≥.075 后含例外 −.0010700。新 ν 不是原 physical n，普通 Maaß 和低 gcd 未由此估。
+
+- [第一盒 clean 一零槽三异值：整条缺槽素 Q 的谐项](FirstBoxFactoredEllLowH1CleanLinkedRestoredHarmonicQ.md)，`6b4b44f2` / `b25bd40d`。不设 low-content、Q|y 或零载体输入筛，原 Z 全 dP Poisson 和准确三异值分区块使前因子 1/P；短真整数同余合成 B*=vQy≠0 再读实际缺根 Q。整 −1/Q 谐项最坏 −.0410825；真正物理 Q|Z 峰里 B*=vy 不读 Q，仍开。原 Dirichlet GRH clean 高 η 条件不变。
