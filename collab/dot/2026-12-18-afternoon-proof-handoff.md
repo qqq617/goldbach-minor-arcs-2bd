@@ -312,3 +312,5 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 - [原低 h=1 的整块大本原 Möbius 除数](FirstBoxFactoredEllLowH1LargePrimitiveMobius.md)，`cc3f57d6` / `4e9e0098`：全 lift 前先付本原除数 h≥A^.0230，保真实 c=h c₁、真实 x，非本原正范仅需 c₁ 不整除 x₁；在 |c|>2|a₀| 帽，缩 U,C 给每 h 原有两个范的平方标尺 h^-2，先求和再开方，最坏 −.0055775（条件 Dirichlet GRH）。其截成任何 j₀ 片不由本结论付，小 h 非零 lift 仍开。
 
 - [第一盒 clean 左标的耦合 c/d 对偶真零 n](FirstBoxFactoredEllLowH1CleanLinkedDualZero.md)，`96e268aa` / `364781ad`：η 的真除数选取及完整 R-copy 加权、真实 c=h𝔅/η 帽，联合 Poisson 正常量 E 而非 ER。原全本原反演先代数消 ν=0，再在 clean f=j_v=m₀=H_c=a=1, d=w, (η,d)=1 选真新 n=0，Ramanujan 非零 ν 除数均值使 J₁/L≥A^−.0550 最坏 −.0058725（原 near-W 比较），不是旧 j₀=0，任何 n≠0、脏标记、非单位 η 均未由此付。
+
+- [第一盒原未展开左密度的真主频恰消](FirstBoxFactoredEllLowH1CompleteLeftPrincipal.md)，`de28a519` / `efbb48ec`：先从真 η 拆全部 w-支持幂，保老实 η、c 试验和固定 f=(c,w)，对原未展开的 P_w° 做完整 w 单位和。每个左源记录上的真单位均值恰零，故 w|n（包括非单位甚至零 α）精确消失。不是先展开并选 clean d 的上条对偶估计；w∤n 没有新界。
