@@ -372,3 +372,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [#478 真未升层的新 ν 与 k 高 gcd](478-relative-unraised-high-nu-k-gcd.md)，`91aae213` / `8b7822bb`：在真正源系数上先精确抽有符 gcd，再对实际 d₁-old 位移后正范完备；真同时周期的额外一段与 d₁ 重叠保留。真 ℓ=log_A gcd 档≥.012 的全纯同号（含普通 b_B=0）最坏 −.0003575；Maaß 另限 v≥.266、b_B+ℓ/2≥.075 后含例外 −.0010700。新 ν 不是原 physical n，普通 Maaß 和低 gcd 未由此估。
 
 - [第一盒 clean 一零槽三异值：整条缺槽素 Q 的谐项](FirstBoxFactoredEllLowH1CleanLinkedRestoredHarmonicQ.md)，`6b4b44f2` / `b25bd40d`。不设 low-content、Q|y 或零载体输入筛，原 Z 全 dP Poisson 和准确三异值分区块使前因子 1/P；短真整数同余合成 B*=vQy≠0 再读实际缺根 Q。整 −1/Q 谐项最坏 −.0410825；真正物理 Q|Z 峰里 B*=vy 不读 Q，仍开。原 Dirichlet GRH clean 高 η 条件不变。
+
+- [独立几何小 d switched 单位 m：全右全纯的大乘积全区](first-box-switched-m-unit-holo-double-voronoi.md)，`ffa4e527` / `38e53c0f`：双 Voronoi 保真部分分母及零峰、完整 newspace Boolean 返层与两角 Petersson；再生真 c 页（不是全四素模限制）和真 lcm-Poisson，即便共享 A/活素也用实际根数，真低拱含零平移另付。高乘积几何 −.388240、对角 −.198160、零频 floor 比 −.076240；与原低乘积在同一小 Möbius 几何定义重算后，该比较全右全纯已严格。无 Maaß 同用、逐谱大 d、原 no-axis 或冻结命题结论。
