@@ -36,3 +36,5 @@
 - [超尖全纯固定层的多尖点共同 k 范数](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-supercuspidal-multicusp-holo.md)，`3de56ea9` 与 `0136e85b`：实际不同 k 的尖点确切零模只在同 k，非对角使用同一模数上的真二次根门与 Petersson。固定真实 a 的右范数为 O(√(N_a V))，不合并跨层谱。a=1 全 k 时 Δ+2x≥.0038，或普通 X 时真 |k|≤G A^−.0076 可付全自然频率。仅全纯谱及所列选择，不推 Maaß 或任意 a 合并。
 
 - [完整 q 纤维的真实旁观素组加权方差](FirstBoxFactoredEllOriginalSpectatorVariance.md)，`630b1eb8` 与 `4c14b90c`：在真正 x-Poisson 后固定旁观素组，用同一个 η 汇集实际 w,n,R,j 再平方，保留每一个真中心系数。全等项相对 −.001040，尚未达到样本目标 −.0054（特定大 b 壳的单项已有余量）。同 w 的完整位移核是确切恒等式，不授权完成实际短 j 或处理不同 w；真实不等项仍开。
+
+- [所有 compatible conductor-two p-new 的共同中间尖点](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-all-p2-middle.md)，`6639e421` 与 `6afd9023`：Saha 局部函数式在 t=−2 选最低 Laurent 指数，对 f=2,1,0 的系数分别为 1、−α̃/√p、1/p。真实降导子修正在两列用各自的真实范数，总剩余最坏 −.0214875。于是共同尖点的单 k、多 k 全纯范围及既有直接/真左支持 Maaß 范围扩至全部 compatible conductor-two 类型。近顶边小支持、compatible 降导子 Maaß 未付范围和独立 p-old 恢复没有因此证明。
