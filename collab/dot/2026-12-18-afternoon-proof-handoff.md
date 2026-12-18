@@ -157,3 +157,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [primal-V 原 η 对角平方自由高积的真素分母](first-box-primal-v-same-mark-eta-squarefree-prime-denominator.md)，`bf28ae7a` 与 `8e430c0b`：原 n 恢复的两零数字轴先同谱付款，A 逆 Hecke 缩短真实 n₀，另一对素先作数字 Poisson，t=0 或一素分母用真 cusp 定标。素分母两项最差 −.029450625，非零全单位合数 t 的幅未估；不及 η 异对角或无轴。
 
 - [#478 clean 新几何的小 B 非首项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-small-B-nonleading.md)，`0830444e`：原 a=d=d₀=1 同 M 的全级恢复后，仅真 B≤A^−.0015。κ≥4 或 κ2 扣 z/2 的原完整级数剩余用 B³ 两变量导数帽，真反 Poisson 两孔各 B^-1；零频 D=−A 特列而同一右载体仍非零，净 B²。κ2 首项、普通转折和辅助叶均未付。
+
+- [primal-V 方自由高积的原左列选择器均值](first-box-primal-v-same-mark-eta-selector-mean.md)，`eb1a6216` 与 `4e790dc3`：保留真 κ 单位，用真 k_d 与 ℓ_d 的模缩放后取字面零模式。先对均值的右素单位作精确 IE，唯 w=1 光滑全列才做无扭 Fricke；最差 −.009390625。先减此原左列均值，再独立重跑右数字 t 的已付项；真非零左频 × 全单位右 t 仍开。
