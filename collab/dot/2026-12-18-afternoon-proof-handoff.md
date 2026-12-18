@@ -420,3 +420,6 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [四异角真单位均值](FirstBoxFactoredEllLowH1CleanLinkedAllDistinctSingletonHaar.md)（`550656d5` / `c9bfd29d`）：同一个 clean 真实常项，任意原 d 因子付至少两个均值；只一个均值时在 d/a_z≥H A^.0120 亦严格（最弱 −.0060；a_z≤A^.1140 单独足够）。保留零载体、合数 d 及精确单位交集。近满因子单均值和三槽全中心仍开。
 - [整单位-β 平均与真移位中心化](first-box-unit-beta-mean-and-shifted-centering.md)（`73f60ea4` / `a891e377`）：只在 clean 全级全纯共同源，先从整个未切输出扣掉实际 U_{pr} 平均（−.076000）；完整根的基同余和真实 M 光滑性允许只把移位的 p,r 两门中心化，单位和均匀密度差的修正 −.179800。未移位的 p′,r′ 波仍是原门，核心有号协方差、低层、Maaß 与 #531 T56° 均未闭合。
+
+- [#478 混合 CRT 与真小坐标、大公因子区](478-relative-nu-only-small-coordinates.md)（`d1dc5c97` / `40f8776e`，另见[错误单模提升的诊断](478-relative-nu-only-crt-diagnostic.md)）：真实单侧 ν 回代中，两列分别用 x 和 y，t₁|E 与 t₂|F。限定 H、e=d₁=w=1、紧 N₁,W,C 的几何，小坐标或大 A-gcd 分别 −.000525／−.000375，原幅度保留实际 W 和两份完整模数。一般中尺度混合抵消仍开，单模卷积假设撤回。
+- [四异角的字面素 d、真物理 z 峰](FirstBoxFactoredEllLowH1CleanLinkedPhysicalZCommonBSigned.md)（`c64f18e7` / `33e458a5`）：仅 a_z=d,s=κ=1、H₁ 槽作均值，H≤A^.0085、J₀≥A^.0220；窄共频桶用非零除数回读 d，宽分支的非单位双频单独按真实周期界。最弱 −.0058575。合数 d、近满因子或不同均值槽未由此估；泛全中心仍开。
