@@ -227,7 +227,7 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 
 - [#478 全 clean 有界 B 的四中心与真中性 m 轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-four-center-and-marked-m.md)，`bcc3b13d` 与 `5f7a8869`：同 M 恢复后、任何后续 λ/μ/D 掩码前，保 j 在 p、t₂ 的所有真幂。x 两均值由原 h 全 Poisson 为零；y 单／双被动的 Dirac 梳相和真实测度 Q 原封对应 t₁|m_s／t₂|m_s／T|m_s。真谱左短数组、右原 k 池第四矩和固定 A 指标以 Y=1，三项全 B 有界估计最紧 −.0023475。四中心余项仍开，不移到任意晚掩码或非 clean 辅助层。
 
-- [第一盒低内容 h=1 短 j 草稿：暂停引用](FirstBoxFactoredEllLowH1JointActiveShortJ.md)，核查 `db10b05d`：活跃素数的真实互反相在短 j 上有 H₁/K≈L/J₁ 的尺度，不能直接用此前草稿的均匀实模。有限验算及角点没有扣这项费用，故撤回 .0520 界的已证状态；.0410 也未证。原独立高内容 B≥.2903 结果不受影响。
+- [第一盒低内容 h=1 短 j：修复活跃相并扩到 .0410](FirstBoxFactoredEllLowH1JointActiveRepair.md)，`aaef27a0` 与 `32afb9e5`：旧稿均匀活跃互反相作废。只把旁观 bare 列移到真 c 余类，活跃 Z 永久保真实整数 x；原角色独立分色使乘积相等即真正逐素相等，物理 x 相等才可合活跃列。真旁观均值分常量与 p|x，把 spike 素数直接入原 x 行。条件 Dirichlet GRH，B=.2899–.2903、主 |c|≈C*、J₁≤LA^−.0410，最紧 −.005615；旧 .0520 是修复后的子窗。较小 c、长 j、低 B 仍开。
 
 - [独立 switched-w 直接比较的真零与对偶右素标记](first-box-primal-v-same-mark-switched-w-dual-marks.md)，`cc3f14a8` 与 `dadf4560`：先在整个原 AP 正父付交叉 w 右素轴，再保 (w,ag)=1、允许 u 与右素共因。真相按 w 互反，u Poisson 返模 Rw。m=0 严格 −.464900；pp′|m 非零转真同尖点级，精确处理 A 共享 d 的旧伸缩，全谱最紧 −.017905。只有一素时真对尖点全纯／连续 −.013550，一素 Maaß 与 m 全单位未估。这是独立 switched-w 掩码，不声称估计原 k 普通无轴的有号子列。
 
