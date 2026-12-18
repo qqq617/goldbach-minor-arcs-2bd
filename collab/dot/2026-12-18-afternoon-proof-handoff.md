@@ -408,3 +408,6 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [整角线共同平移与矩周期化](FirstBoxFactoredEllLowH1CleanLinkedCommonAnglePeriodization.md)（`3505c559` / `fb0bd0ca`）：保留真角差、物理 n 与每个素数的数字帽。在平移不变的整拓扑上，匹配后的新分解把所有非常数有限 T′ 模态和 τ 的实变量变化放入任意幂小的误差；剩精确 ℓ 单位门和 c_d(z_*)。支持合数 d。不能反向给旧的单个 j 掩膜估计；常项的低预算双峰及四异角有号抵消仍开。
 - [全级全纯标记补充](first-box-switched-full-level-marked-double-poisson-supplement.md)（`7079118f` / `82462b48`）：先由真 C₀ 或 B₁ 回收 b₀ 素数，再用 M=b₀ M₀ 成对读回；覆盖同一全级 holomorphic 的 M≠0,b₀>1 非零 Fourier 标签、真正 V/W/K 零载体及字面 M=0 的非对角（含两 Fourier 轴）。原固定素数 a∤A 保证零峰两轴不能同时出现。非零峰 Fourier 轴、lower Boolean、Maaß 及无标记中心仍未解决。
+
+- [直接 r 数字 Poisson 与真实 c 锁定](FirstBoxFactoredEllLowH1CleanLinkedDirectRRealInversion.md)（`3c7ca2c9` / `55d3a691`）：整角积分按实际光滑支持锁定 c=−hℓ，Jacobian 与 r 帽因子精确抵消到 r，只余三个相对角。真 ℓ 与公共角的原始体积比为 (C/(KU))(J₁/L)²；重新读回素 d 的双峰不再损 λ，但主导 C≈KU、低 H 的普通余项仍开。
+- [无标记成对仿射线的合模回返](first-box-clean-paired-line-merged-diagnostic.md)（`cf4e6235`）：仅明确写出的双中心、已分离实权的模型。精确合并相位只回到原短 h 波，不产生新独立完成。η 局部零式与高 gcd 用真非零差的除数读回（−.064780／−.009680），不适用于未验证的 M 扩张或原有号项；一般混合 k 协方差仍开。
