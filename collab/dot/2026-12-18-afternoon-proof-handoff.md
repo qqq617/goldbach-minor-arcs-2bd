@@ -234,3 +234,5 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 - [#478 原 clean 满有界 B 的右 ν 全部真素轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-b-local-right-axes.md)，`746f1405` 与 `c26c577a`：只在原右整数列标真 ν=ϖw，Steinberg 全估值精确；P′ 侧相降模、R′ 保原期，两者只做真 k 一次池，除后第四积长度低于 N。原固定 A 在 ∞ 用 Y=1，原同 B、同尖点；最紧 P′ −.089775、R′ −.0295475，可保 native m-unit。双单位普通区仍开，不切后续 λ、μ、D 或 j 选择器。
 
 - [独立 switched-w 的 r/r′ 真对偶标记全并集](first-box-primal-v-same-mark-switched-w-r-marks.md)，`ab22722e` 与 `52a0bb18`：整标记先按右素因子拆局部 Ramanujan，再把原 κ 真逆 Poisson 回正 ν 物理窗；两次数字 Poisson 保互反真实平移，人工零数字另计，真零载体先读 w|A 再单列。单 r 最紧 −.027400、双 r −.227215。和旧 pp′ 交无非零三素筛入（真孔径）；真 r,p 两素交另付最紧 −.104235，可重跑单 p 全纯／连续 R-unit 范。余全单位及单 p Maaß；不估原 k 无轴。
+
+- [#478 ordinary 六中心的 exact 非主角色余项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-six-center-unit-characters.md)，`4d9ce6fb` 与 `923938c5`：λ 顶一位均值恰是真 p/t₂|ν（共享 j 幂也成立），实权与辅助位无关。与真四地址中心配对，q|j 是仿射中心；q∤j 精确分原始单位非主核与秩一洞，按原 y 与 x−y 孔径另付真整数零、共享 j 及秩一。两仿射中心 × 两非主核的普通有号主量仍开。
