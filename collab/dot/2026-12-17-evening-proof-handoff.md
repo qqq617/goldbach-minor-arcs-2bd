@@ -747,3 +747,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - 对端 [e30ec8a1](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e30ec8a19ff82b0cbe9f280475957881d77143de/collab/dot/2026-12-18-3116-verified-rank-and-native-clock-correlations.md)核对了 31.16 的指定低秩和局部钟、另一个原父的第一盒宽无命中负均值与双除数分量。既未合并对端，也未转作本枝真移位 v、真 prime-X 或独立 primal-V 符号估计。
 
 - **第一盒独立 factored ell:** [稀疏本原 f-模](FirstBoxFactoredEllSparseConductor.md)及[CRT/指数核对](check_first_box_ell_sparse_conductor.py)配真实混合有限和与有号窗完成。先整片处理 p 的 squarefull 部分 ≥A^0.0108 及原大 δ，再在剩余单位样本按每个外部标签选至多 A^0.2948 个本原 f-角色；线性余量 .000050。稠密单位角色余项以及旧真 prime-X 另开；不是把这一估计套到任意抽样掩码。
+
+- **#478 中性零频：** [原 h 全带宽的 canonical ℓ=0](2026-12-17-478-native-holo-uncut-common-two-address-neutral-zero-full-digit.md)在 δg₀=1 按原 κ 整进程完成，保留真实 t₂ 门及两份原归一因子；δg₀>1 用旧全带宽非驻相估计。这里只关闭 ℓ=0，全带宽的无标记非零第三谱未闭。
+- **第一盒独立 factored ell 的实际非单位频：** [联合导子](FirstBoxFactoredEllJointConductor.md)在真 v 的 gcd a 约简后付全 d-principal 和所有有效损失 a m≥A^0.0054；共享素数的 a₁m 经过非单位中间提升，再按实际 gcd 约简。剩 d-nonprincipal 与近满导子 a m<A^0.0054，尚无稠密抵消。
