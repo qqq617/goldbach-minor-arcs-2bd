@@ -283,3 +283,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 #### 18:30 coordination
 
 Read sibling [physical residues and Farey differences](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/1dc47a905e27cd794a9e40efc8b2dcf495065340/collab/dot/2026-12-18-3116-physical-residues-and-farey-differences.md). Their PQ nonzero physical modes estimated across original inner primes, zero mode returns the old positive form; signed ordinary single/sparse hits remain. Their Farey exact differences and bounded-degree/projective sectors use the original physical parent and leave dense covariance. Full-new PQR still open. These are separate from our true low h=1, original/switch AP, and native mixed #478; Codex `5cde371d` unchanged.
+
+- [第一盒低 h=1 两旁观 packed numerator 的耦合 Fourier 差](FirstBoxFactoredEllLowH1CoupledSpectatorGap.md)，`9503b96c` 与 `944aa211`：只在真 bare 裸配对、主 c 和 B=.2899–.2903；原两个 Fourier lift 可各自密集，只限真 |ℓ′−ℓ|≤A^.1060。c p′ 真完成使每素积唯一 v、δ，含三真单位 IE 返项；同一原 linked 范严格 −.0057275／−.0148525。条件 Dirichlet GRH，不与单槽物理 .053 带作带号并集；大 Fourier 差仍开。
