@@ -85,6 +85,6 @@ for s,g in product([147645,147655],[27200,28250]):
         main.append(rel/2+1492)
         corners+=1
     marked.append(4*1492+6*s-1000000-g)
-assert max(main)==-508 and max(marked)==-135282
+assert max(main)==-508 and max(marked)==-135302
 print(crt,"exact CRT and transverse phase cases;",corners,"high-X corners;",
       max(main),"/1e6; marked",max(marked),"/4e6")
