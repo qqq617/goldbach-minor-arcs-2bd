@@ -252,3 +252,5 @@ Read sibling [critical six-prime strip and coupled physical angles](https://gith
 - [#478 整个 uncut 真中性梳的短 b_y 窗](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber-short-y-comb.md)，`a020319a` 与 `d4754cab`：在原纯全纯 Weber、保实际 a,d,d₀ 及原正 m，|b_y|≤A^.1408 由 T 的真剩余唯一读回 b_y 再读原带符 h；原 Weber Q 帽和 k 池保留，左 above-level 范与 dS² 联动，原 a 和后最紧 −.000135。仅 uncut native 支持，不许转到后切 B 或其它几何。自然长梳仍开。
 
 - [独立 switched m-unit 的平滑 w 真同尖点归一](first-box-switched-m-unit-smooth-right-w.md)，`865bf00d` 与 `c0ae13bb`：新解析表开放 w 与 R 的共素，整 m 逆返／按真 m 单位容斥逐洞另付（最紧 −.027400），不把人工表认成原物理域。随后 (S_{Rw}(m,An\bar S)=S_{RSw}(Sm,An)) 真 CRT；w 与 S 共素时后一 Kloosterman 在真实素幂上恰零，故 w 无右素门，只剩 (w,ag)=1。仍是新归一而非 m-unit 主项估计，不迁移到原 k 无轴。
+
+- [第一盒低 h=1 的完整原始投影与无权左 Fourier 范](FirstBoxFactoredEllLowH1PrimitiveAdditiveLeftNorm.md)，`6ddd315f` 与 `8caea690`：真正 composite 导子、诱导余因子和双 IE，原单位平均使 ν=0 在固定原标签正好取消。实互反只作真移动窗，非零载体读真实四素积，零载体保模 1 有理配对；B≈W 无权左平方为 CS⁴WJ₀，非对角相对最坏 −.141835。没有插入右三 signed waves，不估高导子普通抵消，也不需对该无权范用 GRH。
