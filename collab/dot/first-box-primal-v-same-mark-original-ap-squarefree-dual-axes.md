@@ -1,0 +1,53 @@
+# Direct full AP: the two dual nonunit outputs on the squarefree one-axis chart
+
+**Scope.** In the original **full AP** comparison of [AP complete] (or its exact no-IE squarefree family [no right-unit IE]), take the actual \(L=Q_4\) squarefree level, fully new Maaß, one completed right-prime divisor \(b\mid k_{\rm d}\), true original high \(\kappa,n\) dyads \(K,Y>D^2,\ XY_\circ>A^{-.153}\). First remove the true original first selector mean, then rerun the original true digit seed, \(t=0\) and prime-denominator estimates of [once-ramified] on its complement. Work on that \(j\ne0\), both-unit \(t\bmod q_2\) term. This gives a legitimate **new** two-Voronoi decomposition and pays any named right prime dividing either output. The separately proved squarefree shared-alias graph can be disjointed with these payments as stated at the end. No estimate of the both-dual-unit dense complement or ordinary no-axis is asserted.
+
+Use \(X=K/L_\kappa,\ Y_\circ=Y/L_n,\ L_\kappa=B D^3/N,\ L_n=H D^2\), the exact \(B_{\rm AP}=P H D\sqrt{BG}/N^{3/2}\), \(\theta=7/64\), and its outer \(NG/\sqrt b\) and target \(N^2D^4/P\). The analytic mechanism is [η axes] but the actual full-AP tables and scales below are new and the numerical proof is rerun, not transferred by signed monotonicity.
+
+## 1. Exact scopes, unit restore and both real transforms
+
+The selector uses \(a k_{\rm d}+\ell_{\rm d}r r'=0\bmod pp'\), with no \(e\). Write \(q_1=b r_*,q_2\) the opposite true pair. Let \(M=pp'/b\asymp D\) for \(b\) a \(p\)-role, or \(M=pp'\asymp D^2\) for \(b\) an \(r\)-role, and \(R_0=rr'\) or \(rr'/b\), respectively. The actual first \(j\ne0\) phase is \(e_M(-j a\overline{R_0}\kappa)\) and \(|j|\ll_*G\), normalized coefficient \(O_*(1/G)\). [Once-ramified] gave actual complement norm \(O_*(\sqrt{K/G})\) on the original \(\kappa\) unit support. On unrestricted \(\kappa\) the whole nonzero-selector table is \(O_*(1)\) pointwise by the original \(z\)-progression minus its mean. Keep the true inverse-Hecke shortened \(n=a_A n_0,\ V=Y/a_A\), original \(A/a_A\) external Cauchy, and digit phase \(e_{q_2}(\pm t a_A\overline{q_1} n_0)\), \(t\ll_*q_2/H=o(q_2)\), true units at both primes. The original paid \(h_i=0\) corrections are precisely those before this digit Poisson; no additional \(n\)-unit gate is thrown away.
+
+Independently restore the original \(\kappa\)-unit restriction on this same **full-unit \(t\)** object before its first Voronoi. A named \(\varpi\mid\kappa\) (\(\varpi\mid Q_4\)) can be shortened to \(\kappa/\varpi\), with true \(\lambda_f(\varpi)\) factor of modulus \(\varpi^{-1/2}\). At most \(O_*(K/\varpi)\) such original positions give squared first norm \(O_*(K/\varpi^2)\); one may disjoint the named prime events and retain any other single-index masks. To check the error without a signed transfer, directly take the exact \(q_2\)-cusp on the actual \(t\) second input. It has \(W_*=q_1,\ \mathscr C=q_2 L\) and returned inverse \(-\overline{t a_A}\bmod q_2\), modulo the actual sign. The second dual length is
+\[
+ T=q_2L\,a_A/Y,\qquad\text{combined digit prefactor }H\sqrt{q_2L}/(q_2T)\asymp_* H D/T .
+\]
+Its additive squared period norm at dual length \(v'\) is \(O_*((v'+q_2)q_2/H)\) because the whole \(t\)-window is injective mod \(q_2\). Its small-\(v'\) floor \(q_2/T^{1-2\theta}\) is still strictly negative exponent \(-.09009265625\) with these new lengths. The true squared norm relative to \(H^2\) at full length is \(\ll_*Y_\circ/a_A\). The actual length product cost for restoring \(\kappa\) is \(1+(K/\varpi)T/L\); its nonconstant term cancels the \(1/a_A\) in the squared second norm. After the original high-arch factor it bounds the \(\kappa\)-gate error by
+\[
+ B_{\rm AP}\frac{\sqrt G}{D}
+       \left(1+\sqrt{D L_\kappa/L_n}\,A^{.153\theta}\right),
+\]
+with exact worst exponents \(-.213610,-.106875625\). The true sign and mode decomposition belongs to this same restored comparison.
+
+On the remaining unrestricted first smooth column, take its exact \(M\)-cusp as a squarefree exact additive divisor of \(L\), \(W_*=L/M\). The returned residue is \(-\overline{j a b}\bmod M\) since \(W_*/R_0=b\) in either role; both signs come from the standard Maaß expansion. Composite \(M\) uses the exact-divisor matrix and vertical-line proof in [η axes] §2, not an arbitrary cusp formula at a square. The length and prefactor are \(U=M L/K,\ K/\sqrt{M L}\). This uses \(\lambda_f(\kappa)\) on the true newsource, normalized by its nonzero first coefficient; the \(W_*\) scalar has modulus one. The original \(t\) second array uses its independent \(T\) above. All signs, smooth mode weights and their real-ratio derivative bounds are those of [once-ramified] and [η axes], with \(Y/(Hq_2)\ll_*1\) for the digit transformation (no hidden \(e\)). In the joint two-Voronoi proof \(U,T\) have their actual shortened sizes, not the old longer η-comparison scales. The true spectral source, original fixed-index \(A/a_A\), and exceptional small-dual factors are unchanged.
+
+## 2. Named output divisors: same positive product square with exact new ceilings
+
+Take one true right prime \(\varpi\) in either original dual output \(m_1\) or \(m_2\). Write \(m_i=\varpi_i m_i'\) with \(\varpi_i=\varpi\) at the marked slot and \(1\) otherwise, and use the exact local scalar \(\varpi^{-1/2}\). Set
+\[
+ U_0=U/\varpi_1,\ T_0=T/\varpi_2,\quad
+ M_1=M/(M,\varpi_1),\ Q_2=q_2/(q_2,\varpi_2).
+\]
+After scaling \(m_i\), the inverse argument reduces with true unit numerator to \(M_1,Q_2\). If \(M_1>1\), the \(j\) interval remains injective already modulo each possible prime factor and the squared \(j\)-wave norm is \(O_*((u'+M_1)/G)\) at \(u'\). If \(M_1=1\), the phase is constant and the correct upper bound is \(O_*(u')\) by \(\sum_j|a_j|\ll_*1\), not \(O(u'/G)\). On the second side the \(t\bmod Q_2\) multiplicity is \(\ll_*C_t=1+q_2/(H Q_2)\) if a prime of \(q_2\) was marked at this slot, and \(C_t=1\) otherwise. The bound on the squared wave is \(O_*((v'+Q_2)(q_2/H)C_t)\), including its complete-period plateau and actual signed multiplicity. All these statements hold with previously retained single-index masks inside the coefficient norm.
+
+Compared with \(L_\kappa/G,\ H^2\), the nominal squared dual norms including the true transform/scalar factors are
+\[
+   X G^{1_{M_1=1}}/\varpi_1^2,\qquad
+   Y_\circ C_t/(a_A\varpi_2^2).
+\]
+For \(r_1=u'/U_0,\ r_2=v'/T_0\), multiply these by the respective factors \((r_i+\epsilon_i)r_i^{-2\theta}\), where \(\epsilon_1=1_{M_1>1}M_1/U_0,\ \epsilon_2=Q_2/T_0\). Use the normalized product spectral sieve \(1+u'v'/L\) of [η axes] §3. In the constant piece the exact possible plateaus are \(\max(1,M_1/U_0^{1-2\theta})\) when \(M_1>1\) and \(\max(1,Q_2/T_0^{1-2\theta})\). In the length piece \(r_1r_2\) absorbs both plateau powers, as \(\epsilon_i\ll1\) with fixed gaps, checked on all cases (worst ratio \(A^{-.027400+o(1)}\)). Its true full-scale factor \(U_0T_0/L=M q_2 L\,a_A/(K Y\,\varpi)\) cancels the visible \(1/a_A\) and \(X Y_\circ\) in the nominal norms exactly. Then charge the original high arch \(A^{.153\theta}\) once in the length piece. The constant piece uses the original \(XY_\circ\) to absorb that arch before the floor bound. The same separate-array product Hecke grouping, with no masking in a form-dependent array, proves these norm bounds. The inverse-Hecke \(a_A\) sum is divisor-level; \(a_A\) increases \(T_0\) and cannot worsen its floor after the length cancellation.
+
+The exact check gives all output constant exponents at most \(-.195380\); length exponent at most \(-.074145625\) on first-output marks and at most **\(-.060295625\)** on either output (the worst is a true second output prime in \(q_2\), which contributes its real alias collision \(C_t\)). This includes both possible \(M\)'s and all local/nonlocal prime roles. Order the at most eight named events, retaining only previously imposed single-coordinate unit exclusions in the argument, to make the finite union disjoint. This is an exact rerun on the original AP normalization \(B_{\rm AP}\) and native \(.153\) arch, not a claim on the old unweighted \(\eta\) enlargement.
+
+## 3. Disjointing the separately paid original \(j,t\) shared-alias graph
+
+If the exact injection graph [shared alias] has already been removed, it introduces a coupling; substituting its complement into a factorized coefficient bound without checking intersections would not be valid. The following uses actual same-table intersections. For fixed \(j\) in that graph there are \(O_*(R/M)\) \(t\)'s, \(R=q_2/H\). Restrict to this set in any of the norm estimates above, still using the same modulus and worst multiplicity \(C_t\) (any extra collisions can only decrease). It gives \(M^{-1/2}\) in the second norm. Now take triangle over \(j\), an extra \(\sqrt G\) compared with the complete first additive norm in §2; since \(\sqrt{G/M}\ll1\), all those same named dual output/overlap bounds are strict on the exact graph as well. If \(M_1=1\), the general bound had already used the full \(\ell^1\) first alias count; no further gain in \(G\) is inserted, and the same conservative \(\sqrt{G/M}\) comparison suffices. This works with all earlier ordered single-output unit masks. The original bad-\(\kappa\) restore intersection in §1 can also be bounded per \(j\) on the graph: for its fixed \(\varpi\mid\kappa\), the \(K/\varpi\) positions and local scalar give \(\sqrt K/\varpi\) after the total \(O_*(1)\) first alias \(\ell^1\), the same as §1; in the second norm there is \(M^{-1/2}\) exactly as just counted. Thus the error for restoring the original first unit condition and each named dual output branch can be subtracted on the **off-graph** term by literal all-minus-graph in the same linear transform. This is not assumed for arbitrary previously introduced signed masks.
+
+The native remaining chart can now be taken \(j\ne0,\ t\) unit at both primes of its actual \(q_2\), both transformed outputs units at all four right primes, and (if used) outside the verified shared-alias graph. The actual dense weighted term has not been estimated by these bounds.
+
+[AP complete]: first-box-primal-V-same-mark-original-ap-complete.md (7eb06280)
+[no right-unit IE]: first-box-primal-V-same-mark-original-ap-no-right-unit-ie.md (31589800)
+[once-ramified]: first-box-primal-V-same-mark-original-ap-once-ramified-voronoi.md (a15e0f06)
+[η axes]: first-box-primal-V-same-mark-eta-double-voronoi-right-axes.md (24423f1f)
+[shared alias]: first-box-primal-V-same-mark-original-ap-squarefree-shared-alias.md (36f28e0f)
+[Exact full-AP frame inputs and checks](check-first-box-primal-v-same-mark-original-ap-squarefree-dual-axes.py).
