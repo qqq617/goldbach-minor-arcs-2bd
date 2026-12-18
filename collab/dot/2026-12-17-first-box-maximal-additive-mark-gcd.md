@@ -1,6 +1,6 @@
 # Maximal additive conductor: a large common divisor of the two true marks
 
-Scope: the ordinary complete \(S_c\) constituent of the maximal-additive-conductor \(D_2\)-nonprincipal comparison in [b7c956e8], after its exact physical collinear cut and the separately paid whole rank-one correction [75333b22]. Use **the same** positive \(c_0,D_1\) enlargement, retained prime \(p=D_2\), same restored digit test and actual \(s\ne t\), and full unit-\(\nu\) reversal. This note pays the literal post-digit-completion support \((c,s-t)\ge A^{.192}\), where \(c=c_0p\). In particular it pays \(p\mid s-t\) on this support with a stronger ratio. No high-frequency sign estimate is inferred.
+Scope: the ordinary complete \(S_c\) constituent of the maximal-additive-conductor \(D_2\)-nonprincipal comparison in [b7c956e8], after its exact physical collinear cut and the separately paid whole rank-one correction [75333b22]. Use **the same** positive \(c_0,D_1\) enlargement, retained prime \(p=D_2\), same restored digit test and actual \(s\ne t\), and full unit-\(\nu\) reversal. The basic version [219885a2] pays \((c,s-t)\ge A^{.192}\), where \(c=c_0p\). Keeping the opposite true center weights improves this to \(A^{.174}\) generally and \(A^{.156}\) in the stated ordered inactive ray. The literal \(p\mid s-t\) subset has a stronger exponent in either profile. No high-frequency sign estimate is inferred.
 
 ## 1. Fixing the first record, including both missing-factor profiles
 
@@ -24,24 +24,41 @@ The true base congruence is \(t\equiv s\bmod g\). The original unit gate puts \(
 
 The actual \(t\ne s\) now has \(t=s+gwj\) with \(j\ne0\) and \(|gwj|\ll_* S\). It has at most \(2\lfloor O_*(S)/(gw)\rfloor\) true integer choices with both signs, **without an added endpoint**. In particular no \(t\) survives if the stride exceeds the allowed difference. Summing the divisor-level choices gives \(O_*(S/(GT))\).
 
-For each such \(t\) and each actual \(b\) (at most \(O(P)\), with its bounded original center weight), retain the identity
+For each such actual \(t\), retain the exact identity
 \[
-              bs y_1-at y_2=c\,\xi.
+                 b s y_1-a t y_2=c\,\xi .
 \]
-Here \(\xi\) ranges over the actual signed Fourier aperture \(|\xi|\ll_* PS/H\), and \(t\nmid c\). The exact condition \(c\xi\equiv bs y_1\bmod t\) therefore permits \(O_*(1+PS/(Ht))=O_*(1)\) integer \(\xi\)'s because \(P/H\) is a negative power. The second peak \(y_2=(bs y_1-c\xi)/(at)\) is then determined if its true cap, signs, integrality and all remaining gates hold. This argument keeps either sign of \(y_1,y_2\) and uses no second independent progression density. It can include \(\xi=0\), but the claimed slice is disjoint from the previously removed collinear terms by taking \(\xi\ne0\). The support \(w\mid s-t\) depends only on existing level and mark labels, not on \(\nu\), so it passes through the full signed Möbius reversal without clipping the \(\nu\) mode.
+The first amp \(a\) is a unit at \(c\): if \(a\mid v\), the center coefficient vanishes and the gate \(ag\mid v-p_Xs\) is impossible since \(p_X,s>a\) are true primes; also \(p>a\). With the retained \(t\nmid c\), the full congruence is
+\[
+                   \xi\equiv b s y_1 \bar c\pmod{a t}.
+\]
+The true signed aperture \(|\xi|\ll_*PS/H\) is smaller than \(at\), so for each \(b\) there is at most one integer \(\xi\), then \(y_2\) is determined or inadmissible. We can retain all other actual caps, profiles and old deletions. In the active opposite component \(b\mid k_t=(v-p_Xt)/g\) is a divisor-level choice from the true positive integer \(k_t\), now fixed by \(t\). In the inactive opposite component the sum of the **actual absolute coefficients** \(1_{b\nmid v}/(b-1)\) over all possible primes \(b\asymp P\) is \(O(1)\). Thus every ordered profile has effective opposite-amplifier count \(O_*(1)\), not \(O(P)\).
+
+There is an extra \(P^{-1}\) on the specific **opposite inactive, \(b\nmid\xi\)** slice. For fixed \(t\) and the same first record, if two distinct \(b,b'\) give \(\xi,\xi'\) there, the two full congruences give \(at\mid b\xi'-b'\xi\). But
+\[
+                 |b\xi'-b'\xi|\ll_* P(PS/H)=o(at)
+\]
+since \(P/H\) is a negative fixed power. Hence \(b\xi'=b'\xi\) exactly, implying \(b\mid \xi\) by distinct primality, a contradiction. Thus there is at most one such \(b\), and its actual inactive amplitude is \(O(P^{-1})\). In particular \(\xi=0\) is already excluded from this stronger profile. No assertion is made for the reflected less costly profile without swapping the true ordered records and the sign of \(\xi\); the general estimate needs no reflection.
+
+The estimates keep both signs of \(\xi\) and \(y_i\). The claimed subpiece is taken with \(\xi\ne0\) to be disjoint from the prior exact axis. The gap divisibility conditions only involve existing level and mark labels, and the \(\xi\)-profiles only involve the two actual peaks, so they pass through the full signed Möbius reversal without attaching a \(\nu\) mask. The exact same bounds hold for any further genuine submask after taking the absolute estimate, and do not use signed monotonicity.
 
 ## 3. True normalization
 
-The two joined Fourier caps contribute their \(O_*(H^2)\) envelope with the same tails as in [b7c956e8]. The absolute bound from these scoped restrictions is
+Write \(\gamma=0\) generally and \(\gamma=-1\) for the specific **opposite inactive and \(b\nmid\xi\)** profile. The two Fourier caps contribute \(O_*(H^2)\) with the original tails. The absolute bound for the large divisor test is
 \[
-       O_*\!\left(A P G\cdot P\,\frac{S}{GT}\cdot H^2\right)
-         = O_*(A P^2 S H^2/T).
+       O_*\!\left(APG\cdot P^\gamma\,\frac{S}{GT}\cdot H^2\right)
+         =O_*(A P^{1+\gamma} S H^2/T).
 \]
-The actual \(W\) comparison scale is \(C D_* S^2/G=C^2 S/G\), with \(C^2\asymp_*AFH\). At \(G\ll_* F/P\) the ratio is therefore
-\[
-               O_*(P^2 G H/(FT))\ll_* PH/T.
-\]
-On the old correlated Box-I frame the worst exponent for \(T=A^{.192}\) is \(.018+h-.192\le-.001340\). For the literal \(p\mid s-t\) condition take \(w=p\) only; the same argument gives \(PH/D\) with exponent \(.018+h-d_{\log}=.018+x+y+q-1\le-.009400\). This second bound describes a contained subset, not a second deletion on the overlap. The complete \(S_c\) noncollinear contribution with \((c,s-t)<A^{.192}\) remains open.
+The actual \(W\) scale is \(C D_* S^2/G=C^2 S/G\), with \(C^2\asymp_*AFH\), hence the ratio at \(G\ll_*F/P\) is at most \(O_*(P^\gamma H/T)\). Correlated corners give:
+ 
+| Ordered profile | General cutoff | Worst exponent | Literal \(p\mid s-t\) worst exponent |
+| --- | --- | --- | --- |
+| All | \(T=A^{.174}\) | \(-.001340\) | \(h-d_{\log}\le-.027400\) |
+| Opposite inactive and \(b\nmid\xi\) | \(T=A^{.156}\) | \(-.001340\) | \(-.018+h-d_{\log}\le-.045400\) |
+
+For the last column take \(w=p\) only. In the table the stronger inactive claim is a contained profile, not a second bound to add over the intersection. One may delete \(w\ge A^{.174}\) first and then the stated inactive profile in \([A^{.156},A^{.174})\). These are support cuts on this same projected parent; the genuinely low-gcd, long, signed complete \(S_c\) term remains open.
+
+[219885a2]: https://github.com/qqq617/goldbach-minor-arcs-2bd/commit/219885a2
 
 [b7c956e8]: 2026-12-17-first-box-maximal-additive-collinear.md
 [75333b22]: 2026-12-17-first-box-maximal-additive-rank-one.md
