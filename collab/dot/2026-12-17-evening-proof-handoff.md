@@ -760,3 +760,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **#478 原完整高频的一片：** [真大共同 e≥A^0.106](2026-12-17-478-native-holo-uncut-common-two-address-large-e-full-h.md)付原全部 h、内部 d、自然 V 与全有效 T*，不加 c 标签限制。这里 e=(g₀,κ) 是原算术量；保原 h 单位带宽和 Θ 的真实补相。完整原高频的小 e、小 c 分量仍开。
 - **第一盒短 ell 二次量：** [恰一枚共右素](FirstBoxFactoredEllSingleShared.md)在全原无权窗内也有严格节省，取原对侧完整素和并扣同无序对，主比 K^(3/2)/S。剩四枚右素全异；此结果不直接穿过任何已抽出的单位/v/响应掩码，也不直接给 D8。
+
+- **短 ell 的字面单位与双活动门：** [重复右素的精确掩码附录](FirstBoxFactoredEllRepeatedLiteralMasks.md)在真实 v=k n 上 Poisson，完整原 s 和仍给 δ|h。按 q=j/k 因数锁计数、轨道差权恰为 1/k；同无序对及恰一枚共右素的原节省保持。仅限这两种字面算术门，不适用于任意响应掩码，四异仍开。
