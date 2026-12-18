@@ -226,3 +226,5 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 - [#478 原普通线性图的双地址与 h 侧双中心](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-two-address-double-center.md)，`1986ef61` 与 `fc8ceef2`：按原费用恢复全线性标记后在固定真实素数组上先保全 Schwartz h Poisson；两单均值和全均值恰零，x 侧两真中心。n=t₁μ=n₀−jy、x=u+y 离散双射无新归一；两地址共精确仿射及 Möbius 根，y 侧仍是未中心的原命中，真 h(x−y)耦合保留。仅结构归约，普通宽区抵消未估。
 
 - [#478 全 clean 有界 B 的四中心与真中性 m 轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-four-center-and-marked-m.md)，`bcc3b13d` 与 `5f7a8869`：同 M 恢复后、任何后续 λ/μ/D 掩码前，保 j 在 p、t₂ 的所有真幂。x 两均值由原 h 全 Poisson 为零；y 单／双被动的 Dirac 梳相和真实测度 Q 原封对应 t₁|m_s／t₂|m_s／T|m_s。真谱左短数组、右原 k 池第四矩和固定 A 指标以 Y=1，三项全 B 有界估计最紧 −.0023475。四中心余项仍开，不移到任意晚掩码或非 clean 辅助层。
+
+- [第一盒低内容 h=1 的真短 j 联合角色范](FirstBoxFactoredEllLowH1JointActiveShortJ.md)，`dd404a06` 与 `51797c57`：B=.2899–.2903 主分母 |c|≈C*，真 x=r a₀ 实相保留后才对真 bare 角色联合平方，按 c、导子从两非零差读取，分别计交换和原 x 相等。非 c-周期旁观均值回到真实 x，另用 y 真原始角色完成。J₁≤LA^−.0520 的三个最坏 −.0200775／−.008365／−.00580625（条件 Dirichlet GRH）；一般较小 c、长 j 和更低 B 未估。
