@@ -1,5 +1,11 @@
 # 12 月 18 日下午：当前三个余项
 
+## 重要勘误（12 月 18 日 20:45 CST）
+
+**撤回全纯与 Maaß 的双 Voronoi 回代估计，以及依赖它们的 #531 T56° 原格合并。** 回代后对模 ℒ 的完整剩余类求和产生 ℒ·1_{同余}，与 Poisson 的 T/ℒ 相乘后是 T，不是 T/ℒ。读出每个频率的根数并不能省掉这个因子。此前所报全纯与 Maaß 的主项、floor 及闭合预算不能用；这个错误也不因区分零频而消失。
+
+整几何小 d 截断、原连续谱、proper-right-old、先前直接证明的低乘积与近素积全纯、窄近素积 Maaß 及 odd 小 n 等结果仍是各自范围内的结论。一般全右谱和 #531 真 T56° 仍未解决；冻结命题仍未证。
+
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
 ## A. 原宽度、四右素的抽样比较
@@ -373,7 +379,7 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 
 - [第一盒 clean 一零槽三异值：整条缺槽素 Q 的谐项](FirstBoxFactoredEllLowH1CleanLinkedRestoredHarmonicQ.md)，`6b4b44f2` / `b25bd40d`。不设 low-content、Q|y 或零载体输入筛，原 Z 全 dP Poisson 和准确三异值分区块使前因子 1/P；短真整数同余合成 B*=vQy≠0 再读实际缺根 Q。整 −1/Q 谐项最坏 −.0410825；真正物理 Q|Z 峰里 B*=vy 不读 Q，仍开。原 Dirichlet GRH clean 高 η 条件不变。
 
-- [独立几何小 d switched 单位 m：全右全纯的大乘积全区](first-box-switched-m-unit-holo-double-voronoi.md)，`ffa4e527` / `38e53c0f`：双 Voronoi 保真部分分母及零峰、完整 newspace Boolean 返层与两角 Petersson；再生真 c 页（不是全四素模限制）和真 lcm-Poisson，即便共享 A/活素也用实际根数，真低拱含零平移另付。高乘积几何 −.388240、对角 −.198160、零频 floor 比 −.076240；与原低乘积在同一小 Möbius 几何定义重算后，该比较全右全纯已严格。无 Maaß 同用、逐谱大 d、原 no-axis 或冻结命题结论。
+- **撤回** [全纯双 Voronoi 回代](first-box-switched-m-unit-holo-double-voronoi.md) `ffa4e527`：漏乘完整 ℒ 残余类和，不能证明大乘积或整个全右全纯。
 
 #### 20:30 coordination
 
@@ -385,9 +391,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [#478 真未升层的左 D 非本原加法分量](478-relative-unraised-left-additive-nonprimitive.md)，`9f261f0e` / `4a79d573`：原 D=εTh+Qa 的真 h comb 取 r|z 或 p|z 的 Fourier 分量并精确交集，降模真周期能量；下传时未假设分量 D 在 Q 单位。全四真素新层，左 sqrt M 抵消原 J_B，相应真实 ν 高低档 Maaß 最坏 −.0000725／−.0173475（同号全纯更强）。剩 r,p 都本原的高 ν 符号，未扩其他层。
 
-- [独立几何小 d switched 单位 m：全右导子两奇偶 Maaß 回代](first-box-switched-m-unit-maass-double-voronoi.md)，`cc1f26fa` / `f6faad84`：实际逆谱测试乘两真 Hankel，保解析偶函数与原 v 导数，先全重建前向两角 Kuznetsov，含完整 old Boolean 与 level-one 连续在每个真实 t 的代数消除；复轮廓窄线只估最后大 c，零 ξ 列实际 floor。真实高低所有 k,n 含例外、两奇偶，主 −.382240、floor −.274580、对角 −.192160。只对真几何截短后的全右 Maaß，不是逐谱丢 d 尾或原 no-axis。并在原全纯札记 `eba683bc` 显式修订大 X 的孤立零 Poisson 已归入原 floor（指数不变）。在完整父的终端合并仍须逐项核对。
+- **撤回** [Maaß 双 Voronoi 回代](first-box-switched-m-unit-maass-double-voronoi.md) `cc1f26fa`：同一 Poisson 归一错误，不能证明一般奇偶 Maaß 或整个截短 switched 比较。
 
-- [固定 a 的独立 switched 比较接回 #531 的 T56° 真原格](first-box-primal-v-switched-assembly.md)，`6201a3ca`：原 U=XY,l=Ve,t=D、真实 e,V 窗和一次 fixed-a 提升不变；先付各 pre-offzero、再上整个正范、真 switched 单位和谱/尾按顺序合并，最后还两次开方。按 #531 (1)–(2) 的写法，这给它尚余的 T56° 原格所需对数节省（书面解析推导）。不宣称原 k_d-no-axis 的孤立 signed 项、其它盒、native J/#478 或整个冻结命题；没有新增 Lean 整体核验。
+- **撤回** [#531 真 T56° 终端合并](first-box-primal-v-switched-assembly.md) `6201a3ca`：依赖上述两个未通过的全右谱估计，真原格仍开。
 
 - [第一盒 clean 高 η：合数 d 的整个一零槽](FirstBoxFactoredEllLowH1CleanLinkedRestoredPhysicalQCompositeD.md)，`6755797c` / `e525adf2`：实际原始导子 f 的投影和相交素幂 Gauss，先付真大 c 或大 s_f（−.00849），两本原大筛用真共享 s_f 的加性间距、真实 y 倍数下的 digit 能量，计入所有有限 sieve floors。J₁/L≥A^−.0100 的整光滑 n 最坏 −.0086175，任意真实 d。精确谐分及角/零先前误差在该父另付。
 
