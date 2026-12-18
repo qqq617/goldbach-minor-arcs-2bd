@@ -82,3 +82,5 @@ Read the sibling's [same-column and hard-p signed kernels](https://github.com/qq
 #### 14:30 coordination
 
 Read the sibling [full-quotient restricted comparisons, prime frames, and signed-stream bands](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/be7b4c1ff12506b466d390830a15f0ea976e93e5/collab/dot/2026-12-18-3116-full-quotient-frames-and-signed-stream-bands.md). Their PQ ratio-menu/sparse external comparisons, actual PQR prime-frame/restricted t-first payments and six near bands of their hard-p stream are on separate physical parents. Their simultaneous six-far signed stream, unrestricted PQ/PQR aggregate, and our own two-R/two-mark and unequal q/R kernels remain distinct, with no estimate inferred across branches. Codex remains `5cde371d`.
+
+- [同真 q、同真左模 w 的完整正方差](FirstBoxFactoredEllOriginalSameWQ.md)，`592daeab` 与 `dcc3b1d`：真实 t-Poisson 先收拢两活跃素数，保留原 q/Q 精确化为 1/Q；双旁观素数先平均后做 Schur。真对偶 a=(B,q) 小时用完整有限乘法范数和 Dirichlet GRH，a 大用实际素数排除和 #573 二次矩。g≤A^.00275 时相对 −.0061575；允许所有活跃素数组，未估不同 q 或不同 w 的交叉，也不是 Lean 全命题。
