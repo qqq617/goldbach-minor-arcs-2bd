@@ -901,3 +901,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒修正真 Fricke 的独立全局二次分量：** [原正负输入与全非单位的同一严格证明](FirstBoxFactoredEllFixedIndexOppositeQuadratic.md)有符号 Kronecker 分子 `−ς ℒ A′y/g²` 在每个真层素恰一次，故对任一原正负 y 都不是平方；奇补导子完整取两种 mod 4 类，保真 2-arm 和共享因子 Euler。Dirichlet GRH 在原 w 和真整档约化 h 上，(v_k) 随原实际 n、k 缩放与 (A′) 精确抵消，相对 −.208515。只恢复真对尖点二次部分；旧同尖点撤回仍在，非二次短补因子、b>1 和全新未付。
 
 - **#478 原干净联合 u 线性图，较大真 alias 的一档：** [固定 ξ 的整真 h 列 RMS 与中性乘积的标 gcd](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-bulk-alias-rms.md)c-完成保真正变动 reciprocal 实相位，做 Fourier lattice 的 Parseval/尾、另付零 alias 与两地减项。对 |ξ|≲S³ 固定的原 r,s 平均 O(S^1.5)，若同原 N₀ N₁ 真 gcd≥A^.372，先固定中性标签再计 ξ 可给 −.0028625。无标的加权整 ξ 和最初的非单位源仍开。
+
+- **第一盒真有号对尖点小非二次导子分量：** [完整实际局部导子拆成 w_Q、w_N](FirstBoxFactoredEllFixedIndexOppositeNearQuadratic.md)把每个局部素幂（含完整 2-part）按 χ_p² 是否主特征原样分组，固定真非二次 w_N 后保 χ_N(w_Q)²；原 Kronecker 在 ℒ 各真层素非主故不会被 twist 消掉。真 W_N>1 且整档 `W_N³/Σ≤A^.4059` 由 Dirichlet GRH 付 −.005565，含真实两符号及非单位，不同时要求 n GRH。超出走廊的真高非二次导子、b>1 和全新仍开。
