@@ -862,3 +862,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒全 Fricke、只缺一右素的高主项真 A-content：** [原 n,k 同时可除部分](FirstBoxFactoredEllSampledMissingOneHighContent.md)在 a₀=1 原谱索引上，一切 J,T 档若 `(A,nk)≥A^0.1684` 即严格；另独立给 `(A,k)≥A^0.1684`。真 q 池化加补中心的平方、实际 n 等差缩短、Hecke 后固定索引 (A'≤A J T) 的例外谱控制一起核对；相对严格指数 −.00553。低 content 高主项、全四新谱均开，不是对任意物理频率掩码的估计。
 
 - **#478 clean bounded-X 原恢复图 h-only 平方：** [共同基剩余类与独立零 resultant](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-lambda-matched.md)先在线性图付真 h=0，平方只 Cauchy h 并保全 ℓ；精确 Poisson 对满足两三次载体，双副本共有真 t₁,t₂，另计 −ψ(0) 与物理零载体。匹配 λ 与异 λ 但 R₀=0 两不交档均严格，最差本征指数 −36079/(8×10^6)。异 λ 且 R₀≠0 的整有号平均差仍开；不把之前的输入导子掩码搬进该平方。
+
+- **第一盒移动长列几何 Gram 三处全活跃中的真实有号共因子平均：** [非二次字符的实际补模平均](FirstBoxFactoredEllSampledComplementaryCharacterAverage.md)保持两列原单位，分解 `c=ℒ w s`，真本原 χ 满足 χ² 非主且 `w≤A^0.020`、原光滑 s 整倍档 `S₀≥A^0.060`。Dirichlet GRH 估 s 补模并原样保两个单位 Möbius，增长 log 测试经真同余间距积分留池化长列；相对 −.010。二次 χ、大 w、短 s、另行约化后的非单位区及全新谱仍开。
