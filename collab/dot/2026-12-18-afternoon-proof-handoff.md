@@ -61,3 +61,5 @@
 #### Sibling coordination
 
 Read the sibling's [same-column and hard-p signed kernels](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e9f35503227ae479a34b2b1d547b140faaebed4a/collab/dot/2026-12-18-3116-same-column-and-hard-p-signed-kernels.md). Its PQR shared-prime rows and selected near shifts, PQ same-profile matching, and original hard-p frequency/projective axes are distinct actual parents; broad separated PQR shifts, PQ signed angle and hard-p bulk remain open. This branch's q-pooled same-address and both-R/both-mark-hit terms are not substitutions for those source kernels. Codex baseline remains `5cde371d`.
+
+- [s-full 普通模数的两个真实 I=r 全纯项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-Ir-holo.md)，`54983bff` 与 `f050d1b2`：固定或读回 r 后由真 r 同余固定 z，再从 F_* 读回 p。实际 r 门使 C′F_*=U_*V_*−zkA 模 r 非零，排除 h-main 的假零；jℓ=A 和真正 h=0 各自处理，不用假相消。两种 I=r 原符号项严格 −.119395，普通 r-unrestricted I=1 仍独立，不推 Maaß。
