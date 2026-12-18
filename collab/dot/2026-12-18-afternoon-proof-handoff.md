@@ -265,3 +265,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [同一低 h=1 父的更低 B 自适应窗](FirstBoxFactoredEllLowH1AdaptiveLowerContent.md)，`0d4a055e` 与 `1dd35a89`：实际高 J₀ 与真 signed 原孔径保持，条件 Dirichlet GRH 的低导子增益逐角色在同一 x/ξ 正范前，故可乘两个真实小孔径因子。B≥A^.25 的 U/A*≤A^−.05 且 F₀≤A^.15 同时给 −.01723125／−.00601875，单用其一不够；列到 B≥A^.20 的另小孔径窗。主两孔径与高导子未估。
 
 - [低 h=1 原始左范把真实 z 一起池化](FirstBoxFactoredEllLowH1JointZPrimitiveLeftNorm.md)，`f7baa21d` 与 `dee2df50`：保原 e_d，模 [d,d′] 真 c₁ Poisson，非零频对真实 m 线性合同、平均 gcd；零频短部得带符真有理相等，回绕只用模 1。对 B≥A^.16、C≈C* 的无权原始投影左平方 CS⁴ B J₀ 非 W，离对角／回绕最差 −.142085／−.002115。不含右 digit 权和高导子主项，左平方不需 GRH。
+
+- [独立 switched 单 p 双非主正平方的低相对分母](first-box-single-p-frobenius-small-relative-denominator.md)，`287847df` 与 `46cd60c8`：真素对角先 Cauchy，才把全正平方扩到两个整数参数；开方后按 C=M′M⁻¹ 的实际分母分。primitive 顶行强制核格是模 b 的真实图，det A 网格至多一类；真角色洞不假为零载体。b≤A^.111 的贡献在原归一最紧 −.002580。是两个指定主投影之后的充分平方，不是原素对角的任意带号删项，且不含另外稀疏包已切的异表；高 b 仍开。
