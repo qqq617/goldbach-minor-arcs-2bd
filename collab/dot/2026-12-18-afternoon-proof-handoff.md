@@ -330,3 +330,5 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [独立 switched 真单位 m：完整同角连续与剩余谱](first-box-switched-m-unit-same-cusp-continuous.md)，`e8fdc89d` / `fbdaea85`：真实平凡特征平方自由层仅诱导 level-one，保所有提升基及其 Young 连续归一。两种符号各自真 Bessel，非零指标的常数剩余为零；同角 S 素因子 b^-2、R 因子 b^-1，实际原标尺 −.417240。故此独立比较剩全右新尖点谱（含只在辅助 d 上 old 的源）；原 physical no-axis 和冻结命题仍无结论。
 
 - [第一盒 clean 四槽的自适应 η 测试](FirstBoxFactoredEllLowH1CleanLinkedAdaptiveEta.md)，`701238b7` / `0ac70b82`：保真实帽和四槽复合 d CRT，只随 Λ=max(1,hS³/(UE)) 扩各整数平移；十六个零槽仍逐项、ℓ|n 用固定索引两槽，余费线性 Λ²。N₀(L/J₁)²Λ⁴≤A^.4280 时仍 −.0059225；不以带号单调性推任意低 η 或高 n。
+
+- [第一盒 clean 高 η 全四 active 的等平移整条 n](FirstBoxFactoredEllLowH1CleanLinkedCoherentLine.md)，`deef63a0` / `d86ba07d`：只在四真 a_i 全等的联动项以真整数 n=ℓ(T+d a) 得整光滑 ℓ。主 ℓ 以下用带原光滑 d 帽的 RH Möbius/Ramanujan 加总；保确切相位付真实 arch 差，单右素 ℓ 用非零 ν 返回真载体。J₁/L≥A^−.0006 的整光滑 n 线最紧 −.0054825；不要求 rough d，但不覆盖混合 a_i、任何零 digit 返项、一般高 n。条件为原 Dirichlet GRH。
