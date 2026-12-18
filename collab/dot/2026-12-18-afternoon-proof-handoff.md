@@ -356,3 +356,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [独立 switched 单位 m：几何整项的辅助 Möbius 真大尾](first-box-switched-m-unit-small-mobius.md)，`2a549cf8` / `fe566c9c`：原 16 项包含排除 m=0，真右共享素平方零先处理，再在各定标记下逆 κ，真实 d₀=(w,ag) 的整 η 同余迫 d₀|Z，仍是原 q_i/J_u 权和物理网格。故整个几何比较可只保 d≤A^.0008，误差 −.0008 或 −.009780；不是逐谱大尾的小性。
 
 - [独立截短 switched m 的全右全纯近真素积](first-box-switched-m-unit-near-product-holo.md)，`c81ab6a3` / `fddac9b5`：真小 d 下 g 在 R 页正交，保老辅助位，d 求和硬费 A^.0004。原 |pr−p′r′|≤D²/H 在真实四素组少一个 H，不限定 k,n；固定所有权后最坏 −.000380，软费 <.00019。普通不配对全纯仍有 +.172080，Maaß 亦不由此付。
+
+- [#478 真浅 B 的一升/双升相对层](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-raised-shallow-B.md)，`36464d5c` / `4a8a18e5`：同一 clean b_j=1 的真 J_B,Λ_B，谱前 e=1、d₁≤A^.000050，重新核原六/地址/相对均值。左真 D 表及实际 k 合列给一升本原 b_B∈[.061500,.074000] 最坏 −.001420，双升 [.006500,.074000] 最坏 −.0011075。真相对旧、p/t₂ 旧 W_p 交换与同一 Young 连续归一另付；不升 w=1 的真新及整浅区仍开，不迁移其他 b_j。
