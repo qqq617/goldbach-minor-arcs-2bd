@@ -864,3 +864,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 clean bounded-X 原恢复图 h-only 平方：** [共同基剩余类与独立零 resultant](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-lambda-matched.md)先在线性图付真 h=0，平方只 Cauchy h 并保全 ℓ；精确 Poisson 对满足两三次载体，双副本共有真 t₁,t₂，另计 −ψ(0) 与物理零载体。匹配 λ 与异 λ 但 R₀=0 两不交档均严格，最差本征指数 −36079/(8×10^6)。异 λ 且 R₀≠0 的整有号平均差仍开；不把之前的输入导子掩码搬进该平方。
 
 - **第一盒移动长列几何 Gram 三处全活跃中的真实有号共因子平均：** [非二次字符的实际补模平均](FirstBoxFactoredEllSampledComplementaryCharacterAverage.md)保持两列原单位，分解 `c=ℒ w s`，真本原 χ 满足 χ² 非主且 `w≤A^0.020`、原光滑 s 整倍档 `S₀≥A^0.060`。Dirichlet GRH 估 s 补模并原样保两个单位 Möbius，增长 log 测试经真同余间距积分留池化长列；相对 −.010。二次 χ、大 w、短 s、另行约化后的非单位区及全新谱仍开。
+
+- **第一盒独立真分解原纯物理项：** [同正量四分组重跑](2026-12-18-first-box-maximal-factorized-physical-active-head.md)先原中心 GRH 零数位，再在本样本同非负度量下付调制器的 harmonic 补项；含等 a、等 s 的原符号 IE，所引 #301/#440/#470 用同全局有界权。严格只余两个非零整数数位、两个真 active 格同列；v 处相位可用真 u_s,u_t 消 g,a,b，p 处不能一并消。一般有号项仍开。
