@@ -176,3 +176,5 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 - [第一盒全密非线性真中等内容](FirstBoxFactoredEllMarkedDualMiddleContent.md)，`b9fbdbe9` 与 `5cf6ae58`：.3810≤B≤.4752 平滑带的真 w∤Δ₀ 及全部单素 Möbius 纠正均付（包括中间 z=0／非单位）。w|Δ₀ 的准确 h=1 均值在短 j≤L A^−.0370 用真实无回绕平方和及复制后长矩形估计，最紧 −.000115；B≥A^.4714 时该模均值本就为空，故所有更大 B 已付。较低 B、较长 j 的真模均值和更低内容未估。
 
 - [primal-V 原完整 AP 在两个真级的低乘积窗口](first-box-primal-v-same-mark-original-ap-low-product.md)，`f9244d1d` 与 `30d93c08`：单轴单位 κ 先以真 Selberg 保平方自由或只升一素的整级，把积长度范的常项/长项分开，低 K／Y 真端点严格。双高端的原积比截止分别 A^−.153、A^−.040（最紧 −.001505），估的是这些真实低窗的整谱、在分谱前。原同步高积和普通无轴仍开。
+
+- [#478 交换图近普通余项的真交叉载体标记](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-cross-markers.md)，`af838869` 与 `f3eb9195`：先在 D 两素单位、λ≠0 图中，指定 r 或 p 整除原已固定非零载体以早读素数，再固定实际 u 类（包括真 u=0）。其余 t₂ 的三个标记早读 t₂ 并固定真 k 类；再用 (a,D)=1 处理大 gcd(D,k) 并保非零倍数无 +1。分别省 S^-1、G^-1、A^−τ；近普通全单位、无标记的带符号项仍开。
