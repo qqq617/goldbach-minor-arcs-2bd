@@ -236,3 +236,5 @@ Read sibling [59 complete six-prime origins and covariance axes](https://github.
 - [独立 switched-w 的 r/r′ 真对偶标记全并集](first-box-primal-v-same-mark-switched-w-r-marks.md)，`ab22722e` 与 `52a0bb18`：整标记先按右素因子拆局部 Ramanujan，再把原 κ 真逆 Poisson 回正 ν 物理窗；两次数字 Poisson 保互反真实平移，人工零数字另计，真零载体先读 w|A 再单列。单 r 最紧 −.027400、双 r −.227215。和旧 pp′ 交无非零三素筛入（真孔径）；真 r,p 两素交另付最紧 −.104235，可重跑单 p 全纯／连续 R-unit 范。余全单位及单 p Maaß；不估原 k 无轴。
 
 - [#478 ordinary 六中心的 exact 非主角色余项](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-six-center-unit-characters.md)，`4d9ce6fb` 与 `923938c5`：λ 顶一位均值恰是真 p/t₂|ν（共享 j 幂也成立），实权与辅助位无关。与真四地址中心配对，q|j 是仿射中心；q∤j 精确分原始单位非主核与秩一洞，按原 y 与 x−y 孔径另付真整数零、共享 j 及秩一。两仿射中心 × 两非主核的普通有号主量仍开。
+
+- [第一盒低内容 h=1 的全 j 小孔径窗](FirstBoxFactoredEllLowH1JointActiveSmallApertures.md)，`4e01469e` 与 `63d20984`：两旁观 bare 槽只共一个 t 真 Parseval；活跃列仍真 x，低 c 计真提升重数 1+U/C，c=±1 的零载体用真实 Schwartz 尾。条件 Dirichlet GRH，在 B=.2899–.2903，C/C*≤A^−.0460 或 U/A*≤A^−.0410 均付全 J₁，最紧 −.0055775／−.005615。三个都取主尺度的真长 j 及更低 B 仍开。
