@@ -362,3 +362,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [独立截短 switched 单位 m：全右导子的窄近积 Maaß](first-box-switched-m-unit-near-product-maass.md)，`d8135ce3` / `9762407a`：同一原 d≤A^.0008 几何比较，真 |pr−p′r′|≤D²/H^(33/20)。实际 g 范走同一组 d 的两种上界取 min，真小 k、短 n 的例外拱分别吸收，4,4,2 保固定好 A 的正二矩。奇偶、实及例外、全 k/n 在该更窄窗最坏 −.002454。普通不匹配仍开，非物理原 no-axis 或逐谱 d 大尾。
 
 - [第一盒 clean 高 η：合数 d 下，一/两零槽的恰两活动平移](FirstBoxFactoredEllLowH1CleanLinkedCompositeRestoredTwoAngle.md)，`7410a9cc` / `2d6775b2`：原 k 真平移与 τ 互反合并再对真全 ℓ 线 Poisson，保 s-active 除去的素测度配平，零载体 τ 只一单位类及真 IE (d,ν)/d；人工 ℓ=0 的分区卷积精确消失。J₁/L≥A^−.0550，整光滑 n，一零槽 −.0244725，两零槽 −.099445。一般三个活动异值与原四槽三四值不由此付，旧素 d 方法仍为独立结果。
+
+- [#478 真未升 w=1：新 j-Poisson ν 短区和真新素轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-unraised-short-nu.md)，`684dd6e5` / `c621734d`：同一带符 k 合列的两个正范取 min，保实际 ν≥1 幅和真缩短，左短 D/固定 A 在原 cusp 页分摊例外权。短帽 v≤.172+2min(b,.047)（b≤.050）及 v≤2σ+g+b−.074500（.050≤b≤.074）分别 −.001575、−.000820。独立新 ν 的 p/t₂ 单素轴用真 Steinberg 加缩短 −.0192875；不是原 n 轴。剩高 ν 双单位真新及整浅区。
