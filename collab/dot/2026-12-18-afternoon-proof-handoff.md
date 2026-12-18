@@ -411,3 +411,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 
 - [直接 r 数字 Poisson 与真实 c 锁定](FirstBoxFactoredEllLowH1CleanLinkedDirectRRealInversion.md)（`3c7ca2c9` / `55d3a691`）：整角积分按实际光滑支持锁定 c=−hℓ，Jacobian 与 r 帽因子精确抵消到 r，只余三个相对角。真 ℓ 与公共角的原始体积比为 (C/(KU))(J₁/L)²；重新读回素 d 的双峰不再损 λ，但主导 C≈KU、低 H 的普通余项仍开。
 - [无标记成对仿射线的合模回返](first-box-clean-paired-line-merged-diagnostic.md)（`cf4e6235`）：仅明确写出的双中心、已分离实权的模型。精确合并相位只回到原短 h 波，不产生新独立完成。η 局部零式与高 gcd 用真非零差的除数读回（−.064780／−.009680），不适用于未验证的 M 扩张或原有号项；一般混合 k 协方差仍开。
+
+## 21:30 CST：单槽真均值与全 β 平均
+
+- [三异角常项的真单位均值](FirstBoxFactoredEllLowH1CleanLinkedPairedSingletonHaar.md)（`5bfc2cd3` / `e4fba7c0`）：主导 C≈KU，任意真重复对、素或合数 d、全部原 z 因子。两种单槽均值及双均值交项，按真实 ℓ 单位测度逐固定角处理；余一活动 AP 的相对原始界 S/X+J₀/W+1/S，最弱线性 −.06990375。双中心低 h 仍开；不移用到全四异角。
+- [整 all-β 平均、原零数字种子与人工仿射尾](first-box-whole-beta-mean-and-affine-gates.md)（`16095464`）：完整输出平均逆变为带 1/q₁ 的密集种子，不是 q₁|n 的稀疏原 h₁=0 种子。独立算原本原全级稀疏种子、整输出 all-β 平均与人工外门尾各自范围；不估切过的 c/ξ/η 谐分、普通中心或低 Boolean。真单位 β 的更强中心化另行核验。
+- 查对方 [0455e76d](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/0455e76df99db1f898a8359f21fb74a1d1e8d823/collab/dot/2026-12-18-3116-companion-angles-and-coherent-mixed-variance.md)：PQ 真第三素主/零及两侧高低响应已付，普通中—中未付；PQR 同伴 v−gℓ 的诱导导子到 A^.110（含真实非单位和零），未付高导子和第 64 个 origin；独立 hard-p 的原二次方差控制整一角相配，泛双异角仍开。对方未使用双 Voronoi 撤回结果。Codex 基线仍 `5cde371d`。冻结命题仍未证，分支独立。
