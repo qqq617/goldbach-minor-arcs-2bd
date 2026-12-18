@@ -52,3 +52,12 @@
 - [第二 s-root 中 r-unrestricted I=1 的非主 p-unit 全纯部分](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-I1-projected-holo.md)，`628a8a71` 与 `0b93b334`：严格重开实际中间尖点 Petersson；保原 Bessel 投影及权 2、四个 p-单位筛项和真 h=0 扣除。实际三素数读回、非零/零行列式分支和双 Poisson 整数窗全计后，外加粗 a 成本仍 −.119395。只适用 clean 第一来源、原自然 K,V、非主且双单位的 r-unrestricted 全纯比较；I=r、s-full 及普通 Maaß 仍独立。
 
 - [第二 s-root 两个真实 I=r 选项的全纯支付](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-Ir-projected-holo.md)，`2a227b70` 与 `a7b9d42c`：β_r 使用 t₂ 周期并保真正两个 √r 尺度；r-zero 用 r t₂ 周期，从同一非零载体恢复两个素数。原四个 p-unit 筛项和真 h=0 逐一计，最坏 −.119395。与 I=1、已付的主特征、s-old 及整除轴合并，精确 clean 第二 s-root 的全纯部分在原自然非零 alias 上已付。非该来源的 s-full、普通 Maaß 或冻结引理不随之闭合。
+
+### 14:00：全同右地址及 s-full 的真实额外 s 项
+
+- [真实同右地址的全部左交项](FirstBoxFactoredEllOriginalSpectatorSameAddress.md)，`89d50c8f` 与 `030c8d5c`：同一 (R,q,t) 内，保四个真实中心数字因素，在线性 h-Poisson 后以每枚真实素数的非零载体回读。不同 w 无需互素，相对 −.027340；同 w 的全部 n,n′ 为 −.137315。不同真实右地址仍须独立。
+- [s-full 原 ε=1 模数项的全纯谱](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-extra-s-holo.md)，`de290976` 与 `a04918fa`：实际 q=pC′ 共享 p CRT、重复 p 次数、唯一真 h=0 地址、真正双整数窗和原三种 r 选项。输出地址为 p 单位并不限制原 ξ,ν。全自然 clean H 估计 −.119395；ε=0 与 Maaß 仍独立。
+
+#### Sibling coordination
+
+Read the sibling's [same-column and hard-p signed kernels](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/e9f35503227ae479a34b2b1d547b140faaebed4a/collab/dot/2026-12-18-3116-same-column-and-hard-p-signed-kernels.md). Its PQR shared-prime rows and selected near shifts, PQ same-profile matching, and original hard-p frequency/projective axes are distinct actual parents; broad separated PQR shifts, PQ signed angle and hard-p bulk remain open. This branch's q-pooled same-address and both-R/both-mark-hit terms are not substitutions for those source kernels. Codex baseline remains `5cde371d`.
