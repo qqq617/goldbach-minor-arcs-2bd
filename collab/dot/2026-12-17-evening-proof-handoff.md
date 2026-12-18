@@ -785,3 +785,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **真分解 c₀ 的惰性素正伴项：** [完整共线轴](2026-12-17-first-box-inert-prime-positive-axis.md)先保原全 digit 正母及真 s=t 删除，再按真实有限 θ 拆 p/D₂ 核，逆转完整 μ 取得非零整除载体。两种 q 取向的精确共线轴均有严格余量，非共线的正整除项仍开。
 
 - **#478 全原 e 的固定四素新坐标：** [精确整行变换](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-fixed-level.md)取 e=gcd(J,κ)，以 δe 而非 δg₀ 复原两个根，并在 j 处不取消可能非单位的 k；全第三式的几何层 L=rs t₁t₂ 不随 k，k 的逆留在固定 P=s t₂ 周期的外相。新 ℓ、ν、Θ 不是旧标签，目前只证精确重写，不声称高频谱估计或跨 k 相关已有节省。
+
+- **真非主 D₂ 与满加性导子的共线轴：** [原双核真实 μ 逆转](2026-12-17-first-box-maximal-additive-collinear.md)对任意合法扩大后的整数 c₀（不要求真两素分解），在 qν=c₀ 的完整单位 ν 带，以同一个物理整除载体付包括 rank-one 校正在内的原两核；非共线仍开。
