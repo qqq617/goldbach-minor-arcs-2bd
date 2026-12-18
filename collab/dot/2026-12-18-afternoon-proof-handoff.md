@@ -346,3 +346,7 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [独立 switched 真单位 m：全右素导子的全纯低乘积](first-box-switched-m-unit-holo-low-product.md)，`8578ea04` / `bc226065`：保真实同号测试，weight 2 的 J₁ 只取一幂 Z，真实辅助旧位缩短不换 dyad。Y≥D² 的 xy≤A^−.188 或 Y≤D² 的 x√(y/H)≤A^−.188 最坏 −.001490。全纯大乘积、偶 Maaß、奇谱更大 n 与原 no-axis 均仍开。
 
 - [#478 clean 原第二谱小 B：真左列例外半径](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-exceptional-left-radius.md)，`0513c44a` / `9ff6ff4e`：只续 `7c908152` 的实际第二谱测试（不是新相对层），∞ 真短 m/b′ 在 Drappeau 取 Y_L≈N/(M/b′)，固定好 A 的 Pascadi 半径 Y_A≈N²/A。弱 K 留 z=log_A(K/S²) 和真实外权；全新例外的 .074≤−log_A B≤.081 最坏 −.002520。与已有更深、实谱、旧/连续和全纯合起来，该 clean 已恢复比较付至 B≤A^−.074；一般 B 与相对简单赋值层不由此付。
+
+#### 20:00 coordination
+
+Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-source row kernel](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/7806f91e2e7c94279578718b303f7606f8141077/collab/dot/2026-12-18-3116-cyclic-arcs-semiprime-frames-and-even-law.md). Their fixed-input PQ arc is nearly full in power but not the whole cycle; separate even exceptional-count is not fixed A. PQR retains both original sampling densities and cuts low singular/high finite directions without estimating the actual high component, still 63/64. Their fixed-A first-box row splits three degenerate blocks and a p-constant projection, leaving the signed cross-prime quotient. Distinct source comparisons; no import. Codex baseline unchanged at `5cde371d`.
