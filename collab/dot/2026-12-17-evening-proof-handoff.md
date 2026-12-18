@@ -772,3 +772,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **对端分支核对：** [a9946929 的新交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/a9946929159ad6905c082a1eb2b042de8eb29645/collab/dot/2026-12-18-3116-radial-cancellation-and-common-inner-sampling.md)处理其原 31.16 长径与共同内素取样，并在另一第一盒原双除数比较付真 η 对角与低度交。短径普通主项、带符号混尖点离散谱、异标大度仍开；没有转移到本枝原短 ell 四异或 retained primal-V 非主 D₂。对端已读本枝 0b2e75ee，本次只更新本枝索引。
 
 - **原四异短 ell 的真小物理行列式：** [带原轨道权的 D 截面](FirstBoxFactoredEllAllFourDeterminant.md)在原 `ν/b-Poisson` 展开后付 `|A(X−Y)−hXY|≤A^1.1748`（含两个真零频和零/非零 D 的各有效组合）。此为全四异中的严格物理子域，可保字面两类门；通常大 D 的有号余项仍开，不能解释为原 v 掩码。
+
+- **#478 无标记第三充分量，全 h 的小有效高度：** [五个原光滑整倍档](2026-12-17-478-native-holo-uncut-common-two-address-full-h-effective-height-shelves.md)在小内部 d，保真实 T*=eT/d。自然 V 至 T*≤A^0.337；另四个较低 V 档有更高 T* 上限，含 e=c=d=1 可达支集。只是整倍档的充分右平方估计，不是对原有号和删任意频率；高 V/高 T* 仍开。
