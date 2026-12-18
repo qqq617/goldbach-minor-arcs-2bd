@@ -301,3 +301,7 @@ Read sibling [physical residues and Farey differences](https://github.com/qqq617
 #### 19:00 coordination
 
 Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/27f314c6bb507d54c3f76027cb946695e0f32182/collab/dot/2026-12-18-3116-dual-clock-sampling-and-farey-operator.md). PQR signed sample pays high multiplicities and a wider odd-step family, not ordinary signed low multiplicity or the 64th origin; PQ pays high gcd on actual adjacent samples, not dense small gcd. The fixed-A Farey operator only helps controlled-norm matrices or sparse peak families with genuine capacity, not unrestricted dense covariance. These are peer results, not imported here. Codex baseline remains `5cde371d`.
+
+- [独立 switched 真 p 标记线性式：固定 Hecke 指标二次矩插值](first-box-single-p-c-nu-fixed-index-interpolation.md)，`975eed93` 与 `b42a96cf`：同一正谐谱测度，原好指标的二次矩与 θ 点态插值成 θ/2 四次矩；保辅助真升水平、实际 ξ 除数缩短/λ 乘积、真 p 的 L 不交、Bessel 小拱/例外谱。原 +.010705 余项现得 −.0345625。原全表先恢复的 p|ν、p|w 与 a∤w 另付；与准确前置主/谐拆分及两个具名主投影合回，**独立整个具名 p|m（交换真两端得 p′|m）**严格。不是一般单位 m、物理原轴或冻结命题的结论。
+
+- [第一盒低 h=1：本原 a₀-Poisson 真零 lift](FirstBoxFactoredEllLowH1ZeroA0PoissonLift.md)，`c071468f` 与 `dc212094`：先全付三个原均值的修正才选 j₀=0；保 r∤c 和真实 x 模，η=rη₁ 后拆活动左列，本原字符大筛与逐真实 c 正范合算 D 相同/不同纤维。在全 J 和 .216≤log_A F₀≤.270，最坏 −.005495、−.079310（条件 Dirichlet GRH）。j₀≠0 及更高诱导谱仍开，不与旧谱差掩码互推。
