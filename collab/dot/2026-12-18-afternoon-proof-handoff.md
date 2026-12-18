@@ -382,3 +382,7 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [#478 真未升全纯：实际 ν 帽与小 Bessel 再增益](478-relative-unraised-holo-actual-nu.md)，`1de9a10d` / `d6db5bf7`：原签号仅同号，权重 Γ 保真实 d₁-old 的 √γ 和真短 ν，先得 v≤2σ+g−.0114+2b 或 b≥.0059。再直接用原 X₁ 的小拱和 weight 2 的真 J₁ 一幂（更高阶阶乘衰减），推进至 v≤2σ+g−.0065+2b 或 b≥.0035 的全真帽，最坏分别 −.001070、−.001345。仅 w=1 此真新全纯，不填普通最顶 ν、Maaß 或其他 clean 比较。
 
 - [第一盒 clean 高 η 原一个零槽的整 n（素 d）](FirstBoxFactoredEllLowH1CleanLinkedRestoredPhysicalQPrimeD.md)，`41fdc68e` / `daa43ea0`：不切角等式地保原整父，真 Q 峰 Z=QZ₁ 后原 v,y 形成三 digit 媒介能量，两真 prim χ 大筛在同一素 d 上，用 GRH 真平滑非零 ν 与完整 Gauss 归一；主 χ、d|y、角差及零载体各另付。在 J₁/L≥A^−.0100 原整一零槽最坏 −.0086175；真实三异值可减已有 matching whole lower 角项，在同一更窄 .0006 中隔离。合数 d 和一般第一盒尚无此结论。
+
+- [#478 真未升层的左 D 非本原加法分量](478-relative-unraised-left-additive-nonprimitive.md)，`9f261f0e` / `4a79d573`：原 D=εTh+Qa 的真 h comb 取 r|z 或 p|z 的 Fourier 分量并精确交集，降模真周期能量；下传时未假设分量 D 在 Q 单位。全四真素新层，左 sqrt M 抵消原 J_B，相应真实 ν 高低档 Maaß 最坏 −.0000725／−.0173475（同号全纯更强）。剩 r,p 都本原的高 ν 符号，未扩其他层。
+
+- [独立几何小 d switched 单位 m：全右导子两奇偶 Maaß 回代](first-box-switched-m-unit-maass-double-voronoi.md)，`cc1f26fa` / `f6faad84`：实际逆谱测试乘两真 Hankel，保解析偶函数与原 v 导数，先全重建前向两角 Kuznetsov，含完整 old Boolean 与 level-one 连续在每个真实 t 的代数消除；复轮廓窄线只估最后大 c，零 ξ 列实际 floor。真实高低所有 k,n 含例外、两奇偶，主 −.382240、floor −.274580、对角 −.192160。只对真几何截短后的全右 Maaß，不是逐谱丢 d 尾或原 no-axis。并在原全纯札记 `eba683bc` 显式修订大 X 的孤立零 Poisson 已归入原 floor（指数不变）。在完整父的终端合并仍须逐项核对。
