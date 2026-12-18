@@ -793,3 +793,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **真非主 D₂ 满加性导子的完整 rank-one 校正：** [原真逆转的首位置记录](2026-12-17-first-box-maximal-additive-rank-one.md)用两种 p|ℓ / p∤ℓ 的真实权分别付额外 p，再由另一真素的非零载体控制全部实际商，含非共线。此 rank-one 校正整体已付；完整 S_c 核的通常非共线余项仍开。
 
 - **#478 新固定层的真实 p-old 高带宽部分：** [对侧原素的两提升](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-opposite-p-old.md)在指定 `p∈{r,t₁}`、右 ν 为 p-单位且新 Θ 无标记时，两个端点正好取旧提升逆 Gram 的非对角。配原共同 k 平均，在自然 V/T* 和真实原始 T≲S³、全 h 得严格余量；保真低层旧/连续/例外与有号测试。未估 p-new、ν 的 p-非单位、同侧素，也不可将两个 p-old 重叠相加。
+
+- **#478 新固定层四条实际 ν 非单位轴：** [全四素 ν 轴](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-nu-axes.md)在自然 V/T*、真实 raw T≲S³、无标 Θ、全 h，实际倒数频率间距付 p∣ν；准确输送 p-old 与 p-new 谱，按首个真素分割避免重计。其余全单位 ν 的 p-new 主项、ν=0、Θ 标记和新图之外的原高频余项未由此自动解决。
