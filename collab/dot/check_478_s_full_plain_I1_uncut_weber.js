@@ -162,3 +162,69 @@ for(let P of [35,77,143,323]) for(let a of [1,2,3,4,5]) {
 console.log({fixed_a_right_periods:pool});
 
 }
+
+{
+ // Link the actual raw congruence signs, Fourier convention and positive switched Kl.
+ const as=(x,s)=>{if(!x)throw Error(s)};
+ const md=(a,b)=>((a%b)+b)%b;
+ const gd=(a,b)=>b?gd(b,a%b):Math.abs(a);
+ const I=(a,m)=>{if(m===1)return 0;let s=0,t=1,b=m;a=md(a,m);while(a){let q=Math.floor(b/a);[b,a]=[a,b-q*a];[s,t]=[t,s-q*t];}as(b===1,"unit");return md(s,m);};
+ const crt=(a,q,b,s)=>q*md((b-a)*I(q,s),s)+a;
+ function gauss(b,q,H,theta) {
+   let direct=[0,0],good=0,bad=0;
+   for(let n=-30;n<=30;n++){
+    const weight=Math.exp(-Math.PI*(n/H)**2), angle=2*Math.PI*n*(theta/H+b/q);
+    direct[0]+=weight*Math.cos(angle);direct[1]+=weight*Math.sin(angle);
+   }
+   for(let v=-30;v<=30;v++) {
+     let j=md(b,q)+q*v;
+     good+=H*Math.exp(-Math.PI*(theta+H*j/q)**2);
+     bad+=H*Math.exp(-Math.PI*(theta-H*j/q)**2);
+   }
+   as(Math.abs(direct[0]-good)<1e-10&&Math.abs(direct[1])<1e-10,"positive raw congruence has positive real Fourier phase");
+   return Math.abs(good-bad)>1e-5;
+ }
+ let raw=0,sensitive=0,sw=0,both=new Set(),epses=new Set();
+ for(let [r,p,t1,t2] of [[5,7,11,13],[7,5,13,11]])for(let a0 of [1,p,2])for(let k of [-3,-2,-1,1,2,3]) {
+   const A=38,Q=r*p,T=t1*t2,N=Q*T,R=r*t2,R0=r*t1,P=p*t2,C1=a0*t1,q=p*C1;
+   if(gd(q,R)!==1||gd(k,A*Q*T)!==1)continue;
+   for(let x of [1,3,q-1])if(gd(x,q)===1)for(let z of [-2,-1,1,3])if(gd(z,Q)===1) {
+     const jr=md(C1*I(z,Q)+r*md(A*I(R,q)*I(x,q),q),r*q);
+     const lr=md(t2*x-C1*I(k,P),t2*q);
+     as(md(jr-C1*I(z,Q)-r*A*I(R,q)*I(x,q),r*q)===0,"literal combined xi phase");
+     as(md(lr-t2*x+C1*I(k,P),t2*q)===0,"literal consumed nu/k phase");
+     if(gauss(jr,r*q,1.71,.291))sensitive++;
+     if(gauss(lr,t2*q,2.31,.432))sensitive++;
+     raw++;
+     for(let u of [-1,0,1])for(let v of [-1,0,1]){
+      const j=jr+u*r*q,l=lr+v*t2*q,D=(j*l-A)/C1;
+      as(Number.isInteger(D),"original determinant");
+      if(!j)continue;
+      let d0=gd(j,D),J=j/d0,D0=D/d0,A1=A/d0,L=J+k*D0;
+      if(gd(J,R0)!==1||gd(L,P)!==1)continue;
+      const C0=md(-A1*I(D0,Math.abs(J)),Math.abs(J)), l0=(A1+D0*C0)/J;
+      let alpha=0,b=1;
+      for(let [prime,slope,offset] of [[r,J,C0],[t1,J,C0],[p,L,C0+k*l0],[t2,L,C0+k*l0]]){
+       alpha=crt(alpha,b,md(-offset*I(slope,prime),prime),prime);b*=prime;
+      }
+      const Cs=C0+J*alpha;as(md(Cs,R0)===0,"both exact neutral gates");
+      const res=Cs/R0,si=Math.sign(J),modg=Math.abs(J)*P;
+      let js=1,jc=J;for(let g=gd(jc,k);g>1;g=gd(jc,k)){js*=g;jc/=g;}
+      for(let eps of [-1,1])for(let hh of [-2,-1,1,2]){
+       const m0=md(-T*hh*I(d0,Q),Q);
+       for(let m of [m0-Q,m0,m0+Q])if(gd(m,N)===1&&-eps*m>0){
+        // Same-sign raw real phases contribute +epsilon nu+ D0 at the D0 comb.
+        const vm=3, mSw=-eps*m, modc=Math.abs(jc)*P;
+        const ysw=crt(md(eps*si*D0,js),js,md(eps*si*(D0+J*I(k,modc)),modc),modc);
+        const rawPhase=si*(m*res+eps*vm*D0);
+        const switchPhase=vm*ysw+A1*mSw*I(R0*ysw,modg)-Math.abs(J)*eps*vm*I(k,P);
+        as(md(rawPhase-switchPhase,modg)===0,"raw plus sign -> switched positive pair and negative epsilon right k");
+        sw++;epses.add(eps);both.add(si);
+       }
+      }
+     }
+   }
+ }
+ as(sensitive>0&&epses.size===2&&both.size===2&&sw>0,"tests distinguish sign and cover both orientations");
+ console.log({literal_raw_phase_pairs:raw,gaussian_wrong_sign_detected:sensitive,raw_to_positive_switched:sw});
+}
