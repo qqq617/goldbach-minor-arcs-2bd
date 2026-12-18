@@ -307,3 +307,6 @@ Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://githu
 - [第一盒低 h=1：本原 a₀-Poisson 真零 lift](FirstBoxFactoredEllLowH1ZeroA0PoissonLift.md)，`c071468f` 与 `dc212094`：先全付三个原均值的修正才选 j₀=0；保 r∤c 和真实 x 模，η=rη₁ 后拆活动左列，本原字符大筛与逐真实 c 正范合算 D 相同/不同纤维。在全 J 和 .216≤log_A F₀≤.270，最坏 −.005495、−.079310（条件 Dirichlet GRH）。j₀≠0 及更高诱导谱仍开，不与旧谱差掩码互推。
 
 - [独立 switched w：真非单位 m 完整并式](first-box-switched-all-right-nonunit-join.md)，`f41b598b`：同一原 w-unit 线性式先独立付真实零，再严格合四单标和六真二素交（含四交叉），三素及以上仅原真 Schwartz 尾。故此比较的整个非单位 m 已付；剩真正单位 m，另一归一式不是估计，原 no-axis 与冻结命题也仍开。
+
+- [原低 h=1 的全本原除数 Ramanujan 恒等式](FirstBoxFactoredEllLowH1AllDivisorRamanujan.md)，`67525af9`：全 lift 行才允许补入原本空的高 h，h-独立真 Fourier 帽乘 c_|c|(𝔅)；整实 Poisson 的均匀常数在主窗口恰零，剪 j₀ 后不沿用。仅结构。
+- [原低 h=1 的整块大本原 Möbius 除数](FirstBoxFactoredEllLowH1LargePrimitiveMobius.md)，`cc3f57d6` / `4e9e0098`：全 lift 前先付本原除数 h≥A^.0230，保真实 c=h c₁、真实 x，非本原正范仅需 c₁ 不整除 x₁；在 |c|>2|a₀| 帽，缩 U,C 给每 h 原有两个范的平方标尺 h^-2，先求和再开方，最坏 −.0055775（条件 Dirichlet GRH）。其截成任何 j₀ 片不由本结论付，小 h 非零 lift 仍开。
