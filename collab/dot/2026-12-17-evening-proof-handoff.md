@@ -774,3 +774,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **原四异短 ell 的真小物理行列式：** [带原轨道权的 D 截面](FirstBoxFactoredEllAllFourDeterminant.md)在原 `ν/b-Poisson` 展开后付 `|A(X−Y)−hXY|≤A^1.1748`（含两个真零频和零/非零 D 的各有效组合）。此为全四异中的严格物理子域，可保字面两类门；通常大 D 的有号余项仍开，不能解释为原 v 掩码。
 
 - **#478 无标记第三充分量，全 h 的小有效高度：** [五个原光滑整倍档](2026-12-17-478-native-holo-uncut-common-two-address-full-h-effective-height-shelves.md)在小内部 d，保真实 T*=eT/d。自然 V 至 T*≤A^0.337；另四个较低 V 档有更高 T* 上限，含 e=c=d=1 可达支集。只是整倍档的充分右平方估计，不是对原有号和删任意频率；高 V/高 T* 仍开。
+
+- **独立非主 D₂，先完成 D₁：** [小加性导子](2026-12-17-first-box-nonprincipal-right-additive-conductor.md)用 CRT 后真正中心化的 D₂ 核，整数 ν=0 精确为零；在原全 ν 带宽付 c₀ 加性导子≤A^0.109。较短非零整数带另有真实 T/N 比例，不加虚假端点；大加性导子仍开，不是之前乘法导子的叠加。
