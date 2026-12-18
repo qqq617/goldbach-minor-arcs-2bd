@@ -10,7 +10,7 @@ function iv(a,m){
 }
 const primes=[[13,17,19,23],[17,19,23,29],[19,23,13,17]].map(x=>x.map(BigInt));
 const coats=[[1,1,1,1],[2,3,9,5],[4,5,25,7],[3,4,2,7],[3,7,14,83],[5,2,32,37],[7,11,11,31],[4,243,81,3]].map(x=>x.map(BigInt));
-let cases=0,p2=0,t22=0,both=0,shared=0,jsA=0,right0=0,neg=0,pAxis=0,tAxis=0,kTwoAxis=0;
+let cases=0,p2=0,t22=0,both=0,shared=0,jsA=0,right0=0,neg=0,pAxis=0,tAxis=0,kTwoAxis=0,pDnotJ=0;
 for(const [r,p,t1,t2] of primes)for(const [a,d,d0,App] of coats){
  const Q=r*p,T=t1*t2,P=p*t2,R=r*t1,A=d*d0*App;
  assert(gc(A*a,Q*T)===1n&&gc(a,A)===1n,"invalid test leaf");
@@ -46,7 +46,10 @@ for(const [r,p,t1,t2] of primes)for(const [a,d,d0,App] of coats){
      if(la===0n){assert(j===1n,"lambda zero at j different from 1");++right0;}
      assert((U*L+d*App*k)%(j*p)===0n && F%p===0n,"lost jp lift at actual h phase");
      assert(md(k*x-L,c)===0n,"actual kx equals shifted L mod c");
-     if(j%p===0n) {
+     assert(j%p!==0n||D%p===0n,"p|j must imply p|D");
+     assert((D%t2===0n)===(j%t2===0n),"true t2 D/j equivalence");
+     if(D%p===0n) {
+       if(j%p!==0n)++pDnotJ;
        assert(gc(d0*L,p)===1n&&md(u-d*C*iv(d0*L,p),p)===0n,"actual u endpoint");
        ++pAxis;
      } else if(j%t2===0n) {
@@ -70,5 +73,5 @@ for(const [r,p,t1,t2] of primes)for(const [a,d,d0,App] of coats){
 }
 assert(p2&&t22&&both&&shared&&jsA&&right0&&neg,"missing profile");
 
-assert(pAxis>0&&tAxis>0&&kTwoAxis>0,"missing ordered axis");
-console.log({cases,pAxis,tAxis,kTwoAxis,p2,t22,both,shared,jsA,right0,neg});
+assert(pAxis>0&&pDnotJ>0&&tAxis>0&&kTwoAxis>0,"missing ordered axis");
+console.log({cases,pAxis,pDnotJ,tAxis,kTwoAxis,p2,t22,both,shared,jsA,right0,neg});
