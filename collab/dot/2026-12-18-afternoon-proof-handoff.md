@@ -178,3 +178,5 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 - [primal-V 原完整 AP 在两个真级的低乘积窗口](first-box-primal-v-same-mark-original-ap-low-product.md)，`f9244d1d` 与 `30d93c08`：单轴单位 κ 先以真 Selberg 保平方自由或只升一素的整级，把积长度范的常项/长项分开，低 K／Y 真端点严格。双高端的原积比截止分别 A^−.153、A^−.040（最紧 −.001505），估的是这些真实低窗的整谱、在分谱前。原同步高积和普通无轴仍开。
 
 - [#478 交换图近普通余项的真交叉载体标记](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-cross-markers.md)，`af838869` 与 `f3eb9195`：先在 D 两素单位、λ≠0 图中，指定 r 或 p 整除原已固定非零载体以早读素数，再固定实际 u 类（包括真 u=0）。其余 t₂ 的三个标记早读 t₂ 并固定真 k 类；再用 (a,D)=1 处理大 gcd(D,k) 并保非零倍数无 +1。分别省 S^-1、G^-1、A^−τ；近普通全单位、无标记的带符号项仍开。
+
+- [primal-V 完整 AP 的真选择器均值与一次分歧素分母](first-box-primal-v-same-mark-original-ap-once-ramified-voronoi.md)，`a15e0f06` 与 `8e80b055`：在实际方自由/一素升层各自高积内，用早期 κ 单位容斥及真实原选择器均值，然后整付两恢复数字轴，按实际短 n₀ 与 W*=L′/s 做真正一次分歧素分母、另计原 t=0。原 η-free 真尺度，最紧均值 −.001515625；s²|L′ 的 s 不是精确 Atkin–Lehner 除子，明确未估。一般合数全单位 t 与无轴仍开。
