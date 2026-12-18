@@ -872,3 +872,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒移动长列全活跃的两类真 hybrid 档：** [Hecke 实际除数重池化和补中心分算](FirstBoxFactoredEllSampledMovingGramHybrids.md)在原几何两输入均单位、三素局部均活跃的同号 Maaß 平方内，所有补档的全局二次字符、以及独立整光滑 `W/S₀≤A^−.004` 字符档，给相对原主项充分靶的正 Cauchy 分项上界 −.0174、−.0055825。实际 qD_X 保真大素与数位，合成中心另走短 r/r²，不能当真 q。对各几何分量先求绝对上界后才进正平方总上界。非单位区、一般非二次大比、全新及全纯均未估。
 
 - **#478 clean bounded-X 改把真实 u 和 t₂ 同放在 h-Cauchy 内：** [独立 u 的条件中心、真大 gcd 与零载体](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-u-inside.md)，保持两副原 `1/U²` 及各自 t₂。共同 r 根条件 s 中心仍精确；大公共因子 `(u₁,u₂)≥A^0.150`、整个 u₁=u₂、全部 Δ=0（包括 A 非单位）及 Δ≠0 时任一 Mᵢ=0 都严格。最差平方根指数 −4690/(4×10^6)。真不同 u、小 gcd、三载体皆非零的中心有号项仍开；是独立比较，不把旧 u 相同或 Hecke 投影作估计。
+
+- **第一盒移动长列全活跃、全局二次、长真补导子：** [包括非单位输入的全 Gauss](FirstBoxFactoredEllSampledWideQuadraticNonunit.md)在每个原光滑 W≥A^.084 档估整个二次分量（不能预删随 w 变的非单位）；原同号输入的负整数给 nonprincipal Kronecker，奇部不固定 mod 4，真实 2-part、φ 重叠、合成中心及交核均保留。相对 −.00558。合先前干净二次时只用较小 W 以免重叠；较窄非单位二次、通常非二次和全新仍开。
+
+- **第一盒独立活跃纯物理头两个缩小：** [同一原低 G 壳](2026-12-18-first-box-maximal-factorized-physical-active-low-g.md)保持 #441 最后才支出的 G 因子，可付整壳 G≤(F/P)A^−.013；[实际 R 导子的真大损失](2026-12-18-first-box-maximal-factorized-active-R-conductor.md)在原 `(R,AgJ)≥A^.324` 用 Möbius 后等余数正平方及精确合数进程完成，最差 −.002355。同 h 物理比较，不移到旧的 gcd(c,s−t) 或任意有号掩码。高 G 且无真大 R-gcd 的原双 active 有号项仍开。
