@@ -1,0 +1,54 @@
+# Assembly of the fixed-a primal-V comparison for the remaining #531 first-box cell
+
+**Scope.** This joins the switched-w comparator to its **own original positive parent**. It does not estimate an isolated original physical \(k_{\rm d}\)-unit signed table, the older unequal-amplifier \(\mathcal W\), native J, #478, or the frozen theorem. The analytic ingredients are the cited written proofs, not Lean proofs of the asymptotic estimate.
+
+## 1. The original first-box cell and the actual first variance
+
+In pinned [531](1)–(2), the only original first-box term not already paid by that reduction is \(\mathcal T_{56}^{\circ}\): the original right \(b=DV\) with two genuine primes \(D,V\), original \(e=jP_{\rm old}\), and original representative conditions (1) retained *without moving any integer endpoint*. Use \(U=XY,\ l=Ve,\ m=ZT,\ t_{\rm right}=D\), as in [same mark] §1 and [two factors] §1. This covers the entire remaining cell, including \(T\) split or unsplit; the first \(m\)-factor is permitted its actual bounded divisor/log weight before its positive smooth enlargement, with its original product-window and unit conditions. The letter \(P\) below is the **new amplifier scale** \(A^{.018}\), not the original prime in \(e=jP_{\rm old}\).
+
+Choose **one** actual prime \(a\in(P,2P]\), \(a\nmid A\), before the first variance, as in [same mark] §1; its existence follows, e.g., from the prime number theorem and the divisor bound for \(A\). Since \(t_{\rm right}\asymp D\) is a true larger prime, the lift does not lose any right terms to \(t_{\rm right}=a\). The first lift costs \(O(P)\), not 1. With \(N=XY,\ B=EV_0,\ E,V_0\) the genuine \(e,V\) scales, \(M\) the \(m\)-scale, \(F=N/B,\ C=ND,\ H=BD^2/M\), the target for the first variance is \({\cal D}_0/P\), \({\cal D}_0=C^2/H=MN^2/B\). The Cauchy measure on the original \(e,V,m\) variables is \(\ll_*BM\); there is no identification of or smoothing over signed unequal amplifiers.
+
+All pre-offzero terms are rerun at fixed \(a\) by [same mark] §1 and [two factors] §1: exact complete periods, double/mixed centers, actual equal left products/large \(\delta\), with divisor-bounded factorizations of \(k=aeV\). In the nonzero incomplete mixed part the right factor is an actual prime, so the old primitive \(q_1\) is **literally 1** in both orientations. With \(e\) fixed, the exact \(V\)-progression completion has prefactor \(V_0/(b_0 Ut')\) and its true inverse length \(b_0Ut'/V_0>1\); nothing uses the larger \(EV_0\) in that length. Summing \(e\) afterward costs the genuine \(E\), leaving \(\ll_*ED\sqrt{ND}/M\), worst \(-.022260\) at the actual first-variance normalization. All support and real log modes here are the original [531] windows. Only \(\delta=1\) for unequal true right primes reaches the proof below.
+
+## 2. Which nonnegative quantity is being bounded
+
+After [440](12) the two actual left products \(v,w\) are held outside the **new** Cauchy, along with \(g,e,V\); \(u=eV,\ v-w=a u g\). At their actual positions \((v,w)=1\), so in particular \((v,u)=(w,ag)=1\). For a fixed \(a,G\) the true sample mass is \(\ll_*NEV_0G=NBG\ll_*N^2/P\). The factorization multiplicity of \(u=eV\) at a prescribed \((u,v,w,g)\), and of the actual products \(v,w\), is divisor-level. This applies before any signed covariance is expanded, not to an \(\eta\)-piece.
+
+The exact sufficient squared quantity \(\mathcal W_{\rm alt}\) and its relation to the upstream offzero term are [same mark](1):
+\[
+ \mathcal X_{a,G}\ll_* H^{-1}\sqrt{(N^2/P)\mathcal W_{\rm alt}},
+ \qquad
+ \mathcal W_{\rm alt}\ll_* (N^2D^4/P) A^{-\eta_0}.
+\]
+By [two factors] §2 the original signed endpoint/product/log modes are the same on the two right columns at fixed outer \((e,V,g,v,w)\); after their common integral separation they are bounded **outside** this same nonnegative square. The literal full AP centered \(y\)-wave is [AP complete](1), with the true \(\psi(ay/M_1)\), \(M_1=PM\). Its derivation drops only arbitrary-power Fourier aliases on the original sample. Thus the **whole** square can be enlarged positively to smooth integer \(u\sim B,v,w\sim N,g\sim G\) retaining \(v-w=aug,\ (v,u)=(w,ag)=1\), with the same inner centered wave and true right primes. The \((w,ag)=1\) gate can stay without losing any true sample by the preceding equality. A possible common prime of \(A,u\) is allowed; the AP uses \(v^{-1}\bmod u\), not \(A^{-1}\). Only now expand the square and pay the absolute zero/equality/own/crossed right gates as in [switched], §1. That proof is a rerun from the whole positive [AP complete] §1, not an assertion about the signed column in [AP complete] §2 or about an original \(k_{\rm d}\) selector. Reflection covers the other true \(v,w\)-orientation with conjugate signs and original right weights.
+
+On the remaining signed switched table the **literal** indices are \(m\) dual to \(u\) at fixed \(w\), and \(n=h_1q_2-h_2q_1\), \(q_1=pr,q_2=p'r'\). The four primes are distinct, \(A,n\) are units at them, \(u\) need not be. The \(u\)-Poisson identity [switched](2) has exterior \(B/(Rw)\), additive \(e_R(-m\overline{ag})\) and \(S_{Rw}(m,An\bar S)\), \(R=rr',S=pp'\); its \(w\)-gate at this point is \((w,agRS)=1\). This is the common comparison for the next exact join.
+
+## 3. Exact remaining accounting, in order
+
+1. [Nonunit join] removes the literal \(m=0\), the four single right-prime divisibility terms, the full six two-prime intersections, and all nonzero triple/quadruple intersections by the actual \(m\) aperture. This is finite inclusion–exclusion on the **retained** signed formula [switched](2), not termwise positivity. In particular the single-\(p\) full spectral input with its reconstructed \(a|w\) and \(p|\nu\) corrections is the terminal [single mark] proof on this same formula. One then retains exactly \((m,RS)=1\).
+2. [Smooth unit] changes the preceding **whole unit piece** at strict error, first extending \(w\) at \(R\) with the actual full inverse and same unit inclusion–exclusion, then exactly replacing \(S_{Rw}(m,A n\bar S)\) by \(S_{RSw}(Sm,A n)\). Added \(w\)-rows sharing \(S\) cancel at the true prime powers. This gives exterior \(BS/(RSw)\), with only \((w,ag)=1\) and the actual smooth \(w\) dyad; no original arithmetic sign or digit support is altered.
+3. Represent \((w,ag)=1\) by its actual squarefree \(d\mid(w,ag)\). Use [small Möbius] on the **entire geometric unit piece** to retain \(d\le D_s=A^{.0008}\). The error is \(O_*(A^{-.0008}+D^2/N)\) relative (saturated physical \(d_0\), all sixteen actual right-unit branches). There is no high-\(d\) deletion after spectral splitting.
+4. Apply same-cusp inverse Kuznetsov only on that retained geometric sum, at true level \(RSd\) with normalized exterior \(BS\). The spectral partition is continuous/residual, proper-right conductor cuspidal, and full-right conductor cuspidal; auxiliary old lifts remain everywhere as assigned by their primitive conductor. [Old cusp] covers every missing \(S\) and missing both \(R\) sector, and [one R missing] covers the last proper-right sector. These proofs hold with \(d\le D_s\) because their bounds are at each \(d,g\) or use positive contractions at fixed \(d\) followed by absolute summation over the actual \(d\)-list; for example the missing-both-\(R\) pooling uses \(\sum_d\sqrt{G_d/d}\) with \(G_d\) the true \(g\)-count and it is this nonnegative bound that is restricted. They do not invoke domination of a signed piece of the untruncated spectral sum. [Continuous] is bounded with the actual level-one density, after taking absolute at fixed \(d,g,k,n\), so it reruns by retaining only this same list of \(d\).
+5. The **same** retained full-right conductor cusp measure splits by holomorphic vs Maaß. [Low holomorphic] has absolute upper bounds at each \(d\) for its actual small original dyads, and [Holomorphic return] covers their complement without requiring near-products, using its own full-weight Petersson diagonal and all auxiliary old. [Maaß return] covers both actual signs and both parities, all original nonempty \(K,Y\), including exceptions and auxiliary old, with no removed near-product or odd-small-\(n\) masks. These last two published old-independent narrow scopes are not used in the join. Regenerated lower-level continuous terms cancel by the Boolean projection internal to [Maaß return]; they are not identified with the original continuous source at \(RSd\).
+
+Every transition is an exact decomposition or an independently strict error on the same positive comparator. All original finite sign branches and mode/shell tails are covered. In particular [small Möbius] is the .0008 bottleneck for its \(w\)-indicator replacement and the main full-right Maaß margin is not the final margin of the original estimate. Take the least of the already strict margins and absorb all subpower losses before applying the two Cauchy steps; one obtains some \(\eta_0>0\) in the displayed squared comparison, then \(\mathcal X_{a,G}\ll_* A^{-\eta_0/2}{\cal D}_0/P\). The genuine first lift gives the scale \((BMP\cdot{\cal D}_0/P)^{1/2}=MN\asymp_*A\) and a further square root of the gain for this offzero part. In particular only arbitrary prescribed logarithmic saving is needed after summing original cells: no assumption that a known negative margin on an isolated spectral dyad survives the original first lift without these two square roots.
+
+This closes the genuine \(U=XY,l=Ve,t_{\rm right}=D\) pre-Vaughan cell when joined with its independently paid pre-offzero terms. Within [531], those are exactly the earlier remaining \(\mathcal T_{56}^{\circ}\) cells, hence the first-box remainder tracked by that pinned proposition. No assertion is made about other boxes of the frozen theorem, the isolated original physical \(k_{\rm d}\)-no-axis signed subterm, or the progress of any other analytic or formal proof route.
+
+[531]: ../codex/531-only-one-right-pair-in-the-first-box.md
+[440]: ../codex/440-projecting-at-the-entire-right-modulus-before-dilation.md
+[same mark]: first-box-primal-V-same-mark-overlap.md
+[two factors]: first-box-primal-v-same-mark-two-factor.md
+[AP complete]: first-box-primal-v-same-mark-original-ap-complete.md
+[switched]: first-box-primal-v-same-mark-switched-w-dual-marks.md
+[Nonunit join]: first-box-switched-all-right-nonunit-join.md
+[single mark]: first-box-single-p-c-nu-fixed-index-interpolation.md
+[Smooth unit]: first-box-switched-m-unit-smooth-right-w.md
+[small Möbius]: first-box-switched-m-unit-small-mobius.md
+[Old cusp]: first-box-switched-m-unit-same-cusp-old.md
+[one R missing]: first-box-switched-m-unit-one-r-old-voronoi.md
+[Continuous]: first-box-switched-m-unit-same-cusp-continuous.md
+[Low holomorphic]: first-box-switched-m-unit-holo-low-product.md
+[Holomorphic return]: first-box-switched-m-unit-holo-double-voronoi.md
+[Maaß return]: first-box-switched-m-unit-maass-double-voronoi.md
