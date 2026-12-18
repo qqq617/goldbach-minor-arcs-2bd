@@ -899,3 +899,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **修正后的第一盒 b=1 有号缺一右素：** [真对尖点 Fricke 回转](FirstBoxFactoredEllFixedIndexOppositeCofactor.md)保漏掉的 ℒ Atkin–Lehner 符号；原几何端是 `S_v(A′·ℒ⁻¹,±y)/(v√ℒ)` 且 v≤NS、(v,ℒ)=1。真正 Q 组无强制 ℒ 因子；原 1/√ℒ 保子区余量，严格付非二次原始乘法 χ² 非主、整光滑**真约化**补因子 Σ≥A^0.0568 的含非单位线性项（Dirichlet GRH，−.005725）。对尖点旧/连续矩阵用真反对角。前面挂撤回的真主、二次、不活跃三素同尖点结论并未恢复；短补因子、二次、b>1 与全新仍开。
 
 - **第一盒修正真 Fricke 的独立全局二次分量：** [原正负输入与全非单位的同一严格证明](FirstBoxFactoredEllFixedIndexOppositeQuadratic.md)有符号 Kronecker 分子 `−ς ℒ A′y/g²` 在每个真层素恰一次，故对任一原正负 y 都不是平方；奇补导子完整取两种 mod 4 类，保真 2-arm 和共享因子 Euler。Dirichlet GRH 在原 w 和真整档约化 h 上，(v_k) 随原实际 n、k 缩放与 (A′) 精确抵消，相对 −.208515。只恢复真对尖点二次部分；旧同尖点撤回仍在，非二次短补因子、b>1 和全新未付。
+
+- **#478 原干净联合 u 线性图，较大真 alias 的一档：** [固定 ξ 的整真 h 列 RMS 与中性乘积的标 gcd](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-bulk-alias-rms.md)c-完成保真正变动 reciprocal 实相位，做 Fourier lattice 的 Parseval/尾、另付零 alias 与两地减项。对 |ξ|≲S³ 固定的原 r,s 平均 O(S^1.5)，若同原 N₀ N₁ 真 gcd≥A^.372，先固定中性标签再计 ξ 可给 −.0028625。无标的加权整 ξ 和最初的非单位源仍开。
