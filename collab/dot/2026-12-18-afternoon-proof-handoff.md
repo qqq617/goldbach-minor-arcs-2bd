@@ -184,3 +184,6 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 - [第一盒原小 primal-δ 比较的平坦单位密度剥离](FirstBoxFactoredEllMarkedFlatUnitCentered.md)，`998b9954` 与 `6b680730`：仅把原小 δ 留在无标记正半，#573 在真既约样本使这半无额外地板。标记半才正扩大并剥 P_w^*，真实原线性 −.008700、b 因子可和；对 Pᵒ 重新核真单原子、重复、短 j、旁观主角色和全影项。真模均值 Fourier Pᵒ(0)=0；新比较中 .2903–.2997 与 ≥.3670 的平滑真内容全 j 已付，最紧线性 −.00558625。旧全 δ 双地板不够，剩低及中间真内容仍开。
 
 - [primal-V 完整 AP 真平方分歧素分母的扭转估计](first-box-primal-v-same-mark-original-ap-square-ramified-prime.md)，`f9cfca27` 与 `1601da22`：s²∥L′ 不假作 Atkin–Lehner；在真单位输入做有限 Gauss/角色展开，逐 tame 型得真扭转导子，导子降时保精确 Rankin 归一与坏素 Euler 恢复。只对单位积频率重跑固定偶特征大筛（局部不损导子），整权重 −.028380/−.033935。仅此次平方分歧**素**分母，高积全单位合数 t 与无轴仍开。
+
+- [第一盒新平坦左比较的三枚非 spike Möbius 素数](FirstBoxFactoredEllMarkedFlatSingleNonspikePrime.md)，`91032330` 与 `dc7a27a2`：.3392–.3670 的真内容带，h≠r 时先在原 v-Poisson 保 t₁=m/h、z／y，再真分离 h 实帽、对独立 h 表做无回绕平方和；线性地板 −.005555625，b 权可和。真 h=r 仍是所有剩余坡度的共同乘数，不能用该平方和。
+- [#478 clean 有界交换 B 的第二谱旧包与完整连续](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-second-old-continuous.md)，`db181a6c`（归一补充 `4760ac87`）、`aa3ccac3`：同 M 已恢复的全部符号图的真平滑 j dyad，再做实际同号 Kuznetsov；不把 D 标记放进谱测试。第二旧 Maaß／全纯用真两升 Gram/W，连续为 Young 的一级诱导与完整定 t Gram，分别严格至 −.0214875／−.1308625／−.2643925。clean a=d=d₀=1；第二谱四真素全新 Maaß 和全纯仍开。
