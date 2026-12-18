@@ -1,5 +1,7 @@
 # Assembly of the fixed-a primal-V comparison for the remaining #531 first-box cell
 
+> **WITHDRAWN AS A CLOSURE, Dec 18, 20:45 CST.** The high-product holomorphic and whole Maaß estimates in step 5 are withdrawn: their double-Voronoi reversion omitted the complete (\mathcal L)-residue factor in the subsequent Poisson sum. The upstream bookkeeping and other independently verified partial bounds do not supply those missing estimates. The actual original \(\mathcal T_{56}^{\circ}\) comparison is still open. Retain the text below only as a conditional assembly if the missing full-right bounds are ultimately proved.
+
 **Scope.** This joins the switched-w comparator to its **own original positive parent**. It does not estimate an isolated original physical \(k_{\rm d}\)-unit signed table, the older unequal-amplifier \(\mathcal W\), native J, #478, or the frozen theorem. The analytic ingredients are the cited written proofs, not Lean proofs of the asymptotic estimate.
 
 ## 1. The original first-box cell and the actual first variance
