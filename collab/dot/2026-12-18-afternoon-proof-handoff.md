@@ -267,3 +267,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [低 h=1 原始左范把真实 z 一起池化](FirstBoxFactoredEllLowH1JointZPrimitiveLeftNorm.md)，`f7baa21d` 与 `dee2df50`：保原 e_d，模 [d,d′] 真 c₁ Poisson，非零频对真实 m 线性合同、平均 gcd；零频短部得带符真有理相等，回绕只用模 1。对 B≥A^.16、C≈C* 的无权原始投影左平方 CS⁴ B J₀ 非 W，离对角／回绕最差 −.142085／−.002115。不含右 digit 权和高导子主项，左平方不需 GRH。
 
 - [独立 switched 单 p 双非主正平方的低相对分母](first-box-single-p-frobenius-small-relative-denominator.md)，`287847df` 与 `46cd60c8`：真素对角先 Cauchy，才把全正平方扩到两个整数参数；开方后按 C=M′M⁻¹ 的实际分母分。primitive 顶行强制核格是模 b 的真实图，det A 网格至多一类；真角色洞不假为零载体。b≤A^.111 的贡献在原归一最紧 −.002580。是两个指定主投影之后的充分平方，不是原素对角的任意带号删项，且不含另外稀疏包已切的异表；高 b 仍开。
+
+- [低 h=1 左边无权范的统一零频](FirstBoxFactoredEllLowH1JointZUniformZeroEnergy.md)，`630dfe9a` 与 `386f9aa6`：真实 d₁,d₁′ gcd 后，ν、ν′ 真非零，改数普通有号积 n u′≡n′u(γ)，包含子单位窗、模 1 及所有回绕。统一 RVU+V²U²，原归一左边 CS⁴ J₀(B+J₀)，B≥A^.028 已自然。无 GRH 左平方，仍不放右 signed 波列；高导子主项不由此界推出。
