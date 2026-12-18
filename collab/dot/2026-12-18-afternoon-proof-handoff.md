@@ -70,3 +70,5 @@ Read the sibling's [same-column and hard-p signed kernels](https://github.com/qq
 
 - [普通 r-unrestricted I=1 的真实物理折角](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-holo-wedge.md)，`961e9085` 与 `59b4876a`：真 a|k 只付除数成本，真 h 和 h=0 及 jℓ=A 各计；相对底座 (K_k/G)Z²，2x+Δ+log_A(G/K_k)≥.000500 严格。真实普通顶边仍无符号估计。
 - [同一普通项的真投影径向定位](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-radial-holo.md)，`2e8374d6` 与 `9194c0f9`：准确 2π 尺度与实际 rq、t₂q 周期给高 B 时 |jℓ−A|≪A/B；B≥A^.000500 回收 B^-1。低 B≤A^−.000250 的 κ≥4 与真 κ2 非首项另获 B²；κ2 线性首项及普通 B≈1/全等边仍不付。
+
+- [同 q,R 双命中的极短真实格向](FirstBoxFactoredEllOriginalSpectatorVeryShortSlope.md)，`49c72e54` 与 `f38b636a`：λ₁≤A^.0437 时先固定真实 q 与第一活跃素，再从非零短向量只数 O(bL²) 个另一真实素。在不同 w 的傅里叶式只换掉该一枚素数的除数和，其局部频率仍由真载体唯一确定；同 w 则用实际一个活跃素周期。相对 −.005490 和 −.115465。中间 λ₁、不同 q 或不同活跃素组仍开。
