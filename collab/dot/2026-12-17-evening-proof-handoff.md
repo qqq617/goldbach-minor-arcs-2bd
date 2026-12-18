@@ -757,3 +757,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒短椭圆频二次充分量：** [同一无序右素对](FirstBoxFactoredEllEqualRightPair.md)先将两个方向在同一正方块聚合，再用真 x→x+h 的因数锁。三类均有严格节省；仅一枚共素和全四异仍开。这个块不是线性导子投影，也不转移到带 `|H_p(v)|²` 的移位账本或 D8 原量。
 
 - **独立 retained primal-V，digit Poisson 前：** [倒数局部低导子](2026-12-17-first-box-inverse-low-conductor.md)在相同正平方的合法新放宽中保 (c₀,D₂)=1，原非零 digits 和两 centered 权不变。c₀ 侧导子 ≤A^0.042 全 D₂，另 D₂-principal 可至 A^0.176。仅是原频率局部分解，不和后续实空间 m/W 掩码混用。稠密较高导子仍开。
+
+- **#478 原完整高频的一片：** [真大共同 e≥A^0.106](2026-12-17-478-native-holo-uncut-common-two-address-large-e-full-h.md)付原全部 h、内部 d、自然 V 与全有效 T*，不加 c 标签限制。这里 e=(g₀,κ) 是原算术量；保原 h 单位带宽和 Θ 的真实补相。完整原高频的小 e、小 c 分量仍开。
+- **第一盒短 ell 二次量：** [恰一枚共右素](FirstBoxFactoredEllSingleShared.md)在全原无权窗内也有严格节省，取原对侧完整素和并扣同无序对，主比 K^(3/2)/S。剩四枚右素全异；此结果不直接穿过任何已抽出的单位/v/响应掩码，也不直接给 D8。
