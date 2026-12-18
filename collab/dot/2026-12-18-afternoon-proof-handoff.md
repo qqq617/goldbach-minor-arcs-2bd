@@ -366,3 +366,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [#478 真未升 w=1：新 j-Poisson ν 短区和真新素轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-unraised-short-nu.md)，`684dd6e5` / `c621734d`：同一带符 k 合列的两个正范取 min，保实际 ν≥1 幅和真缩短，左短 D/固定 A 在原 cusp 页分摊例外权。短帽 v≤.172+2min(b,.047)（b≤.050）及 v≤2σ+g+b−.074500（.050≤b≤.074）分别 −.001575、−.000820。独立新 ν 的 p/t₂ 单素轴用真 Steinberg 加缩短 −.0192875；不是原 n 轴。剩高 ν 双单位真新及整浅区。
 
 - [第一盒 clean 高 η 一零槽三异值：中心剩余和真高 content](FirstBoxFactoredEllLowH1CleanLinkedRestoredThreeCentered.md)，`cbdcc1ec` / `6dbd1eef`：原 h 真 dyad 的 h^-2 原始质量在开方前相加，付新角 j≠0 与 τ 真实 arch 差 −.0084725。整移 Z=z+φ_s yτ 后留下 c_d(Z+Ξ)/d 与三个真实载体；(Z,dy)≥A^.0920 在真 gcd 两级 AP、非零 y 和正端点分别算，得 −.0070。低 content 的有符包仍未估，非主几何全付。
+
+- [第一盒 clean 一零槽三异值的精确四中心公共式](FirstBoxFactoredEllLowH1CleanLinkedRestoredFourCenters.md)，`52eeb169` / `a8cc39f1`：全 ℓ-unit IE 先合三个主动素，Z→Z/Q 原帽完全同一再合真缺槽素，留下 (1_{Q|Z}−1/Q)×三个真移位局部中心×c_d(Z+ξh)/d。Q|y、公共零载体及高 gcd 在此新公共表示逐项另付；不能通过任意掩码把它们从旧表示搬来。低 content 的四中心协方差仍开，此为精确接口而非新的整体界。
