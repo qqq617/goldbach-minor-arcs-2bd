@@ -1,7 +1,5 @@
 # 12 月 18 日下午：当前三个余项
 
-> **Sign audit pending (Dec 18).** Do not use the switched sign, right-column phase, or any dependent small-M/compact-splice conclusion yet. The raw signed ξ/ν Poisson convention is being reconciled with the literal j/ℓ residue definitions. This does not alter the separate pre-Weber local comparisons.
-
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
 ## A. 原宽度、四右素的抽样比较
@@ -127,3 +125,7 @@ Read sibling [double local matches and exact centered covariance](https://github
 - [第一盒中心波宽 j 的真主旁观角色](FirstBoxFactoredEllMarkedWideJPrincipalSpectator.md)，`7ef47660` 与 `a89a652f`：原互反实相位先作真共同分离，任一旁观素数取 q 膨胀真主投影；另一素与保留活跃素的 q,j 合谱在两素原始项目方向上用 GRH 和 #571。真重复及非单位禁项精确恢复，线性最差 −.008700；宽 j 两旁观均非主的三素谱尚未估。
 
 - [第一盒宽 j 双旁观非主中的稀活跃辅助角色](FirstBoxFactoredEllMarkedWideJAuxSparse.md)，`8b3c0172` 与 `764bc4dc`：活跃真实 α=0 有限主项独计；每真实 r′ 事先固定至多 A^.0750 个非主 ω，用真 j-GRH 和实际 θ 区间对偶角色大筛，全部 q 门及重复交精确保留。原平方目标地板 −.00056875；仅估固定小列表，任意大谱和三素有号相关仍开。
+
+#### Corrected Weber sign (Dec 18)
+
+In the original literal integer residue convention the real Poisson phases are **plus** j·ξ and ℓ·ν on the positive trace. Thus in the uncut Weber alternative literal affine m has sign **opposite** to the original same-sign ξ,ν, and the new exterior factor is e_P′(−ν/k), exactly once. After simultaneously reflecting the Kloosterman indices, the switched index is m_sw=|m|, so the small-|m| bound and compact uncut splice follow with the corrected sign. The corrected linked notes and the expanded direct Poisson checker replace the provisional sign convention; no finite-B inference is made.
