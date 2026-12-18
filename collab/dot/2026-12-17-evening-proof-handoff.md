@@ -814,3 +814,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒原稠密线性余项的条件靶：** [实际逆 h 的抽样四矩](FirstBoxFactoredEllSampledFourthBridge.md)在预处理后对全部真 a,m,δ 保 d Gauss 精确抵消与右单位 f；净采样 d 坐标 Y_d=−A/(b h)，d 均值严格小。若这份真实采样四矩相对 C²(SK)²再省 A^−.0054，则该线性比较闭合；亦给一条足够的共享 d、独立两 p 坐标的混合矩。这个矩没有证明，不是新增的分析界或 D8 迁移。
 
 - **#478 clean 全纯的低真对偶：** [真 Voronoi 输出 n′ 小一幂](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-low-dual.md)定 `λ=V_λ/(L/G)≤A^−.004`，首个 Bessel 真给 √λ，第二个带 X=U√λ/u；完整同尖点所有 u、包括完整权二，原相对量 O(λ)。这不是原 ν 截短，也不转到通常自然/较高对偶或非全纯谱。
+
+- **#478 clean 自然对偶的权二深首项：** [精确第二次同尖点谱化](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-deep-leading.md)保真 x/2 与原模数倍档，两个实 Fourier 端不拼乘积；仅在真 ν′ 列用同分母的 Pascadi 异常筛，在 X≤A^−.116 全 u 得严格余量，含第二次展开的连续/异常谱。一般首项中间区 A^−.116<X<A^−.002、通常过渡、其它原谱仍开。
+- **独立第一盒顶 G 的辅助 Möbius：** [p|ℓ 大 e₀](2026-12-17-first-box-maximal-additive-large-e-p-dividing.md)用真 t 中心和 prime p 卷积付 e₀≥A^0.226；[p∤ℓ 大 e₀](2026-12-17-first-box-maximal-additive-large-e-p-nondividing.md)用实际双完成 CRT 与 t 中心付原公布 e₀≥A^0.394。是同一最大加性导子 S_c 逆转的辅助项控制，不声称一般原模数符号或 ℓ=1。
