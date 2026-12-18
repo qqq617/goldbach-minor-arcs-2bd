@@ -138,3 +138,6 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [primal-V 独立正 η 扩张的真完成轴](first-box-primal-v-same-mark-eta-complete.md)，`dd295625` 与 `c3df3dc1`：保留真 eV，先正 η 范再正放大，真实 E 代价、两种零载体、右素交叠及单位纠正逐项记录。全 (v,g) Poisson 得真实选择器 k_d a e+ℓ_d r r′≡0(pp′) 与单一 S_Q；k_d=0、非零 k_d 含至少两枚右素因子分别严格，最差 −.034370。只用于这一新正比较，0 或 1 右素因子的大族仍未估。
 
 - [primal-V 原 η 对角的单右素轴分谱](first-box-primal-v-same-mark-eta-diagonal-one-axis.md)，`48181d5b` 与 `33d4d757`：原等 η 两个 m₀ 相位精确消掉，正对角比大 η 范多 1/e。只对此原对角正扩张，实际单右素数整除 k_d 的新对尖点保固定 A；全纯及完整连续各自用真归一两列大筛，相对 −.028380。未估 Maaß、0 右素轴、η 异对角，也不声明较大未加权 η 范的单轴已付。
+
+- [第一盒宽 j 中一侧旁观稀角色、活跃辅助全谱](FirstBoxFactoredEllMarkedWideJSparseSpectator.md)，`3c7030b4` 与 `1a66d86a`：真实 j-Poisson 的 1/r′ 中心精确删去全部 r′ 倍数；新长比裸素表第四矩在两端只删同一实际近整数线，并正确计一次复制数。固定一侧旁观非主菜单 ≤A^.0750，另一旁观与活跃全谱同真平方；最坏线性 −.0080625（含精确重复纠正）。三侧都稠密仍未估。
+- [#478 原第二 Poisson 的有限小 a 中频 Maaß](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-medium-maass-fixed-small-a-kpool.md)，`44e24575` 与 `7576a6ed`：a≤A^.001 下在原固定谱级合真实带号 k；短互反分母保留实偏移，较大 b 分支仍用原 Hölder 真缩短，实际左异常半径够用。四类 V 指数段上端为 .2192、.2418、.3530、.2334，逐原活跃分支和精确端点见正文。仅 Maaß 原中频，不对大 a、未列 s-root 非主 I=1 或紧交换全纯 M 推论。
