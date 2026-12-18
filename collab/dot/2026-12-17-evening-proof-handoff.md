@@ -866,3 +866,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒移动长列几何 Gram 三处全活跃中的真实有号共因子平均：** [非二次字符的实际补模平均](FirstBoxFactoredEllSampledComplementaryCharacterAverage.md)保持两列原单位，分解 `c=ℒ w s`，真本原 χ 满足 χ² 非主且 `w≤A^0.020`、原光滑 s 整倍档 `S₀≥A^0.060`。Dirichlet GRH 估 s 补模并原样保两个单位 Möbius，增长 log 测试经真同余间距积分留池化长列；相对 −.010。二次 χ、大 w、短 s、另行约化后的非单位区及全新谱仍开。
 
 - **第一盒独立真分解原纯物理项：** [同正量四分组重跑](2026-12-18-first-box-maximal-factorized-physical-active-head.md)先原中心 GRH 零数位，再在本样本同非负度量下付调制器的 harmonic 补项；含等 a、等 s 的原符号 IE，所引 #301/#440/#470 用同全局有界权。严格只余两个非零整数数位、两个真 active 格同列；v 处相位可用真 u_s,u_t 消 g,a,b，p 处不能一并消。一般有号项仍开。
+
+- **#478 bounded-X 另一个 h 平方，真 t₂ 提到 h-Cauchy 里面：** [共同 r 根条件中心与单侧零 resultant](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-t2-inside.md)h 截断仍是真 band-limited，r 进程的均值恰给 `1_{s|M₁(j)}−1/s`，副本各有 t₂、t₂′ 真除数。重新付 λ 同余与异 λ 但 R₀=0；新增异 λ、R₀≠0 的 F₁=0 或 F₂=0（先后扣交）也严格。本征最差 −331389 与 −572299 分别以 8×10^6 为分母。泛型异 λ、R₀ F₁ F₂≠0 的真正中心表仍开，未用实 Weber 或搬旧导子切口。
