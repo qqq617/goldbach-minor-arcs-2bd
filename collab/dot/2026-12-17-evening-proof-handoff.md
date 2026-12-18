@@ -795,3 +795,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 新固定层的真实 p-old 高带宽部分：** [对侧原素的两提升](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-opposite-p-old.md)在指定 `p∈{r,t₁}`、右 ν 为 p-单位且新 Θ 无标记时，两个端点正好取旧提升逆 Gram 的非对角。配原共同 k 平均，在自然 V/T* 和真实原始 T≲S³、全 h 得严格余量；保真低层旧/连续/例外与有号测试。未估 p-new、ν 的 p-非单位、同侧素，也不可将两个 p-old 重叠相加。
 
 - **#478 新固定层四条实际 ν 非单位轴：** [全四素 ν 轴](2026-12-17-478-native-holo-uncut-common-two-address-whole-e-nu-axes.md)在自然 V/T*、真实 raw T≲S³、无标 Θ、全 h，实际倒数频率间距付 p∣ν；准确输送 p-old 与 p-new 谱，按首个真素分割避免重计。其余全单位 ν 的 p-new 主项、ν=0、Θ 标记和新图之外的原高频余项未由此自动解决。
+
+- **第一盒真四异的短对偶 h：** [四色与完整轨道平均](FirstBoxFactoredEllAllFourShortH.md)在原无权或原字面单位/双活动门下付 `|h|≤P A^−.0054`（也有固定门 A^0.2568），均保完整 s 和真 h=0 端点。与物理行列式截面独立；不应用于二者的任意相交掩码，不关闭通常宽 h。
