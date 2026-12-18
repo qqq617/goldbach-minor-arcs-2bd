@@ -50,3 +50,5 @@
 - [大 q 公因子且只共享一枚活跃素数的真交](FirstBoxFactoredEllOriginalSpectatorLargeQGcd.md)，`132b94fc` 与 `8889566b`：同 w、模斜率相等且 a=(q,q′)≥A^.0519，先由真实非零斜率差读回 a，再在真实同余中平均两枚旁观素数（双尖、单尖两向及双调和均保留）。相对 −.0054625，实际 b 加总保持严格；小公因子和完全互异仍独立。
 - [同 w 的两个真实模零斜率](FirstBoxFactoredEllOriginalSpectatorZeroSlope.md)，`1c9db3cc` 与 `8a2e62e8`：不需要 q 公因子；不同活跃素数组先读回 w，旁观 AP 得 1/W，再用两条真实非零 n 的 Ramanujan ℓ¹ 界。W≥A^.0621 即严格，实际小 g 上 −.118045；同 R 含不同 n 另付。模非零或不等仍开。
 - [第二 s-root 中 r-unrestricted I=1 的非主 p-unit 全纯部分](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-I1-projected-holo.md)，`628a8a71` 与 `0b93b334`：严格重开实际中间尖点 Petersson；保原 Bessel 投影及权 2、四个 p-单位筛项和真 h=0 扣除。实际三素数读回、非零/零行列式分支和双 Poisson 整数窗全计后，外加粗 a 成本仍 −.119395。只适用 clean 第一来源、原自然 K,V、非主且双单位的 r-unrestricted 全纯比较；I=r、s-full 及普通 Maaß 仍独立。
+
+- [第二 s-root 两个真实 I=r 选项的全纯支付](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-Ir-projected-holo.md)，`2a227b70` 与 `a7b9d42c`：β_r 使用 t₂ 周期并保真正两个 √r 尺度；r-zero 用 r t₂ 周期，从同一非零载体恢复两个素数。原四个 p-unit 筛项和真 h=0 逐一计，最坏 −.119395。与 I=1、已付的主特征、s-old 及整除轴合并，精确 clean 第二 s-root 的全纯部分在原自然非零 alias 上已付。非该来源的 s-full、普通 Maaß 或冻结引理不随之闭合。
