@@ -827,3 +827,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒抽样四异异尖点的原 q 池：** [完整四数位碰撞](FirstBoxFactoredEllSampledPooledQ.md)在合法正父已解除 (d,q)=1 的相关限制后，读真实 q|B_m 并用四个 j_i 的整和为零，在原 top K 段得到 β 加权平方 ≤S⁴K⁴（亚幂），不必花独立 q 的因子。只是原右系数范数；一般动态层的异尖点带符号 trace 未估，原抽样四矩仍未闭。
 
 - **真两素分解 c₀ 的惰性素负伴项现在完整：** [q≈Y 的全 G 清除](2026-12-17-first-box-inert-prime-negative-full.md)先付真实 μ 的非单位轴，再逆转整个剩余 μ，在四个正范的正确 IE 内填满 R=d p_X D₁；真非零 h/s 模碰撞只剩字面对角。小 G 的模式因子在完全平方只花一次。配已有 q≈X 子域，所述非主 D₂ 的惰性负伴项两取向均付。正 d|J 伴项和满导子 S_c 的普通非共线仍分开。
+
+- **真分解 c₀ 的惰性素正伴项现在两个取向均付：** [真实指定素数类和 d 分组](2026-12-17-first-box-inert-prime-positive-full.md)保持原 ga/g 类的正范，非同标时以归一的有限投影固定 θ，再付真实 st,u 的加性范（关联余量 −.002995 / −.112995）。和已付负项合起来关闭这一独立分解样本的单素加性导子 q 方向；不关闭同一比较的满加性导子 c₀ 或一般第一盒。
+- **#478 权二首项的第二新谱：** [真全 L-new Maaß 的逆 P 四矩](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-leading-new-maass-inverse-fourth.md)在 clean 自然对偶的字面 x/2 重谱化后，对第二谱的全新 Maaß 另证真实 regular X≤A^−.075、含异常 X≤A^−.083。逆 Voronoi 保两号、原 n′ 非单位，固定指数的例外权只入一个四分范。此为第二谱子块，不能把未付第二旧/连续/全纯合称已付或移到原一般 Maaß。
