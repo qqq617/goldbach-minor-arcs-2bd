@@ -943,3 +943,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒 a₀=1 的缺一真右素 leading，扩大到原全部有限 b：** [真 bℒ 环境双列直接回转](FirstBoxFactoredEllAmbientAllB.md)`1≤b≤A^.0054,(b,A)=1` 下保全部 b-old 和真 (W_{bℒ})；只回补真正漏去别的右素尖谱与连续，按原 ≥2-missing 绝对 Gram 估计。真折回 (d=v/r)，物理完整含非单位以 signed cubic 得 −.013670，原合成真 n,k 双 Poisson 由非零 carrier 锁 v 得 −.602450（旧回补另严格）。这是把 b=1 的阶段结论扩到原**有限 b 缺一素主项**，不包括全四留新的核、a₀≠1 的另立比较或冻结逐点次弧命题。旧同尖点漏符号稿仍撤回。
 
 - **第一盒原直接真双右素的 (e=D₁) 两数字 Fourier 轴：** [同一精确轴在八个主特征投影中均小](2026-12-18-first-box-direct-prime-d1-dividing-digit-axes.md)从真整数 J=D₁k 及两原短帽保原回转相位；四种 p_X 处理同时核，取消 k=0 和真被删的 p_X|k 另走实际核。两零和恰一零各严格 −.115460/−.009970，故全非主也能逐项 IE 删这两轴；两非零直接计数仍 +.095520，不作估计。与其它真右素角色及原冻结比较仍分开。
+
+- **分支复核：** [对端 50136ff3 的配对载体及 native 真位置](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/50136ff328a279ed4a4afa3c6b252fffd88733a3/collab/dot/2026-12-18-3116-paired-carriers-and-native-position-coupling.md)在其原未采样 PQ 付重复 d 与真实四异商 `0<|t|≤A^.213`，普通大商仍开；PQR 真共倒数能量 NF、近角反馈及其近 g 交，非远角远 g；native 真源 x 相等、输入 p 小比和两钟高响应各有界，宽异源低响应仍开。其交接仍看到我们更早的物理 b=1 小节；本枝现在有原有限 b 整个一缺主项，但不是对端的任一 native 位置界，未合并。
