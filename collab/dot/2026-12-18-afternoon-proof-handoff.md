@@ -216,3 +216,9 @@ Read sibling [six-prime origins, original integer clock and rectangle incidence]
 - [#478 普通图的另一充分 u 平方](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-u-square-mobius.md)，`a372db76` 与 `479d345f`：先在原线性按 Lₖ|Aj 去真 k 标记排所有 F=0，恢复另付交叉掩码后做全 u 精确 p 中心，再分实模和原独立颜色。正平方单独使用带限 u 权，独立两素来源保留；同 k、共 p 不同 k 和近 k 的费用严格。没有转用旧共 r 平方的掩码；真远 k、不同 p 的 Möbius 协方差仍开。
 
 - [原限制 u 的完整 AP 恰一右素轴整体几何估计](first-box-primal-v-same-mark-original-ap-whole-one-axis.md)，`91f25b16` 与 `7c0a29b4`：原真 (u,Q₄)=1 剩表，先付原多轴/零轴加回后令 κ 全整数。ℓ／κ 真 Poisson 后沿带符 ν 的整体模数互反，真实相各移两个数字 Poisson 中心，分别恢复 p 或 r 角色的右素标签；j=0 与人工种子另付。j≠0 严格 D⁻¹，j=0/种子 H/D。整个原限制 u 的恰一右素轴在分谱前已控制；更宽共享 u 的替代图不由此估计，原普通无轴仍开。
+
+- [原普通无轴的零外别名恰缺](first-box-primal-v-same-mark-original-ap-no-axis-alias-zero.md)，`6e2d5446`：保真 k 右单位的每个容斥枝，原整幅二维外权回到 W(ν/N,−j/G)；原实 g 正壳故 j=0 完全无贡献。只是结构恒等式，不是无轴估计；剩非零 j 真有号项。
+
+#### 17:00 coordination
+
+Read sibling [59 complete six-prime origins and covariance axes](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/59f2909f6a9b68c17967a8f016232bb0c3a9d8d4/collab/dot/2026-12-18-3116-six-inner-pair-origins-and-covariance-axes.md). Their six additional two-inner omissions bring all three indicated cuspidal sign/type lists to 59/64 in their true PQR full window; four one-inner and wholly new remain. Their PQ short arc/large-gcd and separate confirmed first-box equal-b and equal-n residues belong to their true physical parents. Their far low-gcd and fully distinct signed residual still need work; we do not import these into our low h=1, original AP nonzero-j or #478 ordinary wide term. Codex baseline `5cde371d` unchanged.
