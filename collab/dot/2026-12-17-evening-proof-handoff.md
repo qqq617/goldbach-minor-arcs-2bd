@@ -846,3 +846,7 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒采样异尖点的新光滑整体 Fricke 靶：** [原 pooled k 的精确补偿中心](FirstBoxFactoredEllSampledSmoothFricke.md)先在原正平方妥当保非零物理 Y，付可能 A 非单位的 n=0；非零 n 的补偿在真正 k 单位上归一，使 d|Aa₀ 的回补逐项恰为零。遂可去掉 e|A 的 Möbius 层，留真正 bm 全 Fricke 与原大小的池化范（a₀=1 或预定小 a₀）。仍是新等预算条件靶，不是通用有号余项的界。
 
 - **#478 clean 同尖点真实 u 联合导子：** [原 Kloosterman 两输入的同一 gcd](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-u-joint-conductor.md)在自然对偶、Θ 为 L-单位、(u,L)=1、X≤A^0.004，付 `v=u/gcd(u,n′,AΘ)≤A^0.187`。真四素 L 归一不变，恢复 (d,A) 与 Θ 的原除数，完整 P 周期 L¹ 含原 k=0 删除及 AP 尾。近满 v 与通常符号仍开，不是之前真素轴重述。
+
+- **第一盒独立 retained primal-V 真分解满加导子：** [真局部主特征的全 J 补项和重叠](2026-12-18-first-box-maximal-factorized-primitive.md)在原全频权中估住 d、q 两处 Mellin 主特征。剩余恰为三个素处本原乘法特征耦合，亦自动无局部加性零轴；无通用有号估计，不移至原真素 X。
+
+- **#478 clean 自然对偶 bounded-X 同尖点：** [实际公共 gcd 整倍档](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-medium-u-gcd-signed.md)在 `(u,LA)=1`、Θ L 单位时，用共同二次谱级与真短 h 数位，付所有 `d=(u,n′,Θ)∼D₀`、`D₀≥A^0.201600` 的整倍档，最差本征指数 `−1827/4000000`。不借用 0.187 的绝对小联合导子估计，也不声称其余近满导子已付。
