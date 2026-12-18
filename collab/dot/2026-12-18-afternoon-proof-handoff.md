@@ -450,3 +450,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [全中心真锚 q|B_*](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAnchorMarkedB.md)（`81c63bc4`）在低 H、原高 J、s=κ=1 内单独付（−.0086750）。[三槽单位共 β 的两包写法](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredTwoPacket.md)（`a6ca09c4`）仅是精确有号接口，保真 q、平移 ρ 与原实行列式窗，没有正范或混合抵消结论。
 - [短钟真实放大素数类](first-box-short-clock-amplifier-block-criterion.md)（`74a6757f` / `315096f1`）：原指定 h=1,d_u=1,ℓ≥4 顶片，保真同余到两正平方，充分四次范数的真实靶为 B²F²J²/a。精确重跑 [κ 同位](first-box-short-clock-kappa-diagonal.md)、[不等 κ 的小剩余导子](first-box-short-clock-kappa-small-residual-conductor.md)、[同钟交素](first-box-short-clock-kappa-shared-same-clock.md) 与 [异钟交素](first-box-short-clock-kappa-shared-opposite-clock.md)；仅在此新范数里 z₀≤A^.0315 已付。普通不同素数逆行协方差尚无界。
 - 对方 [50d3a216](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/50d3a216e9a2f1900c0fd8605e2894302cc48b67/collab/dot/2026-12-18-3116-central-companion-and-input-return.md)：在其 PQR 真中心及相邻指定全纯片，复合伴随导子至 A^.2100；PQ 供应反射低乘法导子、第一盒真双向不同末素返回已付。近满导子、单侧额外素击中和一般大约分比仍开，普通第 64 origin 仍开。对方确认撤回 #531 结论未使用，Codex 仍 `5cde371d`。冻结命题未证。
+
+### 22:41 CST：真主项与物理余式
+
+- [全单位的精确仿射射影变换](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineProjective.md)（`c9693d09`）保原钟的真实 w₀/d 平移和符号，非零 q 数字的全四素频率标度；只是结构。[同一仿射输出的 M 主特征](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineMHaar.md)（`e52c75a7`）在素 d、η=1、非零 q 数字上已付，含整斜率与真实 d|C′ 行。乘积 M 的非主依赖、η=d 和 q 零支仍开。
+- [#478 小真 gcd 附件](478-relative-nu-only-original-D-unit-small-g.md)（`a6096a7d`）：原 D-单位再生中尺度，保真 (x,L)=1，1<g=(A,|x|)≤A^.004 时准确补 j|g 的遗漏 L-单位门，恢复真实较小模。短别名和局部 Ramanujan 标记分别 −.000870／−.0302475；普通两素单位高别名仍开。
+- [真短 g′ 的移位主特征](first-box-short-clock-gprime-principal.md)（`527ac64f`）仅在新同-a 正范四素真 z-单位表付款，单个移位主项 H/D 严格，双主项 H²/D²。[两非主物理接口](first-box-short-clock-gprime-physical-signed-comparator.md)（`8546726d`）先整 h,h′ 完成再扣 κ 与低剩余导子交项；两真中心平移不丢。绝对量仍临界，不是整体界，#531 和冻结命题仍未证。
