@@ -338,3 +338,5 @@ Read peer [even-parameter averages, unmarked primitive arcs, real comb operator]
 - [#478 clean b=1 线性 Poisson 简单赋值层的被动与相对旧谱](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-simple-level-old.md)，`139a6b3e` / `bb5970a5`：原双相对中心线性式在真实 j 与单位 IE 之后拆局部被动和相对素等级恰一/二的真层，局部导子小于层指数的离散谱保真双角基和 Haar 体积降阶。被动及任一相对素的此类 old 最坏 −.0048125。双活真新与该处连续谱仍开，非共素正平方或 b>1 的结论。
 
 - [第一盒 clean 高 η 四 active 的两个真平移值](FirstBoxFactoredEllLowH1CleanLinkedTwoAngular.md)，`51195e25` / `cceafdef`：含 3+1、2+2，按 CRT 真 k 恢复整光滑 n，归一循环差控制 T′ 的非恒模式；Ramanujan 或 Weil 调整后 d₀ 真缩短，四非零整数载体逐一读原素。J₁/L≥A^−.0390 最坏 −.0061525。只对恰两值四 active；三/四值以及固定零槽返项不由此付。
+
+- [第一盒 clean 高 η：零 digit 返项的同值活动平移](FirstBoxFactoredEllLowH1CleanLinkedCoherentRestored.md)，`7100a5c4` / `b27fec96`：真活动积 P、真 M_t，固定零位置不假装原单位档；整 ℓ 主角 T=d 恰给 c_d(ν)c_d(k)/d，k=0 独立，单素 ℓ 返 ν 先真读 d 再合 k。有符短 k 端点与 ℓ=0 一份另付。J₁/L≥A^−.0006 的整光滑 n 中只付活动平移全同的真实返项；混合返项和三四值仍开。
