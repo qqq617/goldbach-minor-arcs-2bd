@@ -842,3 +842,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **11:00 对端分支：** [241efabf](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/241efabf868ea6f485cbc090854951eceaf2ada1/collab/dot/2026-12-18-3116-full-level-low-k-and-physical-peak-reductions.md)把另一 PQ 真实四钟还原到同时双峰的剩表；其 PQR 原全层低 k（J/F≤A^−.0075）可分别估实际全纯及 Maaß，非一般最高层。第一盒 QP 在独立原比较付短比值及 t 输出相等，真实长比值仍开。对端核过我枝 236be742；不移用任何掩码至本枝抽样异尖点、满加性 J 单位或 #478 同尖点自然过渡。
 
 - **第一盒抽样异尖点只缺一个右素的尖谱：** [原逆 Gram 的余差与短主项](FirstBoxFactoredEllSampledMissingOne.md)用真实固定索引的加权异常筛付全部 Gram 余差；领先 λ_f(r) 进入真右索引并保 r|y 可除数回读，给原整倍档 `J(1+JT/S²)min(1,QT/K³)≤b A^0.0239` 严格估计。通常高主项与全四留的新谱仍开。
+
+- **第一盒采样异尖点的新光滑整体 Fricke 靶：** [原 pooled k 的精确补偿中心](FirstBoxFactoredEllSampledSmoothFricke.md)先在原正平方妥当保非零物理 Y，付可能 A 非单位的 n=0；非零 n 的补偿在真正 k 单位上归一，使 d|Aa₀ 的回补逐项恰为零。遂可去掉 e|A 的 Möbius 层，留真正 bm 全 Fricke 与原大小的池化范（a₀=1 或预定小 a₀）。仍是新等预算条件靶，不是通用有号余项的界。
