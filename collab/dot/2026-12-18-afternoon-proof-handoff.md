@@ -182,3 +182,5 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 - [primal-V 完整 AP 的真选择器均值与一次分歧素分母](first-box-primal-v-same-mark-original-ap-once-ramified-voronoi.md)，`a15e0f06` 与 `8e80b055`：在实际方自由/一素升层各自高积内，用早期 κ 单位容斥及真实原选择器均值，然后整付两恢复数字轴，按实际短 n₀ 与 W*=L′/s 做真正一次分歧素分母、另计原 t=0。原 η-free 真尺度，最紧均值 −.001515625；s²|L′ 的 s 不是精确 Atkin–Lehner 除子，明确未估。一般合数全单位 t 与无轴仍开。
 
 - [第一盒原小 primal-δ 比较的平坦单位密度剥离](FirstBoxFactoredEllMarkedFlatUnitCentered.md)，`998b9954` 与 `6b680730`：仅把原小 δ 留在无标记正半，#573 在真既约样本使这半无额外地板。标记半才正扩大并剥 P_w^*，真实原线性 −.008700、b 因子可和；对 Pᵒ 重新核真单原子、重复、短 j、旁观主角色和全影项。真模均值 Fourier Pᵒ(0)=0；新比较中 .2903–.2997 与 ≥.3670 的平滑真内容全 j 已付，最紧线性 −.00558625。旧全 δ 双地板不够，剩低及中间真内容仍开。
+
+- [primal-V 完整 AP 真平方分歧素分母的扭转估计](first-box-primal-v-same-mark-original-ap-square-ramified-prime.md)，`f9cfca27` 与 `1601da22`：s²∥L′ 不假作 Atkin–Lehner；在真单位输入做有限 Gauss/角色展开，逐 tame 型得真扭转导子，导子降时保精确 Rankin 归一与坏素 Euler 恢复。只对单位积频率重跑固定偶特征大筛（局部不损导子），整权重 −.028380/−.033935。仅此次平方分歧**素**分母，高积全单位合数 t 与无轴仍开。
