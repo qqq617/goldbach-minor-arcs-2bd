@@ -432,3 +432,9 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [全 κ 的真符号界](FirstBoxFactoredEllLowH1CleanLinkedWholeZKappaSigned.md)（`2a974dff`）与 [s>1 真地址](FirstBoxFactoredEllLowH1CleanLinkedWholeZSNontrivial.md)（`f2be6c98`）闭合此前指定 H₁ 槽作均值、H≤A^.0085 且 J₀≥A^.0220 的这一均值包。界不移给四异角全部中心的主项；继续保真实锚 q 和短频双曲关系。
 - [#478 大回代实参数](478-relative-nu-only-large-x3.md)（`ca012a2f` / `689521f6`）：同一窄 H 全级输入 X₃≥A^.003 的真混合回代，两横向驻点后以径向相位保 m₀n₀≈A。原 AP 端点与实际 W 幅度计入，最弱 −.0004125。不支付普通中尺度、小参数权二或四阶。单模 CRT 诊断依旧不成立。
 - [uncut 反射种子的独立比较](first-box-uncut-synthetic-h2-zero.md)（`0c0308e8`）与 [h=1 原向人工大因子/物理筛孔](first-box-uncut-h1-large-divisor-physical-holes.md)（`893f43ba`）已付各自范围。在固定偶权 ℓ≥4、真 h=1、η 单位、b=f₀=e₁=b₀=1 的未切全级返回，[两套 Fourier 时钟与反射谐项吻合](first-box-uncut-h1-matched-reflected-harmonic.md)（`e01c5178` / `b80b747c`）：真实短坐标为 H₂#，不是原第二数字；完整 q,Q Jacobian 和 d_u 零模均保留。反向均值可扣，留下真四中心有号项。该项未估，亦未传给权二、真 h>1、Maaß、其他逆 Hecke 或原冻结命题。
+
+## 22:00 CST：真跨非单位与全中心标记小扇区
+
+- [#478 原生四个跨非单位轴](478-relative-nu-only-cross-units.md)（`f19a6c9f` / `9612bbb7`）：同一紧 W/ν 的真混合回代，X₃≤A^.003 的 p|x、t₂|x、r|y、t₁|y 先读真标记素数，再用实际 u 或 n₀ 额外 AP，严格 −.137920；高 X₃ 已独立整付。余下原生 x,y 的真实素数单位均成立，但不做 ANOVA 后加掩膜；一般四阶仍开。
+- [全中心 B_* 的实际 H₁ 槽非单位项](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredMarkedB.md)（`30d1b24e` / `5027cb1a`）：字面 s=κ=1、H≤A^.0085、J₀≥A^.0220、全 z、实际 p_a|B_*。真实商频率 B*/pₐ 与 q 除数池保留，用真 d/ν 同桶抵消得 −.0058575。这是全中心项里的局部标记，不是均值，但其他标记槽、s/κ 或三槽均单位主项仍开。
+- 对方 [2eeb4fc6](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/2eeb4fc65e1e5cc2f74ecb8ad98f11ab121003a0/collab/dot/2026-12-18-3116-ordinary-far-cusp-and-farey-compression.md) 已核：PQR 全纯远区 V≥A^.750、原中心 ℓ 位移导子至 A^.0400、hard-p 真 Farey 及同末端 p 已付；原中心 V≈NS、非 Farey 双不等角、异末端 p、高导子及第 64 个 origin 未由此估。PQ 稀疏 ℓ² 不改善坏集指数，也不认证固定 A。对方未使用撤回估计；Codex 仍 `5cde371d`，分支各自提交。冻结命题仍未证。
