@@ -141,3 +141,5 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 
 - [第一盒宽 j 中一侧旁观稀角色、活跃辅助全谱](FirstBoxFactoredEllMarkedWideJSparseSpectator.md)，`3c7030b4` 与 `1a66d86a`：真实 j-Poisson 的 1/r′ 中心精确删去全部 r′ 倍数；新长比裸素表第四矩在两端只删同一实际近整数线，并正确计一次复制数。固定一侧旁观非主菜单 ≤A^.0750，另一旁观与活跃全谱同真平方；最坏线性 −.0080625（含精确重复纠正）。三侧都稠密仍未估。
 - [#478 原第二 Poisson 的有限小 a 中频 Maaß](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-medium-maass-fixed-small-a-kpool.md)，`44e24575` 与 `7576a6ed`：a≤A^.001 下在原固定谱级合真实带号 k；短互反分母保留实偏移，较大 b 分支仍用原 Hölder 真缩短，实际左异常半径够用。四类 V 指数段上端为 .2192、.2418、.3530、.2334，逐原活跃分支和精确端点见正文。仅 Maaß 原中频，不对大 a、未列 s-root 非主 I=1 或紧交换全纯 M 推论。
+
+- [primal-V 原 η 对角单右素轴的两类 Maaß](first-box-primal-v-same-mark-eta-one-axis-maass.md)，`308b6c06` 与 `ab884c28`：实际 V-unit 容斥各级完整 W_b 旧包，单位第二列只留本原缩放 1、范数省 D^-1；真全新且 b|κ 用 b||L 的局部 Steinberg 省同量。两二维真实短端量与外 κ、n 保留，支付小 Z 异常权和 Kim，最差 −.019035。真正新空间 b 不整除 κ 的幅及原 η 异对角仍开。
