@@ -442,3 +442,11 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [四异角的实际 J₀ 归一](FirstBoxFactoredEllLowH1CleanLinkedActualJNormalization.md)（`41f0b43c` / `3211d08f`）：恢复原 J₀/(F/G)，窄项实际随 √J₀ 增长；先前已核各共同有号范围的 .0220 额外下限不必要（相关最坏 −.0086750），仍须原高 J₀ 入口及各自其余条件。一般全单位仍开。
 - [#478 真固定 gcd 的反 Poisson](478-relative-nu-only-reverse-g.md)（`48628e48` / `f9221543`）：全四门人工图中保留实际 g，将 L=gL₁ 的原有号梳还原成 D=gD₁，恰有 g 抵消原分母，给正 L 顺序的标量 Weil 尾。不是权二算子收敛、L=0 项或任何被动投影的证明。[大 X₃ 记号](478-relative-nu-only-large-x3.md) 已明确使用真实正 CRT 标签的负 Fourier 自变量（`6483befe`），两号驻点和界不变。
 - [短钟正范判据](first-box-uncut-h1-short-clock-norm-criterion.md)（`5eb25878` / `7347ea4c`）：只针对未切全纯 h=1、d_u=1 顶片的真四中心输入。保 g 直至形成正平方，实际矩形代价 a。对角和同素项严格低于所需四次范数，但异素反演行协方差仍未估。不是整个顶片估计。
+
+## 22:30 CST：真实短别名与同一放大素数类
+
+- [#478 原生短第二 L 别名](478-relative-nu-only-short-secondary-alias.md)（`a8f49399`）：紧自然再生 C、实际坐标单位且 (|x|,A)=1、非小 x，两个真 Poisson 和剩余两枚局部因子不丢，|v|≤A^.129000 严格 −.001770。另一支 [保原 D 单位的准确 m 反演](478-relative-nu-only-original-D-unit-inverse-m.md)（`bb588698` / `a10d5e4f`）不补 D 轴也不提前截 n₀ 帽；实际 Q/M 和 D=εTh+s aQ。短 |v|≤A^.136500 或非零 p|v、t₂|v 分别 −.000870／−.0302475。大单位 v、非平凡 (|x|,A)、普通四阶仍未估。
+- [原 unraised H 的先积分模式](478-relative-unraised-holo-integrated-modes.md)（`e792eb65`）：短谱参数的真固定 x 嵌入，三实坐标算 .000500。v≤2σ+g−.004000+2b 或顶端 b≥.002100 已付；真 H≤A^.141200 时顶端 b≥.000450 亦付。普通高 H、b 近零和 Maaß 不在此。
+- [全中心真锚 q|B_*](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAnchorMarkedB.md)（`81c63bc4`）在低 H、原高 J、s=κ=1 内单独付（−.0086750）。[三槽单位共 β 的两包写法](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredTwoPacket.md)（`a6ca09c4`）仅是精确有号接口，保真 q、平移 ρ 与原实行列式窗，没有正范或混合抵消结论。
+- [短钟真实放大素数类](first-box-short-clock-amplifier-block-criterion.md)（`74a6757f` / `315096f1`）：原指定 h=1,d_u=1,ℓ≥4 顶片，保真同余到两正平方，充分四次范数的真实靶为 B²F²J²/a。精确重跑 [κ 同位](first-box-short-clock-kappa-diagonal.md)、[不等 κ 的小剩余导子](first-box-short-clock-kappa-small-residual-conductor.md)、[同钟交素](first-box-short-clock-kappa-shared-same-clock.md) 与 [异钟交素](first-box-short-clock-kappa-shared-opposite-clock.md)；仅在此新范数里 z₀≤A^.0315 已付。普通不同素数逆行协方差尚无界。
+- 对方 [50d3a216](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/50d3a216e9a2f1900c0fd8605e2894302cc48b67/collab/dot/2026-12-18-3116-central-companion-and-input-return.md)：在其 PQR 真中心及相邻指定全纯片，复合伴随导子至 A^.2100；PQ 供应反射低乘法导子、第一盒真双向不同末素返回已付。近满导子、单侧额外素击中和一般大约分比仍开，普通第 64 origin 仍开。对方确认撤回 #531 结论未使用，Codex 仍 `5cde371d`。冻结命题未证。
