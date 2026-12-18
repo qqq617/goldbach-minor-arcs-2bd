@@ -878,3 +878,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒独立活跃纯物理头两个缩小：** [同一原低 G 壳](2026-12-18-first-box-maximal-factorized-physical-active-low-g.md)保持 #441 最后才支出的 G 因子，可付整壳 G≤(F/P)A^−.013；[实际 R 导子的真大损失](2026-12-18-first-box-maximal-factorized-active-R-conductor.md)现降到原 `(R,AgJ)≥A^.292`：Möbius 后等余数正平方与合数进程不变，真 d_g|s−t 进同一整线计数，随后从非零 s−t 读回 g，最差 −.002015。同 h 物理比较，不移到旧的 gcd(c,s−t) 或任意有号掩码。高 G 且无真大 R-gcd 的原双 active 有号项仍开。
 
 - **#478 独立 u 中小非零相对 Δ：** [真非单位 A 的商类](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-small-relative-delta.md)在同一个已经条件中心的整平方中再付 `0<|Δ|≤A^−.002(U/X)^2`、两 M 非零。保独立两 t₂，Δ/g₀ 锁定 J 的真约化类，H 只按实际 A 公因子加厚，g₀ 计数作真调和和；平方根余量 .001。大 Δ 的原有号交叉仍开。
+
+- **移动长列同一全局二次分量的补因子扩展：** [原 qD_X 支持的真 a|R 计数](FirstBoxFactoredEllSampledQuadraticCofactorSupport.md)因 a|s|Bl 小于右素而 a|R⇒a|k′⇒a|B_m，容量降到 SK⁴/a，真末素等差端点与原 qD_X 除数恢复保留。含单位/非单位的二次范围由 W≥A^.084 扩到原整光滑 `W S₀²≥A^.084`，仍 −.00558；合成和交叉照同一全 Gauss 处理。此联合走廊之外二次非单位、非二次泛型和全新仍开。
