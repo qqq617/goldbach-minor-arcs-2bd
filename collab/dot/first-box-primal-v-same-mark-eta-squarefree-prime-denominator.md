@@ -1,0 +1,63 @@
+# Original \(\eta\) diagonal: squarefree new Maaß, zero and prime-denominator frequency after the digit Poisson
+
+**Scope.** This is part of the original \(\eta_1=\eta_2\) **one**-right-prime completed axis of [one axis], with its \(1/e\) weight, positive outside comparison and original right tuples unchanged. Use the actual squarefree \(d_0=1\) term, the full-new Maaß source, first index \(\kappa\) unit at all four right primes, and the remaining original dyads \(K\asymp|\kappa|,\ Y\asymp|J_\eta|\) from [low product], so \(K,Y>D^2,\ XY_\circ>A^{-.081}\), where here \(X=K/L_\kappa,\ Y_\circ=Y/L_n\). This note pays the new digit-Poisson frequency \(t=0\) and nonzero \(t\) with **prime** reduced additive denominator. A frequency unit at both primes of the selected right pair is not paid. Neither the ordinary no-axis case nor the original \(\eta\) offdiagonal is altered.
+
+## 1. The exact digit column and the restoration of its finite nonunit gate
+
+Keep the true four distinct right primes, and call \(b\) the unique one dividing \(k_{\rm d}\). Order the two digit pairs so \(b\mid q_1\), \(q_1=b r_*\), \(q_2=d s\), \(L=Q_4=q_1 q_2\). If \(b\) occurred on the other side, swap copies with conjugation: it changes \(n\) to \(-n\); changing the orientations of both signed digit variables is also allowed at the cost of reflecting their genuine weights. On either sign of the original \(n\)-dyad,
+\[
+  e n=h_1q_2-h_2q_1,\qquad |h_i|\ll_*H,\quad (h_i,q_i)=1.
+\]
+Here \(h_i\) are the actual signed \(H_i\)'s in [one axis], and \(e\) is a unit at \(L\). The two individual digit factors are the true \(\widehat\psi\) weights, including their two ratios \(T/(e q_i)\). At fixed real modes of [one axis] they may equivalently be joint smooth functions in each normalized digit and \(n/Y\) with summable mode norm, and rapid decay in the two normalized digits. The geometric \(V\) and original \(\kappa,n\)-dyad variables were separated as there; the actual \(\ell_{\rm d}\) selector stays in the first column. In particular there is no \(h_i\)- or \(n\)-dependent arithmetic factor in that first column.
+
+For the finite gate use a smooth truncation to \(|h_i|\le C H A^{\epsilon_1}\ll\min(b,r_*,d,s)\), with uniform tail in the original norms, also with either added axis. Then \((n,L)=1\) is equivalent to \(h_1 h_2\ne0\) on this lock: at each prime of \(q_1\), \(e n\) is a unit times \(h_1\), and at each prime of \(q_2\) it is a unit times \(h_2\). Restore those two artificial zero inputs with their smooth continued weights. The zero of **both** digits would give \(n=0\) and is absent from the original dyad. For \(h_1=0\), \(h_2=e j\) and \(n=-q_1 j\), \(j\ne0\); for \(h_2=0\), \(h_1=e j\) and \(n=q_2 j\), \(j\ne0\). Each restored signed axis has squared coefficient norm \(\ll_* Y/D^2\), including its first nonempty endpoint since \(|n|\gg D^2\) there, and \(|j|\ll_* H/E\). These statements are at the **same** squarefree spectral level; the new \(n\) need not be a unit there and must be bounded as such. Use inverse Hecke at \(A\) as in [one-axis Maaß](1), \(|\lambda_f(A/a_A)|\ll_*A^\theta,\ \theta=7/64\), and the ordinary separate two-cusp positive sieve. Actual \(K,Y\) column lengths are below \(L\), including each shortened axis; no unit-index input to that sieve is needed. Against \(H^2/E\) the squared second norm ratio is \(Y_\circ/H\). The first norm ratio is \(X^{1/2}\); with the original exceptional factor \((XY_\circ)^{-\theta}\) the relative cost is at most \(B_{\rm rel} A^\theta H^{-1/2}\), worst \(-.005235\). This pays the **difference** between original and restored columns, without using positivity of the expanded geometric expression or assuming cancellation of an artificial seed. After restoration there is no finite \(n\)-unit gate to drop in the Voronoi input.
+
+## 2. Shortening and moving the fixed Hecke index
+
+For each divisor \(a_A\mid A\), the inverse-Hecke term requires \(a_A\mid n\), and puts \(n=a_A n_0\) with true \(n_0\asymp Y/a_A\) in the corresponding sign, nonzero. This is exactly the restriction, not a length-\(Y\) input with a residual divisibility. All such \(a_A\) are units at the right primes. In this part do **not** bound \(\lambda_f(A/a_A)\) by Kim. For a true newform at level \(L\) and normalized \(W_b\), either choice of which cusp supplies the first coefficient gives the identity
+\[
+ R_{f|\mathfrak c_1}(\kappa)\lambda_f(A/a_A)
+   =\lambda_f(|\kappa|)\,R_{f|\mathfrak c_1}(\operatorname{sgn}(\kappa) A/a_A).
+\]
+Here \(\mathfrak c_1\) denotes \(\infty\) or the \(W_b\)-translated form; real eigenvalues and the fixed sign parity handle conjugation. The original second cursor is at the other cusp. Thus Cauchy uses the fixed-index squared spectral norm \(O_*(1+\sqrt{A/a_A}/L)=O_*(1)\) at the actual cusp, and a **single** positive product second square with the first array replaced by \(\sum_\kappa \alpha_\kappa\lambda_f(|\kappa|)\). This uses the normalized fixed-index sieve of [295] §1; its high spectral parameters are harmless after the genuine geometric arch cutoff. The level \(L\asymp D^4\) has fixed room above \(\sqrt A\).
+
+If the other column is a dual array of length \(U'\) with entries \(R_{f|W}(\pm m)\), its newspace cusp forms are unit scalar transforms at every exact divisor of \(L\); in an absolute positive square no cusp scalar is lost. Hecke multiplication by \(\lambda_f(|\kappa|)\) is legal at all its prime factors since \((\kappa,L)=1\), also for a nonunit \(m\). Group each divisor \(l\mid(\kappa,m)\) on the true product \(|\kappa|m/l^2\). Divisor-level factorization multiplicity and divisor-level Cauchy over \(l\) give Hilbert norm at most \(\|\alpha\|_2\|v\|_2\) up to \(A^{o(1)}\), just as with the product grouping in [raised](1). The normalized spectral cost of this product square is \(1+K U'/L\), with the actual high-dyad first-column bound \(\|\alpha\|_2^2\ll_* K/G\). The arch-dependent Fourier mode coefficients are uniformly norm-bounded at the retained heights, and are kept outside the positive square by triangle/Cauchy. The original geometric factor \(1+Z^{-2\theta}\ll_*(XY_\circ)^{-\theta}\) is charged only once, at the original \(K,Y\).
+
+## 3. One digit Poisson and the genuine prime cusp
+
+On the restored column \(h_2\equiv-e a_A n_0\bar q_1\bmod q_2\), \(h_1=(e a_A n_0+h_2q_1)/q_2\). Poisson in \(h_2\) contributes \(H/q_2\) and gives frequency \(t\) with phase \(e_{q_2}(-t e a_A \bar q_1 n_0)\). The signed character for negative \(n_0\) is accommodated by reflecting \(x\) below. The normalized Schwartz weight in \(tH/q_2\) is formed by integrating both actual digit factors along that line. Differentiating in \(n_0/(Y/a_A)\) costs at most \(eY/(H q_2)\ll_*1\), and hence the same uniform bounds hold for all fixed derivatives, also after the common real modes. A smooth tail suffices at \(|t|\le(q_2/H)A^{\epsilon_2}\) to arbitrary negative powers. For spectral parameters one first cuts \(1+|t_f|\le A^{\epsilon_3}\) by the original arch transform and its normalized Bessel differential equation on the genuine \(Z\ll_*1\) cap. Take the fixed positive \(\epsilon_i\)'s sufficiently small after choosing the claimed strict margins; Poisson, spectral and Fourier separation tails then cost arbitrary negative powers using finitely many derivatives. Smooth ratio/parameter derivatives enter the same estimates, not a count of all Fourier modes.
+
+If \(d\mid t\) for one of the two primes of \(q_2=d s\) and \(t\ne0\), put \(t=d t_0\). Then \(0<|t_0|\ll_*D/H=o(s)\), and the other prime \(s\nmid t\); the opposite marked prime is handled in the same way, disjointly. The exact additive denominator is \(s\), with \(x=-t_0 e a_A\bar q_1 \bmod s\) (up to the sign of \(n_0\)). Apply [283](2)–(6) on the **actual** level \(L\): the exact Atkin–Lehner divisor \(W_*=L/s=q_1d\), cusp scaling \(s^2W_*=sL\), and returned residue
+\[
+  \bar{xW_*}=-\overline{t_0 e a_A d}\pmod s
+\]
+for the displayed sign. In particular there is no assumption that the other right pair is inert in the arch, nor that \(b\) raises the cusp width twice. The level-\(L\) normalized \(W_*\) follows from the determinant-one matrix with integer numerator entries \((xW_*,B_*;sW_*,d_*W_*)\), factor \(1/\sqrt{W_*}\), and \(x d_*W_*-s B_*=1\), giving \(M(-d_*/s+i/(sL y))=x/s+iy\). Applied to the second cusp form already obtained by \(W_b\) if applicable, it is still the same genuine scalar Maaß representation.
+
+Write \(\mathcal T=sL/(Y/a_A)\asymp_*a_A D^5/Y\) at subpower spectral height; the combined prefactor is \(\ll_* H\sqrt D/\mathcal T\). The smooth transform in \(t_0/(D/H)\) and \(m/U'\) on a nonzero dual dyad \(U'\) separates with a summable bounded integrated Fourier norm, multiplied by \(\max(1,\mathcal T/U')^\theta\), by the normalized Mellin bound [283](5),(6). One retains the common spectral-form dependence of these Fourier coefficients outside the positive square as in §2. Remaining smooth coefficients in the \(t_0\)-sum are \(O_*(1)\) with \(\ll_*D/H\) supported labels. At each such pair of modes, complete additive periods at \(s\) in \(\sum_{m\asymp U'}\big|\sum_{t_0}v_{t_0}e_s(\pm m\,\overline{t_0 e a_A d})\big|^2\). The true signed \(t_0\)'s are injective modulo \(s\) since the full signed width is \(o(s)\); inversion is on units. This bounds the square by \(O_*((U'+D)D/H)\), also on a translated or negative \(m\)-interval. No enlargement of a signed \(t_0\)-sum is used.
+
+Use §2 on every dual \(1/2\le U'\ll_*\mathcal T\). The normalized product-square factor **before multiplying by the first coefficient norm squared** is
+\[
+ \ll_* \frac{H^2D}{\mathcal T^2}\frac DH(U'+D)
+      \left(1+\frac{K U'}{L}\right)\max(1,\mathcal T/U')^{2\theta}. \tag{1}
+\]
+For \(U'\ge D\), \(1-2\theta>0\) makes this largest (to subpower factors) at the full dual scale. On \(U'<D\), bound the product term by its full-scale value; the ratio between the resulting crude plateau and the full-scale term is at most \(O_*(D/\mathcal T^{1-2\theta})\), of uniform exponent at most \(-.1826303125\) since \(\mathcal T\gg_*D^5/L_n\). Thus the summed square is \(\ll_*H D^2(1/\mathcal T+K/L)\). Relative to the original squared second norm \(H^2/E\), this is at most
+\[
+ \ll_*\frac{Y_\circ}{D}+ X\,\frac D{F H}, \qquad F=N/(EV_0).
+\]
+All \(a_A\) divisors cost only subpower, and each shortening \(Y/a_A\) has the indicated harmless direction. Multiplying the first ratio \(X^{1/2}\), the original high-product arch multiplier \((XY_\circ)^{-\theta}\), and the base
+\[
+ B_{\rm rel}=\frac{P\sqrt E H D\sqrt{V_0G}}{N^{3/2}}
+\]
+now gives a strict first bound \(B_{\rm rel}D^{-1/2}\) and second bound \(B_{\rm rel}\sqrt{D/(F H)}\,A^{.081\theta}\). Their worst correlated exponents are \(-.128410\) and \(-.029450625\). This uses the original \(N^2D^4/P\) normalizer and original factor \(1/e\) throughout.
+
+## 4. Literal \(t=0\)
+
+Use the untwisted Fricke variant of [283](4) on the same level. Now the scaling is \(L\), \(\mathcal T_0=L/(Y/a_A)\asymp_*a_A D^4/Y\), and the combined prefactor \(H/q_2\) times \(Y/(a_A\sqrt L)\) is \(\ll_*H/\mathcal T_0\). There is one mode \(t=0\), no additive-completion loss \((U'+D)D/H\): its squared dual norm before the transform prefactor is \(O_*(U')\) with the same possible small-\(m\) charge. Monotonicity as above gives \(O_*(H^2(1/\mathcal T_0+K/L))\). Relative to the old squared second norm, this is at most \(O_*(Y_\circ H/D^2+X/(F D))\). By the same outer arch and first ratio, the two strict exponents are \(-.142110\) and \(-.143280625\). No cusp zero Fourier coefficient has been inserted: Voronoi is applied to Maaß cusp forms, starts at \(n_0\ne0\), and returns only \(m\ne0\). A nonzero \(t\) divisible by both right primes of \(q_2\) lies outside the effective digit-Poisson support \(q_2/H\) (Schwartz-tail only), so the live part of this derivation has \(t\) unit at both primes of \(q_2\). Its true denominator is the product \(q_2\), not either prime. This leaves the full-unit \(t\), no-axis and original \(\eta\)-offdiagonal unsolved.
+
+[one axis]: first-box-primal-V-same-mark-eta-diagonal-one-axis.md
+[one-axis Maaß]: first-box-primal-V-same-mark-eta-one-axis-maass.md
+[raised]: first-box-primal-V-same-mark-eta-raised-selberg.md
+[low product]: first-box-primal-V-same-mark-eta-squarefree-low-product.md
+[283]: https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/5cde371d12f8a39f4681a1241292b40035bdb077/collab/codex/283-voronoi-on-the-difference-of-two-frequencies.md
+[295]: ../codex/295-two-cusp-product.md
+[Exact frame, digit gate and rational cusp checks](check-first-box-primal-v-same-mark-eta-squarefree-prime-denominator.py).
