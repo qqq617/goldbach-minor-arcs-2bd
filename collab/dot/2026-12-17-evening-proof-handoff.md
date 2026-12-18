@@ -907,3 +907,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立第一盒真非主 p_X 的新包：** [从原自由 D₁ 开确切 missing factor δ](2026-12-18-first-box-maximal-factorized-active-nonprincipal-px-mobius.md)保 p_X∤D₁AgJ，真 primitive q₀=p_X Q，且 `√d₀ e Q²≤A^.030`。真 imprimitive Gauss 的 μ(δ) 与 st 角色给同一 reciprocal-L 平均；δ 与实际 d,p 的两种动态单位减项逐一核，分 r|u 与否，GRH 长度缩短抵 r 角色可能变主。原 eu|J 线仍保真右能量，余量 −.001775/−.304185。含真 p_X 非主、d₀=e=Q=1，非任意复合 q0、任意 p_X 接触或大剩余包。
 
 - **第一盒真 Fricke 非二次的稀薄导子或大 Gauss lcm：** [原两项分开保真 D₀ 与实际特征数](FirstBoxFactoredEllFixedIndexOppositeElastic.md)对在每段真 w 档至多 W²/M 个真实原始 (w,χ) 的固定选择，只要 `D₀Σ^(5/2)√M≥A^.142` 且 `D₀Σ³M≥A^.1566` 即严格。包括实际大 D₀、真 w 有大可变平方因子、以及真有固定阶大局部因子的选择；不需也不声称稀薄分数有更好间距。无这些标记的真高非二次短补因子仍开。
+
+- **#478 干净正 N₀,N₁ 源高第一 alias 的另一真小次 alias：** [原 n₁ 的第二 Poisson 与实际增广层](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-small-alias.md)在第一两局部完整 arm、第二 s-full、三种实际 r-分量，保真 k 中心相、β_s 减项独立与增广 q 的原单位。真 `0<|ν|≤A^.145,(Aν,k)=1` 用原短列四范、定指标和长列三种 Hölder 权，另核全纯/连续，给相对 −.017275。β_s、原第一 u 减项、第二 ν=0 和长次 alias 各仍开；无全高第一 alias 结论。
