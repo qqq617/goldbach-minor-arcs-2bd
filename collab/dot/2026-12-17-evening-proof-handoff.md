@@ -893,3 +893,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立第一盒真活跃物理小 R-gcd 余项：** [原 reciprocal R′ 的自适应 Mellin conductor](2026-12-18-first-box-maximal-factorized-active-low-R-mellin.md)先按原 J 取 `d₀=(R,Ag)`、`e=(R/d₀,J)`、`R′=R/(d₀e)`，在 `d₀e<A^.280` 中实际原始特征导子 `e q₀³≤A^.310` 严格。左 p,d,q 真实分别 GRH，仅非主 st；右只对真实共同 J 做一次 Parseval；主 st 用原真正量和小 Gauss 单独付。余量 −.001820/−.304230，不把低特征投影移至其他样本。大于自适应阈值的主符号仍开。
 
 - **#478 另一条线性几何 u 联合 Poisson，小真 alias：** [保留两峰实际中性素因子与 u 单位探测](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-small-alias.md)仅在原二 Poisson 后、未作 h 平方的干净源（A 与 u 互素、J∼S U₀ 且 J,Nᵢ 在 C 各为单位，N₀,N₁ 互素）上完成。保两处 u=0 的真减项、真实加性探测造成的 Fourier 帽移位及 h=0 扣项；对固定 ξ 非零用原 r,s 的正 RMS，再付真 |ξ|≤A^.070，最差 −.0038225。真正加权高 alias、原源非单位和完整过渡仍开。
+
+- **独立第一盒真单独 p_X 的主特征补档：** [确切移 reciprocal p_X 入左真四素乘积](2026-12-18-first-box-maximal-factorized-active-px-principal.md)在高 G、小原 R-gcd 且 p_X∤D₁AgJ 下，仅对 p_X 真单位主特征，把其余真 D₁ 导子包扩到 `e q₁³≤A^.444`，新覆盖部分 `.310<log_A(e q₁³)≤.444`。原 (p_X=d) 与 (p_X|J) 精确逐项扣回；非主 st 用四真素、端点 Mellin 调制与原真 J 验证，主 st 单计。严格 −.003345/−.237230；非主 p_X 和高剩余特征仍开。
