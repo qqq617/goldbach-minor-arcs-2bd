@@ -905,3 +905,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒真有号对尖点小非二次导子分量：** [完整实际局部导子拆成 w_Q、w_N](FirstBoxFactoredEllFixedIndexOppositeNearQuadratic.md)把每个局部素幂（含完整 2-part）按 χ_p² 是否主特征原样分组，固定真非二次 w_N 后保 χ_N(w_Q)²；原 Kronecker 在 ℒ 各真层素非主故不会被 twist 消掉。真 W_N>1 且整档 `W_N³/Σ≤A^.4059` 由 Dirichlet GRH 付 −.005565，含真实两符号及非单位，不同时要求 n GRH。超出走廊的真高非二次导子、b>1 和全新仍开。
 
 - **独立第一盒真非主 p_X 的新包：** [从原自由 D₁ 开确切 missing factor δ](2026-12-18-first-box-maximal-factorized-active-nonprincipal-px-mobius.md)保 p_X∤D₁AgJ，真 primitive q₀=p_X Q，且 `√d₀ e Q²≤A^.030`。真 imprimitive Gauss 的 μ(δ) 与 st 角色给同一 reciprocal-L 平均；δ 与实际 d,p 的两种动态单位减项逐一核，分 r|u 与否，GRH 长度缩短抵 r 角色可能变主。原 eu|J 线仍保真右能量，余量 −.001775/−.304185。含真 p_X 非主、d₀=e=Q=1，非任意复合 q0、任意 p_X 接触或大剩余包。
+
+- **第一盒真 Fricke 非二次的稀薄导子或大 Gauss lcm：** [原两项分开保真 D₀ 与实际特征数](FirstBoxFactoredEllFixedIndexOppositeElastic.md)对在每段真 w 档至多 W²/M 个真实原始 (w,χ) 的固定选择，只要 `D₀Σ^(5/2)√M≥A^.142` 且 `D₀Σ³M≥A^.1566` 即严格。包括实际大 D₀、真 w 有大可变平方因子、以及真有固定阶大局部因子的选择；不需也不声称稀薄分数有更好间距。无这些标记的真高非二次短补因子仍开。
