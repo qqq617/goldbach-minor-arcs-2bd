@@ -825,3 +825,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 clean 同尖点互素过渡的局部轴：** [真实面上的 Fourier 轴](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-local-frequency-axes.md)对自然对偶、`(u,L)=1, X≤A^0.004`，经 K=−Θ 原频率锁将非单位轴准确还原为 h=0、ℓ=0 或 tᵢ|ℓ。正项是真降层同尖点谱，负项保 1/c 和少一真 prime 的相位并实际读回该素。含交与零载体；通常四个局部单位的过渡及小参首项仍开。
 
 - **第一盒抽样四异异尖点的原 q 池：** [完整四数位碰撞](FirstBoxFactoredEllSampledPooledQ.md)在合法正父已解除 (d,q)=1 的相关限制后，读真实 q|B_m 并用四个 j_i 的整和为零，在原 top K 段得到 β 加权平方 ≤S⁴K⁴（亚幂），不必花独立 q 的因子。只是原右系数范数；一般动态层的异尖点带符号 trace 未估，原抽样四矩仍未闭。
+
+- **真两素分解 c₀ 的惰性素负伴项现在完整：** [q≈Y 的全 G 清除](2026-12-17-first-box-inert-prime-negative-full.md)先付真实 μ 的非单位轴，再逆转整个剩余 μ，在四个正范的正确 IE 内填满 R=d p_X D₁；真非零 h/s 模碰撞只剩字面对角。小 G 的模式因子在完全平方只花一次。配已有 q≈X 子域，所述非主 D₂ 的惰性负伴项两取向均付。正 d|J 伴项和满导子 S_c 的普通非共线仍分开。
