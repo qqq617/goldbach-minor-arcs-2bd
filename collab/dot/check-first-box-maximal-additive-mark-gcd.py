@@ -74,17 +74,50 @@ for t in small_primes[1:]:
         assert sum((c*xi-rhs)%t==0 for xi in range(-R,R+1))==1
         n_res+=1
 
+# True bc congruences on one fixed a,t row. The same integer signed
+# aperture is used for every b; b changes its phase, not the row index.
+n_full=n_rays=n_units=0
+amps=[11,13,17,19]
+for a,t,c,carrier in product(amps,(53,59,61,67,71,73),(23,29,34,55,102),
+                             range(0,91)):
+    if gcd(c,a*t)>1:
+        continue
+    R=7
+    assert 2*max(amps)*R<a*t
+    records=[]
+    for b in amps:
+        if a==b:
+            continue
+        row=[xi for xi in range(-R,R+1) if (c*xi-b*carrier)%(a*t)==0]
+        assert len(row)<=1
+        records.extend((b,xi) for xi in row)
+        n_full+=1
+    for (b,xi),(bp,xip) in product(records,repeat=2):
+        if b==bp:
+            continue
+        assert b*xip==bp*xi and xi%b==xip%bp==0
+        n_rays+=1
+    n_units+=any(xi%b for b,xi in records)
+    assert sum(xi%b!=0 for b,xi in records)<=1
+
 margins=[]
 for x,y,d,q in product(*[map(F,I) for I in [('.14995','.15005'),
         ('.25995','.26005'),('.199815','.20006'),('.5624','.5625')]]):
     h=x+y+d+q-1
-    assert F('.018')<h
-    margins.append((F('.018')+h-F('.192'),F('.018')+h-d))
+    alpha=F('.018')
+    assert alpha<h
+    margins.append((alpha+h-F('.192'),alpha+h-d,h-F('.174'),
+                    h-d,h-alpha-F('.156'),h-alpha-d))
 assert len(margins)==16
-assert tuple(max(z[i] for z in margins) for i in range(2))==(
-        F('-.001340'),F('-.009400'))
+mx=tuple(max(z[i] for z in margins) for i in range(6))
+assert mx==tuple(map(F,('-.001340','-.009400','-.001340',
+                       '-.027400','-.001340','-.045400')))
 assert min(checks)>0 and min(opposite)>0 and n_empty>0 and n_hit>0
+assert n_rays>0 and n_units>0
 print('main first returns, nonzero opposite quotient',checks,opposite)
 print('AP cells, empty no-endpoint cells, hit cells, opposite residues',
       n_ap,n_empty,n_hit,n_res)
-print('exact corners %.6f %.6f'%tuple(max(z[i] for z in margins) for i in range(2)))
+print('full at congruences, ordered coincident rays, nondividing rays',
+      n_full,n_rays,n_units)
+print('exact corner pairs (basic, weighted, inactive nondividing)',
+      ' '.join('%.6f'%m for m in mx))
