@@ -897,3 +897,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立第一盒真单独 p_X 的主特征补档：** [确切移 reciprocal p_X 入左真四素乘积](2026-12-18-first-box-maximal-factorized-active-px-principal.md)在高 G、小原 R-gcd 且 p_X∤D₁AgJ 下，仅对 p_X 真单位主特征，把其余真 D₁ 导子包扩到 `e q₁³≤A^.444`，新覆盖部分 `.310<log_A(e q₁³)≤.444`。原 (p_X=d) 与 (p_X|J) 精确逐项扣回；非主 st 用四真素、端点 Mellin 调制与原真 J 验证，主 st 单计。严格 −.003345/−.237230；非主 p_X 和高剩余特征仍开。
 
 - **修正后的第一盒 b=1 有号缺一右素：** [真对尖点 Fricke 回转](FirstBoxFactoredEllFixedIndexOppositeCofactor.md)保漏掉的 ℒ Atkin–Lehner 符号；原几何端是 `S_v(A′·ℒ⁻¹,±y)/(v√ℒ)` 且 v≤NS、(v,ℒ)=1。真正 Q 组无强制 ℒ 因子；原 1/√ℒ 保子区余量，严格付非二次原始乘法 χ² 非主、整光滑**真约化**补因子 Σ≥A^0.0568 的含非单位线性项（Dirichlet GRH，−.005725）。对尖点旧/连续矩阵用真反对角。前面挂撤回的真主、二次、不活跃三素同尖点结论并未恢复；短补因子、二次、b>1 与全新仍开。
+
+- **第一盒修正真 Fricke 的独立全局二次分量：** [原正负输入与全非单位的同一严格证明](FirstBoxFactoredEllFixedIndexOppositeQuadratic.md)有符号 Kronecker 分子 `−ς ℒ A′y/g²` 在每个真层素恰一次，故对任一原正负 y 都不是平方；奇补导子完整取两种 mod 4 类，保真 2-arm 和共享因子 Euler。Dirichlet GRH 在原 w 和真整档约化 h 上，(v_k) 随原实际 n、k 缩放与 (A′) 精确抵消，相对 −.208515。只恢复真对尖点二次部分；旧同尖点撤回仍在，非二次短补因子、b>1 和全新未付。
