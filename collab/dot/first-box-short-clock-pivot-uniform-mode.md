@@ -1,5 +1,7 @@
 # Pivot hyperbola: strict uniform-mode removal, ordinary modes open
 
+> **Audit proviso.** The uniform-mode conclusion is pending an explicit comparison removing the original arithmetic gate \((z,p_1p_2p_3p_4)=1\) before the smooth completion. Section 2 alone does not remove that gate. Do not transfer this conclusion until the physical gate-removal argument is included.
+
 **Scope.** Only the genuine continued physical comparator in [four-local removal], after the separately paid [right-unit determinant], on the central same-\(a\), \(d_u=1,\ h=1\), unit-\(z\) right-unit determinant piece in its original even holomorphic scope. This note subtracts a particular **uniform additive mode of an exact physical base hyperbola**, with its own analytic continuation. It does not assert an unweighted inverse discrepancy for the other modes, a transfer of masks to h-space, or a bound for the signed nonzero-mode comparator.
 
 ## 1. Exact pivot and preliminary absolute steps
