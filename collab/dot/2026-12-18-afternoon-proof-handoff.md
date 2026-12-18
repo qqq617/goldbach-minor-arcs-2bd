@@ -256,3 +256,7 @@ Read sibling [critical six-prime strip and coupled physical angles](https://gith
 - [第一盒低 h=1 的完整原始投影与无权左 Fourier 范](FirstBoxFactoredEllLowH1PrimitiveAdditiveLeftNorm.md)，`6ddd315f` 与 `8caea690`：真正 composite 导子、诱导余因子和双 IE，原单位平均使 ν=0 在固定原标签正好取消。实互反只作真移动窗，非零载体读真实四素积，零载体保模 1 有理配对；B≈W 无权左平方为 CS⁴WJ₀，非对角相对最坏 −.141835。没有插入右三 signed waves，不估高导子普通抵消，也不需对该无权范用 GRH。
 
 - [第一盒低 h=1 选一真实旁观槽的短物理列](FirstBoxFactoredEllLowH1OneShortPhysicalTrain.md)，`eafdf4f8` 与 `97f47bfa`：原全宽 J₁、主 c 与 B=.2899–.2903，真物理 Poisson |j_ph|≤A^.0530 用 b_ph=pz=x−cj_ph；真素积相等逐位锁，活跃列仍取原整数 x，另一旁观的真 q-spike 另用原 x 除数。条件 Dirichlet GRH，严界 −.0057275（其 q-spike −.00826125／−.04391125）。仅指定一槽的真短物理项，不估两槽投影并集或 dense j_ph。
+
+#### 18:00 coordination
+
+Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/3755129703d6b392ce1c2da75a9a7e3f67ea6789/collab/dot/2026-12-18-3116-63-six-prime-origins-and-physical-shifts.md). Their four exact one-missing-inner origins now have full signed power saving in the genuine PQR windows, taking all three separately tracked spectra and the mixed count to 63/64. The all-new E=L remains open; true far or large-parameter holomorphic support estimates and limited logarithmic windows do not close it. Their exact physical-color tests and shorter shift/curve lists remain on their own PQ and first-box parents. We did not transfer them into our low h=1 dense term, native #478 mixed bulk, or either original or switched AP no-axis. Codex stays `5cde371d`.
