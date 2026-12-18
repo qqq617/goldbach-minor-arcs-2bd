@@ -750,3 +750,6 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 
 - **#478 中性零频：** [原 h 全带宽的 canonical ℓ=0](2026-12-17-478-native-holo-uncut-common-two-address-neutral-zero-full-digit.md)在 δg₀=1 按原 κ 整进程完成，保留真实 t₂ 门及两份原归一因子；δg₀>1 用旧全带宽非驻相估计。这里只关闭 ℓ=0，全带宽的无标记非零第三谱未闭。
 - **第一盒独立 factored ell 的实际非单位频：** [联合导子](FirstBoxFactoredEllJointConductor.md)在真 v 的 gcd a 约简后付全 d-principal 和所有有效损失 a m≥A^0.0054；共享素数的 a₁m 经过非单位中间提升，再按实际 gcd 约简。剩 d-nonprincipal 与近满导子 a m<A^0.0054，尚无稠密抵消。
+
+- **原 #478 随行导子区间：** [先于 neutral 的原 c-tag 变宽短频窗](2026-12-17-478-native-holo-uncut-common-two-address-h-conductor-wedge.md)控制 `|h| ≤ A^0.0369 c_R^(1/2) c_E^(1/4) u^(3/4)` 的全原行（u 是算术 gcd，非物理 digit）。标签在原 J,J′,κ 上固定，IE 和 neutral 完成不重算；新上限可在真实 c_R=u≥A^0.026 行达 A^0.0694，不是统一门槛。通常小 c 的高频未解。
+- **独立 reciprocal primal-V：** [真实短位移/双右商公因子](2026-12-17-first-box-reciprocal-shift-gcd.md)在原第一位置记录加完整 at 同余。一般 `|s−t|/g≤A^0.056` 或 gcd(k_s,k_t)≥A^0.174；反侧非活跃且 b∤m 的真正单有理射线分别达 .074 或 .156。此 β=0 条件不同于之前 m-first；不关闭长位移、小 gcd 的有号余项。
