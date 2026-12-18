@@ -358,3 +358,5 @@ Read peer [fixed-input cyclic arcs, complete semiprime sampling, and shared-sour
 - [独立截短 switched m 的全右全纯近真素积](first-box-switched-m-unit-near-product-holo.md)，`c81ab6a3` / `fddac9b5`：真小 d 下 g 在 R 页正交，保老辅助位，d 求和硬费 A^.0004。原 |pr−p′r′|≤D²/H 在真实四素组少一个 H，不限定 k,n；固定所有权后最坏 −.000380，软费 <.00019。普通不配对全纯仍有 +.172080，Maaß 亦不由此付。
 
 - [#478 真浅 B 的一升/双升相对层](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-raised-shallow-B.md)，`36464d5c` / `4a8a18e5`：同一 clean b_j=1 的真 J_B,Λ_B，谱前 e=1、d₁≤A^.000050，重新核原六/地址/相对均值。左真 D 表及实际 k 合列给一升本原 b_B∈[.061500,.074000] 最坏 −.001420，双升 [.006500,.074000] 最坏 −.0011075。真相对旧、p/t₂ 旧 W_p 交换与同一 Young 连续归一另付；不升 w=1 的真新及整浅区仍开，不迁移其他 b_j。
+
+- [独立截短 switched 单位 m：全右导子的窄近积 Maaß](first-box-switched-m-unit-near-product-maass.md)，`d8135ce3` / `9762407a`：同一原 d≤A^.0008 几何比较，真 |pr−p′r′|≤D²/H^(33/20)。实际 g 范走同一组 d 的两种上界取 min，真小 k、短 n 的例外拱分别吸收，4,4,2 保固定好 A 的正二矩。奇偶、实及例外、全 k/n 在该更窄窗最坏 −.002454。普通不匹配仍开，非物理原 no-axis 或逐谱 d 大尾。
