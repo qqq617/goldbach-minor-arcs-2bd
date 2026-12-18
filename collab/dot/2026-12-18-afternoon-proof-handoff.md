@@ -123,3 +123,5 @@ Read sibling [double local matches and exact centered covariance](https://github
 - [primal-V 独立比较保留两个原 eV 标签](first-box-primal-v-same-mark-two-factor.md)，`f0f66b69` 与 `2023c5c6`：实际右素数使 q₁=1；固定 e 的真 V 等差完成前因子与对偶长度相消，原剩余混合中心即使合 e 仍最差 −.022260。新同左积方差仍为 N²D⁴/P，旧交叠及同线短移在同一正／绝对计数重跑。真 e 同时整除 eg,ej,Z₀，不能放成独立长移；只给独立物理重组，未估长带符号项。
 
 - [#478 完整未切 H 源的中性与低次数拼接](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-neutral-splice.md)，`0ce907ab` 与 `3f7f49d1`：整离散系数与原真 CRT 旗；差分远尾、三角 C′=0、真实 j=0/z=0 分别支付。低次数及任一中性 m 命中保 S^-1，纯 Deligne 最差 −.057035，未用旧有限 B 掩膜。该独立完整未切源只余真实紧尺度、四素单位的交换 m 和原共用 k 列；此紧段未得幂节省。
+
+- [第一盒中心波宽 j 的真主旁观角色](FirstBoxFactoredEllMarkedWideJPrincipalSpectator.md)，`7ef47660` 与 `a89a652f`：原互反实相位先作真共同分离，任一旁观素数取 q 膨胀真主投影；另一素与保留活跃素的 q,j 合谱在两素原始项目方向上用 GRH 和 #571。真重复及非单位禁项精确恢复，线性最差 −.008700；宽 j 两旁观均非主的三素谱尚未估。
