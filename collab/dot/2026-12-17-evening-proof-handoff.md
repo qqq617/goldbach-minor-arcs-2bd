@@ -836,3 +836,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **第一盒抽样四矩异尖点的旧尖谱：** [至少缺两个实际右素的 cuspidal 层](FirstBoxFactoredEllSampledOldLayers.md)保原 `(d,A)=1` 的全部 Möbius 层及复合 b/e；两个实际原索引在每个漏右素是单位、相对 Atkin–Lehner 取非对角 Gram。配原 pooled-q 范与真系数压缩，缺 2/3/4 的原尖谱（含异常）均严格小。缺 0/1 与连续谱仍未付，原抽样四矩不因此闭合。
 
 - **第一盒抽样四异异尖点的完整连续谱：** [四个真实外素的连续退化提升](FirstBoxFactoredEllSampledContinuous.md)用原 Plancherel 波包、base be（含 ramified 基底字符）和真实 Atkin–Lehner 位交换；两索引都外素单位，四个逆 Gram 取对侧非对角，具 m^−3/2。真 pooled q 系数代进去后严格支付全部连续谱。余尖谱缺 0/1 个右素仍开。
+
+- **真两素分解第一盒的满加性导子非单位 J：** [原数位的 d/q 整除并集](2026-12-17-first-box-maximal-factorized-nonunit-j.md)在 D₂ 非主、真 c₀=dq 的合法正母中，按真实 J 原掩码拆两种 ν 逆转，一支 D₁ 真为 d 倍且前因 1，另一支前因 1/d；保实际重合并集。于是该比较在满导子留下 J 为单位的有号主体。不向光滑 c₀ 的原物理掩膜迁移。
