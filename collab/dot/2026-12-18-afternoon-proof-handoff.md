@@ -208,3 +208,5 @@ Read sibling [six-prime origins, original integer clock and rectangle incidence]
 - [#478 共 r 平方的大位移精确 p 中心化](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-r-square-p-centered.md)，`53a12963` 与 `508ac5e6`：先在同原线性父恢复另付两条依 u 的 t₂ 掩码；全 Schwartz u 行、真 h=0 排除和 |h|<p 使每 r 类 p 均值真零，故两侧都有各自权的 (1_{p\mid F}-1/p)。再截断 Fourier 尾，旧小位移经被动支 ∑1/p 仍有效。确定大位移真目标而未作有号估计。
 
 - [第一盒真尖峰的合一前向/对偶 Gauss 余因子](FirstBoxFactoredEllMarkedFlatSpikeJointCofactor.md)，`a88b711d` 与 `5893d229`：真 q 与 θ 实帽只依整乘积 r′pp′，同一原始角色先带 r′ 活动列作正向大筛，再对两旁观积作同权对偶；全 J₁ 在 B≥.2997 最紧 −.038315。合独立各支，原小 δ 的此新比较 B≥.2903 已付，余在低/过渡 h=1；并非第一盒全闭合。
+
+- [原完整 AP 方自由 p 角色的共享别名图](first-box-primal-v-same-mark-original-ap-squarefree-shared-alias.md)，`36f28e0f` 与 `1a8be8cf`：先限制真 t≡τ(j)(M) 的单射图，只对第一列作真尖点 Voronoi；固定对偶 m，完整 q₂ 周期联合正交保 V+q₂ 平台。Hecke 公因子的长项以 1/r Cauchy 合，同父常项单独按 j，不能将 √G 带入长项。最紧 −.001515625。一般不相配余类、其他角色和普通无轴未估。
