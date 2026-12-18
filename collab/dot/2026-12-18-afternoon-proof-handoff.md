@@ -275,3 +275,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [低 h=1 左列的两个真右素带权行算子](FirstBoxFactoredEllLowH1ConditionalWeightedLeftOperator.md)，`15b86fe8` 与 `29ea926e`：只在全正范扩剩余积，先两真实 w 的完整周期反演换线性，周期有 .01968 实差并保每记录单位。固定实 c，两个右素行 α 的真零差迫 A₁=A₂，非零差才读实际分母；总 S²J₀(B‖α‖₂²+J₀‖α‖₁²)。它是有用单行算子，不含剩余两原 signed waves，未得最终抵消。
 
 - [独立 switched 单 p 同一双非主正平方的三素读取](first-box-single-p-frobenius-three-prime-recovery.md)，`594e882d` 与 `8599dd32`：原 r 双命中真底载体、p′ 双命中真输出载体可顺序读素；V_b=0 真底比例与 E_b=0 真列比例零项单另计，r′ 每侧实际 CRT/谐项。全该平方分母 ≤A^.596 或真 |j|≤A^.568 严格；若 r′ 除真实顶载体且非零，拓到 .796/.768，不需整图相同，也不限制 Δ 为 r′ 单位；顶载体真零独立严界 −.113580。其余大 b、j 的真有号主项未估；没有对原线性 p 或 k 掩码作迁移。
+
+- [#478 三个真地址 Fourier 单位均值](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-address-fourier-unit-means.md)，`07db370e` 与 `6dc3c57b`：原 x 梳扣 1/Q、y 反演只计真实 Q/M，n₀ 相真抵消。p/t₂ 两局部 Fourier 的 1/(q−1) 任一被动支在共同 j₀ 跑真 λ 正范（单位洞先逐 λ 固定素数 Cauchy）；both passive 只一次。含原六坐标模式和真 a 孔径最坏 −.04770125。两 active 仍有 rL 与 t₁L 真相，绝不缩成共同 L 或声称普通抵消。
