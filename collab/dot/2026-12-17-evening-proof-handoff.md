@@ -870,3 +870,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 bounded-X 另一个 h 平方，真 t₂ 提到 h-Cauchy 里面：** [共同 r 根条件中心与单侧零 resultant](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-t2-inside.md)h 截断仍是真 band-limited，r 进程的均值恰给 `1_{s|M₁(j)}−1/s`，副本各有 t₂、t₂′ 真除数。重新付 λ 同余与异 λ 但 R₀=0；新增异 λ、R₀≠0 的 F₁=0 或 F₂=0（先后扣交）也严格。本征最差 −331389 与 −572299 分别以 8×10^6 为分母。泛型异 λ、R₀ F₁ F₂≠0 的真正中心表仍开，未用实 Weber 或搬旧导子切口。
 
 - **第一盒移动长列全活跃的两类真 hybrid 档：** [Hecke 实际除数重池化和补中心分算](FirstBoxFactoredEllSampledMovingGramHybrids.md)在原几何两输入均单位、三素局部均活跃的同号 Maaß 平方内，所有补档的全局二次字符、以及独立整光滑 `W/S₀≤A^−.004` 字符档，给相对原主项充分靶的正 Cauchy 分项上界 −.0174、−.0055825。实际 qD_X 保真大素与数位，合成中心另走短 r/r²，不能当真 q。对各几何分量先求绝对上界后才进正平方总上界。非单位区、一般非二次大比、全新及全纯均未估。
+
+- **#478 clean bounded-X 改把真实 u 和 t₂ 同放在 h-Cauchy 内：** [独立 u 的条件中心、真大 gcd 与零载体](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-h-square-u-inside.md)，保持两副原 `1/U²` 及各自 t₂。共同 r 根条件 s 中心仍精确；大公共因子 `(u₁,u₂)≥A^0.150`、整个 u₁=u₂、全部 Δ=0（包括 A 非单位）及 Δ≠0 时任一 Mᵢ=0 都严格。最差平方根指数 −4690/(4×10^6)。真不同 u、小 gcd、三载体皆非零的中心有号项仍开；是独立比较，不把旧 u 相同或 Hecke 投影作估计。
