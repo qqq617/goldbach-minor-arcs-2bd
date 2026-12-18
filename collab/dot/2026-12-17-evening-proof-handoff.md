@@ -923,3 +923,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 真第一 u 局部三整减项：** [保原干净 (1) 的逐支整逆 Poisson](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-first-axes.md)将全部 ξ 逐支还原于真 shared-u，p|u 时从原 (p u) 强同余先除 u 再读 p，相位不写成 p-非单位求逆。带字面 h=0 回补的两账各 S^-1。仅对三整支成立，不将任何已切 ξ 或 ν 子区随反演搬入。双完整第一支中的普遍高 alias 尚需估。
 
 - **独立第一盒另一真 p_X|J 物理切：** [d₀=(R,Ag)≥A^.098 的真实加性配对](2026-12-18-first-box-maximal-factorized-active-px-j-d0.md)此处 p_X|D₁ 不可能。按实际 j 类联合计不同 p_X 的两数字碰撞，交差强制真 (bsL,atL)，两放大素不省略；另严格扣回 d=p_X。原比值 −.000850，仍需 (p_X∤J) 或低 d₀ 的剩余；和大 R-gcd 的交只作真 LCM 等余数分组。
+
+- **#478 真第二 alias 的高 Hecke 矩延伸：** [按实际增广层支撑 b 的真 v 索引](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-higher-moments.md)固定指数 (bA/a₀) 和 (2j) 矩折成实际 (V^j/b^{j−1})，原异常三权与 b 的超层素幂均保留。干净源、第一双完整、高 ξ、(A,k)=1 中去掉 (ν,k)=1：全六第二项非零 ν 至 .104；s-full 至 .205；s-root 有真 r 类或 s|ξ 至 .215，实际最差 −2435/6e6、−8645/6e6、−3025/6e6。ν=0 和第一真减项仍独立处理，超真较长第二频率开。
