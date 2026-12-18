@@ -143,3 +143,6 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [#478 原第二 Poisson 的有限小 a 中频 Maaß](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-medium-maass-fixed-small-a-kpool.md)，`44e24575` 与 `7576a6ed`：a≤A^.001 下在原固定谱级合真实带号 k；短互反分母保留实偏移，较大 b 分支仍用原 Hölder 真缩短，实际左异常半径够用。四类 V 指数段上端为 .2192、.2418、.3530、.2334，逐原活跃分支和精确端点见正文。仅 Maaß 原中频，不对大 a、未列 s-root 非主 I=1 或紧交换全纯 M 推论。
 
 - [primal-V 原 η 对角单右素轴的两类 Maaß](first-box-primal-v-same-mark-eta-one-axis-maass.md)，`308b6c06` 与 `ab884c28`：实际 V-unit 容斥各级完整 W_b 旧包，单位第二列只留本原缩放 1、范数省 D^-1；真全新且 b|κ 用 b||L 的局部 Steinberg 省同量。两二维真实短端量与外 κ、n 保留，支付小 Z 异常权和 Kim，最差 −.019035。真正新空间 b 不整除 κ 的幅及原 η 异对角仍开。
+
+- [primal-V 原 η 对角单轴的升层 Selberg](first-box-primal-v-same-mark-eta-raised-selberg.md)，`04dafdbc` 与 `a3295b79`：实际 V-unit 容斥 d₀>1 的真 κ 单位支，两个 Selberg 除数均离全真右级且原 Bessel 乘积、归一保留。真实稀两列乘积长度≤升层，全部谱一次付 −.028380；不切升层的任意谱子集。剩方自由 Q₄ 真新 Maaß 单位 κ 和原 η 异对角等。
+- [第一盒指定一活跃调和的双 Poisson 整数直线](FirstBoxFactoredEllMarkedOneHarmonicDualLines.md)，`f3609f7a` 与 `120733a7`：真正 q/θ 联合读出保留原 P_w 的周期谱和真右单位门。Δ=0 自然不在，d=1 的完整左均值恰零；实际 d 单右素用两个左短帽回读 w，得自然平方级，原线性 −.008700。只估这组三素输入的指定短整数直线；非直线双频与两活跃命中尚未付。
