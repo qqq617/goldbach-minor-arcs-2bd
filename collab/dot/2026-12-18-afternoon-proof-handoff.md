@@ -273,3 +273,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 - [双非主充分平方的真顶行差延伸相对分母到 .196](first-box-single-p-frobenius-top-determinant.md)，`a338317e` 与 `acb78492`：primitive 顶行给所有复合 d|A 的模行模块，实际 b=A/gcd(A,wν′−νw′)。b>1 的真带符差定单位 j，下一顶行落单整格，得每 b O*(A b)；b=1 单独同一顶行。与同一正平方真局部洞合，b≤A^.196 最紧 −.001880，独立高 b 再限 0<|j|≤A^.170 得 −.001030。原先 .111 界仍作为独立核积分叉。高 b 大真差仍开；不可移到稀疏包剪后异表、原 k 或 m-unit。
 
 - [低 h=1 左列的两个真右素带权行算子](FirstBoxFactoredEllLowH1ConditionalWeightedLeftOperator.md)，`15b86fe8` 与 `29ea926e`：只在全正范扩剩余积，先两真实 w 的完整周期反演换线性，周期有 .01968 实差并保每记录单位。固定实 c，两个右素行 α 的真零差迫 A₁=A₂，非零差才读实际分母；总 S²J₀(B‖α‖₂²+J₀‖α‖₁²)。它是有用单行算子，不含剩余两原 signed waves，未得最终抵消。
+
+- [独立 switched 单 p 同一双非主正平方的三素读取](first-box-single-p-frobenius-three-prime-recovery.md)，`594e882d` 与 `8599dd32`：原 r 双命中真底载体、p′ 双命中真输出载体可顺序读素；h=h′ 底比例与 E=0 真列比例零项单另计，r′ 每侧实际 CRT/谐项。全该平方分母 ≤A^.596 或真 |j|≤A^.568 严格；若 r′ 除真实顶载体且非零，拓到 .796/.768，不需整图相同，也不限制 Δ 为 r′ 单位；顶载体真零独立严界 −.113580。其余大 b、j 的真有号主项未估；没有对原线性 p 或 k 掩码作迁移。
