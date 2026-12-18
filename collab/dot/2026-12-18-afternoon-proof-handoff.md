@@ -248,3 +248,5 @@ Read sibling [critical six-prime strip and coupled physical angles](https://gith
 - [#478 六中心真非主角色的稀疏配对包](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-six-center-sparse-paired-grh.md)，`75a5bad0` 与 `9cc36b99`：只对每组 j,k,p,t₂ 固定的 ≤A^.095 个真实配对（不依 λ、地址或 r/t₁），按 (A,j) 拆尺度。GRH 只用于模 pJ₀ 的平滑未移位整数和；真角色计数 Parseval 与被动原素的零 Gauss 单独核验，绝不对任意素权或移位 λ 用 GRH。正常支最紧 −.018395、大 gcd −.015；一般全配对仍开。
 
 - [独立 switched-w 单 p 标记的两个真 torus 主投影](first-box-primal-v-single-p-torus-principal.md)，`9d2d91cd` 与 `f77ca9e0`：全名标记真逆 Poisson 后原零数字重组为三个 exact 中心，原行列栅格成为固定 det A 矩阵；保整除辅助列交替剥离、原项目旗和真实 Hecke 平滑。输入 r 主、输出 p′ 主与交各真严格（已扣显式实帽／辅助费用为 −.026365／−.002635／−.126395）。两边非主仍开；是独立 switched 的命名投影，不是随意 Mellin 包或原 k 无轴。
+
+- [#478 整个 uncut 真中性梳的短 b_y 窗](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-uncut-weber-short-y-comb.md)，`a020319a` 与 `d4754cab`：在原纯全纯 Weber、保实际 a,d,d₀ 及原正 m，|b_y|≤A^.1408 由 T 的真剩余唯一读回 b_y 再读原带符 h；原 Weber Q 帽和 k 池保留，左 above-level 范与 dS² 联动，原 a 和后最紧 −.000135。仅 uncut native 支持，不许转到后切 B 或其它几何。自然长梳仍开。
