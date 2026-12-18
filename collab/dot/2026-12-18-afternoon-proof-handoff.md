@@ -112,3 +112,6 @@ Read sibling [double local matches and exact centered covariance](https://github
 - [primal-V 新同左积的双中心与真实短平移](first-box-primal-V-same-mark-two-centers.md)，`aa834250` 与 `4494eb58`：同一整数直线上的 d=1,p,r 三个实际等差 Poisson 各给 Φ(0)，组合 −2+1 恰保原字面扣除。四素互异后完整 16 个命中／中心项在真 |j|≤A^.0545 上相对 −.000300，包括 j=0；原 v,w 固定及所有真非零载体保持。长平移带符号协方差仍开。
 
 - [第一盒新标记双表方差的真实短代表差](FirstBoxFactoredEllMarkedTwoTableShortJ.md)，`c2570a0a` 与 `00077760`：真原周期数字 Poisson 固定同一 x/c 的两份整数代表，所有重复素数先精确容斥；四素互异的 |j|≤A^.0064 全部支付。禁止 u=0 的精确 λ=1 修正与 λ=K 主帽保持同一 k 线，单标记矩扩到实际合模 w；原线性归一最差 −.005500。宽 j 仍开；不从这一范数向先前带限或合 q 方差迁移。
+
+- [primal-V 原测试和长平移的真右素数整除](first-box-primal-v-same-mark-right-unit.md)，`9a695634` 与 `ddd0207f`：同线物理变换精确回到 ψ(a y/M₁)，保留原端与素数系数；真右素整除 j 单独 −.027400，整除 u 或任一实际 y 独立 ≤−.199815。仅余右素全单位、互异且长 j 的同线带符号和。
+- [标记双表的短中心数字波](FirstBoxFactoredEllMarkedCenteredWaves.md)，`413fdc2e` 与 `29b88d09`：把 u=0 精确扣除重写为同短 K 波上的 1/r 局部中心；独立短 j 支持与调和项均付，线性 −.005500，不与原长孔修正规则混同。宽 j 合成真 ν 在 R 单位、q|Mν+RV，左逆密谱必须保留，新的双中心远项没有幂界。
