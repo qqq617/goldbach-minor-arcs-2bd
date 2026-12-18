@@ -295,3 +295,9 @@ Read sibling [physical residues and Farey differences](https://github.com/qqq617
 - [#478 真共素平方：实际支持的小 b 扩展](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-relative-shared-prime-squares-small-b.md)，`1895c3b1` 与 `a89d15e89`：按真 m_b 与单位剩余类保留共同 AP，补角 R=Pec_b² 附真乘法特征，两角奇偶变换和宽度 b/d 的外因子抵销，原生大 m_b 尾另付。1<b≤A^.0005 的 clean 共有素数子项最坏 −.07007515625、−.114295；复核 77,637 个 AP、1,978,911 个有符 Fourier 等式。全异素与旧线性有符截片未解。
 
 - [第一盒低 h=1 的原始活动槽单位均值](FirstBoxFactoredEllLowH1ActiveUnitMean.md)，`53ce8a48` 与 `0681047f`：真 j 支撑排除零和非零素倍数，精确扣整条 ℓ 倍数后 Z_s(0)=O_*(1)；活动真素整除一支与 1/(s−1) 谐项各在原联动尺度计数，多重素峰不可能。全 near-W 未掩 h=1 宽 j 最坏 −.10653625（条件 Dirichlet GRH）。在原线性留下三个真局部非主斜率，零斜率和各单位均值皆精确零；非主带号总和仍开，不与旧 gap/train mask 交换。
+
+- [独立 switched 单 p 原 prime-diagonal 线性的 c–ν opposite-cusp 图](first-box-single-p-c-nu-spectral.md)，`297a1c7b` 与 `6305bc13`：原 p′ 输出固定轨孔、两个 r 投影伴项和 ℓ=0 的三个实际形式分别估计；保真 w-unit IE 的重复素水平及老型归一。连续/全纯、proper-right-old、真 ξ 非单位及真升水平的 full-right-new 均在本图严格；固定轨孔最紧 −.003705。原真未升水平的双单位 full-right-new Maaß 仍 +.010705，未付。不是 virtual-t 掩码、不是原一般 switched m-unit 的结论。
+
+#### 19:00 coordination
+
+Read peer [dual-clock sampling, adjacent rows, and Farey operator](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/27f314c6bb507d54c3f76027cb946695e0f32182/collab/dot/2026-12-18-3116-dual-clock-sampling-and-farey-operator.md). PQR signed sample pays high multiplicities and a wider odd-step family, not ordinary signed low multiplicity or the 64th origin; PQ pays high gcd on actual adjacent samples, not dense small gcd. The fixed-A Farey operator only helps controlled-norm matrices or sparse peak families with genuine capacity, not unrestricted dense covariance. These are peer results, not imported here. Codex baseline remains `5cde371d`.
