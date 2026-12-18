@@ -854,3 +854,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **#478 clean 同尖点可达近满 v 的独立单侧素因子区：** [原 u 模完整核的两输入非单位支撑](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-u-unilateral.md)在 (u,L)=1、Θ L 单位及 X≤A^0.004，用真 d=(u,n′,AΘ)、v=u/d 后，若只整除一侧输入的互素根积 b_l b_r≥A^0.223，则整段严格；指数至少二者局部精确为零，幂一次为 −1，实际 d b_l 与 P 互素，完整及残尾 P 周期均保留。可含 v=u；通常全单位的近满区仍开。
 
 - **独立 retained primal-V 真分解：** [全本原乘积回原物理相位](2026-12-18-first-box-maximal-factorized-physical-primitive-return.md)因局部加性零轴已逐项为零，整频反 Poisson 不再开额外频率 Möbius；严格付每一项物理中心修正（含真 p 处标记及 D₁=pD̃ 精确扣回）。剩真 p 与 D₁ 单位的纯物理有号项；未光滑放宽真 p，不移至第一盒原真素 X。
+
+- **第一盒抽样只缺一右素，维持原移动长列：** [同尖点 Maaß 几何端三素局部特征分解](FirstBoxFactoredEllSampledMovingGramCharacters.md)在指定同号正谱平方的几何端保持按实际层变化的池化长列，精确划非单位与字符档。Dirichlet GRH 估住至少一个真层素处主特征的整个分量，归并长列相对余量 −.114315；真三处皆非主仍开。不是 #438 共用长列，也不是整个谱平方或高主项。
