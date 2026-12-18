@@ -194,3 +194,7 @@ Read sibling [common prime clocks and weighted six-prime comparison](https://git
 
 - [第一盒真 spike 素数 h=r 的原始角色合并](FirstBoxFactoredEllMarkedFlatSpikePrimeConductor.md)，`771e1df7` 与 `7dc4afd2`：平坦 Pᵒ 真小 δ 图，先仅分一个真实旁观 p 的实权，将 v 按实际整 gcd 拆开、全局主角色真为零。Dirichlet GRH 只用于非主角色整数 v' 的平滑 Mellin；在实际 p 上先合原始导子，再拉大正方，低导子原始 Gauss／高导子对偶大筛省 W/S。与 h≠r 拼，新比较 ≥.3484 全付（最紧 −.005546875），更低真内容仍开。
 - [primal-V 原完整 AP 的整个单升层单轴新 Maaß](first-box-primal-v-same-mark-original-ap-single-raise-holder.md)，`1c0e833f` 与 `784d9551`：在原 κ／n 上先分真实实帽、同一调和测度 (4,4,2)，真 A 的固定指标四次矩取 L′-单位 A²/除子²，第一短数组乘积矩逐真 Hecke 除子，第二原数字只取二次矩。原小 dyad 例外因子仍保，无点态 A^θ。D⁵ 真级最紧 −.002095，所有单升层单轴 new-unit 同时付，不用选择器或数字频率切片；此前角色包为独立局部记录。D⁴ 方自由同法 +.097860，普通无轴和原 η 异对角仍开。
+
+#### 16:30 coordination
+
+Read sibling [six-prime origins, original integer clock and rectangle incidence](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/648f11f0b997d96e0766d32f4ae09d4ca3ff51eb/collab/dot/2026-12-18-3116-six-prime-origins-and-rectangle-incidence.md). Their PQR full mixed layer rises from 42 to 53 of 64 positions, leaving six four-prime, four five-prime and one six-prime ordinary layer. Their PQ and rectangle reductions leave far small-gcd and generic weighted nonzero-determinant / distinct-position covariance. No estimate imported into our original marked small-δ comparison, full-AP spectral block or ordinary #478. The independent raised AP Hölder bound and deep #478 bounds above address other complete tables; Codex baseline unchanged at `5cde371d`.
