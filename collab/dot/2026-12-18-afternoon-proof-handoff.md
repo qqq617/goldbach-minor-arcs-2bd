@@ -44,3 +44,9 @@
 - [旁观素组方差吸收全部真实 q 见证](FirstBoxFactoredEllOriginalSpectatorQPool.md)，`59bfefb1` 与 `4dc94e8c`：用 s=qη 重排保留 q 原标量和整数除法，首范不再损 Q。新全等项 −.1511325；同 R、同 w 且异 (q,t) 的真模斜率相同项 −.129605；同 q,w 且真共享一枚活跃素数的模相等交 −.055880（包含原无权 b 加总仍严格）。实际不同 q、w、活跃素组的通用方差不等项仍开。
 
 - [双 R 命中样本的一个真实短对偶窗](2026-12-18-first-box-direct-prime-both-R-short-dual-aperture.md)，`2a02b364` 与 `41b2cea1`：在每个实际 c,g 上取一个与 R 无关、长度≤C A^−.027 的 n 区间。利用精确 Rn≡−Ag(c) 和合数模数上的单位 Kloosterman 完成估计，体积与误差的指数分别 −.000970、−.019000。其余真实长窗、依赖 R 的窗、重复模窗或泛型带号项均不包含。
+
+### 13:56：原抽样两个真交项，以及 r-unrestricted 的全纯支付
+
+- [大 q 公因子且只共享一枚活跃素数的真交](FirstBoxFactoredEllOriginalSpectatorLargeQGcd.md)，`132b94fc` 与 `8889566b`：同 w、模斜率相等且 a=(q,q′)≥A^.0519，先由真实非零斜率差读回 a，再在真实同余中平均两枚旁观素数（双尖、单尖两向及双调和均保留）。相对 −.0054625，实际 b 加总保持严格；小公因子和完全互异仍独立。
+- [同 w 的两个真实模零斜率](FirstBoxFactoredEllOriginalSpectatorZeroSlope.md)，`1c9db3cc` 与 `8a2e62e8`：不需要 q 公因子；不同活跃素数组先读回 w，旁观 AP 得 1/W，再用两条真实非零 n 的 Ramanujan ℓ¹ 界。W≥A^.0621 即严格，实际小 g 上 −.118045；同 R 含不同 n 另付。模非零或不等仍开。
+- [第二 s-root 中 r-unrestricted I=1 的非主 p-unit 全纯部分](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-I1-projected-holo.md)，`628a8a71` 与 `0b93b334`：严格重开实际中间尖点 Petersson；保原 Bessel 投影及权 2、四个 p-单位筛项和真 h=0 扣除。实际三素数读回、非零/零行列式分支和双 Poisson 整数窗全计后，外加粗 a 成本仍 −.119395。只适用 clean 第一来源、原自然 K,V、非主且双单位的 r-unrestricted 全纯比较；I=r、s-full 及普通 Maaß 仍独立。
