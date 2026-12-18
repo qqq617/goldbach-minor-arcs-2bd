@@ -766,3 +766,5 @@ In this entire nonneutral-marked branch, the full lifted period and α sum produ
 - **独立 primal-V 的 D₂-principal 负伴项：** [负项全 c₀ 导子](2026-12-17-first-box-inverse-negative-principal.md)在原 digit Poisson 前，通过共同四坐标模式和两列精确能量；非主 c₀ 角色用 Dirichlet GRH 的真 D₂ 素和，匹配 D₁∝D₂ 补项不靠 GRH。正的 D₂|AgJ 项及 D₂ 非主项是另行余项。
 
 - **同一独立 primal-V 的 D₂-principal 正整除项：** [实际商与本原格计数](2026-12-17-first-box-inverse-positive-principal.md)在原 D₂∤Ag 门内把 c₀ 导子推到 A^0.302。按真实整数 J/(kD₂) 折叠，真 D₂ 使 (D₂,h) 本原，保 D₁ 多重匹配补项；此正部分不调用 D₂ 上的 GRH，更高 c₀ 导子与非主 D₂ 仍开。
+
+- **正 D₂-principal 补充：** [真素数乘积碰撞](2026-12-17-first-box-inverse-positive-conductor-326.md)保原 p_X 的 AP 与 d 搜索次序，在同一正整除项把 c₀ 导子从 A^0.302 推到 A^0.326；没有把改进移到 D₂ 非主项或后面的物理掩码。
