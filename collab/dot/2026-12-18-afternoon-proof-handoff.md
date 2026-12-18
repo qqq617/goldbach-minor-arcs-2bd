@@ -161,3 +161,9 @@ Read sibling [actual two-prime anchors and crossed suppliers](https://github.com
 - [primal-V 方自由高积的原左列选择器均值](first-box-primal-v-same-mark-eta-selector-mean.md)，`eb1a6216` 与 `4e790dc3`：保留真 κ 单位，用真 k_d 与 ℓ_d 的模缩放后取字面零模式。先对均值的右素单位作精确 IE，唯 w=1 光滑全列才做无扭 Fricke；最差 −.009390625。先减此原左列均值，再独立重跑右数字 t 的已付项；真非零左频 × 全单位右 t 仍开。
 
 - [第一盒全密双频非线性项的大真内容](FirstBoxFactoredEllMarkedDualHighContent.md)，`6697bd6e` 与 `904feecc`：真 u=r a 后取 d=(a,Δ) 的平滑带，D_g≥A^.4752；原左 w 单位使 h=1 的完整 d 均值为零（不需 Δ₀ 是 w 单位）。其余有限 Möbius 角色保实帽，再用真左乘法 Parseval 与三个真实独立素数除数和，不对任意素数权用 GRH。平方最差 −.000205，非线性低真内容仍未估。
+
+- [#478 改谱后全辅助标签的原物理短性](2026-12-18-478-native-holo-uncut-common-two-address-whole-e-same-cusp-joint-u-second-s-full-plain-I1-compact-m-switched-aux-and-physical.md)，`28bb1e0d` 与 `aaac5c9b`：在同 M 先严格恢复，再保实际 a,d,d₀、h、正整数输入和重复 p/t₂ 幂。一般归一给真物理因子乘 1/(a²dd₀)，大 B 有 S^-1+B^-1，非首项小 B 有 B²；真 λ=0 只在 j=1，单独支付。普通或 κ2 首项在所有物理参数近等时只得零幂，不等于签号抵消，既非旧有限 B 传递亦不闭合命题。
+
+#### 16:00 coordination
+
+Read sibling [common prime clocks and weighted six-prime comparison](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/2ad82983468c9cc73f85c868fbc020803be0bf62/collab/dot/2026-12-18-3116-common-clocks-and-weighted-six-prime.md). Their three-page PQ rational clocks, weighted PQR six-prime tails and 42 lower-origin mixed-cusp pieces, and first-box distinct-p common-clock principal value remain on their own inputs. The 22 higher origin positions and ordinary same-p signed minus mean remain there; not our marked four-factor low-content dual spike, η-diagonal selected Voronoi, or #478 physical near-equalities. Codex remains `5cde371d`; branch ownership preserved.
