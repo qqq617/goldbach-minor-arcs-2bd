@@ -263,3 +263,5 @@ Read sibling [63 of 64 six-prime origins and physical shifts](https://github.com
 
 - [独立 switched 单 p 两指定非主 torus 稀疏包](first-box-single-p-sparse-torus-packets.md)，`ebf9c7e4` 与 `ef78a3ee`：在真固定角色选任一边 ≤A^.030 个实际非主角色，不因 p,g,Δ、实模或谱移动。输入真上平移 Jacobi 及另素单命中，输出实际 Δ 网格混合 Weil 和下平移固定旗；高阶有号平滑不改正父，显式费用后 −.001435。不是全非主迹，不估普通 m-unit 或原 k 无轴。
 - [同一低 h=1 父的更低 B 自适应窗](FirstBoxFactoredEllLowH1AdaptiveLowerContent.md)，`0d4a055e` 与 `1dd35a89`：实际高 J₀ 与真 signed 原孔径保持，条件 Dirichlet GRH 的低导子增益逐角色在同一 x/ξ 正范前，故可乘两个真实小孔径因子。B≥A^.25 的 U/A*≤A^−.05 且 F₀≤A^.15 同时给 −.01723125／−.00601875，单用其一不够；列到 B≥A^.20 的另小孔径窗。主两孔径与高导子未估。
+
+- [低 h=1 原始左范把真实 z 一起池化](FirstBoxFactoredEllLowH1JointZPrimitiveLeftNorm.md)，`f7baa21d` 与 `dee2df50`：保原 e_d，模 [d,d′] 真 c₁ Poisson，非零频对真实 m 线性合同、平均 gcd；零频短部得带符真有理相等，回绕只用模 1。对 B≥A^.16、C≈C* 的无权原始投影左平方 CS⁴ B J₀ 非 W，离对角／回绕最差 −.142085／−.002115。不含右 digit 权和高导子主项，左平方不需 GRH。
