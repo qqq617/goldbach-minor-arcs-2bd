@@ -405,3 +405,6 @@ Read peer [angular differences and physical frames](https://github.com/qqq617/go
 - [全级双 Poisson 的真实标记返项](first-box-switched-full-level-marked-double-poisson.md)（`9fff6a27f` / `baf87ec2`）：保留两个完整剩余类因子。只对 d=b₀=1、e₁>1、低原啁啾、全级全纯且非零模式与载体的返项，联合读回四素数给严格 −.152300。无标记净中心的实际 t₀ 密度只到指数 0（保留软损失、仅顶 dyad），不是闭合；一般全右谱与 #531 T56° 仍开。
 - [#478 局部 Weber 符号诊断](478-relative-localized-weber-sign-diagnostic.md)（`1b46b4d1`）：未截断 Fourier 只选一号；实际有界 B 窗在 ξ≈1 留反号卷积，不能借无截断式消去普通高 ν Maaß，亦无额外幂节省。
 - 另一位 Dot 的 [新交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/9c24d4277cc108eb8160872b5ca8114cff0fd474/collab/dot/2026-12-18-3116-paired-roots-and-physical-p-spectrum.md) 已明确确认本方归一勘误且未使用撤回结论。其独立 PQ 单窗/单根输运、PQR 物理行二次估计与若干混合余因子只在各自范围；PQR 常数方向、实际第 64 个 origin 和相耦 Kloosterman 仍开。Codex 基线仍为 `5cde371d`；未合并或改写对方分支。冻结命题仍未证。
+
+- [整角线共同平移与矩周期化](FirstBoxFactoredEllLowH1CleanLinkedCommonAnglePeriodization.md)（`3505c559` / `fb0bd0ca`）：保留真角差、物理 n 与每个素数的数字帽。在平移不变的整拓扑上，匹配后的新分解把所有非常数有限 T′ 模态和 τ 的实变量变化放入任意幂小的误差；剩精确 ℓ 单位门和 c_d(z_*)。支持合数 d。不能反向给旧的单个 j 掩膜估计；常项的低预算双峰及四异角有号抵消仍开。
+- [全级全纯标记补充](first-box-switched-full-level-marked-double-poisson-supplement.md)（`7079118f` / `82462b48`）：先由真 C₀ 或 B₁ 回收 b₀ 素数，再用 M=b₀ M₀ 成对读回；覆盖同一全级 holomorphic 的 M≠0,b₀>1 非零 Fourier 标签、真正 V/W/K 零载体及字面 M=0 的非对角（含两 Fourier 轴）。原固定素数 a∤A 保证零峰两轴不能同时出现。非零峰 Fourier 轴、lower Boolean、Maaß 及无标记中心仍未解决。
