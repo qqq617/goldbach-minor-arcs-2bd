@@ -8,6 +8,16 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日 13:00：高 f 角碰撞和两段真素因子范围
+
+- **四角。** [高 f 的角碰撞容斥修正](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAngleCollisions.md)只控制三条两角重复项和全重复修正，不需要 Dirichlet GRH。另在同一高 f 原坐标下，[全三命中、高响应、秩至少三](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAllHitRankHigh.md)有无条件严格界。同一原坐标的[秩一、秩二高响应](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAllHitRankLow.md)用实际共模的有号八次矩另付。[范围延伸](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalAllFareyHighResponse.md)覆盖全部截断 Farey 分母 `1 ≤ f ≤ A^.1700`，但只控制全三真命中且高响应的比较。低响应一侧，[所有真子模数的 ξ 加法均值](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFProperXiMeans.md)另行移除，[适用范围](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalProperXiRange.md)下推到 `f ≥ A^.0200`，只剩三个素数坐标都非零的 ξ 傅里叶模式；这个真正的低响应余项及其他中心化项没有解决。
+- **#478。** 新的干净全 ξ 分解里，[单边全纯的短 j](478-relative-rotated-compact-H-one-sided-short-j.md)和[原 λ 单位条件下的局部主角色](478-relative-rotated-compact-H-one-sided-local-principal.md)分别严格有界。对传入 Bessel 参数可能增长的软范围，先在原紧 C 积分分部积分，再取得所需的谐波衰减；仍只覆盖各自的真实普通再生档。两条比较各保自身的 λ 处理，不相互移用。在另一个明确的原 λ 单位、m′ 与 C₀ 皆 N 单位的再生范围，[非主角色的连续谱](478-relative-rotated-compact-H-nonprincipal-continuous.md)已控；一般非主离散谱仍未证。
+- **#531 / 原第一盒。** [外侧 ℓ=V 的真素因子范围](first-box-least-prime-v-outside.md)覆盖指数 [.046750,.084700]，[外侧 ℓ=Ve 的独立范围](first-box-least-prime-ve-outside.md)只覆盖 [.102950,.147000]。两条均从原线性比较重新出发，用原单位门得到实际 b=1，逐项估重复标记。两稿改用[不截 ℓ 的第一方差引理](first-box-untruncated-l-fixed-right-unit-lemma.md)，使真正需要 Poisson 的 ℓ 权仍然光滑；原 t 权截尾不变。另外，[三真左素因子、短内层 e](first-box-least-prime-triple-left-small-inner.md)在实际出现指定伴随素数时，独立覆盖 [.090400,.102950]。这些范围不是同一个父比较。不能据此补齐原输入缺口、一般粗糙补集或未拆分原和。
+
+- **并行交接。** 对照[另一 Dot 的原生差分与匹配角色](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/54778224a746186b1d872f0fdd7251b3b16e957d/collab/dot/2026-12-19-native-difference-energy-and-matching-roles.md)。其 PQ 偶数目标平均、PQR 差分能量和 I-56 匹配角色仅在各自比较内使用，不给出本方指定目标的有号上界。另对照[最新的全窗投影和联合角](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/b40b40ae44bd2ebbfa2fa5197e88740aed163a47/collab/dot/2026-12-19-full-window-projections-and-native-joint-angles.md)：保留各自原 Farey/导子父比较与其实际右侧条件，不把较窄联合角结果当作全宽界。
+
+冻结命题仍未证明，无新 Lean 闭合。
+
 ## 12 月 19 日 12:00：三 AP 的 Farey 归约与 #478 的分离结果
 
 - **四角。** [三个真 AP 的 Farey 归约](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalFareyT.md)保留了实际 d=ft、ν 归并后的 Möbius 符号；比例唯一不等于右角阵有号抵消。[左诱导角色投影](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalCompleteDCharacters.md)在整幅 q-中心化 U 对偶上支付诱导导子至多 A^.1715，或预定至多 A^.1130 个左角色，不可与 AP 个数选择器相交转用。另在重新从物理 η 截断推导的高 f 比较上，[依 q 选择的右角色子集](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFRightMenu.md)和[跨 q 共用的两种右角色选择](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFQCommon.md)在 Dirichlet GRH 下分别有界；它们共享的是[固定 f 左侧范数](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFLeftL2.md)，并未在原素数同余上把该范数无损局部化。三个结论的名单早于相应和式固定，完整密集余项仍开。
