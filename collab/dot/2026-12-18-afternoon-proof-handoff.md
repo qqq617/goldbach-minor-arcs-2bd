@@ -8,6 +8,32 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日：四角、全 D 单位和新 λ 比较
+
+- **第一盒四角。** 在明确的原门 (s=\kappa=1) 及干净低 H 入口，分别估住真 w 标记与 q-AP Poisson 整数钟；物理预 z 的另一个比较估住 rank-one 和 rank-two 短剪切。辅助正方差的一部分由真第三时钟、共享真实素数或短分子得到严格界。这些是独立比较，不能拼成一般原有号四角：all-w-unit、具体非整钟、宽 rank-two 及宽不同组协方差仍开。三角的 B-only 结果与本批四角结果分开。
+- **#478。** 保留原 D 的 T 单位后，b|T 的四种真实分母合成原生中性因子，完整两份实帽和角色在。分别支付中性缺陷以及真 C 共享/A 部分和 r,p 的 n-中心改写误差。真正四重中心的有号普通项未证。没有使用任何 uncut 公式来估原 compact C。
+- **#531。** 原线性表通过真整数 Möbius 改写，再建立新正比较；原 g 不预切时用新 γ，B 池按实际整数完成，全部真 p₂ 角色在。这严格控制新 λ≤A^.338 的指定比较，不是擦除原活动 h 移动单位门或复活旧谱推导。更高 λ 的通用有号项未证。
+
+四角另有独立的[原物理大 η 整段，两次真实 x 二范](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalLargeEtaTwoMoments.md)：η≥A^.170，原 s=κ=1，不限制 B 的右单位；较小 η 不由此推得。
+
+本批手稿：
+- [原物理大 η 检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalLargeEtaTwoMomentsCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAngleWMarkedBOnly](FirstBoxFactoredEllLowH1CleanLinkedFourAngleWMarkedBOnly.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAngleWMarkedBOnlyCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyThirdClockDiagonal](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyThirdClockDiagonal.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyThirdClockDiagonalCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRankAndShear](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRankAndShear.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRankAndShearCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyJointNuVariance](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyJointNuVariance.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyJointNuVarianceCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyShortVarianceNumerator](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyShortVarianceNumerator.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyShortVarianceNumeratorCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyIntegralAnchorClock](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyIntegralAnchorClock.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAngleBOnlyIntegralAnchorClockCheck.py)
+- [478-relative-rotated-full-D-unit-neutral-factors](478-relative-rotated-full-D-unit-neutral-factors.md) · [检查器](check_478_relative_rotated_full_D_unit_neutral_factors.js)
+- [478-relative-rotated-full-D-unit-n-centers](478-relative-rotated-full-D-unit-n-centers.md) · [检查器](check_478_relative_rotated_full_D_unit_n_centers.js)
+- [478-relative-rotated-full-D-unit-C-gate-cleanup](478-relative-rotated-full-D-unit-C-gate-cleanup.md) · [检查器](check_478_relative_rotated_full_D_unit_C_gate_cleanup.js)
+- [first-box-short-clock-pivot-full-lambda-reparent](first-box-short-clock-pivot-full-lambda-reparent.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-reparent.js)
+- [first-box-short-clock-pivot-full-lambda-pooled-b-medium](first-box-short-clock-pivot-full-lambda-pooled-b-medium.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-pooled-b-medium.js)
+- [first-box-short-clock-pivot-full-lambda-pooled-b-medium-extension](first-box-short-clock-pivot-full-lambda-pooled-b-medium-extension.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-pooled-b-medium-extension.js)
+- [first-box-short-clock-pivot-full-lambda-pooled-b-all-g-medium](first-box-short-clock-pivot-full-lambda-pooled-b-all-g-medium.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-pooled-b-all-g-medium.js)
+
+冻结命题仍未证明，无新 Lean 闭合。
+
 ## 12 月 19 日：新局部估计与等 p₃ 相位勘误
 
 **等 p₃ 正 Gram 勘误。** 通用 (h_u=gk) 的 ℓ₁ 地址为 (k\overline{p_1p_3})，不是 (k\overline{p_1})。[已修正正文与算子](first-box-short-clock-pivot-equal-p3-positive-gram.md)：等 p₃ 时 CRT 系数改为 −T_j，单位性质、注入和原对角估计不变。不同 p₃ 必须用真的乘积地址差；[修正后的小约化左导子比较](first-box-short-clock-pivot-unequal-p3-low-left-conductor.md)只支付辅助 Gram 指明的交叉分项。通用大约化导子仍开。两条真零频轴及置顶的双 Voronoi 归一勘误不变。
