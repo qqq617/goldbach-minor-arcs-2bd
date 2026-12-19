@@ -11,12 +11,12 @@ At fixed \(b=\ell c\beta,\ell,\beta,p_2,d,f\) with the actual p₂ role, put \(g
 These are genuine nonzero k. At fixed signed \(s,v_0\), \(m=sf v_0-b\). The local p₃ Fourier factor at its nonzero u-mode vanishes exactly when \(p_3\mid m\), since the conditional linear centered function is then constant. Otherwise its root is \(u=(\sigma A d s/m-b)/d\) modulo p₃. The p₁ root and the Ramanujan lift give the complete phase
 \[
  e_{p_1p_3}(c\beta\,g k/d)\,
- e_{\ell_1}(-T_j\, k\overline{p_1 v_1})\,
+ e_{\ell_1}(-T_j\, k\overline{p_1 p_3 v_1})\,
  e_{p_3}\!\left(-T\,\overline{\ell_1}\,k\overline{p_1}\,
                        \overline{g v_1-b/(sf)}\right).
  \tag{1}
 \]
-Indeed the p₃ normalized input is \(g k\overline{\ell p_1}=k\overline{\ell_1 p_1}\); its nonconstant term uses \(\sigma A s/m=Tsf/m\). The p₁ and p₃ b-translations combine as shown because \(b=\ell c\beta\). True local p₁ and p₃ coefficients contribute \(1/(p_1p_3)\); after factoring the comparable \(D^{-2}\) their remaining multiplicative weights are bounded. The scalar outside (1), after the \(\ell/|b|\) projector, the u Poisson integration, and \(g/j\) lift, is
+Indeed the p₃ normalized input is \(g k\overline{\ell p_1}=k\overline{\ell_1 p_1}\); the \(\ell_1\) lift before this p₃ restriction instead has \(k\overline{p_1p_3}\) as its actual frequency, so it retains that p₃ inverse. The p₃-root's nonconstant term uses \(\sigma A s/m=Tsf/m\). The p₁ and p₃ b-translations combine as shown because \(b=\ell c\beta\). True local p₁ and p₃ coefficients contribute \(1/(p_1p_3)\); after factoring the comparable \(D^{-2}\) their remaining multiplicative weights are bounded. The scalar outside (1), after the \(\ell/|b|\) projector, the u Poisson integration, and \(g/j\) lift, is
 \[
                  \frac{\mathcal U g}{|b|D^2 j}.
  \tag{2}
@@ -55,7 +55,7 @@ The two residues of the output address \(y\) are \(v_1^{-1}\bmod\ell_1\) and \((
                  O_*\big((1+\mathcal V/\ell)(1+J/D)\big).
  \tag{5}
 \]
-This argument also permits \(g>1\): g is prime to p₃, and the slope at \(\ell_1\) is \(1/v_1\), not an artificial unit inverse of \(v_0\bmod\ell\). The two CRT phase factors in (1) are \(e_q(A_0xy)\) for a coefficient with \(A_0=-p_3 T_j\bmod\ell_1,\ A_0=-T\bmod p_3\). Thus \((A_0,q)=t=(T_j,\ell_1)\) and the unnormalized Fourier operator has norm \(\sqrt{q t}\). This is the counting-measure operator with full finite row/column sets, restricted to the true injected support and output multiplicity above.
+This argument also permits \(g>1\): g is prime to p₃, and the slope at \(\ell_1\) is \(1/v_1\), not an artificial unit inverse of \(v_0\bmod\ell\). The two CRT phase factors in (1) are \(e_q(A_0xy)\) for a coefficient with \(A_0=-T_j\bmod\ell_1,\ A_0=-T\bmod p_3\). Thus \((A_0,q)=t=(T_j,\ell_1)\) and the unnormalized Fourier operator has norm \(\sqrt{q t}\). This is the counting-measure operator with full finite row/column sets, restricted to the true injected support and output multiplicity above.
 
 First run this norm with the p₁–s omission temporarily restored. The omitted portion is exact, not a free pointwise factor: at each s, Cauchy over the divisor-many actual p₁ with \(p_1\mid s\) bounds its squared modulus by \(O_*(1)\sum_{p_1\mid s}\left|\sum_k a E\right|^2\). At each fixed p₁ use the same finite operator; now s runs in nonzero p₁ multiples, and (5)'s p₃ multiplicity factor is at most \(1+J/(p_1p_3)\) (p₁,p₃ distinct units). This is no larger than the previous bound. Sum p₁, and use the triangle inequality in the per-p₃ L² space for restoration minus correction. Hence
 \[

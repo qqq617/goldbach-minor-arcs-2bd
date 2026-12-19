@@ -15,8 +15,8 @@ for ell,g,p1,p3,T,tj,v,s,b,f,d,k in product(
     yL=pow(v,-1,ell)
     yp=(s*f*pow(m,-1,p3))%p3
     y=(yL*p3*pow(p3,-1,ell)+yp*ell*pow(ell,-1,p3))%q
-    a=(-p3*tj*p3*pow(p3,-1,ell)-T*ell*pow(ell,-1,p3))%q
-    exact=(-tj*(x%ell)*yL*p3 - T*pow(ell,-1,p3)*(x%p3)*yp*ell)%q
+    a=(-tj*p3*pow(p3,-1,ell)-T*ell*pow(ell,-1,p3))%q
+    exact=(-tj*(x%ell)*pow(p3,-1,ell)*yL*p3 - T*pow(ell,-1,p3)*(x%p3)*yp*ell)%q
     assert a*x*y%q==exact
     assert gcd(a,q)==gcd(tj,ell)
     crt+=1

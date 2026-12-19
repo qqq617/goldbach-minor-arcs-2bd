@@ -8,6 +8,31 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日：新局部估计与等 p₃ 相位勘误
+
+**等 p₃ 正 Gram 勘误。** 通用 (h_u=gk) 的 ℓ₁ 地址为 (k\overline{p_1p_3})，不是 (k\overline{p_1})。[已修正正文与算子](first-box-short-clock-pivot-equal-p3-positive-gram.md)：等 p₃ 时 CRT 系数改为 −T_j，单位性质、注入和原对角估计不变。不同 p₃ 必须用真的乘积地址差；[修正后的小约化左导子比较](first-box-short-clock-pivot-unequal-p3-low-left-conductor.md)只支付辅助 Gram 指明的交叉分项。通用大约化导子仍开。两条真零频轴及置顶的双 Voronoi 归一勘误不变。
+
+- **三角重复锚的局部突破。** [一次 B-Poisson 与公共整数列](FirstBoxFactoredEllLowH1CleanLinkedPairedBOnlyCommonArray.md)直接控制原干净主范围、低 H、(s=1) 的两个单角都中心化的整个物理包，线性 −.02914875。保留真 d 的素或合数、所有 κ 和 η、B 右非单位以及实际原点校正；不靠把不同 η 的估计拼接。不转移到四角的三单角、其他入口或更高 H。[κ 坐标](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineKappaClock.md)是结构账。原 (s>1) 物理项及已付的单角均值仍是各自比较。四角 t=4 的 K 标记 B 非单位是单独局部估计。
+- **#478。** 在同一个返回前的对置因子整档里，分别把真 h / 真 k 池放入对应的正二范；这是两个独立的预算，不叠乘。另外在原全双回代图，r,p 去掉的是实际单位 Haar 均值 (I_q/(q-1))，保留两个 t 原标记与两整帽；双中心有号余项仍开。不把返回前的 gcd 筛剪到已返回的图。
+- **#531。** 上述局部正 Gram 不等于原有号结论。冻结命题仍未证明；无新 Lean 闭合。
+
+本批手稿和检查器：
+- [first-box-short-clock-pivot-equal-p3-positive-gram](first-box-short-clock-pivot-equal-p3-positive-gram.md) · [检查器](check-first-box-short-clock-pivot-equal-p3-positive-gram.py)
+- [first-box-short-clock-pivot-unequal-p3-low-left-conductor](first-box-short-clock-pivot-unequal-p3-low-left-conductor.md) · [检查器](check-first-box-short-clock-pivot-unequal-p3-low-left-conductor.js)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineSingleAnchorZero](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineSingleAnchorZero.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineSingleAnchorZeroCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineDoubleAnchorZero](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineDoubleAnchorZero.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineDoubleAnchorZeroCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedPhysicalEllUnits](FirstBoxFactoredEllLowH1CleanLinkedPairedPhysicalEllUnits.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedPhysicalEllUnitsCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedFusedBNonunits](FirstBoxFactoredEllLowH1CleanLinkedPairedFusedBNonunits.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedFusedBNonunitsCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedWholeEtaD](FirstBoxFactoredEllLowH1CleanLinkedPairedWholeEtaD.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedWholeEtaDCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredKMarkedB](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredKMarkedB.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredKMarkedBCheck.py)
+- [478-relative-rotated-opposed-h-pool-dyads](478-relative-rotated-opposed-h-pool-dyads.md) · [检查器](check_478_relative_rotated_opposed_h_pool_dyads.js)
+- [478-relative-rotated-opposed-k-pool-dyads](478-relative-rotated-opposed-k-pool-dyads.md) · [检查器](check_478_relative_rotated_opposed_k_pool_dyads.js)
+- [478-relative-rotated-primitive-unit-Haar-centers](478-relative-rotated-primitive-unit-Haar-centers.md) · [检查器](check_478_relative_rotated_primitive_unit_Haar_centers.js)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineCompositeDMoment](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineCompositeDMoment.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineCompositeDMomentCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedReducedAffineCompositeConductor](FirstBoxFactoredEllLowH1CleanLinkedReducedAffineCompositeConductor.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedReducedAffineCompositeConductorCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedBOnlyCommonArray](FirstBoxFactoredEllLowH1CleanLinkedPairedBOnlyCommonArray.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedBOnlyCommonArrayCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineKappaClock](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineKappaClock.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineKappaClockCheck.py)
+
 ## 12 月 19 日：本方半小时批次交接
 
 本批只包含已复核的局部估计及配套有限检查。冻结命题仍未证明，无新 Lean 闭合。保留置顶归一勘误。
