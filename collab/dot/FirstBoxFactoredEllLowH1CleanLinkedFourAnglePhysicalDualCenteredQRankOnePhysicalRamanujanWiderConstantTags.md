@@ -1,0 +1,46 @@
+# Wider both-constant Fourier tags in the new physical-u comparator
+
+Use only the new physical-u covariance and the exact whole transforms of PhysicalRamanujan, PhysicalRamanujanUnequal and PhysicalRamanujanRecompletion. Both true shortest physical verticals are f multiples and the deep original constant tuples have been linearly pre-split, so \(\mu_{2,i}<A^{.0210}\); retain all actual G, original left gates, actual prime/angle modes, and \(C_{\rm sc}\le A^{.6700}\) (zero share) or \(A^{.9700}\) (genuine unequal share). This note estimates the genuine finite right-tag alternatives at these larger C caps. It does not supply a new pure double-no-tag sign in the high-aperture pane: use the separately proved DoubleClockRanks and RankOneResultant components there. No claim on any old a_r positive comparison or original linear deletion.
+
+## 1. Same low-aperture constants, no arbitrary G restriction
+
+If \(ET\min_i\mu_{2,i}\le A^{1.3577}\), designate y to be the larger \(\mu_2\) side; this choice is a true homogeneous geometric selector before all tags. The already proven signed mechanisms of ShallowNoTag, ShallowMovingTag, ShallowContentTag, AllRank and FixedSideCount have the same true b geometry power \(\mathfrak c=.6700\) or \(.670110\) here. In unequal sharing the actual rank-one b endpoint is \(.021+(.970+.29005)/2=.651025\), smaller than the genuine area term; do not charge a second independent G menu. The endpoint terms after keeping the actual opposite \(\mu_{2,k}=\min_i\mu_{2,i}\) have powers no worse than \(-.0057225\) in both shares, from the genuine F²/W and \(ET\mu_{2,k}\mu_{2,y}\) bound. The real \(\delta_y\)-progression terms have power no worse than \(-.0054850\) by using their actual \(ET\mu_{2,k}\) rather than independent maxima. These are the exact low-aperture corners in RankOneResultant §1, with the actual harmonic pressure of the two output terms retained. In the stationary-tag proof its direct moving-output AP costs at most
+\[
+ .1208425+(.670110+.0210-4(.299890))/4=-.0062700,
+\]
+and the true \(1/q\) harmonic piece is smaller. Thus each original tag branch of the already audited finite cover on this fixed designated side works with these actual **tighter real products**, not by applying some older C cap. The literal sole stationary mean, when needed, is the no-tag term minus its separately exact centered projector at that same opposite tag configuration. Neither geometry nor real ν test is selected based on the result of a normalized tag sum.
+
+## 2. High-aperture pane: combined moving tag and no-tag clock
+
+For the other pane, \(ET\min_i\mu_{2,i}> A^{1.3577}\), the actual physical upper \(ET\le_*A^{1.3480625}\) implies \(\mu_{2,i}\ge_*A^{.0096375}\) on both sides. In particular these are both genuinely skew and usual normalized complete line transforms apply without a transverse endpoint loss. To combine genuine tags, use the **global simultaneous** exact change in PhysicalRamanujanRecompletion §1:
+\[
+      Y=\tilde w_y-C_y^0+(s_2,0),\qquad
+      K=\tilde w_k+C_y^0-(s_1,0),\qquad
+      \text{true relative lag}=Y+K .
+\]
+Both arithmetic coordinates are the actual \(\tilde w_{i,u}\) after this exact lattice reindexing. This remains true even when the former unequal-share \(u_2\) vertical center was nonzero or both selected tags occupy the same shared prime: the slots are genuine original independent \(\lambda,\lambda'\) indices. Physical real cap and lag remain their exact jointly shifted kernel; the bounds below use only its genuine uniform \(1/(ET)\) and effective marginal caps, after the exact finite transform and assigned sign. In particular a y-shift changes no k clock and vice versa in these relative coordinates, but we do not assume the two real weights factor.
+
+If each side has a chosen actual moving Fourier tag, choose one at each by the original geometry/subset labels (before j values) and hold every other tag. At f|U_i and left divisor \(a_i\mid f\) the actual transverse condition after the center gauge gives the true weighted grid \((a_i/f)(\delta_i/a_i+1/S)\) on that factor, as in ShallowMovingTag; it counts all actual m's. The two selected normalized grids are independent even at shared p, and their center shifts act on different factor coordinates in the displayed *exact* identity. Thus one can multiply these two genuine normalized upper counts after the joint lag envelope; no independence of unshifted original primes or widths is used. The result after summing a on both sides is the exact upper product \((\delta_y/f+1/S)(\delta_k/f+1/S)\). Use any held constant side for the true f recovery and actual d progression, then enumerate G divisor-many before opposing b counts. The four products are bounded by the three raw types
+\[
+      \frac{A^{\mathfrak c}ET}{F S^8},\qquad
+      \frac{A^{\mathfrak c}ET\,\max_i\mu_{2,i}}{S^9},\qquad
+      \frac{F A^{\mathfrak c}ET\,\mu_{2,y}\mu_{2,k}}{S^{10}} .
+\]
+Their worst zero-share power is \(-.0409375\) (the true \(F^{-3/4}\) applies to the first); unequal adds .0000275.
+
+If one y-side tag genuinely moves and the k Fourier subset is empty, use the exact **k-side** no-tag integer clock to recover d and its weighted \(J_0(F+(W/F)\delta_k)\) population on the true k tuple. This valid clock from ShallowNoTag is unchanged by the y tag: the actual k center is \(-C_y^0\) with \(s_1=0\), its offset and m congruence use no y shift in the above global coordinates. Independently for each actual y tuple/d/tag context count the y moving grid with its exact normalized left weights, giving \(\delta_y/f+1/S\). In particular the original opposite clock is not retested on a y-selected shifted representative. The conditional y grid bound is uniform in true k points and original profiles; when right tuples are counted afterwards use FixedSideCount with the fixed k clock side and both arithmetic constraints kept as necessary conditions. The four raw bounds are
+\[
+ \frac{F A^{\mathfrak c}ET\mu_{2,k}}{W S^8},\quad
+ \frac{F^2 A^{\mathfrak c}ET\mu_{2,y}\mu_{2,k}}{W S^9},\quad
+ \frac{A^{\mathfrak c}ET}{F S^8},\quad
+ \frac{A^{\mathfrak c}ET\mu_{2,y}}{S^9}.
+\]
+Their zero-share worst is again \(-.0409375\); unequal adds .0000275. These estimates multiply a genuine pointwise normalized finite grid bound with a genuine fixed-side d clock count, not two unrelated conditional densities.
+
+## 3. Stationary projector and exact finite cover in the high pane
+
+At high aperture where a side has actual right content at q, group its genuine centered stationary projector with no other selected Fourier tag on that side. The exact stationary proof applies with all opposite tags held, including any that move or share q. Its true moving extra output-IE AP and harmonic \(1/q\) bounds from §1 are strict. In the q-zero term the genuine divided residual gives actual \(t\mid U/(f q)\ne0\). In this high pane that term is **empty**: by the actual physical determinant \(|U|\ll_*X/\mu_2\le_* A^{.468605-.0096375}\), whereas \(q d\gg_*S W\gg_*A^{.299890+.1700}\) from the original \(W/Y\gg_* J_0\gg_*1,\ Y=A^{.1700}\). So \(|U|/(q d)<1\), contrary to the actual nonzero t divisor. This uses the literal shifted baseline after the stationary projector and its nonzero carrier, not an asserted zero of every no-tag clock.
+
+The actual finite cover is as follows, on each true fixed pair shape. Terms having moving chosen tags on both sides use the two-grid calculation. A moving chosen tag paired with an empty opposite subset uses the exact no-tag clock-plus-grid calculation. If its opposite is only stationary (there is at most one true content prime per vertical), its literal lone mean is the no-tag term minus the independently paid entire stationary projector, with the same moving tags held. Finally group all terms without any chosen moving tag into the product of the available stationary centered projectors, using the identity if a true content exists, and holding the other side's exact tag choices. Any shape with at least one such content is thereby paid (the q-zero endpoint is empty as above). If neither side has right content, the only term in this final class is the **literal double no-tag** sector. Its higher-rank and rank-one clock contributions are exactly DoubleClockRanks and RankOneResultant; do not obtain them by bounding the current moving-tag terms or dropping a prime mask. All changes of orientation are finite choices based on true tuple and selected tag-subset labels before their finite grid values.
+
+On the original actually unsafe unequal p/p carrier class, all these positive counts use the separately verified seven-prime menu, common actual angle suppression and \(G=1\); no new b carrier is assumed. The raw upper powers obtained by replacing \(ET A^{\mathfrak c}\) with \(S^7 L^{-3}A^{.072}\) in the exact same line and shift normalization are strictly smaller than all the above safe bounds (as in the corresponding older exact component ledgers); in particular no \(F\) or \(G\) population is counted twice. These estimates therefore supply the stated finite alternatives on the wider constant C scopes as genuine signed covariance pieces. They do not transfer any signed piece to an earlier comparator or constitute an original linear deletion.

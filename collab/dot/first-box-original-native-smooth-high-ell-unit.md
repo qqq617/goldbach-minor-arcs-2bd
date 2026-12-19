@@ -1,0 +1,21 @@
+# The actual shifted \(\ell\)-unit restriction on the raw smooth-high comparison
+
+**Scope.** This removes the literal \((\ell_0+j,c)>1\) rows from [the unrestricted raw shifted target] with a strict bound. The original two-slot coefficient, actual smooth high shift multiplier, hard \(\kappa\)-size selection if used, and all current raw phase units are unchanged. It is an independent signed estimate on that shifted table, not a restriction imposed by positivity after expansion. It does not estimate the remaining \(\ell_0+j\)-unit family.
+
+Use \(r=p'V'\), \(c=u r\), \(\ell_j=\ell_0+j\), \(d_j=u-\ell_jg\), \(N=Y\) scale, \(I=S_i,\ J=J_o,\ R=R_o,\ S=JR,\ F=N/P,\ K=HI\), and target \(\mathcal B=N^2I^2 S\). All factors have their actual separated prime roles. On the retained common high shift range \(|\ell_j|<\min(u,V')\) by the same closed-frame gaps as in [the smooth high extension] (including the fixed shift slack). If \(\ell_j=0\) then \(u\mid d_j\), and the original row is zero. Thus the only possible nonunit row is literally \(p'\mid\ell_j\). This argument introduces no new unit restriction on an inside digit.
+
+For each fixed actual modulus \(c\) and fixed centered shift \(j\), the original \(\ell_0\) is in one residue class \(-j\bmod p'\) and a true compact shell of width \(O(P)\). The number of such \(\ell_0\)'s is \(O(1+P/J)=O(P/J)\), with a fixed power in \(P/J\); each has \(O(F)\) actual signed \(g\)'s. Thus the raw positions are \(L=O_*(N^2S/J)\) across varying \(c\). This count is conditional on the genuine prime \(p'\) in \(c\), not an independent density estimate. The sample \(x=Ag\overline{d_j}\bmod c\) is a unit on every retained row. For fixed \(c,j\) equality of two such residues gives \(c\mid gd_j'-g'd_j=gd_0'-g'd_0\), where \(d_0=u-\ell_0g>0\) is in the original \(N\) shell and \((g,d_0)=1\). The determinant is \(O(FN)<c\), so yields equality of reduced signed fractions and recovers \(g,d_0,\ell_0\). No primal \(d_0\) unit at \(c\) is presumed.
+
+Separate the same original smooth real modes as in [the raw shifted target]. The smooth high multiplier is exterior and its shift envelopes sum to \(O_*(1)\). In the signed \((q,\kappa)\) coefficient \(q=s_1s_2\) has the four genuine distinct inside primes; \(\kappa=h_1s_2-h_2s_1\ne0\) is primitive to \(q\), and the actual hard \(|\kappa|>A^{.527000}\) remains a common condition on that coefficient if selected. One must retain the moving \(p'\)-digit unit gate by the native exact two-digit IE. In each omitted-digit term freeze that true \(p'\): at this freeze \(\ell_0\) still lies in the same actual class and the position count is \(O_*(N^2R/J)\), saving a further \(J\) in population. The actual inside energy per \(q\) is \(O_*(H^2/J)\) since a specified digit is a multiple of the fixed \(p'\); its remaining primitive and label gates are unchanged. Thus the two Cauchy roots recover the genuine \(O(J)\) frozen labels. In the default term \(p'\) stays a variable factor recovered from \(c\); right inside exclusions are exactly \((q,c)=1\) or already common. The hard \(\kappa\) cut is the same in the default and correction terms, and may only reduce the digit support.
+
+Apply written primitive \(m=1\) moment (2) of [the native second Gram] with \(C=NS,\ Q=I^2,\ K=HI,\ E_q=O_*(H^2)\) in the default. Sample Cauchy with the actual \(L\) gives the two relative terms
+\[
+     J^{-1/2}\frac{H\sqrt S}{I},
+        \qquad J^{-1/2}\frac{H\sqrt K}{N\sqrt S}.
+\]
+They also bound the explicitly frozen corrections at the aggregate scale just shown. On the genuine closed frame their exact maximum powers are respectively \(-.0273575\) and \(-.0134475\), so a conservative relative \(O(A^{-.012})\) holds after fixed sufficiently small soft losses. Hence subsequent work may impose the actual \(\ell_j\) unit at \(c\) on this specific unrestricted raw smooth-high comparison, without a claim on any other phase or old signed table.
+
+[the unrestricted raw shifted target]: first-box-original-native-smooth-high-raw-shifted-target.md
+[the smooth high extension]: first-box-original-native-smooth-l-many-left-smooth-high.md
+[the native second Gram]: first-box-original-native-primitive-second-gram.md
+[Exact corners](check-first-box-original-native-smooth-high-ell-unit.py).

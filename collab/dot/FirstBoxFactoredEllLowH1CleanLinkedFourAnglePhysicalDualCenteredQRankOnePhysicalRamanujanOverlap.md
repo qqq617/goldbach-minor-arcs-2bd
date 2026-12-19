@@ -1,0 +1,55 @@
+# Fresh overlap bounds in the new physical-u positive comparator
+
+These are genuine **covariance** components of the new physical-u comparator of [PhysicalRamanujan](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalDualCenteredQRankOnePhysicalRamanujan.md), not bounds imported from the older a_r-separated comparators. They pay same original primitive direction, at least two true shared right primes, and exactly one true shared right prime with equal signed original angle. The shared prime may occupy different original roles, including q/p. The proof works with the entire original actual f rank-one input described in the physical comparator, keeping true \(t\nmid\nu\xi_0\) on every admitted tuple. No C cap or basis shape is needed for these overlap components. As always this does not delete a signed term from the original linear sum.
+
+## 1. Real reciprocal envelope and conditional left weight
+
+At fixed original f,d,ν, let \(A_0\) denote the true canonical signed representative. In the exact new physical comparator the factor at a true shifted integer address is
+\[
+ B_f(u')\, 1_{(u',Q)=1}\,
+ W_\tau(h'-A_0/d,u')\prod_{p\mid Q}
+           \left(1_{p\mid d h'-A_0-d u' z_p}-1/p\right).
+\]
+Here \(\tau\) contains the actual ordered original prime/angle labels, their individual genuine signed weights and the original smooth modes; \(S/q\) is bounded and \(\mathcal K\) is the actual held width factor from the common real box. This follows directly by summing the literal \(a_r\) opening at \(u'=c a\); the exact \(B_f\) and new reciprocal physical \(u'\) aperture E remain throughout. The independent two shifts use true normalized nonnegative smooth weights \(A_T(r),A_E(s)\), supported on \(O(T)\), \(O(E)\) signed integer intervals with pointwise \(O(1/T),O(1/E)\). This choice is allowed on the exact whole h,u lines by integer translation, not an approximation. In each copy \(h'=h+r,\ u'=u+s\), including the entire weight. The real profile \(W_\tau\) has genuine uniform Schwartz bounds in the original normalized arguments. In the first Cauchy use a positive smooth polynomial envelope \(M((h-A_0/d)/T,u/E)\), with total mass \(O_*(ET)\) at each frame. Its reciprocal in the squared factor is retained: uniformly in both true shifted addresses, the product of the two real profiles divided by M is bounded by a **common** summable polynomial envelope in the unshifted normalized coordinates, of total mass \(O_*(ET)\). This follows directly from the uniform Schwartz bounds and the compact normalized shifts (the original \(h-A_0/d\) is shifted along with the profile). Thus for these final absolute overlap counts, the reciprocal introduces neither an extra shift weight nor a factor in the AP. No derivative or fake independence of the actual opposite real weight is needed: only after the exact shifted square is expanded is this genuine uniform upper envelope used.
+
+Condition on u and both actual physical shifts \(s_1,s_2\) while doing the true right/h counts below. They are uniform in **each** such shift. Then under the true conditional nonnegative shift weight we have
+\[
+ \sum_s A_E(s)|B_f(u+s)|
+ \le \sum_{a\mid f}(a/f)\sum_{\substack{s\\a\mid u+s}} A_E(s)
+ \ll_* \frac1f\sum_{a\mid f}(1+a/E)\ll_* f^{-1}.
+ \tag{1}
+\]
+The integer endpoints are bounded by \(O(1+E/a)\) uniformly in u without dropping a gate; \(E\gg_*A^{.581010}\) and \(f\le A^{.1700}\). Hence the two actual left shift factors together cost \(O_*(f^{-2})\), even when the original right prime labels coincide. This is not an estimate on a selected shifted profile: the right/h bound is first uniform conditionally, and (1) is applied only to the resulting real nonnegative envelope. In the squared weight f, summing actual f,d,ν yields
+\[
+ \sum_{F\le f<2F}\! f\cdot O_*(WJ_0/f)\cdot O_*(f^{-2})
+                       \ll_* WJ_0/F .
+\]
+That is the exact physical left-frame reference, including the first Cauchy mass \(O_*(WJ_0ET/F)\). All original gate restrictions on d,ν can only reduce this *positive* count; the necessary gate for carrier nonvanishing below is not discarded.
+
+## 2. All shared counts and one actual equal angle
+
+At any fixed true shifted signed address \((h',u')\), the integer \(d h'-A_0-d u'z\) in a fixed angular slot is nonzero for every true signed angle z, since \(A_0\ne0\bmod d\). Indeed \(A_0=0\bmod d\) would imply \(d\mid\nu\) by the true fixed \(\mathfrak A,Z_{\rm L}\) d-units and contradict \(t\nmid \nu\xi_0\) in each admitted tuple. Every such integer has polynomial height on the effective original supports; normalized tails are handled at arbitrary-power cost. The true output a/u unit can only reduce these absolute counts. Open each centered factor into its exact spike and its harmonic \(-1/p\); fix both signed angular menus first in their own original real widths.
+
+In the first copy, fix the actual h-shift \(r_1\). At an active slot its true prime is divisor-many from that nonzero integer. At an inactive slot leave its actual prime menu but multiply the true harmonic \(1/p\); the positive cost is again \(O_*(1)\). Fix this true first right tuple after counting it. For the second copy, any named shared prime is now fixed at its actual label. If its second slot is active, the genuine spike is a single AP for \(r_2\bmod p\), because \(p\nmid d\). If its second slot is inactive, keep its actual \(1/p\). Choose any two of the genuinely shared labels when there are at least two; their true distinct primes have product \(O(S^2)\). The normalized true h-shift population for the simultaneous active APs is \(O(1/m+1/T)\) with exact active CRT modulus \(m\mid pp'\); since \(T\gg_*S^2\), this is \(O_*(1/m)\). Including the actual inactive harmonic factors gives \(O_*(S^{-2})\) uniformly in both fixed u shifts and all fixed angles, regardless of whether zero, one or two of the designated second slots spike. The other shared slots have bounded factors and no new prime choices. For each actually admitted \(r_2\), the remaining unshared second slots give \(O_*(1)\) each by the same nonzero carrier/harmonic argument at that now fixed address. Thus the result is uniform for exactly two, exactly three or exactly four right intersections, with no income assigned to a fake four-prime AP at a too short h support. Original colors only restrict the allowed shared role assignments, a fixed finite menu.
+
+If exactly one right prime is shared and its two **actual signed original angles** are equal, one shared AP/harmonic instead gives \(O_*(1/S)\). The count of the shared common signed angle in the real supports is at most the smaller width of those two slots, instead of their product, so the angular volume improvement is the inverse of the **larger** width. This statement permits a genuine original p/q or q/p coincidence: each width is still the one belonging to its own original role, and both are at least \(L_q\) up to the same genuine common width-box constants. Thus the exact raw upper ratio is \(O_*(1/(S L_q))\). Equality of residues at distinct primes is not used; this is precisely the one equal full integer angle case. If other true angle-distinctness restrictions exist, they only restrict this honest positive count. The angular volume is the same nominal \(P_\theta^2\) as in the true comparator prior to this saving. Distinct orientations and role pairs are finite, and the bound is uniform in the actual d/a divisors, original f units, and all true real u/h shifts as described in §1.
+
+With the unchanged full physical reference \(ETP_\theta^2\) for these conditional counts, (1) gives raw covariance bounds \(S^{-2}\) and \((S L_q)^{-1}\) relative to \((WJ_0/F) ETP_\theta^2\). The actual original \(F^{-1/2}\), outer front and \(\rho^{1/2}\ll_*1\) give final linear powers \(.0873425-2(.299890)/4=-.0626025\) and \(.0873425-(.299890+.075155)/4=-.00641875\). No different actual angle dyads have been paired to obtain the L_q relation.
+
+## 3. Actual same primitive direction in the same shifted measure
+
+At either actual integer shifted address, let the shared original oriented primitive direction be \((r_0,\xi_0)\), \(\xi_0>0\). It is the genuine direction of the original rank-one support, and \(\xi_0\) is a unit at each original right prime of any tuple with that direction. At every active original right prime combine its true slope \(r_0+f\xi_0z\equiv0\bmod p\) with the genuine shifted centered spike \(d h'-A_0-d u'z\equiv0\bmod p\). The resulting integer carrier with the exact signs is
+\[
+                      D_*=d u'r_0+f\xi_0(d h'-A_0).
+\]
+If it were zero, then \(d\mid f\xi_0 A_0\), hence \(t\mid \xi_0 A_0\). By the actual \(\mathfrak A,Z_{\rm L}\) units at d this is equivalent to \(t\mid\nu\xi_0\), excluded in the actual original input. This works at every actual shift, including zero coordinates or negative signs, without assuming \(A_0\) independent of d or erroneously using \(A_0\ne0\) alone. The integer has polynomial size on the true effective supports. At fixed direction and address, each active prime is divisor-many from this single nonzero carrier; then its true angle is unique in its original signed \(o(p)\) aperture because \(f\xi_0\) is a p-unit. At an inactive slot allow the full original prime menu but retain its actual harmonic \(1/p\); again its angle is determined by the true primal slope. This covers all 16 harmonic patterns. The true absolute tuple mass for a fixed direction at either shifted address is \(O_*(1)\), while its sum over all directions is \(O_*(P_\theta)\) by the unconditional fixed-angle prime readback of §2. For the same-direction product at two different shifted addresses, one of these maximum bounds times the other total gives \(O_*(P_\theta)\) uniformly, before applying (1). Thus its raw ratio in the same new reference is \(1/P_\theta\). Including exact original angular factor \(\rho^{1/2}\), the common \(L\) factor in the actual normalized outer front gives
+\[
+            L\,\rho^{1/2}P_\theta^{-1/4}
+              =\left(\frac{\prod_iL_i}{L_q L^2}\right)^{1/4}\ll_*1 .
+\]
+The true \(L_q\asymp_*\min(L,L_i)\) and \(L_i\ll_*L\) are from the actual common width box. This is the strict \((.0085-.1340)/2=-.06275\) in the original units, with the same original summable b,g_left factors.
+
+To combine these overlap pieces, one can order disjoint actual geometric classes: same primitive direction first, then the at-least-two-share class, then exactly-one-share equal signed angle. All the foregoing upper estimates use absolute summation on their own stated overlap expansions and so remain valid on the indicated subsets; no signed union inequality is needed. The remaining true zero-share/unequal-one-share requires its separate genuine component bounds and its own C and factor analysis. In particular the present argument neither treats a single unequal shared angle as an equal one nor asserts a conclusion on arbitrary wider C.
+
+
+[Finite weighted shift and nonzero-carrier checker](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalDualCenteredQRankOnePhysicalRamanujanOverlapCheck.py).
