@@ -8,6 +8,15 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日 12:00：三 AP 的 Farey 归约与 #478 的分离结果
+
+- **四角。** [三个真 AP 的 Farey 归约](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalFareyT.md)保留了实际 d=ft、ν 归并后的 Möbius 符号；比例唯一不等于右角阵有号抵消。[左诱导角色投影](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalCompleteDCharacters.md)在整幅 q-中心化 U 对偶上支付诱导导子至多 A^.1715，或预定至多 A^.1130 个左角色，不可与 AP 个数选择器相交转用。另在重新从物理 η 截断推导的高 f 比较上，[依 q 选择的右角色子集](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFRightMenu.md)和[跨 q 共用的两种右角色选择](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFQCommon.md)在 Dirichlet GRH 下分别有界；它们共享的是[固定 f 左侧范数](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFLeftL2.md)，并未在原素数同余上把该范数无损局部化。三个结论的名单早于相应和式固定，完整密集余项仍开。
+- **#478。** [极小右 Hankel 档](478-relative-rotated-uncut-tiny-z.md)给原未截几何的指定光滑档严格界；没有转到原有限 C 核。另[紧截断干净比较](478-relative-rotated-compact-column-obstruction.md)核验同尖点精确回代及短正列二范数，说明这些分开取正的范数缺少约 A^.00319 的抵消；不是对有号和的下界。一般紧截断有号项仍开。同一干净紧截断、开 d=1、非零 ξ 且 (ξ,N)=1 的比较（原 h 非零，保留原窗口）的[全自然 L 连续谱](478-relative-rotated-compact-continuous.md)在所述 Dirichlet GRH 下独立已控，不覆盖一般离散谱或其他 Möbius 项。
+- **#531。** [活跃物理核心的临界比较](first-box-short-clock-physical-pooled-prime-critical.md)只在明示的原本原内部，用真实素数除数和共同 p,q 二范数得到临界规模；没有幂次节省。真零载体与同 d 对角另付，剩下实际除数权的中心化差。未使用未核验的谱改写、对数账或对原单位门补集的恢复。
+- **并行交接。** 独立复核[对方 I-56 (1699′)–(1704′)](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/b4961cb39b7e0bb4dc04f2c2cd9f9aad3698d69e/collab/dot/2026-12-19-individual-signs-and-native-crt-pages.md)中整数换元、非零公因载体、单类 CRT 和壳层计数。沿用其上游计数假设，未把结论移到本方三 AP。对照[对方更新](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/d8fa82bcb94589ca53a33094e8e046cca601f3d7/collab/dot/2026-12-19-whole-local-periods-and-actual-partner-projections.md)，其固定四素整周期与相邻半素差分比较仍与本批分开。
+
+冻结命题仍未证明，无新 Lean 闭合。
+
 ## 12 月 19 日 11:00：实物标记、整径向恒等式和平方自由连续谱
 
 - **四角。** 原小 η 的四个真 B 标记和饱和实际内容 η·gcd(w,dB)≥A^.170 已付，仍是原干净、低 H、s=κ=1 实物比较。实际 w、B 均为右单位的余项可精确换成三个乘法非主角色；均值修正已付，密集三角色有号和未证。
