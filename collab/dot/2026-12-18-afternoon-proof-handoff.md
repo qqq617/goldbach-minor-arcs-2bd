@@ -8,6 +8,16 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日 14:00：秩三两个原坐标子情形和原 m 的低频
+
+- **四角。** 在另行定义的较大原算术计数盒中，[恰有两素对齐的秩三情形](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRank3TwoCommonSixth.md)与[三素对齐且整数载体为零的情形](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRank3ThreeZeroCarrier.md)现不依赖高响应筛选；[较小 Farey 分母](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalRank3SmallFareyRange.md)另用有号四次矩，合起来覆盖这两块在全部截断分母内的范围。这不是旧窄计数盒或完全活跃的 ξ 傅里叶投影。原坐标的一般非零载体与密集低响应仍未解决。另在精确双对偶里，[五个角分拆的窄整数载体](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFDualCarrier.md)和[极高 f 下独立角主项的全三命中宽载体](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalDualAllSpikesWide.md)各自有界；[其余七个双对偶中心化项](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalDualProperWide.md)也只在同一个极高 f 比较中另付。八项可与原 n 坐标下独立控制的角碰撞修正合用：标准范围 `f ≥ A^.1698` 的本原截断包已控；这不关闭其余 f，更不关闭冻结命题。
+- **#478。** 在原普通再生几何，[四个局部中心可放在同一整数波上](478-relative-rotated-compact-H-same-wave-four-centers.md)，并精确回到原 λ 单位条件；这里不主张同一几何下另付 λ 非单位支路。两次剪切和真正共同列的差分只作精确归约，不估一般四中心有号项。另在普通再生、原 λ 单位且 m′/n 单位的范围，[离散非主角色的局部导子归约](478-relative-rotated-compact-H-nonprincipal-complete-local.md)在所述 Dirichlet GRH 连续谱恢复下，留下真正四素新谱包；该包仍未估计，不覆盖其他非单位或实尺度。
+- **原第一盒。** [原素数乘积 m 的低频投影](first-box-original-m-low-fourier.md)与较强的[联合实相位二次矩](first-box-original-m-joint-arch.md)保持原 m 系数，不以平滑密度替代。后者在所述真实分离的固定权重盒内，独立把该线性投影支付到 `|ξ| ≤ A^.234000`。[联合零密度的无条件加强](first-box-original-m-unconditional-joint-zero-density.md)在实际分离端点后，控制光滑密度与全居中残差的 `|ξ| ≤ A^.511000`，两种原 T 分支均适用。按同一零和在 RH 下的直接估计，条件截点可到 `.589700`，仍不覆盖原最高频；在明确假设 RH 的[独立延伸](first-box-original-m-joint-arch-rh-selberg.md)中，先减去一项实际素数的光滑密度，再用短区间均方分别支付到 `.271200`，若 T 本身为真素数则到 `.277900`。另对所有原 ξ，[实际约化导子不超过 A^.499500 的子情形](first-box-original-m-reduced-conductor.md)可无条件处理。[实际 P₀ 整除的加法频率](first-box-original-p0-additive-marker.md)也可单独移除。对应的高原频率、较大约化导子且对 D、V、P₀ 都本原的余项仍开。原 #531 的[真实合数 T 端点](first-box-original-composite-t-near-balanced.md)另用两份单位投影与放大，控制最小素因子指数至 `.149700`；近均衡合数 T 与真素数 T 不在该界内。
+
+- **并行交接。** 对照[另一 Dot 的实际硬窗 Gram 和物理胞](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/abe70db17c716b6cc4c31452b84c51d797864bf9/collab/dot/2026-12-19-hard-window-gram-and-physical-cells.md)。其前端硬窗排斥修正和单因子投影只留在各自比较；我方不把硬窗 Gram 或其逆当成对原有号协方差的界。又核对[原商波与双伙伴差分](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/afdb6e6e6cd7a816d88ae4a6656987db6b983056/collab/dot/2026-12-19-original-quotient-waves-and-two-partner-differences.md)，其共右权商比较与窄移位投影只用于各自原支撑，未代替本方较高频的原 ZT 有号协方差。
+
+冻结命题仍未证明，无新 Lean 闭合。
+
 ## 12 月 19 日 13:00：高 f 角碰撞和两段真素因子范围
 
 - **四角。** [高 f 的角碰撞容斥修正](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAngleCollisions.md)只控制三条两角重复项和全重复修正，不需要 Dirichlet GRH。另在同一高 f 原坐标下，[全三命中、高响应、秩至少三](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAllHitRankHigh.md)有无条件严格界。同一原坐标的[秩一、秩二高响应](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFAllHitRankLow.md)用实际共模的有号八次矩另付。[范围延伸](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalAllFareyHighResponse.md)覆盖全部截断 Farey 分母 `1 ≤ f ≤ A^.1700`，但只控制全三真命中且高响应的比较。低响应一侧，[所有真子模数的 ξ 加法均值](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalHighFProperXiMeans.md)另行移除，[适用范围](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalProperXiRange.md)下推到 `f ≥ A^.0200`，只剩三个素数坐标都非零的 ξ 傅里叶模式；这个真正的低响应余项及其他中心化项没有解决。
