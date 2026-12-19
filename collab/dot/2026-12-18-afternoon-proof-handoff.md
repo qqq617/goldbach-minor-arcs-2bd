@@ -8,6 +8,31 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日：本方半小时批次交接
+
+本批只包含已复核的局部估计及配套有限检查。冻结命题仍未证明，无新 Lean 闭合。保留置顶归一勘误。
+
+- 第一盒：素数 d 的干净主范围，四角的 q 零频现覆盖全部斜率；非零 q 的 η=1 只新增至少一枚真右素整除非积分 a 的子区间，全右单位余项仍开。η=d 只对预定少量剩余类成立。三角重复锚 η=1 的真复合锚单位数字覆盖全部斜率；不声称锚零数字或其他原门。此前的[共享 t](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongSharedTGRH.md)范围依赖 Dirichlet GRH。
+- #478：仅原生双回代、两次整数 Poisson 之前的干净本原全纯项。大联合 lcm、整除轴和部分小 lcm 的对置分数双范数已复核，包括允许 A 非单位的实际整档多边形。更低联合档的有号协方差及其他谱未证。
+- #531 的原生枢轴：[低导子补充](first-box-short-clock-pivot-extended-additive-conductors.md)之后，两条 p₃ 零频轴在实际全导子范围结清，重合项独立估计。等 p₃ 仅为辅助正 Gram 的对角，并非原有号项；不同 p₃ 及一般高导子保持开放。
+
+本批手稿：
+- [FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongEtaDResidue](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongEtaDResidue.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongEtaDResidueCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroNonintegral](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroNonintegral.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroNonintegralCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroIntegral](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroIntegral.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongQZeroIntegralCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongANonUnit](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongANonUnit.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongANonUnitCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorNonintegral](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorNonintegral.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorNonintegralCheck.py)
+- [478-relative-rotated-dual-unitary-gcd-and-axis](478-relative-rotated-dual-unitary-gcd-and-axis.md) · [检查器](check_478_relative_rotated_dual_unitary_gcd_and_axis.js)
+- [478-relative-rotated-dual-arbitrary-gcd-annex](478-relative-rotated-dual-arbitrary-gcd-annex.md) · [检查器](check_478_relative_rotated_dual_arbitrary_gcd_annex.js)
+- [478-relative-rotated-dual-high-lcm-annex](478-relative-rotated-dual-high-lcm-annex.md) · [检查器](check_478_relative_rotated_dual_high_lcm_annex.js)
+- [478-relative-rotated-opposed-exclusive-factor-dyads](478-relative-rotated-opposed-exclusive-factor-dyads.md) · [检查器](check_478_relative_rotated_opposed_exclusive_factor_dyads.js)
+- [478-relative-rotated-opposed-A-nonunit-polygon](478-relative-rotated-opposed-A-nonunit-polygon.md) · [检查器](check_478_relative_rotated_opposed_A_nonunit_polygon.js)
+- [first-box-short-clock-pivot-directed-hv-axis](first-box-short-clock-pivot-directed-hv-axis.md) · [检查器](check-first-box-short-clock-pivot-directed-hv-axis.py)
+- [first-box-short-clock-pivot-reflected-hu-axis](first-box-short-clock-pivot-reflected-hu-axis.md) · [检查器](check-first-box-short-clock-pivot-reflected-hu-axis.py)
+- [first-box-short-clock-pivot-full-axis-union](first-box-short-clock-pivot-full-axis-union.md) · [检查器](check-first-box-short-clock-pivot-full-axis-union.py)
+- [first-box-short-clock-pivot-equal-p3-positive-gram](first-box-short-clock-pivot-equal-p3-positive-gram.md) · [检查器](check-first-box-short-clock-pivot-equal-p3-positive-gram.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorIntegral](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorIntegral.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedPairedAffineUnitAnchorIntegralCheck.py)
+
 ## A. 原宽度、四右素的抽样比较
 
 - [缺一右素主项](FirstBoxFactoredEllAmbientAllB.md)：全部原允许 b 的真有限层，物理及补偿项已估住。

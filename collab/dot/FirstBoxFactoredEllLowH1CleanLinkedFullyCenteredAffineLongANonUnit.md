@@ -1,0 +1,33 @@
+# Actual right a-nonunits in the q-nonzero long-clock affine output
+
+On the exact [long-clock affine comparison](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongClock.md), keep the literal clean fully centered \(s=\kappa=1\), affine \(\eta=1\), prime \(d\asymp W\), actual nonzero q digit, and four true disjoint prime roles. Keep dominant \(C\asymp KU\), \(h\asymp H\le A^{.0085}\), and **nonintegral** true affine slope \(a/c\) with \(c\ne0\). This pays the entire literal output predicate that **at least one** actual right prime divides \(a\), independent of primitive heights and original \(J_1/L\). It uses the actual multiplicative matrix with trivial smooth ν bound, not a new GRH estimate. It does not treat \(a=0\) (integral), \(a\) unit at all four primes, affine \(\eta=d\), or q-zero.
+
+Fix \(a,c\) before the actual prime sum. Nonintegrality ensures \(a\ne0\), so a dividing right p is recovered divisor-many from the genuine nonzero integer \(a\), including either sign. Partition the union by the first dividing prime in the fixed order \(q,p_a,p_1,p_2\). In each branch freeze that actual \(p_0\mid a\). The earlier roles then have their genuine \(p\nmid a\) gate, independently of d or ν. The actual \(p\nmid c\) masks are retained in every factor; when \(p_0\mid c\) the term is zero and may be omitted.
+
+Use the exact long arch with \(D=S^4/E\), c width \(X\), and scalar \(E/M\asymp D^{-1}\) relative to \(dP_{\rm sing}/E\). Separate smooth modes in the same actual normalized right geometry as in the [long M-operator](FirstBoxFactoredEllLowH1CleanLinkedFullyCenteredAffineLongMOperator.md). In particular take K-width bins in the true shifted H₁ digit with the corresponding genuine translated q cap, not independent original H₁-wide and q windows; the original \(K/H_1\) normalizer times the weighted bin count is bounded. This keeps the outer factor K from the unnormalized q digit. If \(p_0=q\), the normalized q digit sum in the true translated K bin has constant finite phase since \(q\mid a\), but the actual omitted \(\rho\equiv0\bmod q\) is still omitted and its supremum is \(O_*(1)\). If \(p_0=p_a\), its shifted H₁ binnormalized sum also has constant phase and the same \(O_*(1)\) bound, retaining the outer H₁ bin weight and actual q translation; there is again no effectively widened q digit. If \(p_0\) is a K role, its primitive digit remains its original K cap and costs \(O_*(1)\) directly. These bounds never count a removed digit as restored just because its additive output phase would have been 1.
+
+In every branch the three unmarked right roles therefore still have their exact different prime labels and separately normalized K-width waves at fixed real modes. Their right arrays are independent of d and ν after smooth separation, with the same fixed left profiles and actual real normalized arguments as the M-operator. For each such role, the standard absolute per-prime wave estimates
+\[
+            \sup_p |B_p|\ll_*1,\qquad \sum_p |B_p|\ll_*L,\qquad
+                               \sum_p |B_p|^2\ll_*L
+\]
+follow by ordinary digit Poisson to the signed representatives \(p\mid a\pm c y_p\), true width L and never-zero carrier on this nonintegral slope, with the exact deleted digit zero term kept. A fixed \(a\)-dependent restriction \(p\nmid a\) on an earlier role only reduces this absolute count and does not depend on the left modular sample.
+
+Group the three actual surviving primes into a single role and the product of the other two roles. Both are units modulo each d because the original right primes exceed d. Write \(A_d(x)\) and \(B_d(y)\) for their literal residue buckets mod d. In the positive d energy of the single role, exact same-prime diagonals cost \(W L\), and every genuine distinct-prime difference recovers divisor-many d at fixed true prime labels, costing \(L^2\). For the pair similarly the exact same integer product is exactly the same ordered pair by distinct colors; the same-product cost is \(W L^2\), and nonzero differences of actual products cost \(L^4\). Consequently
+\[
+       \sum_d\|A_d\|_2^2\ll_* W L+L^2\ll_* WL,\qquad
+       \sum_d\|B_d\|_2^2\ll_* W L^2+L^4\ll_*L^4 .
+\]
+The inequalities use the true \(L\ll W\) and \(W\ll L^2\) ranges. This positive readback uses the actual prime labels throughout; no right-prime count is replaced by an independent integer aperture.
+
+At fixed d the left matrix, after freezing \(p_0\), is precisely
+\[
+         k_d(\bar x\bar y),\qquad
+        k_d(z)=\sum_{\nu\ne0} F_d(\nu/J_0)e_d(\gamma z\nu),\qquad
+          \gamma=-A'h c\,\overline{be z_{\rm L}p_0}\bmod d .
+\]
+At \(d\nmid c\) subtract its exact Haar principal. As in the actual M-operator, inversion permutations give multiplicative convolution on \(U_d\) in the unnormalized \(\ell^2\) measure, and the nonprincipal eigenvalue is
+\(\tau(\bar\chi)\chi(\gamma)\sum_{\nu\ne0}F_d(\nu/J_0)\chi(\nu)\).
+Use merely \(|\tau(\bar\chi)|=\sqrt d\) at the actual prime d, and the **trivial** absolute ν bound \(O_*(J_0)\) with the same actual uniform smooth profile and both signs. This costs \(\sqrt W J_0\) at each d, no character cancellation presumed. At \(d\mid c\) the matrix is wholly principal, and the nonprincipal part is zero. For the principal part on this very mask one can rerun the absolute M-Haar estimate: scalar \(c_d(c)/(d-1)\), \(\sum_{c\ne0}|R_d(c)|(1+|c|/X)^{-N}\ll X/d\), and the true absolute digit-wave envelopes. The condition \(p_0\mid a\) and earlier-role tests are restrictions of the **absolute per-tuple bounds** at fixed a,c, independent of the original digits and ν, so use the same full absolute majorant. This yields raw \(1/W\) on the actual mask; no prior signed all-unit estimate is being restricted.
+
+Cauchy across d in the nonprincipal true buckets gives \(\sqrt W J_0\sqrt{W L\cdot L^4}=W J_0 L^{5/2}\) per fixed a,c and frozen divisor-many \(p_0\). Sum on actual arch volume \(D X\), restoring q’s K and real \(D^{-1}\); compared to original \(W J_0\,S X L^3\) the raw ratio is \(O_*(L^{-3/2})\), since \(K L=S\). This is licensed on the marked mask without requiring an arbitrary pointwise \(\nu\)-signed factorization. Multiplying its square root into the original \(\mathcal N_4\) gives at most \(S^{3/4}K^{1/4}/(b g^2 B\sqrt H)\) at dominant C, retaining the harmless \(J_0/(F/G)\le1\). At \(K\le N P S^2/A\) the exponent \(\sigma_S+(z_N+q_*-1)/4-\log_A B\) is at most \(-.0265775\). The principal raw \(1/W\) has still greater slack, and the b-series is harmonic. Thus all literal right a-nonunits in this one nonintegral η=1 output are paid; the generic all-right-unit covariance remains open.
