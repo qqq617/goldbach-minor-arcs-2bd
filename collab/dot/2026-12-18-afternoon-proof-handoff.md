@@ -8,6 +8,34 @@
 
 冻结命题仍未证明。本文只汇总本分支的范围和断点；[此前完整交接](2026-12-17-evening-proof-handoff.md) 保留逐项引用与已检验的修正。以下按原始正母及实际有号测度分别记录，不把一条比较的结论转移到另一条。
 
+## 12 月 19 日 11:00：实物标记、整径向恒等式和平方自由连续谱
+
+- **四角。** 原小 η 的四个真 B 标记和饱和实际内容 η·gcd(w,dB)≥A^.170 已付，仍是原干净、低 H、s=κ=1 实物比较。实际 w、B 均为右单位的余项可精确换成三个乘法非主角色；均值修正已付，密集三角色有号和未证。
+- **#478。** Dirichlet GRH 下的齐次二次 Möbius 估计新增一块原生对置整档，未用于一般带截断图。另在原完整 D 单位、紧原始测度的**完整未截径向**比较，精确负半线 Bessel 变换和有序同尖点 Petersson 回代成立；真正 ξ=0 轴逐项抵消新对角，保留 true k,h 和实际归一。未截图中的 gd≥.050（未合并 k）或 gd≥.016（真 k 池）局部已付，小 gd 未解。**原 compact C** 只新增原活跃物理仿射 g 局部计数；不借用任何未截谱估计。
+- **#531。** 有独立的全旧 ℓ 重组后 outside-active 谐波并（不含两个真 active hits），以及新 λ、原 g=1 的另一正比较允许真正平方自由水平；其中四异素非零 ξ 的连续谱局部已付。它们没有恢复旧移动单位门的谱路线，也未解决高 λ 离散有号项。
+
+四角另有独立的[完整 d 双对偶](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalCompleteDDual.md)：q 主部分、真零斜率和最多一个真 AP 已付；[两个真 AP](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalTwoTrueAPReturn.md)精确逆回已付的物理 B 标记。三个真 AP 的有号主项仍开。
+
+对照[另一 Dot 本轮交接](https://github.com/qqq617/goldbach-minor-arcs-2bd/blob/d2c652be817a99201a5f25de7ea64deccc8a8cdf/collab/dot/2026-12-19-native-level-return-and-signed-obstructions.md)：其本生低谱钟与四坐标边缘只用于各自比较，不用于下列结论。
+
+本批手稿：
+- [完整 d 检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalCompleteDDualCheck.py) · [两个真 AP 检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalTwoTrueAPReturnCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalAllBMarks](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalAllBMarks.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalAllBMarksCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalSaturatedContent](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalSaturatedContent.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalSaturatedContentCheck.py)
+- [FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalUnitCenter](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalUnitCenter.md) · [检查器](FirstBoxFactoredEllLowH1CleanLinkedFourAnglePhysicalUnitCenterCheck.py)
+- [478-relative-rotated-opposed-Mobius-packing-dyads](478-relative-rotated-opposed-Mobius-packing-dyads.md) · [检查器](check_478_relative_rotated_opposed_Mobius_packing_dyads.js)
+- [478-relative-rotated-uncut-signed-radial-support](478-relative-rotated-uncut-signed-radial-support.md) · [检查器](check_478_relative_rotated_uncut_signed_radial_support.js)
+- [478-relative-rotated-uncut-same-cusp-return](478-relative-rotated-uncut-same-cusp-return.md) · [检查器](check_478_relative_rotated_uncut_same_cusp_return.js)
+- [478-relative-rotated-uncut-zero-xi](478-relative-rotated-uncut-zero-xi.md) · [检查器](check_478_relative_rotated_uncut_zero_xi.js)
+- [478-relative-rotated-uncut-large-d](478-relative-rotated-uncut-large-d.md) · [检查器](check_478_relative_rotated_uncut_large_d.js)
+- [first-box-short-clock-full-lambda-outside-active-harmonics](first-box-short-clock-full-lambda-outside-active-harmonics.md) · [检查器](check-first-box-short-clock-full-lambda-outside-active-harmonics.py)
+- [first-box-short-clock-pivot-full-lambda-squarefree-parent](first-box-short-clock-pivot-full-lambda-squarefree-parent.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-squarefree-parent.js)
+- [478-relative-rotated-compact-affine-gcd](478-relative-rotated-compact-affine-gcd.md) · [检查器](check_478_relative_rotated_compact_affine_gcd.js)
+- [first-box-short-clock-pivot-full-lambda-common-modes](first-box-short-clock-pivot-full-lambda-common-modes.md)
+- [first-box-short-clock-pivot-full-lambda-squarefree-continuous](first-box-short-clock-pivot-full-lambda-squarefree-continuous.md) · [检查器](check-first-box-short-clock-pivot-full-lambda-squarefree-continuous.js)
+
+冻结命题仍未证明，无新 Lean 闭合。
+
 ## 12 月 19 日：四角、全 D 单位和新 λ 比较
 
 - **第一盒四角。** 在明确的原门 (s=\kappa=1) 及干净低 H 入口，分别估住真 w 标记与 q-AP Poisson 整数钟；物理预 z 的另一个比较估住 rank-one 和 rank-two 短剪切。辅助正方差的一部分由真第三时钟、共享真实素数或短分子得到严格界。这些是独立比较，不能拼成一般原有号四角：all-w-unit、具体非整钟、宽 rank-two 及宽不同组协方差仍开。三角的 B-only 结果与本批四角结果分开。
